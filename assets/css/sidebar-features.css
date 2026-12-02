@@ -166,11 +166,16 @@
 #sq-input {
   flex: 1;
   min-width: 0;
-  padding: 0.375rem 0.75rem;
+  padding: 0.45rem 0.9rem;
   border: 1px solid var(--text-muted-color, #757575);
-  border-radius: 0.5rem;
-  background: var(--main-bg, #fff);
+  border-radius: 0.6rem;
+  background: var(--card-bg, #fff);
   color: var(--text-color, #34343c);
+}
+
+#ai-q {
+  min-height: 2.9rem;
+  font-size: 1rem;
 }
 
 #ai-q::placeholder,
@@ -179,48 +184,45 @@
   opacity: 1;
 }
 
+/* --main-bg as text keeps contrast in both themes: the accent is dark in light mode, light in dark mode. */
 #ai-form button,
 #sq-send {
-  padding: 0.375rem 0.75rem;
+  padding: 0.45rem 1.1rem;
   border: 0;
-  border-radius: 0.5rem;
+  border-radius: 0.6rem;
+  background: var(--rf-accent, #20549d);
+  color: var(--main-bg, #fff);
+  font-weight: 600;
   white-space: nowrap;
 }
 
-#ai-form button,
-#sq-send,
-#sq-fab {
-  background: #20549d;
-  color: #fff;
-  font-weight: 600;
-}
-
 #ai-form button:hover,
-#sq-send:hover,
-#sq-fab:hover {
-  background: #17447f;
+#sq-send:hover {
+  background: color-mix(in srgb, var(--rf-accent, #20549d) 86%, var(--heading-color, #000));
 }
 
 #ai-examples,
 #sq-examples {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.4rem;
 }
 
 .search-chip {
   max-width: 100%;
-  padding: 0.25rem 0.5rem;
-  border: 1px solid var(--text-muted-color, #757575);
-  border-radius: 0.375rem;
-  background: var(--button-bg, #fff);
-  color: var(--label-color, #585858);
-  font-size: 0.875rem;
+  padding: 0.3rem 0.8rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--rf-chip-bg, #f2f2f2);
+  color: var(--rf-chip-text, #585858);
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-align: start;
 }
 
 .search-chip:hover {
-  border-color: var(--link-color, #20549d);
-  color: var(--link-color, #20549d);
+  background: var(--rf-accent-soft, #e8eefc);
+  color: var(--rf-accent, #20549d);
 }
 
 :is(#ai-form, #ai-examples, #ai-results, #sq-panel) :focus-visible,
@@ -229,25 +231,57 @@
   outline-offset: 2px;
 }
 
-#ai-results {
-  display: grid;
-  gap: 0.75rem;
-}
-
 #ai-results .ai-result {
-  background: var(--card-bg, #fff);
-  border-color: var(--tag-border, #dee2e6);
+  border: 0;
+  border-bottom: 1px solid var(--rf-divider, #dee2e6);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
   color: var(--text-color, #34343c);
 }
 
-#ai-results .ai-result-title {
+#ai-results .ai-result:first-child {
+  border-top: 1px solid var(--rf-divider, #dee2e6);
+}
+
+#ai-results .ai-result > .card-body {
+  padding: 1.35rem 0.25rem !important; /* over the py-2 utility */
+}
+
+#ai-results .ai-result a {
+  text-decoration: none;
+  border-bottom: 0;
+}
+
+#ai-results .ai-result .ai-result-title {
+  display: block;
+  margin-bottom: 0.25rem;
+  color: var(--heading-color);
+  font-size: 1.15rem;
   font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+}
+
+#ai-results .ai-result a:hover {
+  color: var(--link-color);
+}
+
+#ai-results .ai-result a:not(.ai-result-title):hover {
+  text-decoration: underline;
+}
+
+#ai-results summary {
+  color: var(--text-muted-color);
+  cursor: pointer;
 }
 
 #ai-results mark,
 #sq-results mark {
+  padding: 0 0.1em;
+  border-radius: 0.2rem;
   color: inherit;
-  background: color-mix(in srgb, var(--link-color) 16%, var(--card-bg));
+  background: var(--rf-accent-line, #dfe6ff);
 }
 
 #ai-status,

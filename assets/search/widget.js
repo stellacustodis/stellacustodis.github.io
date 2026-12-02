@@ -81,7 +81,7 @@ template.innerHTML = `
     </div>
     <div id="sq-body">
       <div id="sq-intro">
-        <p class="sq-note">키워드와 문맥으로 블로그 문단을 검색합니다. 첫 검색 시 모델을 불러옵니다.</p>
+        <p class="sq-note">키워드 결과를 먼저 보여 주고, 모델이 준비되면 문맥으로 다시 정렬합니다.</p>
         <div id="sq-examples" role="group" aria-label="예시 검색어"></div>
       </div>
       <p id="sq-status" class="sq-note" role="status" hidden></p>

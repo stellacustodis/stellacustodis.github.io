@@ -1,0 +1,162 @@
+/* 소개 페이지. 내용은 _tabs/about.md의 목록이고, {: .about-*} 클래스로 모양만 입힌다. */
+
+.content hr {
+  display: none;
+}
+
+.content ul:is(.about-links, .about-interests, .about-timeline, .about-books) {
+  padding-left: 0;
+  list-style: none;
+}
+
+/* 링크 버튼 */
+.about-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.5rem 0 0;
+}
+
+.about-links li {
+  margin: 0;
+}
+
+article .content .about-links a {
+  display: inline-block;
+  padding: 0.45rem 1.1rem;
+  border: 1px solid var(--rf-accent-line) !important;
+  border-radius: 999px;
+  color: var(--rf-accent);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+article .content .about-links a:hover {
+  background: var(--rf-accent-soft);
+}
+
+/* 관심 분야 */
+.about-interests {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 0.75rem;
+}
+
+.about-interests li {
+  margin: 0;
+  padding: 1rem 1.15rem;
+  border: 1px solid var(--rf-divider);
+  border-radius: var(--rf-radius);
+  color: var(--text-muted-color);
+  font-size: 0.92rem;
+}
+
+.about-interests strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: var(--heading-color);
+  font-size: 1rem;
+}
+
+/* 연도 타임라인: 수상, 학력, 논문, 타임라인이 함께 쓴다 */
+.about-timeline {
+  --about-year: 6.25rem;
+  margin: 1.25rem 0 0;
+}
+
+.about-timeline > li {
+  position: relative;
+  margin: 0 0 0 var(--about-year);
+  padding: 0 0 1.15rem 1.4rem;
+  border-left: 1px solid var(--rf-divider);
+}
+
+.about-timeline > li:last-child {
+  padding-bottom: 0;
+}
+
+.about-timeline > li::before {
+  content: "";
+  position: absolute;
+  top: 0.65em;
+  left: -0.28rem;
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: var(--rf-accent);
+}
+
+.about-timeline > li > strong:first-child,
+.about-timeline > li > p:first-child > strong:first-child {
+  position: absolute;
+  top: 0;
+  left: calc(-1 * var(--about-year));
+  color: var(--text-muted-color);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+  line-height: inherit;
+}
+
+/* 논문 */
+.about-pubs > li {
+  color: var(--text-muted-color);
+  font-size: 0.9rem;
+}
+
+.about-pubs > li > p {
+  margin: 0;
+}
+
+.about-pubs strong {
+  color: var(--heading-color);
+}
+
+.about-pubs .about-pub-title {
+  color: var(--heading-color);
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.about-badge {
+  display: inline-block;
+  margin-left: 0.3rem;
+  padding: 0.05rem 0.55rem;
+  border-radius: 999px;
+  background: var(--rf-accent-soft);
+  color: var(--rf-accent);
+  font-size: 0.72rem;
+  font-style: normal;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* 책 */
+.about-books {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.about-books li {
+  margin: 0;
+  padding: 0.25rem 0.8rem;
+  border-radius: 999px;
+  background: var(--rf-chip-bg);
+  color: var(--rf-chip-text);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 575.98px) {
+  .about-timeline > li {
+    margin-left: 0.25rem;
+    padding-left: 1.1rem;
+  }
+
+  .about-timeline > li > strong:first-child,
+  .about-timeline > li > p:first-child > strong:first-child {
+    position: static;
+    display: block;
+  }
+}

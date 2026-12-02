@@ -4,6 +4,8 @@ icon: fas fa-info-circle
 order: 8
 ---
 
+<link rel="stylesheet" href="{{ '/assets/css/about.css' | relative_url }}">
+
 ## 안녕하세요 👋
 
 비전 생성 모델을 연구하는 취업 준비생입니다.
@@ -12,31 +14,40 @@ order: 8
 "완벽하지 않다면 앞으로 나아가지 않는다"는 성격 탓에 늘 시행착오가 많았지만,  
 그 과정에서 배운 것들을 이 블로그에 하나씩 정리하고 있습니다.
 
+- [GitHub](https://github.com/stellacustodis)
+- [LinkedIn](https://www.linkedin.com/in/stellacustodis)
+- [Email](mailto:stellacustodis@gmail.com)
+{: .about-links}
+
 ---
 
 ## 관심 분야
 
-- **생성 모델** — Diffusion, Flow Matching, Auto-regressive
-- **컴퓨터 비전** — Image / Video Generation, 3D Vision
-- **로보틱스** — Vision-Language Models (VLM), Vision-Language-Action (VLA)
-- **딥러닝 이론** — Transformer, Self-supervised Learning
+- **생성 모델** Diffusion, Flow Matching, Auto-regressive
+- **컴퓨터 비전** Image / Video Generation, 3D Vision
+- **로보틱스** Vision-Language Models (VLM), Vision-Language-Action (VLA)
+- **딥러닝 이론** Transformer, Self-supervised Learning
+{: .about-interests}
 
 ---
 
 ## 수상
 
-| 연도 | 대회                                      | 결과           |
-| ---- | ----------------------------------------- | -------------- |
-| 2023 | ICCAS · 제1회 고영 AI 경진대회            | 🥇 우승         |
-| 2024 | ETRI · Fashion-How Season 5               | 🏆 장관상(우승) |
-| 2025 | ETRI 자율주행 AI 챌린지 Object Detection 부문 | 4위            |
+- **2023** 🥇 우승 — ICCAS · 제1회 고영 AI 경진대회
+- **2024** 🏆 장관상(우승) — ETRI · Fashion-How Season 5
+- **2025** 4위 — ETRI 자율주행 AI 챌린지 Object Detection 부문
+{: .about-timeline}
 
 ---
 
 ## 학력
 
-**서울과학기술대학교** 전기정보공학과  
-학사 졸업 (2019 수석 입학) → 석사 과정 입학 (2025) → 석사 과정 중퇴 (2026)
+**서울과학기술대학교** 전기정보공학과
+
+- **2019** 수석 입학 (학사 졸업)
+- **2025** 석사 과정 입학
+- **2026** 석사 과정 중퇴
+{: .about-timeline}
 
 ---
 
@@ -44,20 +55,26 @@ order: 8
 
 > 학부생·석사 과정에서 참여한 연구들입니다. (본인: **J. Lee**)
 
-- **[2026.04]** **J. Lee**, *"Automated System Identification for Sim-to-Real Calibration of Tactile Sensors"*  
-  9th IEEE-RAS International Conference on Soft Robotics (RoboSoft), Extended Abstract Poster Session — *1st Author*
+- **2026.04** *Automated System Identification for Sim-to-Real Calibration of Tactile Sensors*{: .about-pub-title} *1st Author*{: .about-badge}  
+  **J. Lee**  
+  9th IEEE-RAS International Conference on Soft Robotics (RoboSoft), Extended Abstract Poster Session
 
-- **[2025.12]** **J. Lee** and Y. Lee, *"Riemannian Manifold-Constrained Latent Embeddings for Transformer-Based Point Cloud Reconstruction"*  
-  Winter Annual Conference of KIBME — *1st Author*
+- **2025.12** *Riemannian Manifold-Constrained Latent Embeddings for Transformer-Based Point Cloud Reconstruction*{: .about-pub-title} *1st Author*{: .about-badge}  
+  **J. Lee** and Y. Lee  
+  Winter Annual Conference of KIBME
 
-- **[2025.06]** Y. Yoon, **J. Lee**, and Y. Lee, *"Complementary Detection of Camouflaged Soldiers Using a Diffusion Model"*  
-  Journal of Institute of Control, Robotics and Systems (ICROS) — *Co-1st Author*
+- **2025.06** *Complementary Detection of Camouflaged Soldiers Using a Diffusion Model*{: .about-pub-title} *Co-1st Author*{: .about-badge}  
+  Y. Yoon, **J. Lee**, and Y. Lee  
+  Journal of Institute of Control, Robotics and Systems (ICROS)
 
-- **[2024.11]** M. Kim, **J. Lee**, Y. Bae, N. Vasconcelos, and Y. Lee, *"Class-Balanced Methods for Enhanced Driver Drowsiness Recognition"*  
+- **2024.11** *Class-Balanced Methods for Enhanced Driver Drowsiness Recognition*{: .about-pub-title}  
+  M. Kim, **J. Lee**, Y. Bae, N. Vasconcelos, and Y. Lee  
   Autumn Annual Conference of IEIE
 
-- **[2024.11]** J. Park, **J. Lee**, and Y. Lee, *"A Method for Improving Person Re-identification Using Image Restoration"*  
+- **2024.11** *A Method for Improving Person Re-identification Using Image Restoration*{: .about-pub-title}  
+  J. Park, **J. Lee**, and Y. Lee  
   Autumn Annual Conference of IEIE
+{: .about-timeline .about-pubs}
 
 ---
 
@@ -110,13 +127,9 @@ LLM과 RAG, Spring AI, Kubernetes를 학습했습니다. [RAG 실습 프로젝�
   🏆 ETRI Fashion-How S5 장관상
 - **2025** 석사 과정 입학 / PyCon KR 참가 / ETRI 자율주행 AI 챌린지 Object Detection 부문 4위
 - **2026** RoboSoft Extended Abstract 참여 / 석사 자퇴 / SK AX 취업연계 부트캠프 SKALA 4기 수강
+{: .about-timeline}
 
 ---
-
-## 링크
-
-- GitHub: [github.com/stellacustodis](https://github.com/stellacustodis)
-- Email: stellacustodis@gmail.com
 
 ## 공부한/하고있는 책
 
@@ -138,3 +151,4 @@ LLM과 RAG, Spring AI, Kubernetes를 학습했습니다. [RAG 실습 프로젝�
 - Pattern Recognition and Machine Learning
 - An Introduction to Statistical Learning
 - 이펙티브 파이썬 3판
+{: .about-books}

@@ -963,3 +963,32 @@ article header h1 {
   color: var(--rf-accent);
   text-decoration: none;
 }
+
+/* ------------------------------------------------------------------ */
+/* 12. Spots where Chirpy sets its Lato heading font directly          */
+/* ------------------------------------------------------------------ */
+
+header .post-desc,
+#toc-bar .label,
+#toc-solo-trigger .label,
+#toc-popup .header .label,
+#toc-popup #toc-popup-content,
+#notification.toast .toast-body,
+#search-results a,
+#archives .date.day {
+  font-family: var(--rf-font-sans);
+}
+
+header .post-desc {
+  margin-top: 0.6rem;
+  color: var(--text-muted-color);
+  font-size: 1.05rem;
+  font-weight: 400 !important;
+  line-height: 1.65;
+  word-break: keep-all;
+}
+
+#search-results > article h2 a {
+  font-size: inherit;
+  line-height: inherit;
+}
