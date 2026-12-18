@@ -358,7 +358,10 @@ def generate(condition, scales, transformer, tokenizer, sampling_options):
 
 첫 스케일 $r_1$은 이전 토큰 맵이 없는 경계 조건이다. 구현에서 `generated[-1]` 같은 접근을 무조건 수행하면 off-by-one 오류가 생긴다. 또한 마지막 스케일을 생성한 뒤 다시 존재하지 않는 $r_{K+1}$을 요청하지 않도록 스케일 인덱스와 스케줄 길이를 맞춰야 한다.
 
-훈련 시 현재 정답 스케일을 입력 문맥에 그대로 노출하면 목표 토큰이 누출된다. Eq. 6이 허용하는 조건은 $r_1$부터 $r_{k-1}$까지다. 같은 스케일의 정답을 보고 그대로 복사하는 경로는 attention mask와 입력 배치에서 막아야 한다.
+훈련 시 스케일 $k$의 정답 $r_k$가 $r_k$를 예측하는 위치의 입력 문맥에 들어가면 목표 토큰이 누출된다. Eq. 6이 허용하는 조건은 $r_1$부터 $r_{k-1}$까지다. [공식 구현](https://github.com/FoundationVision/VAR/blob/main/models/var.py)은 이를 두 장치로 지킨다. 첫째, 입력을 한 스케일씩 밀어 둔다. $r_k$를 예측하는 $h_k\times w_k$개 위치의 입력은 $r_1,\dots,r_{k-1}$을 누적한 특징 맵을 $h_k\times w_k$로 보간한 값이고, $k=1$이면 클래스 임베딩으로 만든 시작 토큰 [s]다. 둘째, block-wise causal mask는 query 블록 $k$가 key 블록 $1,\dots,k$만 보게 한다. 같은 블록 안의 attention은 허용되지만 그 위치들의 입력에는 $r_k$가 없으므로 누출이 아니다. 마스크가 막는 것은 $r_k$를 이미 입력으로 담고 있는 블록 $k+1$ 이후다.
+
+![1×1, 2×2, 3×3 토큰 맵이 14개 위치로 펼쳐진 뒤, 래스터 AR의 하삼각 attention mask가 같은 스케일 블록끼리 서로 보는 VAR의 block-wise causal mask로 바뀌고, r₂와 r₃ 위치의 query가 읽는 key가 곡선으로 표시된다.](/assets/img/posts/var/var-scale-mask.gif){: w="840" h="630" }
+_보충 시각화. 스케일 1×1·2×2·3×3(위치 14개)에 대해 공식 구현의 마스크 규칙으로 그린 도식이며 모델 출력이 아니다. query 위치 $i$는 $\mathrm{level}(i)\ge\mathrm{level}(j)$인 key 위치 $j$만 본다. 같은 스케일 안의 위치끼리는 서로 보고, 다음 스케일만 가려진다. 1의 개수는 래스터 AR 105개, VAR 147개다._
 
 Attention에서는 query와 key를 스코어 계산 전에 단위 벡터로 정규화한다. Q와 K의 내적은 cosine similarity가 되지만, 그 사실만으로 score가 $\cos\theta/\sqrt{d_h}$라고 결정되지는 않는다. [공식 구현](https://github.com/FoundationVision/VAR/blob/main/models/basic_var.py)의 `attn_l2_norm` 경로는 기본 scale을 1로 두고, head별 학습 가능한 양의 scale을 정규화된 Q에 곱한다. 이 scale은 4로 초기화되고 최대 100으로 제한된다.
 

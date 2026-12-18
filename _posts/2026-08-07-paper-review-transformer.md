@@ -124,6 +124,9 @@ GPT-1은 단방향이다. 다음 토큰을 예측해야 하므로 오른쪽 문�
 
 ① Masked Language Modeling (MLM)은 입력 토큰의 15%를 가리고 그것을 맞춘다. 가려진 위치의 토큰을 예측할 때 양쪽 문맥을 모두 사용한다.
 
+![같은 영어 문장의 8개 토큰에 대해 GPT-2의 하삼각 인과 마스크와 BERT의 전부 1인 마스크를 나란히 채운 뒤, 질의 drifted의 실제 어텐션 가중치를 곡선 굵기와 숫자로 비교한다. GPT-2는 오른쪽 네 토큰의 가중치가 0이고 BERT는 왼쪽 boat와 오른쪽 lake에 각각 0.30을 둔다.](/assets/img/posts/paper-review-transformer/mask-compare.gif){: w="840" h="630" }
+_보충 시각화. 문장 "a small boat drifted across the quiet lake"를 gpt2와 bert-base-uncased에 넣어 질의 토큰 drifted의 어텐션 가중치를 비교했다. GPT-2는 3층 7번 헤드, BERT는 3층 8번 헤드이며 층과 헤드 번호는 0부터 센다. GPT-1 대신 같은 인과 마스크를 쓰는 GPT-2를 사용했다. BERT는 [CLS]·[SEP]를 붙여 실행했고 그림에는 단어 8열만 표시했다. 두 특수 토큰의 몫 0.04와 0.15는 재정규화하지 않았다. GPT-2의 오른쪽 네 칸은 인과 마스크 때문에 softmax 뒤에도 0이다. 수치는 소수 둘째 자리로 반올림했다._
+
 ```text
 선택된 15% 중
   80%  [MASK]로 치환
