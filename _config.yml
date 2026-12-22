@@ -94,7 +94,7 @@ cdn:
 
 # the avatar on sidebar, support local or CORS resources
 # provide the URL or relative path to your profile image (e.g. /assets/img/profile.jpg)
-avatar: /assets/img/orig_banana.jpg
+avatar: /assets/img/avatar-cat.jpg
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
