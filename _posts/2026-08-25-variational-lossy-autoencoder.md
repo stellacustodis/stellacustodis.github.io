@@ -1,5 +1,6 @@
 ---
 title: "Variational Lossy Autoencoder"
+seo_title: "VLAE 논문 리뷰: 전역 구조와 국소 정보를 나누는 VAE"
 date: 2026-08-25 21:00:00 +0900
 permalink: /posts/variational-lossy-autoencoder/
 categories:

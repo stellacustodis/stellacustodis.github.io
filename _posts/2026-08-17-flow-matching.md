@@ -1,5 +1,6 @@
 ---
 title: "Flow Matching for Generative Modeling"
+seo_title: "Flow Matching 논문 리뷰: 조건부 벡터장 회귀와 OT 경로"
 date: 2026-08-17 21:00:00 +0900
 permalink: /posts/flow-matching/
 categories:

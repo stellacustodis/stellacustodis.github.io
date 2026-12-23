@@ -1,5 +1,6 @@
 ---
 title: "Variational Diffusion Models"
+seo_title: "VDM 논문 리뷰: SNR로 다시 쓴 확산 모델의 변분 하한"
 date: 2026-09-04 10:07:03 +0900
 permalink: /posts/variational-diffusion-models/
 categories:

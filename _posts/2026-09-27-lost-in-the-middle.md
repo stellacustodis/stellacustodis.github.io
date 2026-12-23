@@ -1,5 +1,6 @@
 ---
 title: "Lost in the Middle: How Language Models Use Long Contexts"
+seo_title: "Lost in the Middle 논문 리뷰: 긴 문맥에서 위치가 성능을 바꾼다"
 date: 2026-09-27 13:31:38 +0900
 permalink: /posts/lost-in-the-middle/
 categories:

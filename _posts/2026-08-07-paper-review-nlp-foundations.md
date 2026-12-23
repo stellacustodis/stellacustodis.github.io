@@ -1,5 +1,6 @@
 ---
 title: "[논문 리뷰] NLP 표현학습의 계보 — Word2Vec에서 Attention까지 12편"
+seo_title: "Word2Vec부터 Attention까지: NLP 표현학습 논문 리뷰 12편"
 date: 2026-08-07 09:00:00 +0900
 layout: post
 permalink: /posts/paper-review-nlp-foundations/

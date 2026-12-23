@@ -1,5 +1,6 @@
 ---
 title: "Neural Ordinary Differential Equations"
+seo_title: "Neural ODE 논문 리뷰: ODE solver와 adjoint method"
 date: 2026-07-22 00:00:00 +0900
 layout: post
 permalink: /posts/neural-ordinary-differential-equations/

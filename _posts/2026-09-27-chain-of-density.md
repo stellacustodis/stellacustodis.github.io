@@ -1,5 +1,6 @@
 ---
 title: "From Sparse to Dense: GPT-4 Summarization with Chain of Density Prompting"
+seo_title: "Chain of Density 논문 리뷰: 요약 밀도를 높이는 프롬프트"
 date: 2026-09-27 13:28:46 +0900
 permalink: /posts/chain-of-density/
 categories:

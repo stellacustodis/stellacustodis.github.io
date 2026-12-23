@@ -1,5 +1,6 @@
 ---
 title: "Improved Video VAE for Latent Video Diffusion Model"
+seo_title: "IV-VAE 논문 리뷰: 비디오 VAE의 시공간 압축 분리하기"
 date: 2026-09-04 10:19:35 +0900
 permalink: /posts/improved-video-vae-for-latent-video-diffusion/
 categories:

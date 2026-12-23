@@ -1,5 +1,6 @@
 ---
 title: "LEDITS++: Limitless Image Editing using Text-to-Image Models"
+seo_title: "LEDITS++ 논문 리뷰: 추가 학습 없는 텍스트 이미지 편집"
 date: 2026-09-07 12:00:00 +0900
 permalink: /posts/ledits-plus-plus/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Kimi Linear: An Expressive, Efficient Attention Architecture"
+seo_title: "Kimi Linear 논문 리뷰: KDA와 MLA를 섞은 선형 어텐션"
 date: 2026-09-27 14:05:06 +0900
 permalink: /posts/kimi-linear/
 categories:

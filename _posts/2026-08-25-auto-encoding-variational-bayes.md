@@ -1,5 +1,6 @@
 ---
 title: "Auto-Encoding Variational Bayes"
+seo_title: "VAE 논문 리뷰: ELBO 유도와 재매개변수화"
 date: 2026-08-25 21:00:00 +0900
 permalink: /posts/auto-encoding-variational-bayes/
 categories:

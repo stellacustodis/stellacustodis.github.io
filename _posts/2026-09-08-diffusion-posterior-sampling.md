@@ -1,5 +1,6 @@
 ---
 title: "DIFFUSION POSTERIOR SAMPLING FOR GENERAL NOISY INVERSE PROBLEMS"
+seo_title: "DPS 논문 리뷰: 확산 모델로 노이즈 있는 역문제 풀기"
 date: 2026-09-08 11:19:29 +0900
 permalink: /posts/diffusion-posterior-sampling/
 categories:

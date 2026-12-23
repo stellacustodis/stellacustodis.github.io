@@ -1,5 +1,6 @@
 ---
 title: "Diffusion Models Beat GANs on Image Synthesis"
+seo_title: "ADM 논문 리뷰: GAN을 넘은 확산 모델과 분류기 가이던스"
 date: 2026-09-08 11:02:14 +0900
 permalink: /posts/diffusion-models-beat-gans/
 categories:

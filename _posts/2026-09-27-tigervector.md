@@ -1,5 +1,6 @@
 ---
 title: "TigerVector: Supporting Vector Search in Graph Databases for Advanced RAGs"
+seo_title: "TigerVector 논문 리뷰: 그래프 DB 안에서 하는 벡터 검색"
 date: 2026-09-27 13:38:12 +0900
 permalink: /posts/tigervector/
 categories:

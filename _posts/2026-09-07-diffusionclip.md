@@ -1,5 +1,6 @@
 ---
 title: "DiffusionCLIP: Text-Guided Diffusion Models for Robust Image Manipulation"
+seo_title: "DiffusionCLIP 논문 리뷰: CLIP 손실로 하는 텍스트 이미지 편집"
 date: 2026-09-07 00:00:00 +0900
 permalink: /posts/diffusionclip/
 categories:

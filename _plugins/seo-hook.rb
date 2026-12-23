@@ -19,7 +19,8 @@ module SeoHook
       end
 
       site.posts.docs.each do |post|
-        card = "/assets/img/og/#{File.basename(post.url)}.png"
+        slug = Jekyll::Utils.slugify(Jekyll::URL.unescape_path(File.basename(post.url)), :mode => "ascii")
+        card = "/assets/img/og/#{slug}.png"
         post.data["og_card"] = card if File.file?(site.in_source_dir(card))
       end
     end

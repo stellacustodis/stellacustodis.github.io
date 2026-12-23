@@ -1,5 +1,6 @@
 ---
 title: "Linear Transformers Are Secretly Fast Weight Programmers"
+seo_title: "Fast Weight Programmers 논문 리뷰: 선형 어텐션과 delta rule"
 date: 2026-09-03 15:00:00 +0900
 permalink: /posts/fast-weight-programmers/
 categories:

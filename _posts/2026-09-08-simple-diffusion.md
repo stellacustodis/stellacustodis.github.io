@@ -1,5 +1,6 @@
 ---
 title: "simple diffusion: End-to-end diffusion for high resolution images"
+seo_title: "simple diffusion 논문 리뷰: 단일 모델로 고해상도 이미지 생성"
 date: 2026-09-08 11:19:10 +0900
 permalink: /posts/simple-diffusion/
 categories:

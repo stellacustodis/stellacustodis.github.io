@@ -1,5 +1,6 @@
 ---
 title: "DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation"
+seo_title: "DreamBooth 논문 리뷰: 사진 3~5장으로 피사체 학습하기"
 date: 2026-09-08 11:11:39 +0900
 permalink: /posts/dreambooth/
 categories:

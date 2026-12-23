@@ -1,5 +1,6 @@
 ---
 title: "Drag Your Noise: Interactive Point-based Editing via Diffusion Semantic Propagation"
+seo_title: "Drag Your Noise 논문 리뷰: 포인트를 끌어 하는 확산 이미지 편집"
 date: 2026-09-07 09:00:00 +0900
 permalink: /posts/drag-your-noise/
 categories:

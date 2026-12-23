@@ -1,5 +1,6 @@
 ---
 title: "Larger Language Models Do In-Context Learning Differently"
+seo_title: "인컨텍스트 러닝 논문 리뷰: 모델이 클수록 달라지는 학습 방식"
 date: 2026-09-27 14:09:54 +0900
 permalink: /posts/larger-language-models-icl/
 categories:

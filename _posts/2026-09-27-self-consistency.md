@@ -1,5 +1,6 @@
 ---
 title: "Self-Consistency Improves Chain of Thought Reasoning in Language Models"
+seo_title: "Self-Consistency 논문 리뷰: 다수결로 높이는 CoT 추론"
 date: 2026-09-27 14:10:48 +0900
 permalink: /posts/self-consistency/
 categories:

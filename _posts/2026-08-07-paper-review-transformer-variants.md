@@ -1,5 +1,6 @@
 ---
 title: "[논문 리뷰] Transformer 아키텍처 개선 — 논문의 그림과 현재 코드가 다른 이유 9편"
+seo_title: "RoPE·RMSNorm·SwiGLU·GQA 논문 리뷰 9편: Transformer 구조 개선"
 date: 2026-08-07 11:00:00 +0900
 layout: post
 permalink: /posts/paper-review-transformer-variants/

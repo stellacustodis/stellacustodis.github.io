@@ -1,5 +1,6 @@
 ---
 title: "Null-text Inversion for Editing Real Images using Guided Diffusion Models"
+seo_title: "Null-text Inversion 논문 리뷰: 실제 이미지 편집을 위한 역산"
 date: 2026-09-07 09:00:00 +0900
 permalink: /posts/null-text-inversion/
 categories:

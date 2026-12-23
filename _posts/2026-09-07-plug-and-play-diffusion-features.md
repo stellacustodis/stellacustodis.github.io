@@ -1,5 +1,6 @@
 ---
 title: "Plug-and-Play Diffusion Features for Text-Driven Image-to-Image Translation"
+seo_title: "Plug-and-Play 논문 리뷰: 확산 특징 주입으로 이미지 변환하기"
 date: 2026-09-07 00:00:00 +0900
 permalink: /posts/plug-and-play-diffusion-features/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Modular RAG: Transforming RAG Systems into LEGO-like Reconfigurable Frameworks"
+seo_title: "Modular RAG 논문 리뷰: 모듈로 재구성하는 RAG 시스템"
 date: 2026-09-27 14:10:55 +0900
 permalink: /posts/modular-rag/
 categories:

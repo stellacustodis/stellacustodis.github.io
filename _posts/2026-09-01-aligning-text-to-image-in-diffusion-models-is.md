@@ -1,5 +1,6 @@
 ---
 title: "Aligning Text to Image in Diffusion Models is Easier Than You Think"
+seo_title: "SoftREPA 논문 리뷰: 소프트 토큰으로 텍스트-이미지 정렬하기"
 date: 2026-09-01 21:00:00 +0900
 permalink: /posts/aligning-text-to-image-in-diffusion-models-is/
 categories:

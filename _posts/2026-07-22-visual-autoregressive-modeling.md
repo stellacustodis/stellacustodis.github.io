@@ -1,5 +1,6 @@
 ---
 title: "Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction"
+seo_title: "VAR 논문 리뷰: 다음 스케일 예측으로 이미지 생성하기"
 date: 2026-07-22 00:10:00 +0900
 permalink: /posts/visual-autoregressive-modeling/
 categories:

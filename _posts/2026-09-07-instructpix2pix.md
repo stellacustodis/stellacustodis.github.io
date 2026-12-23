@@ -1,5 +1,6 @@
 ---
 title: "InstructPix2Pix: Learning to Follow Image Editing Instructions"
+seo_title: "InstructPix2Pix 논문 리뷰: 지시문으로 하는 이미지 편집"
 date: 2026-09-07 15:52:12 +0900
 permalink: /posts/instructpix2pix/
 categories:

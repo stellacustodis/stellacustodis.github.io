@@ -1,5 +1,6 @@
 ---
 title: "SurVAE Flows: Surjections to Bridge the Gap between VAEs and Flows"
+seo_title: "SurVAE Flows 논문 리뷰: VAE와 Flow를 잇는 전사 변환"
 date: 2026-09-04 10:43:27 +0900
 permalink: /posts/survae-flows/
 categories:

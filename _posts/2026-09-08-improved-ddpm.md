@@ -1,5 +1,6 @@
 ---
 title: "Improved Denoising Diffusion Probabilistic Models"
+seo_title: "Improved DDPM 논문 리뷰: 코사인 스케줄과 분산 학습"
 date: 2026-09-08 10:53:16 +0900
 permalink: /posts/improved-ddpm/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Generative Image Dynamics"
+seo_title: "Generative Image Dynamics 논문 리뷰: 사진 한 장으로 움직임 만들기"
 date: 2026-09-08 11:28:35 +0900
 permalink: /posts/generative-image-dynamics/
 categories:

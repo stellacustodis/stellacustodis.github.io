@@ -1,5 +1,6 @@
 ---
 title: "Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models"
+seo_title: "Step-Back Prompting 논문 리뷰: 추상화로 추론 돕기"
 date: 2026-09-27 13:47:40 +0900
 permalink: /posts/step-back-prompting/
 categories:

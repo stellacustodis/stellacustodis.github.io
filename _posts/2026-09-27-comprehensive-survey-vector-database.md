@@ -1,5 +1,6 @@
 ---
 title: "A Comprehensive Survey on Vector Database: Storage and Retrieval Technique, Challenge"
+seo_title: "벡터 데이터베이스 논문 리뷰: 저장 구조와 검색 인덱스 정리"
 date: 2026-09-27 14:03:02 +0900
 permalink: /posts/comprehensive-survey-vector-database/
 categories:

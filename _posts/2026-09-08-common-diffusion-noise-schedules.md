@@ -1,5 +1,6 @@
 ---
 title: "Common Diffusion Noise Schedules and Sample Steps are Flawed"
+seo_title: "확산 모델 노이즈 스케줄 논문 리뷰: terminal SNR 문제와 수정법"
 date: 2026-09-08 11:10:47 +0900
 permalink: /posts/common-diffusion-noise-schedules/
 categories:

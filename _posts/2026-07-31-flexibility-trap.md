@@ -1,5 +1,6 @@
 ---
 title: "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models"
+seo_title: "JustGRPO 논문 리뷰: 확산 언어 모델의 임의 순서 생성이 해가 되는 이유"
 date: 2026-07-31 21:00:00 +0900
 permalink: /posts/flexibility-trap/
 categories:

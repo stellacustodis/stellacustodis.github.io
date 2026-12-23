@@ -1,5 +1,6 @@
 ---
 title: "[논문 리뷰] Transformer와 사전학습 시대 — Attention Is All You Need에서 GPT-3까지 6편"
+seo_title: "Transformer 논문 리뷰 6편: Attention Is All You Need부터 GPT-3까지"
 date: 2026-08-07 10:00:00 +0900
 layout: post
 permalink: /posts/paper-review-transformer/

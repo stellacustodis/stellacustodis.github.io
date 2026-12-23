@@ -1,5 +1,6 @@
 ---
 title: "PixArt-α: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis"
+seo_title: "PixArt-α 논문 리뷰: 텍스트-이미지 DiT의 학습 비용 줄이기"
 date: 2026-08-17 20:30:00 +0900
 permalink: /posts/pixart-alpha/
 categories:

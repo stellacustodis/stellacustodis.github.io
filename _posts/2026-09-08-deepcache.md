@@ -1,5 +1,6 @@
 ---
 title: "DeepCache: Accelerating Diffusion Models for Free"
+seo_title: "DeepCache 논문 리뷰: 특징 캐시로 확산 모델 추론 가속하기"
 date: 2026-09-08 11:21:59 +0900
 permalink: /posts/deepcache/
 categories:

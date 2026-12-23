@@ -1,5 +1,6 @@
 ---
 title: "Autoencoders"
+seo_title: "오토인코더 논문 리뷰: 희소·잡음 제거부터 VAE와 WAE까지"
 date: 2026-09-27 13:36:02 +0900
 permalink: /posts/autoencoders/
 categories:

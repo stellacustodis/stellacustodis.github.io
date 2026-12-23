@@ -1,5 +1,6 @@
 ---
 title: "MultiDiffusion: Fusing Diffusion Paths for Controlled Image Generation"
+seo_title: "MultiDiffusion 논문 리뷰: 확산 경로 융합으로 파노라마 생성하기"
 date: 2026-09-08 11:12:53 +0900
 permalink: /posts/multidiffusion/
 categories:

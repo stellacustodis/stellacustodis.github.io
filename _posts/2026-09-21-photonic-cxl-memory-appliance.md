@@ -1,5 +1,6 @@
 ---
 title: "A Photonic-CXL Memory Appliance for Scalable KV Cache Management in LLM Inference"
+seo_title: "Photonic-CXL 논문 리뷰: LLM 추론을 위한 KV 캐시 공유 메모리"
 date: 2026-09-21 19:11:10 +0900
 permalink: /posts/photonic-cxl-memory-appliance/
 categories:

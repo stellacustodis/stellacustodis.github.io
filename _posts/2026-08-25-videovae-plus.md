@@ -1,5 +1,6 @@
 ---
 title: "VideoVAE+: Large Motion Video Autoencoding with Cross-modal Video VAE"
+seo_title: "VideoVAE+ 논문 리뷰: 큰 움직임 비디오의 압축과 복원"
 date: 2026-08-25 21:00:00 +0900
 permalink: /posts/videovae-plus/
 categories:

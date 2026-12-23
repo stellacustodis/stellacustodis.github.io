@@ -1,5 +1,6 @@
 ---
 title: "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG"
+seo_title: "에이전틱 RAG 논문 리뷰: 제어 구조와 주요 아키텍처 정리"
 date: 2026-09-27 14:12:43 +0900
 permalink: /posts/agentic-rag-survey/
 categories:

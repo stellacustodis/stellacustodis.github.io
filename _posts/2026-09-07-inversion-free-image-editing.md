@@ -1,5 +1,6 @@
 ---
 title: "Inversion-Free Image Editing with Language-Guided Diffusion Models"
+seo_title: "InfEdit 논문 리뷰: 역전 과정 없는 텍스트 이미지 편집"
 date: 2026-09-07 09:00:00 +0900
 permalink: /posts/inversion-free-image-editing/
 categories:

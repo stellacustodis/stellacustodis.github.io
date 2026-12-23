@@ -1,5 +1,6 @@
 ---
 title: "Image and Video Tokenization with Binary Spherical Quantization"
+seo_title: "BSQ 논문 리뷰: 코드북 없는 이미지·비디오 토큰화"
 date: 2026-08-25 21:00:00 +0900
 permalink: /posts/binary-spherical-quantization/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "[논문 리뷰] 효율화와 평가 — Distillation, MoE, 그리고 벤치마크 10편"
+seo_title: "지식 증류·MoE·벤치마크 논문 리뷰 10편: LLM 효율화와 평가"
 date: 2026-08-07 13:00:00 +0900
 layout: post
 permalink: /posts/paper-review-efficiency-eval/

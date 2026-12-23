@@ -1,5 +1,6 @@
 ---
 title: "Sliced Score Matching: A Scalable Approach to Density and Score Estimation"
+seo_title: "Sliced Score Matching 논문 리뷰: 무작위 투영으로 score 추정하기"
 date: 2026-08-15 08:00:00 +0900
 permalink: /posts/sliced-score-matching/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Deep Residual Learning for Image Recognition"
+seo_title: "ResNet 논문 리뷰: 잔차 학습으로 깊은 신경망 훈련하기"
 date: 2026-09-27 13:37:27 +0900
 permalink: /posts/deep-residual-learning/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Retrieval-Augmented Generation for Large Language Models: A Survey"
+seo_title: "RAG 서베이 논문 리뷰: Naive·Advanced·Modular RAG 정리"
 date: 2026-09-27 14:02:52 +0900
 permalink: /posts/rag-survey/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps"
+seo_title: "DPM-Solver 논문 리뷰: 10~20번 평가로 끝내는 확산 샘플링"
 date: 2026-09-08 11:00:51 +0900
 permalink: /posts/dpm-solver/
 categories:

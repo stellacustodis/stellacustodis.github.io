@@ -1,5 +1,6 @@
 ---
 title: "[논문 리뷰] 정렬과 스케일링 — RLHF·DPO와 Scaling Law 9편"
+seo_title: "RLHF·DPO·Scaling Law 논문 리뷰 9편: 정렬과 스케일링"
 date: 2026-08-07 12:00:00 +0900
 layout: post
 permalink: /posts/paper-review-alignment-scaling/

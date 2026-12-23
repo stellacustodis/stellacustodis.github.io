@@ -1,5 +1,6 @@
 ---
 title: "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow"
+seo_title: "Rectified Flow 논문 리뷰: reflow로 ODE 경로를 곧게 펴기"
 date: 2026-08-17 21:20:00 +0900
 permalink: /posts/rectified-flow/
 categories:

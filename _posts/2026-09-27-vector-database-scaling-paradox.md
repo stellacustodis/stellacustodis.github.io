@@ -1,5 +1,6 @@
 ---
 title: "When More Cores Hurts: The Vector Database Scaling Paradox in HPC"
+seo_title: "벡터 DB 확장성 논문 리뷰: Qdrant·Milvus·Weaviate HPC 비교"
 date: 2026-09-27 14:10:56 +0900
 permalink: /posts/vector-database-scaling-paradox/
 categories:

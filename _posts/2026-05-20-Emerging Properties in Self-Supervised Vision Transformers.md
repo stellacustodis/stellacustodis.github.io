@@ -1,5 +1,6 @@
 ---
 title: "Emerging Properties in Self-Supervised Vision Transformers (DINO)"
+seo_title: "DINO 논문 리뷰: 레이블 없는 자기 증류로 ViT 학습하기"
 date: 2026-05-20 21:00:00 +0900
 layout: post
 permalink: /posts/Emerging Properties in Self-Supervised Vision Transformers/

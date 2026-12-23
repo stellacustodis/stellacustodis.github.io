@@ -1,5 +1,6 @@
 ---
 title: "When Large Language Models Meet Vector Databases: A Survey"
+seo_title: "LLM과 벡터 데이터베이스 논문 리뷰: RAG, 시맨틱 캐시, 메모리"
 date: 2026-09-27 13:47:59 +0900
 permalink: /posts/llms-meet-vector-databases/
 categories:
