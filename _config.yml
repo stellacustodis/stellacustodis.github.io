@@ -16,6 +16,12 @@ timezone: Asia/Seoul
 
 title: stellacustodis # the main title
 
+# 홈의 <title>·og:title 에만 쓰는 검색용 제목 (_includes/head.html)
+home_seo_title: "stellacustodis | AI 논문 리뷰와 구현 노트"
+
+# 글이 이 수보다 적은 태그 페이지는 noindex 로 두고 사이트맵에서 뺀다 (_plugins/seo-hook.rb)
+min_posts_for_tag_index: 3
+
 tagline: 어쩌다 인공지능 # it will display as the subtitle
 
 description: >-
