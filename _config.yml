@@ -49,6 +49,7 @@ social:
 webmaster_verifications:
   google: # fill in your Google verification code
   bing: # fill in your Bing verification code
+  naver: 811175a21d8a98f0182dd0670f19ea7b668f7968 # 네이버 서치어드바이저 (_includes/metadata-hook.html 이 출력한다)
   alexa: # fill in your Alexa verification code
   yandex: # fill in your Yandex verification code
   baidu: # fill in your Baidu verification code
