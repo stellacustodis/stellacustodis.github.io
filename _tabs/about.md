@@ -8,7 +8,7 @@ order: 8
 
 ## 안녕하세요 👋
 
-비전 생성 모델을 연구하는 취업 준비생입니다.
+비전 생성 모델을 연구하는 SK AX 소속 AI 엔지니어입니다.
 
 17살에 처음 Python을 접했고, 전공은 아니었지만 대학교에서 머신러닝을 공부하기 시작했습니다.  
 "완벽하지 않다면 앞으로 나아가지 않는다"는 성격 탓에 늘 시행착오가 많았지만,  
@@ -80,9 +80,9 @@ order: 8
 
 ## 교육·학회 내역
 
-**SK AX 취업연계 부트캠프 SKALA 4기** (2026, 수강 중)
+**SK AX 취업연계 부트캠프 SKALA 4기** (2026, 수료)
 
-LLM과 RAG, Spring AI, Kubernetes를 학습했습니다. [RAG 실습 프로젝트]({{ '/posts/skala-rag-pipeline-day3/' | relative_url }})에서 KV 캐시 기법을 비교하는 기술 조사 에이전트를 담당했습니다.
+LLM과 RAG, Spring AI, Kubernetes를 학습했습니다. 최종 프로젝트에서 STT 경량화 배치/실시간 서빙, 비전 모델 서빙, AI 에이전트 구축을 담당했습니다.
 
 **IDEC**
 
@@ -126,7 +126,7 @@ LLM과 RAG, Spring AI, Kubernetes를 학습했습니다. [RAG 실습 프로젝�
 - **2024** 캡스톤 디자인 — 악천후 환경 보행자 ReID 모델 & Windows 프로그램 개발  
   🏆 ETRI Fashion-How S5 장관상
 - **2025** 석사 과정 입학 / PyCon KR 참가 / ETRI 자율주행 AI 챌린지 Object Detection 부문 4위
-- **2026** RoboSoft Extended Abstract 참여 / 석사 자퇴 / SK AX 취업연계 부트캠프 SKALA 4기 수강
+- **2026** RoboSoft Extended Abstract 참여 / 석사 자퇴 / PyCon KR · PyTorch 커뮤니티 데이 참가 / SK AX 취업연계 부트캠프 SKALA 4기 수료 / SK AX 최종 합격
 {: .about-timeline}
 
 ---
