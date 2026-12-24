@@ -88,7 +88,7 @@ $n=1$이면 식 (5)는 단일 입력의 식 (2)로 돌아간다. 여러 시점�
 
 $$
 \begin{aligned}
-L \coloneqq {}&
+L := {}&
 \mathbb E_{
 (\boldsymbol{x}^{\mathrm{target}},\boldsymbol{x}^{\mathrm{inputs}},
 \mathbf P^{\mathrm{target}},\mathbf P^{\mathrm{inputs}})
