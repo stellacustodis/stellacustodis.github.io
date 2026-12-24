@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, vector-database, approximate-nearest-neighbor, indexing, retrieval]
 description: "벡터 데이터베이스의 저장 구조와 검색 인덱스를 함께 살펴보고, 정확도·메모리·지연 시간·운영 비용 사이의 트레이드오프를 정리한다."
+related: [llms-meet-vector-databases, tigervector, vector-database-scaling-paradox, rag-survey]
 paper:
   authors: "Le Ma, Ran Zhang, Yikun Han, Shirui Yu, Zaitian Wang, Zhiyuan Ning, Jinghan Zhang, Ping Xu, Pengjiang Li, Ziyue Qiao, Wei Ju, Chong Chen, Dongjie Wang, Kunpeng Liu, Pengyang Wang, Pengfei Wang, Yanjie Fu, Chunjiang Liu, Yuanchun Zhou, Chang-Tien Lu"
   venue: "Preprint submitted to Elsevier"

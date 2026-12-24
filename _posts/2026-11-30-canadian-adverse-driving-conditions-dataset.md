@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, autonomous-driving, lidar, sensor-fusion, object-tracking]
 description: "캐나다 워털루의 겨울 주행을 기록한 CADC는 동기화된 카메라 영상과 라이다 점군, 3D 객체 주석을 제공한다. 주행별 강설 등급은 라이다 스캔에서 제거한 점 개수에 기반한다."
+related: [libre-the-multiple-3d-lidar-dataset, survey-on-lidar-perception-in-adverse-weather-co, seeing-through-fog-without-seeing-fog-deep-multi, benchmark-for-lidar-sensors-in-fog-is-detection, smart-degradation-a-dataset-for-lidar-degradatio]
 paper:
   authors: "Matthew Pitropov, Danson Garcia, Jason Rebello, Michael Smart, Carlos Wang, Krzysztof Czarnecki and Steven Waslander"
   arxiv: "https://arxiv.org/abs/2001.10117"

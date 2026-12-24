@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, long-context, language-models, retrieval, question-answering]
 description: "긴 문맥 언어 모델이 관련 정보의 위치에 따라 성능이 달라지는 현상을 다중 문서 질의응답과 키–값 검색 실험으로 살펴본다."
+related: [rag-survey, self-rag, train-short-test-long-attention-with-linear-bias, llama-2-open-foundation-and-fine-tuned-chat-mode]
 paper:
   authors: "Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang"
   venue: "TACL"

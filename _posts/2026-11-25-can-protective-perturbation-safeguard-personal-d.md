@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, stable-diffusion, adversarial-perturbation, image-privacy, fine-tuning]
 description: "Stable Diffusion의 얼굴·화풍 미세조정에서 보호 섭동이 약해지는 조건과 GrIDPure가 정화 이미지의 원본 유사도 및 미세조정 후 생성 품질에 미치는 영향을 살펴본다."
+related: [distraction-is-all-you-need-memory-efficient-ima, dreambooth, image-is-worth-one-word-personalizing-text-to-im, safe-self-distillation-of-internet-scale-text-to, aeroblade-training-free-detection-of-latent-diff]
 paper:
   authors: "Zhengyue Zhao, Jinhao Duan, Kaidi Xu, Chenan Wang, Rui Zhang, Zidong Du, Qi Guo, Xing Hu"
   venue: "CVPR"

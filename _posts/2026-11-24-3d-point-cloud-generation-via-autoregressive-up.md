@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, point-cloud, autoregressive-generation, vector-quantization, upsampling]
 description: "PointARU는 점군을 여러 해상도의 이산 토큰으로 표현하고 다음 스케일의 토큰을 병렬로 예측한다. 다중 스케일 잔차 양자화와 위치 인식 어텐션을 살펴보고 ShapeNet에서 생성 품질, 샘플링 시간, 형상 완성 및 업샘플링 결과를 비교한다."
+related: [pointgrow-autoregressively-learned-point-cloud-g, visual-autoregressive-modeling, pointflow-3d-point-cloud-generation-with-continu, neural-discrete-representation-learning, lion-latent-point-diffusion-models-for-3d-shape]
 paper:
   authors: "Ziqiao Meng, Qichao Wang, Zhipeng Zhou, Irwin King, Peilin Zhao"
   arxiv: "https://arxiv.org/abs/2503.08594v1"

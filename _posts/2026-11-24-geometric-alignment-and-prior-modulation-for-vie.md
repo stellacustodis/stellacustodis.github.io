@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, point-cloud-completion, depth-estimation, 3d-vision, unseen-categories]
 description: "GAPM은 기준 이미지의 깊이를 3차원으로 역투영하고, 여러 영역이 공유하는 국소 사전형상을 영역마다 변조해 부분 점군을 완성한다. ShapeNet-ViPC에서 EGIInet 대비 평균 챔퍼 거리 차이는 학습 범주보다 미학습 범주에서 컸다."
+related: [pcdreamer-point-cloud-completion-through-multi-v, genpc-zero-shot-point-cloud-completion-via-3d-ge, compc-completing-a-3d-point-cloud-with-2d-diffus, comprehensive-review-of-deep-learning-based-3d-p]
 paper:
   authors: "Jingqiao Xiu, Yicong Li, Na Zhao, Han Fang, Xiang Wang, Angela Yao"
   venue: "ICCV"

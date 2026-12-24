@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-model, classifier-guidance, image-synthesis, adm]
 description: "ADM의 아키텍처 개선과 분류기 가이던스가 확산 모델의 품질과 다양성을 어떻게 조절하는지 살펴본다. 성능 향상과 함께 샘플링 비용, 레이블 의존성, 평가 지표의 한계도 정리한다."
+related: [improved-ddpm, cfg, large-scale-gan-training-for-high-fidelity-natur, score-sde, ddim]
 paper:
   zotero_key: "5HRA97NU"
   authors: "Prafulla Dhariwal*, Alex Nichol* (* Equal contribution)"

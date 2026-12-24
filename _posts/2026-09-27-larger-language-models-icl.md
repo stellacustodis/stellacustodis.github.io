@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, in-context-learning, language-models, semantic-priors, instruction-tuning]
 description: "언어 모델의 인컨텍스트 학습이 사전학습에서 얻은 의미 지식과 프롬프트의 입력–레이블 대응을 어떻게 활용하는지 분석한다. 모델 규모와 지시 튜닝에 따라 두 능력이 다르게 나타나는 실험 결과를 살펴본다."
+related: [rethinking-the-role-of-demonstrations, language-models-are-few-shot-learners, scaling-instruction-finetuned-language-models, palm-scaling-language-modeling-with-pathways]
 paper:
   authors: "Jerry Wei, Jason Wei, Yi Tay, Dustin Tran, Albert Webson, Yifeng Lu, Xinyun Chen, Hanxiao Liu, Da Huang, Denny Zhou, Tengyu Ma"
   url: "https://arxiv.org/abs/2303.03846"

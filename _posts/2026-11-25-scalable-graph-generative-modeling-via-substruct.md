@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, graph-learning, transformer, masked-modeling, random-walk]
 description: "G2PM은 그래프에서 뽑은 랜덤 워크를 부분구조 토큰으로 만들고, 가려진 토큰의 EMA 임베딩을 예측해 사전학습한다. 워크 토큰화와 복원 손실을 살펴보고, 모델 크기와 사전학습 데이터 비율이 분류 및 전이 실험에 어떤 영향을 주었는지 비교한다."
+related: [generative-pretraining-from-pixels, dynamic-graph-cnn-for-learning-on-point-clouds, masked-autoencoders-are-scalable-vision-learners, bert-pre-training-of-deep-bidirectional-transfor]
 paper:
   authors: "Zehong Wang, Zheyuan Zhang, Tianyi Ma, Chuxu Zhang, Yanfang Ye"
   venue: "arXiv"

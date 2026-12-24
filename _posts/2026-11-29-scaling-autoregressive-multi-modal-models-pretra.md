@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, multimodal, autoregressive, retrieval-augmentation, instruction-tuning]
 description: "CM3Leon이 이미지와 텍스트를 하나의 토큰 시퀀스로 학습하는 방법을 살펴본다. 검색 증강과 디코딩이 이미지 생성 평가에 쓰인 조건, 지도 미세조정으로 학습한 이미지 편집과 시각 질의응답을 다룬다."
+related: [chameleon-mixed-modal-early-fusion-foundation-mo, scaling-autoregressive-models-for-content-rich-t, cfg, make-a-scene-scene-based-text-to-image-generatio, transfusion-predict-the-next-token-and-diffuse-i]
 paper:
   authors: "Lili Yu, Bowen Shi, Ramakanth Pasunuru, Benjamin Muller, Olga Golovneva, Tianlu Wang, Arun Babu, Binh Tang, Brian Karrer, Shelly Sheynin, Candace Ross, Adam Polyak, Russell Howes, Vasu Sharma, Puxin Xu, Hovhannes Tamoyan, Oron Ashual, Uriel Singer, Shang-Wen Li, Susan Zhang, Richard James, Gargi Ghosh, Yaniv Taigman, Maryam Fazel-Zarandi, Asli Celikyilmaz, Luke Zettlemoyer, Armen Aghajanyan"
   venue: "arXiv preprint (2023)"

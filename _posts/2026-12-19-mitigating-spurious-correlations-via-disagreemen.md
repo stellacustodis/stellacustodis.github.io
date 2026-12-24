@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, spurious-correlation, debiasing, resampling, group-robustness]
 description: "편향 레이블 없이, 의도적으로 편향시킨 모델과 정답 레이블의 불일치 확률로 편향 충돌 표본을 재표집하는 DPR(NeurIPS 2024)을 정리한다. 정렬·충돌 두 그룹의 min-max 목표에서 표집 확률을 유도하는 과정, 그룹 손실 격차의 상한, 여섯 벤치마크 결과와 ablation을 다룬다."
+related: [extracting-clean-and-balanced-subset-for-noisy-l, balancing-act-distribution-guided-debiasing-in-d, with-imbalanced-noisy-data-by-preventing-bias-in, data-collection-and-quality-challenges-for-deep]
 paper:
   authors: "Hyeonggeun Han, Sehwan Kim, Hyungjun Joo, Sangwoo Hong, Jungwoo Lee"
   venue: "NeurIPS, 2024"

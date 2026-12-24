@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, language-models, temperature, narrative-generation, creativity]
 description: "Llama 2-Chat 70B에 같은 이야기 쓰기 지시를 주었을 때, 온도가 높을수록 독자는 이야기를 조금 더 새롭고 따라가기 어렵다고 평가했다. 전형성과 응집성에서는 온도와 유의한 관계가 나타나지 않았다."
+related: [effect-of-sampling-temperature-on-problem, language-models-are-few-shot-learners, paper-review-efficiency-eval, self-consistency]
 paper:
   authors: "Max Peeperkorn, Tom Kouwenhoven, Dan Brown, and Anna Jordanous"
   code: "https://github.com/maxpeeperkorn/creativity-parameter"

@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, scene-completion, 3d-perception, voxel, temporal-fusion]
 description: "SOAP은 과거 프레임의 복셀 특징으로 카메라 가림을 보정하고, 여러 주행 장면에서 모은 토큰으로 현재 장면의 의미를 예측한다."
+related: [sdformer-vision-based-3d-semantic-scene-completi, sgformer-satellite-ground-fusion-for-3d-semantic, disentangling-instance-and-scene-contexts-for-3d, vlscene-vision-language-guidance-distillation-fo]
 paper:
   authors: "Hyo-Jun Lee, Yeong Jun Koh, Hanul Kim, Hyunseop Kim, Yonguk Lee, Jinu Lee"
   venue: "CVPR"

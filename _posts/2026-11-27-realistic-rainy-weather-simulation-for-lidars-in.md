@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, lidar, carla, data-augmentation, autonomous-driving]
 description: "CARLA에서 타이어 물보라를 생성하고, 기상 조건을 입력받는 U-Net으로 라이다 점군의 반사 강도를 채운다. 실제 우천 평가에서 합성 프레임을 사용한 PointPillars의 3D AP는 IoU 0.5에서 높아지고 0.7에서 낮아졌다."
+related: [lidar-light-scattering-augmentation-lisa-physics, simulating-road-spray-effects-in-automotive-lida, robust-3d-object-detection-in-rainy-conditions, fog-simulation-ona-real-lidar-point-clouds-for-3, smart-degradation-a-dataset-for-lidar-degradatio]
 paper:
   authors: "Donglin Yang, Zhenfeng Liu, Wentao Jiang, Guohang Yan, Xing Gao, Botian Shi, Si Liu, Xinyu Cai"
   arxiv: "https://arxiv.org/abs/2312.12772v1"

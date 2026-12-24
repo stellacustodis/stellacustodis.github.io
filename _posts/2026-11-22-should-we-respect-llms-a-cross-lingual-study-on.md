@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, prompt-engineering, multilingual-nlp, llm-evaluation, social-bias]
 description: "요청문의 공손도를 여덟 단계로 바꾸자 GPT-3.5의 객관식 최고점은 영어에서 8단계, 중국어에서 5단계, 일본어에서 2단계였다. 같은 답변 거부도 객관식 채점과 문장 쌍의 편향 평가에서 다르게 집계됐다."
+related: [large-language-models-understand-and-can-be, exploring-prompt-engineering, systematic-survey-of-prompt-engineering-in, llama-2-open-foundation-and-fine-tuned-chat-mode]
 paper:
   url: "https://aclanthology.org/2024.sicon-1.2/"
   doi: "10.18653/v1/2024.sicon-1.2"

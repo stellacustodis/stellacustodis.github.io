@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, image-editing, attention-control, consistency-model]
 description: "InfEdit은 명시적 역전 과정 없이 DDCM 기반 가상 역전과 3-브랜치 어텐션 제어로 텍스트 기반 이미지 편집을 수행한다. LCM 백본에서는 12스텝, 단일 A40 GPU 기준 2.22초의 순방향 시간을 보고한다."
+related: [null-text-inversion, masactrl, prompt-to-prompt-image-editing-with-cross-attent, pnp-inversion-boosting-diffusion-based-editing-w, turboedit-text-based-image-editing-using-few-ste]
 paper:
   authors: "Sihan Xu, Yidong Huang, Jiayi Pan, Ziqiao Ma, Joyce Chai"
   venue: "CVPR Open Access version (pp. 9452–9461)"

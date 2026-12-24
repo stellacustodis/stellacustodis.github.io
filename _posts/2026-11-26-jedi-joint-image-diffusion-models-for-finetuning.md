@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, text-to-image, personalization, attention]
 description: "JeDi는 같은 피사체의 이미지들을 함께 디노이징하도록 학습한다. 추론에서는 참조 사진이 들어 있는 이미지 세트의 빈자리를 새 프롬프트에 맞게 채워 피사체별 미세조정 없이 개인화한다."
+related: [dreambooth, image-is-worth-one-word-personalizing-text-to-im, ms-diffusion-multi-subject-zero-shot-image-perso, personalized-residuals-for-concept-driven-text-t]
 paper:
   authors: "Yu Zeng, Vishal M. Patel, Haochen Wang, Xun Huang, Ting-Chun Wang, Ming-Yu Liu, Yogesh Balaji"
   venue: "CVPR"

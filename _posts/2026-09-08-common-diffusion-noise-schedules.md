@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-model, noise-schedule, stable-diffusion, classifier-free-guidance]
 description: "확산 모델의 학습과 추론 사이에 발생하는 terminal SNR 및 샘플 타임스텝 불일치를 분석하고, 이를 바로잡는 네 가지 수정 방법을 정리한다."
+related: [the-importance-of-noise-scheduling-for-diffusion, ddim, cfg, sdxl-improving-latent-diffusion-models-for-high, simple-diffusion]
 paper:
   zotero_key: "TQM9I3K9"
   authors: "Shanchuan Lin, Bingchen Liu, Jiashi Li, Xiao Yang"

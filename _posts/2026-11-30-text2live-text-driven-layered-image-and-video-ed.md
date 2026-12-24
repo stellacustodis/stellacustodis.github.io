@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, clip, image-editing, video-editing, internal-learning]
 description: "Text2LIVE는 입력 하나에서 학습한 RGBA 레이어로 이미지의 질감을 바꾸거나 반투명 효과를 더한다. 영상에서는 공유 아틀라스에 편집 레이어를 두고 프레임으로 옮겨 시간 일관성을 유지한다."
+related: [transferable-visual-models-from-natural-language, prompt-to-prompt-image-editing-with-cross-attent, text-driven-image-editing-via-learnable-regions, diffusionclip]
 paper:
   authors: "Omer Bar-Tal, Dolev Ofri-Amar, Rafail Fridman, Yoni Kasten, and Tali Dekel"
   url: "https://text2live.github.io/"

@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-model, ddpm, generative-model, likelihood]
 description: "역과정 분산 학습, 코사인 노이즈 스케줄, 하이브리드 목적함수를 통해 DDPM의 가능도와 샘플링 효율을 개선한 방법을 살펴본다."
+related: [ddpm, ddim, variational-diffusion-models, diffusion-models-beat-gans, the-importance-of-noise-scheduling-for-diffusion]
 paper:
   zotero_key: "H8RJ5S35"
   authors: "Alex Nichol, Prafulla Dhariwal"

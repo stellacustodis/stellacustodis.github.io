@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, semantic-scene-completion, bev, 3d-perception, attention]
 description: "DISC는 조감도에서 개체 후보점과 장면 패치를 별도 쿼리로 처리하고, 그룹별 높이 가중치로 3차원 장면을 복원한다. 두 스트림의 설계와 벤치마크 결과를 살펴본다."
+related: [sgformer-satellite-ground-fusion-for-3d-semantic, vlscene-vision-language-guidance-distillation-fo, soap-vision-centric-3d-semantic-scene-completion, vishall3d-monocular-semantic-scene-completion-fr, sdformer-vision-based-3d-semantic-scene-completi]
 paper:
   authors: "Enyu Liu, En Yu, Sijia Chen, Wenbing Tao"
   venue: "ICCV"

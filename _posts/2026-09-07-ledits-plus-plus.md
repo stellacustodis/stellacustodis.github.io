@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, image-editing, inversion, semantic-segmentation]
 description: "LEDITS++는 추가 학습이나 입력별 최적화 없이 2차 솔버 기반 인버전과 암시적 마스킹으로 텍스트 기반 이미지 편집을 수행하는 방법이다. 원본 재구성, 다중 편집, 편집 영역 제어를 함께 다룬다."
+related: [edit-friendly-ddpm-noise-space-inversion-and-man, null-text-inversion, cfg, prompt-to-prompt-image-editing-with-cross-attent, lomoe-localized-multi-object-editing-via-multi-d]
 paper:
   authors: "Manuel Brack*†, Felix Friedrich*, Katharina Kornmeier*, Linoy Tsaban, Patrick Schramowski, Kristian Kersting, Apolinário Passos"
   venue: "CVPR"

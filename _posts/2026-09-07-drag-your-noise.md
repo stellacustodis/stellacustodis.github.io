@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, image-editing, semantic-propagation, stable-diffusion]
 description: "Drag Your Noise는 U-Net 보틀넥 특징을 단일 타임스텝에서 최적화하고 후속 디노이징 단계에 전파해, 포인트 기반 확산 이미지 편집의 속도와 안정성을 높이는 방법이다."
+related: [drag-your-gan-interactive-point-based-manipulati, dragondiffusion-enabling-drag-style-manipulation, ddim, diffeditor-boosting-accuracy-and-flexibility-on, masactrl]
 paper:
   authors: "Haofeng Liu, Chenshu Xu, Yifei Yang, Lihua Zeng, Shengfeng He"
   venue: "CVPR paper (IEEE Xplore, pp. 6743–6752)"

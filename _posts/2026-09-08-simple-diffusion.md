@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, image-generation, u-vit, efficiency]
 description: "해상도별 노이즈 스케줄과 멀티스케일 손실, 저해상도 중심 계산 배치로 단일 확산 모델이 최대 1024×1024 이미지를 직접 생성하는 방법을 살펴본다."
+related: [the-importance-of-noise-scheduling-for-diffusion, u-vit, common-diffusion-noise-schedules, sdxl-improving-latent-diffusion-models-for-high, PixelDiT]
 paper:
   zotero_key: "NEUST8KB"
   authors: "Emiel Hoogeboom*, Jonathan Heek*, Tim Salimans (* Equal contribution)"

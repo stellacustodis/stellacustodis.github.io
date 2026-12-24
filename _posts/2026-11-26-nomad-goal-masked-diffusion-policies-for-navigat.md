@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-policy, visual-navigation, goal-masking, robotic-exploration]
 description: "NoMaD는 목표 토큰을 어텐션에서 선택적으로 가리는 하나의 행동 확산 정책으로 로봇의 탐색과 목표 이미지 기반 주행을 수행한다. 시각 관측을 저장한 위상 그래프는 짧은 행동 시퀀스를 장거리 이동에 연결한다."
+related: [vint-a-foundation-model-for-visual-navigation, planning-with-diffusion-for-flexible-behavior-sy, 3d-diffuser-actor-policy-diffusion-with-3d-scene, ddpm]
 paper:
   authors: "Ajay Sridhar, Dhruv Shah, Catherine Glossop, Sergey Levine"
   venue: "arXiv (2023)"

@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, prompting, abstraction, reasoning, retrieval]
 description: "Step-Back Prompting이 상위 원리와 개념을 먼저 도출해 추론과 검색을 돕는 방식을 살펴본다. 실험 결과와 오류 분석을 통해 성능 향상과 추가 생성·검색 비용의 트레이드오프를 정리한다."
+related: [chain-of-thought, self-consistency, rag-survey, systematic-survey-of-prompt-engineering-in, palm-scaling-language-modeling-with-pathways]
 paper:
   authors: "Huaixiu Steven Zheng, Swaroop Mishra, Xinyun Chen, Heng-Tze Cheng, Ed H. Chi, Quoc V Le, Denny Zhou"
   arxiv: "https://arxiv.org/abs/2310.06117"

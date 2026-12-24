@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, lidar, point-cloud, adverse-weather, object-detection]
 description: "맑은 날의 라이다 점군에 비·눈·안개를 모사하는 방법과 악천후 기록을 이용한 보정 절차를 살펴본다. KITTI에서 기상 강도에 따른 PointPillars의 전체 검출 성능과 클래스별 AP 변화를 비교한다."
+related: [lidar-snowfall-simulation-for-robust-3d-object-d, fog-simulation-ona-real-lidar-point-clouds-for-3, lidar-light-scattering-augmentation-lisa-physics, simulating-road-spray-effects-in-automotive-lida, weather-influence-and-classification-with-automo]
 paper:
   authors: "Sven Teufel, Georg Volk, Alexander von Bernuth and Oliver Bringmann"
   venue: "2022 IEEE 95th Vehicular Technology Conference (VTC2022-Spring)"

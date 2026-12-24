@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, visual-prompt-tuning, vision-transformer, parameter-efficient-fine-tuning, transfer-learning]
 description: "동결된 비전 트랜스포머에 학습 가능한 프롬프트를 추가하는 방법을 살펴본다. ViT-B/16의 저장량과 분류 정확도를 비교하고, Swin과 자기지도 사전학습 백본에서 결과가 어떻게 달라지는지 정리한다."
+related: [image-is-worth-16x16-words-transformers-for-imag, difffit-unlocking-transferability-of-large-diffu, diffusion-model-patching-via-mixture-of-prompts, visual-prompting-via-image-inpainting]
 paper:
   authors: "Menglin Jia, Luming Tang, Bor-Chun Chen, Claire Cardie, Serge Belongie, Bharath Hariharan, and Ser-Nam Lim"
   code: "https://github.com/kmnp/vpt"

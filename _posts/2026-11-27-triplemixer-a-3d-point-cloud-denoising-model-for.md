@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, lidar, point-cloud, denoising, wavelet]
 description: "TripleMixer가 3차원 이웃과 세 평면의 웨이블릿 특징을 결합해 LiDAR 날씨 잡음을 검출하는 방법을 살펴본다. 실제 강설 데이터와 합성 눈·안개·비 데이터의 평가 범위를 구분한다."
+related: [weather-influence-and-classification-with-automo, lidar-snowfall-simulation-for-robust-3d-object-d, enhancing-robustness-of-lidar-based-perception-i, survey-on-lidar-perception-in-adverse-weather-co]
 paper:
   authors: "Xiongwei Zhao, Congcong Wen, Yang Wang, Haojie Bai and Wenhao Dou"
   arxiv: "https://arxiv.org/abs/2408.13802v1"

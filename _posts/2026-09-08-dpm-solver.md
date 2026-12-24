@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-model, ode-solver, exponential-integrator, fast-sampling]
 description: "확산 ODE의 선형 항을 정확히 풀고 신경망 항만 지수 적분기로 근사해 10~20회의 함수 평가로 샘플링하는 DPM-Solver의 원리와 구현, 실험 결과를 정리한다."
+related: [ddim, score-sde, edm, accelerating-diffusion-sampling-with-optimized-t, distilling-ode-solvers-of-diffusion-models-into]
 paper:
   zotero_key: "G9D4WMD2"
   authors: "Cheng Lu, Yuhao Zhou, Fan Bao, Jianfei Chen, Chongxuan Li, Jun Zhu"

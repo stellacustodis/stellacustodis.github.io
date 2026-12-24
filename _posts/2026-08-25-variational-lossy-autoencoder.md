@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, vae, autoregressive-model, representation-learning, normalizing-flow]
 description: "제한된 수용 영역의 자기회귀 디코더와 AF 사전분포로 국소 정보와 전역 구조의 역할을 나누는 VLAE를 수학, 구현, 실험 및 비용 관점에서 살펴본다."
+related: [auto-encoding-variational-bayes, conditional-image-generation-with-pixelcnn-decod, pixelcnn-improving-the-pixelcnn-with-discretized, neural-discrete-representation-learning, variational-inference-with-normalizing-flows]
 paper:
   authors: "Xi Chen, Diederik P. Kingma, Tim Salimans, Yan Duan, Prafulla Dhariwal, John Schulman, Ilya Sutskever, Pieter Abbeel"
   venue: "International Conference on Learning Representations"

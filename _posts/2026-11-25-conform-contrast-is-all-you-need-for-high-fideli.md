@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, text-to-image, cross-attention, contrastive-learning]
 description: "CONFORM은 객체와 속성 토큰의 교차 어텐션 지도에 대조 손실을 적용해 생성 중간 상태를 갱신한다. Stable Diffusion과 Imagen에서 객체 누락, 속성 결합, 수량 오류를 어떻게 줄였는지 살펴본다."
+related: [attend-and-excite-attention-based-semantic-guida, enhancing-mmdit-based-text-to-image-models-for-s, prompt-to-prompt-image-editing-with-cross-attent, generating-images-of-rare-concepts-using-pre-tra]
 paper:
   authors: "Tuna Han Salih Meral, Enis Simsar, Federico Tombari, Pinar Yanardag"
   venue: "CVPR"

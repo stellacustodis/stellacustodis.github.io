@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, image-editing, image-prompt, stable-diffusion]
 description: "DiffEditor가 이미지 프롬프트로 세부 묘사를 유지하고, 영역별 확률 샘플링과 기울기 가이던스로 편집을 제어하는 방법을 살펴본다. 얼굴 랜드마크와 객체 편집 평가에서 드러난 성능 차이도 함께 비교한다."
+related: [dragondiffusion-enabling-drag-style-manipulation, drag-your-noise, masactrl, pair-diffusion-a-comprehensive-multimodal-object, drag-your-gan-interactive-point-based-manipulati]
 paper:
   authors: "Chong Mou, Xintao Wang, Jiechong Song, Ying Shan, Jian Zhang"
   venue: "CVPR"

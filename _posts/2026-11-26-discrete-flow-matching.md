@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, flow-matching, discrete-generative-models, non-autoregressive, masked-modeling]
 description: "Discrete Flow Matching은 이산 토큰의 확률 경로를 설계하고, 학습한 토큰 사후분포를 전이율로 바꿔 여러 위치를 병렬로 갱신한다. 논문의 텍스트·코드·이미지 실험을 통해 결합과 스케줄러가 생성 결과에 미치는 영향을 살펴본다."
+related: [flow-matching, structured-denoising-diffusion-models-in-discret, categorical-flow-matching-on-statistical-manifol, maskgit-masked-generative-image-transformer, generator-matching-generative-modeling-with-arbi]
 paper:
   authors: "Itai Gat, Tal Remez, Neta Shaul, Felix Kreuk, Ricky T. Q. Chen, Gabriel Synnaeve, Yossi Adi, Yaron Lipman"
   venue: "38th Conference on Neural Information Processing Systems (NeurIPS 2024)"

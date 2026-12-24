@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, cxl, photonic-interconnect, kv-cache, llm-inference]
 description: "패시브 광 섬유 셔플과 CXL을 결합해 32 TB 공유 메모리 풀을 구성하고, LLM 추론의 KV 캐시 전송과 축출 문제를 줄이는 아키텍처를 살펴본다."
+related: [rdkv, flashattention-fast-and-memory-efficient-exact-a, vector-database-scaling-paradox]
 paper:
   authors: "Jing Ding, Yash Nishant, Chandrish Ambati, Jyothsna Kamati, Trung Diep"
   venue: "Preprint, 2026"

@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, stable-diffusion, self-attention, image-segmentation, zero-shot]
 description: "DiffSeg는 사전학습된 Stable Diffusion의 자기 어텐션을 여러 해상도에서 집계하고, 비슷한 맵을 병합해 분할 마스크를 만든다. 대상 데이터에 추가 학습을 하지 않는 조건에서 COCO-Stuff-27과 Cityscapes의 결과를 살펴본다."
+related: [ldm, exploring-cross-attention-maps-in-multi-modal-di, open-vocabulary-object-segmentation-with-diffusi, diffumask-synthesizing-images-with-pixel-level-a, Emerging Properties in Self-Supervised Vision Transformers]
 paper:
   authors: "Junjiao Tian, Lavisha Aggarwal, Andrea Colaco, Zsolt Kira, Mar Gonzalez-Franco"
   venue: "CVPR"

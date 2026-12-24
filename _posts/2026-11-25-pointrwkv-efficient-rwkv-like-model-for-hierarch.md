@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, point-cloud, rwkv, graph-neural-network, self-supervised-learning]
 description: "PointRWKV는 다중 스케일 점군의 전역 문맥을 양방향 RWKV로 집계하고, 고정 반경 그래프로 국소 형상을 학습한다. 분류와 부위 분할에서 보고한 정확도와 연산량을 비교한다."
+related: [point-transformer-v3-simpler-faster-stronger, mamba, dynamic-graph-cnn-for-learning-on-point-clouds, masked-autoencoders-are-scalable-vision-learners]
 paper:
   authors: "Qingdong He, Jiangning Zhang, Jinlong Peng, Haoyang He, Xiangtai Li, Yabiao Wang, Chengjie Wang"
   venue: "The Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI-25)"

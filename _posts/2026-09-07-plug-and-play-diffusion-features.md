@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, image-to-image, attention, zero-shot]
 description: "고정된 Stable Diffusion의 공간 특성과 셀프 어텐션을 주입해, 추가 학습 없이 텍스트 기반 이미지 변환에서 구조 보존과 외관 변경을 함께 제어하는 방법을 정리한다."
+related: [ddim, masactrl, prompt-to-prompt-image-editing-with-cross-attent, zero-shot-image-to-image-translation, ldm]
 paper:
   authors: "Narek Tumanyan*, Michal Geyer*, Shai Bagon, Tali Dekel (* Equal contribution)"
   venue: "CVPR paper"

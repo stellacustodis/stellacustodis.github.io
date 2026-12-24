@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, point-cloud, shape-completion, surface-reconstruction, plane-primitives]
 description: "PaCo는 불완전한 점군에서 평면 파라미터와 인라이어 점을 함께 복원해 다각형 표면 조립에 사용한다. ABC 데이터셋의 평면 CAD 모델에서 완성 방식과 조립 솔버에 따른 메시 품질을 비교한다."
+related: [edgediff-edge-aware-diffusion-network-for-buildi, comprehensive-review-of-deep-learning-based-3d-p, end-to-end-object-detection-with-transformers, revisiting-point-cloud-completion-are-we-ready-f]
 paper:
   authors: "Zhaiyu Chen, Yuqing Wang, Liangliang Nan, Xiao Xiang Zhu"
   venue: "CVPR"

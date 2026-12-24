@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, controllable-generation, panorama, latent-diffusion]
 description: "MultiDiffusion은 사전학습된 확산 모델의 여러 디노이징 경로를 최소제곱으로 융합해 파노라마와 영역 기반 생성을 하나의 프레임워크로 다룬다. 핵심 수식과 구현 방식, 실험 결과와 추론 비용을 함께 살펴본다."
+related: [ldm, lomoe-localized-multi-object-editing-via-multi-d, mvdiffusion-enabling-holistic-multi-view-image-g, distrifusion-distributed-parallel-inference-for, instancediffusion-instance-level-control-for-ima]
 paper:
   zotero_key: "RSRP6RMA"
   authors: "Omer Bar-Tal, Lior Yariv, Yaron Lipman, Tali Dekel"

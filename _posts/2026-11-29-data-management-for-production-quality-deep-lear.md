@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, deep-learning, data-management, data-quality, data-drift]
 description: "산업 현장의 딥러닝 사례 여섯 건에서 확인한 데이터 관리 과제 20개를 생애주기별로 살펴본다. 후속 인터뷰에서 드러난 해결책의 적용 조건과 도입 제약을 정리한다."
+related: [data-collection-and-quality-challenges-for-deep, effect-of-label-noise-in-the-complexity-of-class, extracting-clean-and-balanced-subset-for-noisy-l]
 paper:
   authors: "Aiswarya Raj Munappy, Jan Bosch, Helena Holmström Olsson, Anders Arpteg, Björn Brinne"
   venue: "The Journal of Systems & Software 191 (2022) 111359"

@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-model, inverse-problem, posterior-sampling, image-restoration]
 description: "DPS가 확산 사전과 관측 우도를 결합해 가우시안·포아송 노이즈가 있는 선형·비선형 역문제의 사후분포를 근사하는 원리와 구현, 실험 결과를 정리한다."
+related: [beyond-first-order-tweedie-solving-inverse-probl, score-sde, diffusion-models-for-image-restoration-and-enhan, cfg-manifold-constrained-classifier-free-guidanc, ddpm]
 paper:
   zotero_key: "GHMIABNB"
   authors: "Hyungjin Chung*1,2, Jeongsol Kim*1, Michael T. Mccann2, Marc L. Klasky2, Jong Chul Ye1 (* Joint first authors)"

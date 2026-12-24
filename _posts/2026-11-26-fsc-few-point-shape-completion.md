@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, point-cloud, shape-completion, attention, wgan]
 description: "FSC는 이중 분기 인코더와 두 단계의 WGAN 보정으로 희소한 3D 점군을 완성한다. ShapeNet의 64점 입력에서 학습 범주와 미학습 범주 모두 비교 모델보다 낮은 평균 복원 오차를 기록했다."
+related: [comprehensive-review-of-deep-learning-based-3d-p, revisiting-point-cloud-completion-are-we-ready-f, pcdreamer-point-cloud-completion-through-multi-v, pointnet-deep-learning-on-point-sets-for-3d-clas]
 paper:
   authors: "Xianzu Wu, Xianfeng Wu, Tianyu Luan, Yajing Bai, Zhongyuan Lai, Junsong Yuan"
   venue: "CVPR"

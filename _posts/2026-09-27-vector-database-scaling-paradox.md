@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, vector-database, hpc, approximate-nearest-neighbor, distributed-systems]
 description: "Qdrant, Milvus, Weaviate를 HPC 환경에서 평가한 연구를 바탕으로 삽입·인덱싱·분산 질의의 병목과 재현율·비용 트레이드오프를 정리한다."
+related: [comprehensive-survey-vector-database, tigervector, llms-meet-vector-databases, photonic-cxl-memory-appliance]
 paper:
   authors: "Seth Ockerman, Song Young Oh, Amal Gueroudji, Rochana Chaturvedi, Philip Carns, Nicholas Chia, Matthieu Dorier, Robert Latham, Tanwi Mallick, Swan Perarnau, Robert Underwood, Kyle Chard, Ian Foster, Robert Ross, Shivaram Venkataraman"
   arxiv: "2606.08950"

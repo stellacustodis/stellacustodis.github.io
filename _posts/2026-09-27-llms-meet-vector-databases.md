@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, rag, vector-database, llm, semantic-cache]
 description: "벡터 데이터베이스가 RAG, 시맨틱 캐시, 대화 메모리에서 맡는 역할을 구분하고, 검색 정확도와 비용, 보안 측면의 과제를 살펴본다."
+related: [comprehensive-survey-vector-database, rag-survey, modular-rag, tigervector]
 paper:
   authors: "Zhi Jing, Yongye Su, Yikun Han, Bo Yuan, Haiyun Xu, Chunjiang Liu, Kehai Chen, Min Zhang"
   arxiv: "https://arxiv.org/abs/2402.01763"

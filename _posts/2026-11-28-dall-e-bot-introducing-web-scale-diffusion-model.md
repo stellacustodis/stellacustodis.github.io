@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, robotics, diffusion-model, object-rearrangement, inpainting]
 description: "DALL-E-Bot은 사전학습된 DALL-E 2로 탁상 위 목표 배치를 생성하고, 물체 매칭과 자세 정합을 거쳐 로봇이 실제 배치를 수행하게 한다. 논문은 세 가지 탁상 장면의 사용자 평점과 부분 식탁 배치의 위치·방향 오차로 이 방법을 평가한다."
+related: [structdiffusion-language-guided-creation-of-phys, hierarchical-text-conditional-image-generation-w, genaug-retargeting-behaviors-to-unseen-situation, cacti-a-framework-for-scalable-multi-task-multi, foundation-models-in-robotics-applications-chall]
 paper:
   authors: "Ivan Kapelyukh, Vitalis Vosylius, Edward Johns"
   venue: "IEEE Robotics and Automation Letters, Vol. 8, No. 7, July 2023"

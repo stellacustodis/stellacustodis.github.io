@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, text-to-image, autoregressive, scene-control, vector-quantization, classifier-free-guidance]
 description: "Make-A-Scene은 세그멘테이션을 장면 토큰으로 만들어 텍스트와 함께 이미지 생성을 제어한다. 얼굴과 객체를 강조하는 토크나이저 손실과 다음 토큰의 로짓에 적용한 가이던스를 살펴본다."
+related: [vqgan, zero-shot-text-to-image-generation, cfg, cogview-mastering-text-to-image-generation-via-t, scaling-autoregressive-models-for-content-rich-t]
 paper:
   authors: "Oran Gafni, Adam Polyak, Oron Ashual, Shelly Sheynin, Devi Parikh, and Yaniv Taigman"
 ---

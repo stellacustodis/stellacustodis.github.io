@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, point-cloud, self-supervised-learning, representation-learning, 3d-vision]
 description: "레이블 없는 점군에서 학습 신호를 만드는 네 가지 접근을 살펴보고, 분류·분할·탐지에서 사전학습의 전이 효과가 평가 조건에 따라 어떻게 달라지는지 정리한다."
+related: [learning-for-3d-point-clouds-a-survey, harnessing-text-to-image-diffusion-models-for-po, multi-view-representation-is-what-you-need-for-p, masked-autoencoders-are-scalable-vision-learners]
 paper:
   authors: "Aoran Xiao, Jiaxing Huang, Dayan Guan, Xiaoqin Zhang, Shijian Lu, and Ling Shao"
   venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"

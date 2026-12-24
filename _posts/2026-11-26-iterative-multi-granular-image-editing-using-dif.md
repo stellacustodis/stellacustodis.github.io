@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-models, latent-diffusion, image-editing, spatial-control]
 description: "EMILIE는 사전 학습된 InstructPix2Pix에서 편집 잠재를 재사용해 연속 지시를 처리하고, 노이즈 예측에 마스크를 적용해 편집 범위를 제어한다. 논문은 IMIE-Bench와 EditBench에서 각각 반복 편집과 국소 편집의 결과를 비교한다."
+related: [instructpix2pix, ldm, multidiffusion, diffusion-model-based-image-editing-a-survey]
 paper:
   authors: "K J Joseph, Prateksha Udhayanan, Tripti Shukla, Aishwarya Agarwal, Srikrishna Karanam, Koustava Goswami, Balaji Vasan Srinivasan"
   venue: "WACV"

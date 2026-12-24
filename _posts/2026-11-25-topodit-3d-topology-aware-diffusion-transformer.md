@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-transformer, point-cloud, persistent-homology, perceiver-resampler]
 description: "TopoDiT-3D는 복셀 패치와 지속성 이미지에서 얻은 위상 토큰을 고정 길이로 압축해 3D 점군을 생성한다. ShapeNet 실험을 바탕으로 위상 조건과 병목 구조가 생성 지표와 처리 비용에 미치는 영향을 살펴본다."
+related: [DiT-3D, revisiting-point-cloud-completion-are-we-ready-f, fast-training-of-diffusion-transformer-with-extr, tiger-time-varying-denoising-model-for-3d-point]
 paper:
   authors: "Zechao Guan, Feng Yan, Shuai Du, Lin Ma, Qingshan Liu"
   venue: "Preprint. Under review."

@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, robot-learning, imitation-learning, data-augmentation, diffusion]
 description: "GenAug는 실제 로봇 시연의 행동 레이블을 재사용하면서 물체와 배경이 달라진 학습 관측을 생성한다. 마스크와 3D 메시를 이용한 증강 방식과 처음 보는 장면에서의 평가 결과를 살펴본다."
+related: [cacti-a-framework-for-scalable-multi-task-multi, dall-e-bot-introducing-web-scale-diffusion-model, affordances-from-human-videos-as-a-versatile-rep, foundation-models-in-robotics-applications-chall]
 paper:
   authors: "Zoey Chen, Sho Kiami, Abhishek Gupta, Vikash Kumar"
   venue: "Robotics: Science and Systems 2023"

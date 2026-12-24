@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-models, factor-graphs, image-synthesis, attention-distillation]
 description: "FG-DM은 이미지와 시각 조건의 결합분포를 팩터로 나누고, 저해상도 분할 지도에서 객체 재현율이 높은 후보를 고른다. 생성한 지도는 객체의 배치와 크기를 편집하는 데도 쓰인다."
+related: [attend-and-excite-attention-based-semantic-guida, evaluating-and-improving-compositional-text-to-v, prompt-to-prompt-image-editing-with-cross-attent, compositional-visual-generation-with-composable, cfg]
 paper:
   authors: "Deepak Sridhar, Abhishek Peri, Rohith Rachala, Nuno Vasconcelos"
   venue: "38th Conference on Neural Information Processing Systems (NeurIPS 2024)"

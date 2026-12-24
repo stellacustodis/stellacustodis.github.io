@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, noisy-labels, long-tailed, optimal-transport, pseudo-labeling]
 description: "롱테일 분포와 레이블 노이즈가 함께 있는 학습 집합에서 클래스 균형 가중치를 둔 최적 수송으로 모든 표본에 의사 레이블을 붙이고, 관측 레이블과 일치하는 표본만 남겨 덜 불균형하고 깨끗한 부분집합을 추출하는 방법을 정리한다."
+related: [with-imbalanced-noisy-data-by-preventing-bias-in, effect-of-label-noise-in-the-complexity-of-class, mitigating-spurious-correlations-via-disagreemen, data-collection-and-quality-challenges-for-deep]
 paper:
   authors: "Zhuo Li, He Zhao, Zhen Li, Tongliang Liu, Dandan Guo, Xiang Wan"
   venue: "arXiv preprint, 2024"

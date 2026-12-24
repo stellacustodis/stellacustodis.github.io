@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, compositional-generation, energy-based-models, classifier-free-guidance]
 description: "확산 모델의 역전이에서 조건별 보정량을 더하거나 빼 여러 개념을 조합하는 방법을 살펴본다. CLEVR의 객체 위치와 관계 실험에서 조건 충족 정확도와 FID가 어떻게 달라지는지 비교한다."
+related: [reduce-reuse-recycle-compositional-generation-wi, tutorial-on-energy-based-learning, cfg, evaluating-and-improving-compositional-text-to-v, multidiffusion]
 paper:
   authors: "Nan Liu, Shuang Li, Yilun Du, Antonio Torralba, and Joshua B. Tenenbaum"
   url: "https://energy-based-model.github.io/Compositional-Visual-Generation-with-Composable-Diffusion-Models/"

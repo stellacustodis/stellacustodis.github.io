@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, point-cloud, transformer, serialization, 3d-perception]
 description: "Point Transformer V3가 공간 채움 곡선으로 점군을 직렬화해 어텐션 패치를 구성하는 방법을 살펴본다. 패치 크기와 위치 인코딩의 효과를 ScanNet 검증 및 실내외 백본 효율 실험에서 비교한다."
+related: [point-transformer, point-transformer-v2-grouped-vector-attention-an, pointrwkv-efficient-rwkv-like-model-for-hierarch, scatterformer-efficient-voxel-transformer-with-s, 4d-spatio-temporal-convnets-minkowski-convolutio]
 paper:
   authors: "Xiaoyang Wu, Li Jiang, Peng-Shuai Wang, Zhijian Liu, Xihui Liu, Yu Qiao, Wanli Ouyang, Tong He, Hengshuang Zhao"
   venue: "CVPR"

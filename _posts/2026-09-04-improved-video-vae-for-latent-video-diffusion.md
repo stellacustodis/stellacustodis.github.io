@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, video-vae, latent-video-diffusion, temporal-compression, causal-convolution]
 description: "IV-VAE가 KTC, GCConv, TMPE를 통해 비디오의 공간·시간 압축을 분리하고 재구성 품질과 메모리 효율을 개선하는 방법을 살펴본다."
+related: [videovae-plus, ldm, binary-spherical-quantization, stable-video-diffusion-scaling-latent-video-diff]
 paper:
   authors: "Pingyu Wu, Kai Zhu, Yu Liu, Liming Zhao, Wei Zhai, Yang Cao, Zheng-Jun Zha"
   venue: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition"

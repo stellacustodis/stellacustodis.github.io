@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-model, graph-neural-network, pose-estimation, shape-reassembly]
 description: "DiffAssemble은 2D 이미지 패치와 3D 파편을 그래프로 표현하고, 확산 모델로 각 조각의 위치와 방향을 복원한다. 조각 누락과 그래프 규모가 달라질 때 재조립 정확도와 비용이 어떻게 달라지는지 살펴본다."
+related: [structdiffusion-language-guided-creation-of-phys, ddpm, ddim, dynamic-graph-cnn-for-learning-on-point-clouds, sets]
 paper:
   authors: "Gianluca Scarpellini, Stefano Fiorini, Francesco Giuliari, Pietro Morerio, Alessio Del Bue"
   venue: "CVPR"

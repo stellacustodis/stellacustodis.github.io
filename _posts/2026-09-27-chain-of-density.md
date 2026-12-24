@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, summarization, prompting, gpt-4, evaluation]
 description: "Chain of Density는 요약 길이를 유지하면서 빠진 핵심 개체를 단계적으로 추가하는 프롬프트다. 정보 밀도와 가독성 사이의 균형을 사람 선호와 GPT-4 평가 결과로 살펴본다."
+related: [chain-of-thought, systematic-survey-of-prompt-engineering-in, semscore, exploring-prompt-engineering]
 paper:
   authors: "Griffin Adams, Alexander R. Fabbri, Faisal Ladhak, Eric Lehman, Noémie Elhadad"
   arxiv: "https://arxiv.org/abs/2309.04269v1"

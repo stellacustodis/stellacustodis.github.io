@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, nerf, text-to-3d, diffusion, scene-inpainting, depth-alignment]
 description: "Text2NeRF는 텍스트로 생성한 이미지와 단안 깊이로 신경 방사장을 초기화하고, 새 시점의 인페인팅 결과를 두 단계 깊이 정렬을 거쳐 반영한다."
+related: [dreamfusion-text-to-3d-using-2d-diffusion, nerf-representing-scenes-as-neural-radiance-fiel, realmdreamer-text-driven-3d-scene-generation-wit, wonderjourney-going-from-anywhere-to-everywhere, dreamscene360-unconstrained-text-to-3d-scene-gen]
 paper:
   authors: "Jingbo Zhang, Xiaoyu Li, Ziyu Wan, Can Wang, and Jing Liao"
   venue: "IEEE Transactions on Visualization and Computer Graphics, Vol. 30, No. 12, December 2024"

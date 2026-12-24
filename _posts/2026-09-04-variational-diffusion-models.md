@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-model, variational-inference, likelihood, generative-model]
 description: "연속 시간 확산 모델의 VLB를 SNR 적분으로 재표현하고, 학습 가능한 노이즈 스케줄과 푸리에 특성이 밀도 추정 성능을 높이는 원리를 정리한다."
+related: [ddpm, score-sde, improved-ddpm, auto-encoding-variational-bayes, understanding-diffusion-models-a-unified-perspec]
 paper:
   authors: "Diederik Kingma, Tim Salimans, Ben Poole, Jonathan Ho"
   venue: "Advances in Neural Information Processing Systems"

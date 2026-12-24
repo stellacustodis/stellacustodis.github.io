@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, normalizing-flow, vae, surjection, generative-model]
 description: "SurVAE Flows가 전단사, 확률적 변환, 전사 변환을 하나의 가능도 계산 틀로 통합하는 방법과 주요 실험 결과를 정리한다."
+related: [variational-inference-with-normalizing-flows, flow-improving-flow-based-generative-models-with, density-estimation-using-real-nvp, auto-encoding-variational-bayes, diffusion-normalizing-flow]
 paper:
   authors: "Didrik Nielsen, Priyank Jaini, Emiel Hoogeboom, Ole Winther, Max Welling"
   venue: "Advances in Neural Information Processing Systems"

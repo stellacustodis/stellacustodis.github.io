@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, lidar, 3d-object-detection, fog-simulation, mie-scattering]
 description: "물방울 크기 분포를 반영한 라이다 안개 합성과 기상광학거리 기반 후방산란 근사를 비교한다. 합성 KITTI에서 PV-RCNN++의 검출 성능이 안개 조건, 객체 클래스, 난이도에 따라 어떻게 달라지는지 살펴본다."
+related: [fog-simulation-ona-real-lidar-point-clouds-for-3, parallel-lidars-meet-the-foggy-weather, lidar-light-scattering-augmentation-lisa-physics, benchmark-for-lidar-sensors-in-fog-is-detection, pv-rcnn-point-voxel-feature-set-abstraction-with]
 paper:
   authors: "Ajinkya Shinde, Gaurav Sharma, Manisha Pattanaik, Sri Niwas Singh"
   arxiv: "https://arxiv.org/abs/2408.01085v1"

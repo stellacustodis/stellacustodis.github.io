@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, autoregressive, multimodal, text-to-image, vq-vae]
 description: "Lumina-mGPT가 Chameleon에서 출발해 여러 종횡비의 1K급 이미지를 생성하는 과정을 살펴본다. 이미지의 크기와 행 경계를 기록하는 Uni-Rep, 두 미세조정 단계, 토큰별 디코딩 설정이 맡는 역할을 정리한다."
+related: [chameleon-mixed-modal-early-fusion-foundation-mo, autoregressive-model-beats-diffusion-llama-for-s, fluid-scaling-autoregressive-text-to-image-gener, emu3-next-token-prediction-is-all-you-need]
 paper:
   authors: "Dongyang Liu, Shitian Zhao, Le Zhuo, Weifeng Lin, Yu Qiao, Hongsheng Li, Peng Gao"
   venue: "Technical Report"

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-22",
+ "generated": "2026-12-25",
  "facets": {
   "family": [
    {
@@ -96,7 +96,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Wu_FSC_Few-point_Shape_Completion_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/fsc-few-point-shape-completion/"
   },
   {
    "id": "5GWHNFF7",
@@ -109,7 +109,7 @@
    ],
    "kind": "theory",
    "url": "https://proceedings.mlr.press/v162/lee22d.html",
-   "post": ""
+   "post": "/posts/statistical-manifold-framework-for-point-cloud-d/"
   },
   {
    "id": "P4ES5MMM",
@@ -122,7 +122,7 @@
    ],
    "kind": "benchmark",
    "url": "http://arxiv.org/abs/2001.10117",
-   "post": ""
+   "post": "/posts/canadian-adverse-driving-conditions-dataset/"
   },
   {
    "id": "629596CT",
@@ -135,7 +135,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9127813/",
-   "post": ""
+   "post": "/posts/learning-for-3d-point-clouds-a-survey/"
   },
   {
    "id": "W4KI65VH",
@@ -148,7 +148,7 @@
    ],
    "kind": "benchmark",
    "url": "https://ieeexplore.ieee.org/document/9304681/?arnumber=9304681",
-   "post": ""
+   "post": "/posts/libre-the-multiple-3d-lidar-dataset/"
   },
   {
    "id": "TK3223WG",
@@ -161,7 +161,7 @@
    ],
    "kind": "benchmark",
    "url": "http://arxiv.org/abs/1512.03012",
-   "post": ""
+   "post": "/posts/shapenet-an-information-rich-3d-model-repository/"
   },
   {
    "id": "2Q6TLJ6M",
@@ -175,7 +175,7 @@
    ],
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32378",
-   "post": ""
+   "post": "/posts/lpcg/"
   },
   {
    "id": "RZQGV3F9",
@@ -189,7 +189,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/abstract/document/10943708",
-   "post": ""
+   "post": "/posts/rgb2point-3d-point-cloud-generation-from-single/"
   },
   {
    "id": "6DM2QE4J",
@@ -203,7 +203,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/abstract/document/10422989",
-   "post": ""
+   "post": "/posts/text2nerf-text-driven-3d-scene-generation-with-n/"
   },
   {
    "id": "N4F8DNT9",
@@ -217,7 +217,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10588834/?arnumber=10588834",
-   "post": ""
+   "post": "/posts/simulating-road-spray-effects-in-automotive-lida/"
   },
   {
    "id": "LMN79HHB",
@@ -231,7 +231,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/abstract/document/10802036",
-   "post": ""
+   "post": "/posts/realistic-rainy-weather-simulation-for-lidars-in/"
   },
   {
    "id": "PHK6BBXY",
@@ -245,7 +245,7 @@
    ],
    "kind": "survey",
    "url": "http://arxiv.org/abs/2401.17807",
-   "post": ""
+   "post": "/posts/advances-in-3d-generation-a-survey/"
   },
   {
    "id": "HFKMIQAX",
@@ -259,7 +259,7 @@
    ],
    "kind": "method",
    "url": "https://dl.acm.org/doi/10.1145/3641519.3657428",
-   "post": ""
+   "post": "/posts/2d-gaussian-splatting-for-geometrically-accurate/"
   },
   {
    "id": "TMB3YCVQ",
@@ -273,7 +273,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10030845/",
-   "post": ""
+   "post": "/posts/generative-range-imaging-for-learning-scene-prio/"
   },
   {
    "id": "4DF35CCG",
@@ -287,7 +287,7 @@
    ],
    "kind": "method",
    "url": "https://dl.acm.org/doi/10.1145/3592433",
-   "post": ""
+   "post": "/posts/3d-gaussian-splatting-for-real-time-radiance-fie/"
   },
   {
    "id": "JJWPS5GU",
@@ -301,7 +301,7 @@
    ],
    "kind": "survey",
    "url": "https://ieeexplore.ieee.org/document/9857670/",
-   "post": ""
+   "post": "/posts/comprehensive-review-of-deep-learning-based-3d-p/"
   },
   {
    "id": "EFGYJ7H9",
@@ -315,7 +315,7 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1007/978-3-030-58452-8_24",
-   "post": ""
+   "post": "/posts/nerf-representing-scenes-as-neural-radiance-fiel/"
   },
   {
    "id": "AZFMEUNW",
@@ -330,7 +330,21 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2506.10981",
-   "post": ""
+   "post": "/posts/scenecompleter-dense-3d-scene-completion-for-gen/"
+  },
+  {
+   "id": "DUBE3P8L",
+   "title": "LiDAR Light Scattering Augmentation (LISA): Physics-based Simulation of Adverse Weather Conditions for 3D Object Detection",
+   "year": "2025",
+   "author": "Kilic",
+   "family": [],
+   "task": [
+    "3d",
+    "recognition"
+   ],
+   "kind": "method",
+   "url": "https://ieeexplore.ieee.org/abstract/document/10889253",
+   "post": "/posts/lidar-light-scattering-augmentation-lisa-physics/"
   },
   {
    "id": "T7CF7FPR",
@@ -344,7 +358,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Guo_SGFormer_Satellite-Ground_Fusion_for_3D_Semantic_Scene_Completion_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/sgformer-satellite-ground-fusion-for-3d-semantic/"
   },
   {
    "id": "F3FVS673",
@@ -358,7 +372,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Lee_SOAP_Vision-Centric_3D_Semantic_Scene_Completion_with_Scene-Adaptive_Decoder_and_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/soap-vision-centric-3d-semantic-scene-completion/"
   },
   {
    "id": "N67KUTIC",
@@ -372,7 +386,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Xue_SDFormer_Vision-based_3D_Semantic_Scene_Completion_via_SAM-assisted_Dual-channel_Voxel_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/sdformer-vision-based-3d-semantic-scene-completi/"
   },
   {
    "id": "WAXQ87B5",
@@ -386,7 +400,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Jevtic_Feed-Forward_SceneDINO_for_Unsupervised_Semantic_Scene_Completion_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/feed-forward-scenedino-for-unsupervised-semantic/"
   },
   {
    "id": "MBMWPL7E",
@@ -400,7 +414,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_Disentangling_Instance_and_Scene_Contexts_for_3D_Semantic_Scene_Completion_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/disentangling-instance-and-scene-contexts-for-3d/"
   },
   {
    "id": "JMBG7QID",
@@ -414,7 +428,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Lu_VisHall3D_Monocular_Semantic_Scene_Completion_from_Reconstructing_the_Visible_Regions_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/vishall3d-monocular-semantic-scene-completion-fr/"
   },
   {
    "id": "ST52ASQB",
@@ -428,7 +442,7 @@
    ],
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32841",
-   "post": ""
+   "post": "/posts/vlscene-vision-language-guidance-distillation-fo/"
   },
   {
    "id": "5INZLG2I",
@@ -442,7 +456,7 @@
    ],
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32698",
-   "post": ""
+   "post": "/posts/semi-supervised-3d-semantic-scene-completion-wit/"
   },
   {
    "id": "T23S5ZYI",
@@ -456,7 +470,7 @@
    ],
    "kind": "survey",
    "url": "http://arxiv.org/abs/2503.12595",
-   "post": ""
+   "post": "/posts/point-cloud-based-scene-segmentation-a-survey/"
   },
   {
    "id": "9PS36IB7",
@@ -470,7 +484,7 @@
    ],
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28016",
-   "post": ""
+   "post": "/posts/sunshine-to-rainstorm-cross-weather-knowledge-di/"
   },
   {
    "id": "FD3C7MH2",
@@ -484,7 +498,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Wu_Point_Transformer_V3_Simpler_Faster_Stronger_CVPR_2024_paper",
-   "post": ""
+   "post": "/posts/point-transformer-v3-simpler-faster-stronger/"
   },
   {
    "id": "FG9BWL8E",
@@ -498,7 +512,7 @@
    ],
    "kind": "theory",
    "url": "http://arxiv.org/abs/2408.01085",
-   "post": ""
+   "post": "/posts/effect-of-fog-particle-size-distribution-on-3d-o/"
   },
   {
    "id": "RUWYZB8Q",
@@ -512,7 +526,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10186696/?arnumber=10186696",
-   "post": ""
+   "post": "/posts/enhancing-robustness-of-lidar-based-perception-i/"
   },
   {
    "id": "5TQAWPR7",
@@ -526,7 +540,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Xia_SCPNet_Semantic_Scene_Completion_on_Point_Cloud_CVPR_2023_paper.html",
-   "post": ""
+   "post": "/posts/scpnet-semantic-scene-completion-on-point-cloud/"
   },
   {
    "id": "KTISZIVQ",
@@ -540,7 +554,7 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1007/s11263-022-01710-9",
-   "post": ""
+   "post": "/posts/pv-rcnn-point-voxel-feature-set-abstraction-with/"
   },
   {
    "id": "32PU2UUG",
@@ -554,7 +568,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10422250/?arnumber=10422250",
-   "post": ""
+   "post": "/posts/robust-3d-object-detection-in-rainy-conditions/"
   },
   {
    "id": "GCJ2KVPS",
@@ -568,7 +582,7 @@
    ],
    "kind": "survey",
    "url": "https://ieeexplore.ieee.org/document/10186539/?arnumber=10186539",
-   "post": ""
+   "post": "/posts/survey-on-lidar-perception-in-adverse-weather-co/"
   },
   {
    "id": "NT7G9JDR",
@@ -582,7 +596,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/28e4ee96c94e31b2d040b4521d2b299e-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/geodesic-self-attention-for-3d-point-clouds/"
   },
   {
    "id": "E4225LJM",
@@ -596,7 +610,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9178977/?arnumber=9178977",
-   "post": ""
+   "post": "/posts/robust-monocular-depth-estimation-mixing-dataset/"
   },
   {
    "id": "K6YN5DJN",
@@ -610,7 +624,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9860868/?arnumber=9860868",
-   "post": ""
+   "post": "/posts/simulating-realistic-rain-snow-and-fog-variation/"
   },
   {
    "id": "88HSXM8H",
@@ -624,7 +638,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/d78ece6613953f46501b958b7bb4582f-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/point-transformer-v2-grouped-vector-attention-an/"
   },
   {
    "id": "9UKDKWUG",
@@ -638,7 +652,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9874864/?arnumber=9874864",
-   "post": ""
+   "post": "/posts/parallel-lidars-meet-the-foggy-weather/"
   },
   {
    "id": "WIZ6GCV8",
@@ -652,7 +666,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9879145/",
-   "post": ""
+   "post": "/posts/lidar-snowfall-simulation-for-robust-3d-object-d/"
   },
   {
    "id": "XN2UULXV",
@@ -666,7 +680,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9710382/",
-   "post": ""
+   "post": "/posts/adaptive-graph-convolution-for-point-cloud-analy/"
   },
   {
    "id": "KSLVIARY",
@@ -680,7 +694,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9711095/",
-   "post": ""
+   "post": "/posts/fog-simulation-ona-real-lidar-point-clouds-for-3/"
   },
   {
    "id": "6JHQ8ZFF",
@@ -694,7 +708,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2021/html/Yin_Center-Based_3D_Object_Detection_and_Tracking_CVPR_2021_paper.html",
-   "post": ""
+   "post": "/posts/center-based-3d-object-detection-and-tracking/"
   },
   {
    "id": "LG3PSM3B",
@@ -708,7 +722,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2021/html/Zhao_Point_Transformer_ICCV_2021_paper.html?ref=;",
-   "post": ""
+   "post": "/posts/point-transformer/"
   },
   {
    "id": "4I2LT7SM",
@@ -722,7 +736,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9156514/",
-   "post": ""
+   "post": "/posts/convolution-in-the-cloud-learning-deformable-ker/"
   },
   {
    "id": "DEYC6BLJ",
@@ -736,7 +750,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content_CVPR_2019/html/Choy_4D_Spatio-Temporal_ConvNets_Minkowski_Convolutional_Neural_Networks_CVPR_2019_paper.html",
-   "post": ""
+   "post": "/posts/4d-spatio-temporal-convnets-minkowski-convolutio/"
   },
   {
    "id": "8GM7IRY8",
@@ -750,7 +764,7 @@
    ],
    "kind": "method",
    "url": "https://dl.acm.org/doi/10.1145/3326362",
-   "post": ""
+   "post": "/posts/dynamic-graph-cnn-for-learning-on-point-clouds/"
   },
   {
    "id": "2UUE6R3S",
@@ -764,7 +778,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Thomas_KPConv_Flexible_and_Deformable_Convolution_for_Point_Clouds_ICCV_2019_paper.html",
-   "post": ""
+   "post": "/posts/kpconv-flexible-and-deformable-convolution-for-p/"
   },
   {
    "id": "S75EWVZS",
@@ -778,7 +792,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content_ECCV_2018/html/Matheus_Gadelha_Multiresolution_Tree_Networks_ECCV_2018_paper.html",
-   "post": ""
+   "post": "/posts/multiresolution-tree-networks-for-3d-point-cloud/"
   },
   {
    "id": "8HKKUC5T",
@@ -792,7 +806,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2017/hash/d8bf84be3800d12f74d8b05e9b89836f-Abstract.html",
-   "post": ""
+   "post": "/posts/pointnet-deep-hierarchical-feature-learning-on-p/"
   },
   {
    "id": "EV2Q4ADI",
@@ -806,7 +820,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content_cvpr_2017/html/Qi_PointNet_Deep_Learning_CVPR_2017_paper.html",
-   "post": ""
+   "post": "/posts/pointnet-deep-learning-on-point-sets-for-3d-clas/"
   },
   {
    "id": "J3ZHQUJF",
@@ -821,7 +835,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=cHyGqhAXlQ",
-   "post": ""
+   "post": "/posts/scatterformer-efficient-voxel-transformer-with-s/"
   },
   {
    "id": "AYZFZ7GC",
@@ -836,6 +850,20 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2019/hash/5737034557ef5b8c02c0e46513b98f90-Abstract.html",
+   "post": "/posts/point-voxel-cnn-for-efficient-3d-deep-learning/"
+  },
+  {
+   "id": "U9BFT6KG",
+   "title": "SLA: Scaling Spatial-Language-Action Model via Continual Pre-training",
+   "year": "2026",
+   "author": "Li",
+   "family": [],
+   "task": [
+    "3d",
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2611.08373",
    "post": ""
   },
   {
@@ -850,7 +878,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2503.10055",
-   "post": ""
+   "post": "/posts/fourier-decomposition-for-explicit-representatio/"
   },
   {
    "id": "EIXVVHEV",
@@ -864,7 +892,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=imZcqOrbig",
-   "post": ""
+   "post": "/posts/multi-view-representation-is-what-you-need-for-p/"
   },
   {
    "id": "BXYWFRMF",
@@ -878,7 +906,7 @@
    ],
    "kind": "survey",
    "url": "https://ieeexplore.ieee.org/document/10086697/",
-   "post": ""
+   "post": "/posts/unsupervised-point-cloud-representation-learning/"
   },
   {
    "id": "762CCSM7",
@@ -893,7 +921,7 @@
    ],
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32353",
-   "post": ""
+   "post": "/posts/pointrwkv-efficient-rwkv-like-model-for-hierarch/"
   },
   {
    "id": "WGMQ7NYJ",
@@ -907,7 +935,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Li_GenPC_Zero-shot_Point_Cloud_Completion_via_3D_Generative_Priors_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/genpc-zero-shot-point-cloud-completion-via-3d-ge/"
   },
   {
    "id": "JLMF4AMT",
@@ -921,7 +949,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Chen_Parametric_Point_Cloud_Completion_for_Polygonal_Surface_Reconstruction_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/parametric-point-cloud-completion-for-polygonal/"
   },
   {
    "id": "JHP54ZSW",
@@ -935,7 +963,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Xiu_Geometric_Alignment_and_Prior_Modulation_for_View-Guided_Point_Cloud_Completion_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/geometric-alignment-and-prior-modulation-for-vie/"
   },
   {
    "id": "RR77NR49",
@@ -949,7 +977,7 @@
    ],
    "kind": "survey",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Pathak_Revisiting_Point_Cloud_Completion_Are_We_Ready_For_The_Real-World_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/revisiting-point-cloud-completion-are-we-ready-f/"
   },
   {
    "id": "782VDDM2",
@@ -963,7 +991,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaScene_Towards_Complete_3D_Instance_Decomposition_and_Reconstruction_from_Cluttered_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/instascene-towards-complete-3d-instance-decompos/"
   },
   {
    "id": "3ED8TGCR",
@@ -977,7 +1005,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_SLAM3R_Real-Time_Dense_Scene_Reconstruction_from_Monocular_RGB_Videos_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/slam3r-real-time-dense-scene-reconstruction-from/"
   },
   {
    "id": "GXFHQBWW",
@@ -991,7 +1019,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=PQxbQOHjcf",
-   "post": ""
+   "post": "/posts/triplemixer-a-3d-point-cloud-denoising-model-for/"
   },
   {
    "id": "VTIQET55",
@@ -1005,7 +1033,7 @@
    ],
    "kind": "benchmark",
    "url": "https://ieeexplore.ieee.org/document/10342323/?arnumber=10342323",
-   "post": ""
+   "post": "/posts/smart-degradation-a-dataset-for-lidar-degradatio/"
   },
   {
    "id": "3AGMKXBX",
@@ -1034,7 +1062,7 @@
    ],
    "kind": "benchmark",
    "url": "https://ieeexplore.ieee.org/abstract/document/11086386",
-   "post": ""
+   "post": "/posts/pointcloud-text-matching-benchmark-dataset-and-b/"
   },
   {
    "id": "LTKHMRHG",
@@ -1048,7 +1076,7 @@
    ],
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/34034",
-   "post": ""
+   "post": "/posts/riemann-based-multi-scale-attention-reasoning-ne/"
   },
   {
    "id": "FKQACESA",
@@ -1061,7 +1089,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656752/",
-   "post": ""
+   "post": "/posts/smartedit-exploring-complex-instruction-based-im/"
   },
   {
    "id": "BGHEU25A",
@@ -1074,7 +1102,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=S1RKWSyZ2Y&utm_source=www.airesearchinsights.com&utm_medium=referral&utm_campaign=apple-papers-spotlight-revolutionizing-ai-across-languages-visions-and-realms",
-   "post": ""
+   "post": "/posts/guiding-instruction-based-image-editing-via-mult/"
   },
   {
    "id": "RMT6PID8",
@@ -1087,7 +1115,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/9f09f316a3eaf59d9ced5ffaefe97e0f-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/visual-prompting-via-image-inpainting/"
   },
   {
    "id": "B5J77DGU",
@@ -1100,7 +1128,7 @@
    ],
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-3-031-19784-0_41",
-   "post": ""
+   "post": "/posts/text2live-text-driven-layered-image-and-video-ed/"
   },
   {
    "id": "RJLB6E8I",
@@ -1114,6 +1142,84 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1007/978-3-030-58545-7_19",
+   "post": "/posts/contrastive-learning-for-unpaired-image-to-image/"
+  },
+  {
+   "id": "6UUYCCQ4",
+   "title": "Convergence of potential-preserving annealed Sinkhorn algorithm",
+   "year": "2026",
+   "author": "Lipinski",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2611.30984",
+   "post": ""
+  },
+  {
+   "id": "PF4LR3EK",
+   "title": "SOAP, Muon, and Beyond: Pushing LLM Pretraining Scales",
+   "year": "2026",
+   "author": "Khona",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2607.20548",
+   "post": ""
+  },
+  {
+   "id": "DCENV62U",
+   "title": "The Best Optimizer Depends on Batch Size",
+   "year": "2026",
+   "author": "Dang",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2610.08975",
+   "post": ""
+  },
+  {
+   "id": "G4C9J83X",
+   "title": "FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling",
+   "year": "2026",
+   "author": "Zadouri",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlsys.org/paper_files/paper/2026/hash/ae8b0b5838ba510daff1198474e7b984-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "9V3JFSH8",
+   "title": "ActQuant: Sub-4-bit Action-Guided Backbone Weight-Only Quantization for Vision-Language-Action Models",
+   "year": "2026",
+   "author": "Akbari",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2605.24011",
+   "post": ""
+  },
+  {
+   "id": "AAX92YJU",
+   "title": "TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM",
+   "year": "2026",
+   "author": "Xie",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2607.27205",
    "post": ""
   },
   {
@@ -1143,6 +1249,19 @@
    "post": "/posts/rdkv/"
   },
   {
+   "id": "blog:deleting-weights",
+   "title": "The Surprising Effectiveness of Deleting Weights in LLM Post-Training",
+   "year": "2026",
+   "author": "Jack Lu",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://agenticlearning.ai/deleting-weights/",
+   "post": "/posts/deleting-weights/"
+  },
+  {
    "id": "LKQDG68A",
    "title": "MoH: Multi-Head Attention as Mixture-of-Head Attention",
    "year": "2025",
@@ -1153,7 +1272,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=eYtgs9k75o",
-   "post": ""
+   "post": "/posts/moh/"
   },
   {
    "id": "B7QVSZWM",
@@ -1166,6 +1285,149 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_Transformers_without_Normalization_CVPR_2025_paper.html",
+   "post": "/posts/transformers-without-normalization/"
+  },
+  {
+   "id": "NFN7JNMH",
+   "title": "A Practical and Optimal First-Order Method for Large-Scale Convex Quadratic Programming",
+   "year": "2025",
+   "author": "Lu",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://doi.org/10.1007/s10107-025-02241-0",
+   "post": ""
+  },
+  {
+   "id": "D333875N",
+   "title": "SOAP: Improving and Stabilizing Shampoo using Adam for Language Modeling",
+   "year": "2025",
+   "author": "Vyas",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/e988664070e9591f93fdcf605f7dc623-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "BFYFVX9Q",
+   "title": "Muon is Scalable for LLM Training",
+   "year": "2025",
+   "author": "Liu",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2502.16982",
+   "post": ""
+  },
+  {
+   "id": "G76RUACP",
+   "title": "COAT: Compressing Optimizer States and Activations for Memory-Efficient FP8 Training",
+   "year": "2025",
+   "author": "Xi",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/6ac807c9b296964409b277369e55621a-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "CIWIEKGV",
+   "title": "QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving",
+   "year": "2025",
+   "author": "Lin",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/fbe2b2f74a2ece8070d8fb073717bda6-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "3A2LI7QQ",
+   "title": "FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving",
+   "year": "2025",
+   "author": "Ye",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/dbf02b21d77409a2db30e56866a8ab3a-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "9Q3K8MG2",
+   "title": "A Survey on Efficient Vision-Language-Action Models",
+   "year": "2025",
+   "author": "Yu",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "survey",
+   "url": "https://arxiv.org/abs/2510.24795",
+   "post": ""
+  },
+  {
+   "id": "YI2LK32B",
+   "title": "Why Warmup the Learning Rate? Underlying Mechanisms and Improvements",
+   "year": "2024",
+   "author": "Kalra",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "theory",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ca98452d4e9ecbc18c40da2aa0da8b98-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "KGGFH5FH",
+   "title": "The Road Less Scheduled",
+   "year": "2024",
+   "author": "Defazio",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/136b9a13861308c8948cd308ccd02658-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "44DJRL95",
+   "title": "GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection",
+   "year": "2024",
+   "author": "Zhao",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlr.press/v235/zhao24s.html",
+   "post": ""
+  },
+  {
+   "id": "MCBPDRXL",
+   "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+   "year": "2023",
+   "author": "Dettmers",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/1feb87871436031bdc0f2beaa62a049b-Abstract-Conference.html",
    "post": ""
   },
   {
@@ -1179,7 +1441,7 @@
    ],
    "kind": "survey",
    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0164121222000905",
-   "post": ""
+   "post": "/posts/data-management-for-production-quality-deep-lear/"
   },
   {
    "id": "5EMQGC6N",
@@ -1192,6 +1454,45 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=JroZRaRw7Eu",
+   "post": "/posts/token-merging-your-vit-but-faster/"
+  },
+  {
+   "id": "SFEQH9WA",
+   "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+   "year": "2022",
+   "author": "Dao",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/67d57c32e20fd0a7a302cb81d36e40d5-Abstract-Conference.html",
+   "post": "/posts/flashattention-fast-and-memory-efficient-exact-a/"
+  },
+  {
+   "id": "8FSWIWXG",
+   "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+   "year": "2022",
+   "author": "Fedus",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://www.jmlr.org/papers/v23/21-0998.html",
+   "post": ""
+  },
+  {
+   "id": "FNFXIYE9",
+   "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+   "year": "2022",
+   "author": "Hu",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://iclr.cc/virtual/2022/poster/6319",
    "post": ""
   },
   {
@@ -1205,7 +1506,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=BjyvwnXXVn_",
-   "post": ""
+   "post": "/posts/evit-expediting-vision-transformers-via-token-re/"
   },
   {
    "id": "SSQW94QJ",
@@ -1218,6 +1519,58 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2021/hash/747d3443e319a22747fbb873e8b2f9f2-Abstract.html",
+   "post": "/posts/dynamicvit-efficient-vision-transformers-with-dy/"
+  },
+  {
+   "id": "RMFPRCMI",
+   "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+   "year": "2020",
+   "author": "Rajbhandari",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://doi.org/10.1109/SC41405.2020.00024",
+   "post": ""
+  },
+  {
+   "id": "VWQ3I3AT",
+   "title": "Why gradient clipping accelerates training: A theoretical justification for adaptivity",
+   "year": "2020",
+   "author": "Zhang",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "theory",
+   "url": "https://openreview.net/forum?id=BJgnXpVYwS",
+   "post": ""
+  },
+  {
+   "id": "8IVH9EED",
+   "title": "Decoupled Weight Decay Regularization",
+   "year": "2019",
+   "author": "Loshchilov",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://openreview.net/forum?id=Bkg6RiCqY7",
+   "post": ""
+  },
+  {
+   "id": "XH8KEWXM",
+   "title": "Optimization Methods for Large-Scale Machine Learning",
+   "year": "2018",
+   "author": "Bottou",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "survey",
+   "url": "https://doi.org/10.1137/16M1080173",
    "post": ""
   },
   {
@@ -1231,6 +1584,72 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v37/ioffe15.html",
+   "post": "/posts/batch-normalization-accelerating-deep-network-tr/"
+  },
+  {
+   "id": "2GSAC84U",
+   "title": "Convex Optimization: Algorithms and Complexity",
+   "year": "2015",
+   "author": "Bubeck",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "survey",
+   "url": "https://doi.org/10.1561/2200000050",
+   "post": ""
+  },
+  {
+   "id": "368B466D",
+   "title": "Adam: A Method for Stochastic Optimization",
+   "year": "2015",
+   "author": "Kingma",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/1412.6980",
+   "post": ""
+  },
+  {
+   "id": "AUQG48SG",
+   "title": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
+   "year": "2011",
+   "author": "Duchi",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://jmlr.org/papers/v12/duchi11a.html",
+   "post": ""
+  },
+  {
+   "id": "RVC6Q4VV",
+   "title": "A Stochastic Approximation Method",
+   "year": "1951",
+   "author": "Robbins",
+   "family": [],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "theory",
+   "url": "https://doi.org/10.1214/aoms/1177729586",
+   "post": ""
+  },
+  {
+   "id": "EYMU67D5",
+   "title": "Sinkhorn Distances: Lightspeed Computation of Optimal Transport",
+   "year": "2013",
+   "author": "Cuturi",
+   "family": [],
+   "task": [
+    "efficiency",
+    "retrieval"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper/2013/hash/af21d0c97db2e27e13572cbf59eb343d-Abstract.html",
    "post": ""
   },
   {
@@ -1244,6 +1663,253 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2605.23993",
+   "post": "/posts/nano-world-models/"
+  },
+  {
+   "id": "WJRYTVCN",
+   "title": "Beyond Prompts: Measuring and Optimizing LLM Tool-Agent Harnesses",
+   "year": "2026",
+   "author": "Zhao",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://aclanthology.org/2026.findings-emnlp.1455/",
+   "post": ""
+  },
+  {
+   "id": "X2J55568",
+   "title": "MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability",
+   "year": "2026",
+   "author": "Chu",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://arxiv.org/abs/2610.04672",
+   "post": ""
+  },
+  {
+   "id": "JSMQPIKI",
+   "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
+   "year": "2026",
+   "author": "Barres",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://proceedings.mlr.press/v306/barres26a.html",
+   "post": ""
+  },
+  {
+   "id": "V9BU9WXH",
+   "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
+   "year": "2026",
+   "author": "Merrill",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/444a3737adaee10d86ad2ef5f74468e6-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "KAPCAWJL",
+   "title": "ToolTurns: Benchmarking LLM Agents in Multi-Turn Dialogue",
+   "year": "2026",
+   "author": "Gholami",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://arxiv.org/abs/2611.14925",
+   "post": ""
+  },
+  {
+   "id": "5B5SYUDK",
+   "title": "ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation",
+   "year": "2026",
+   "author": "Sun",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://arxiv.org/abs/2603.28545",
+   "post": ""
+  },
+  {
+   "id": "I4NKG6VW",
+   "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment",
+   "year": "2026",
+   "author": "Kadam",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "survey",
+   "url": "https://arxiv.org/abs/2611.18372",
+   "post": ""
+  },
+  {
+   "id": "UQIGBDNW",
+   "title": "Vision-Language-Action or World-Action? Just Action Models",
+   "year": "2026",
+   "author": "Yu",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2610.37219",
+   "post": ""
+  },
+  {
+   "id": "K96MY3Y6",
+   "title": "NS-VLA: Towards Neuro-Symbolic Vision-Language-Action Models",
+   "year": "2026",
+   "author": "Zhu",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2603.09542",
+   "post": ""
+  },
+  {
+   "id": "7A6XENWW",
+   "title": "HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation",
+   "year": "2026",
+   "author": "Song",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://arxiv.org/abs/2606.31682",
+   "post": ""
+  },
+  {
+   "id": "PEWGDGE9",
+   "title": "VersaCamVLA: Camera-Configurable VLA Policies for Robotic Manipulation",
+   "year": "2026",
+   "author": "Han",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2610.12451",
+   "post": ""
+  },
+  {
+   "id": "N2VMQRS3",
+   "title": "StreamPI: Streaming Multimodal Temporal Modeling for Vision-Language-Action Models",
+   "year": "2026",
+   "author": "Liu",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2608.26067",
+   "post": ""
+  },
+  {
+   "id": "IF8ULY74",
+   "title": "World-Value-Action Model: Implicit Planning for Vision-Language-Action Systems",
+   "year": "2026",
+   "author": "Li",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2604.14732",
+   "post": ""
+  },
+  {
+   "id": "2JH734WR",
+   "title": "Say the Same, Act Differently: Diagnosing and Steering Text-Action Divergence in Reasoning VLAs",
+   "year": "2026",
+   "author": "Feng",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2611.04166",
+   "post": ""
+  },
+  {
+   "id": "YZLIUIXX",
+   "title": "AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding",
+   "year": "2026",
+   "author": "Yu",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2606.06155",
+   "post": ""
+  },
+  {
+   "id": "CZGAUAWK",
+   "title": "MoveBench: A Benchmark for Global-Scale Wildlife Movement Forecasting",
+   "year": "2026",
+   "author": "Kay",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://arxiv.org/abs/2609.15780",
+   "post": ""
+  },
+  {
+   "id": "N5WAKPU2",
+   "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
+   "year": "2025",
+   "author": "Yao",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b126cc38b8638e07bef37e7b2bb72bf-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "NHKAIS6J",
+   "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
+   "year": "2025",
+   "author": "Atreya",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://proceedings.mlr.press/v305/atreya25a.html",
+   "post": ""
+  },
+  {
+   "id": "33V5DIMG",
+   "title": "Gemini Robotics: Bringing AI into the Physical World",
+   "year": "2025",
+   "author": "Gemini Robotics Team",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2503.20020",
    "post": ""
   },
   {
@@ -1257,7 +1923,33 @@
    ],
    "kind": "benchmark",
    "url": "https://ieeexplore.ieee.org/document/10677983/",
-   "post": ""
+   "post": "/posts/evaluating-and-improving-compositional-text-to-v/"
+  },
+  {
+   "id": "I8IT7NZR",
+   "title": "Should We Respect LLMs? A Cross-Lingual Study on the Influence of Prompt Politeness on LLM Performance",
+   "year": "2024",
+   "author": "Yin",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "theory",
+   "url": "https://aclanthology.org/2024.sicon-1.2/",
+   "post": "/posts/should-we-respect-llms-a-cross-lingual-study-on/"
+  },
+  {
+   "id": "NQWBB4LN",
+   "title": "The Effect of Sampling Temperature on Problem Solving in Large Language Models",
+   "year": "2024",
+   "author": "Renze",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "theory",
+   "url": "https://aclanthology.org/2024.findings-emnlp.432/",
+   "post": "/posts/effect-of-sampling-temperature-on-problem/"
   },
   {
    "id": "WKI2YUJE",
@@ -1270,7 +1962,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=RuP17cJtZo",
-   "post": ""
+   "post": "/posts/generator-matching-generative-modeling-with-arbi/"
   },
   {
    "id": "NBXMRQLA",
@@ -1296,6 +1988,71 @@
    ],
    "kind": "survey",
    "url": "http://arxiv.org/abs/2403.16407",
+   "post": "/posts/survey-on-long-video-generation-challenges-metho/"
+  },
+  {
+   "id": "RB9K9WI4",
+   "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+   "year": "2024",
+   "author": "Wang",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://openreview.net/forum?id=ehfRiF0R3a",
+   "post": ""
+  },
+  {
+   "id": "TXSEAW5F",
+   "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversations",
+   "year": "2024",
+   "author": "Wu",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://openreview.net/forum?id=BAakY1hNKS",
+   "post": ""
+  },
+  {
+   "id": "5L78U4K6",
+   "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+   "year": "2024",
+   "author": "Zhou",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/4410c0711e9154a7a2d26f9b3816d1ef-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "HJM5GNRS",
+   "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+   "year": "2024",
+   "author": "Jimenez",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "I7LVGDW2",
+   "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+   "year": "2024",
+   "author": "Yang",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html",
    "post": ""
   },
   {
@@ -1309,7 +2066,7 @@
    ],
    "kind": "survey",
    "url": "http://arxiv.org/abs/2303.04226",
-   "post": ""
+   "post": "/posts/comprehensive-survey-of-ai-generated-content-aig/"
   },
   {
    "id": "3BLV45RX",
@@ -1322,6 +2079,136 @@
    ],
    "kind": "method",
    "url": "http://www.roboticsproceedings.org/rss19/p010.pdf",
+   "post": "/posts/genaug-retargeting-behaviors-to-unseen-situation/"
+  },
+  {
+   "id": "VMQAJQP3",
+   "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+   "year": "2023",
+   "author": "Yao",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://iclr.cc/virtual/2023/poster/11003",
+   "post": ""
+  },
+  {
+   "id": "R5AYGT5F",
+   "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+   "year": "2023",
+   "author": "Schick",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d842425e4bf79ba039352da0f658a906-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "62DVPMC2",
+   "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+   "year": "2023",
+   "author": "Yao",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/271db9922b8d1f4dd7aaef84ed5ac703-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "8XSU2WAY",
+   "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+   "year": "2023",
+   "author": "Shinn",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "8VIV23FN",
+   "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+   "year": "2023",
+   "author": "Park",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://dl.acm.org/doi/10.1145/3586183.3606763",
+   "post": ""
+  },
+  {
+   "id": "MMJY4WML",
+   "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
+   "year": "2023",
+   "author": "Wang",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://aclanthology.org/2023.acl-long.754/",
+   "post": ""
+  },
+  {
+   "id": "63VK56VY",
+   "title": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society",
+   "year": "2023",
+   "author": "Li",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a3621ee907def47c1b952ade25c67698-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "BE5972DA",
+   "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+   "year": "2023",
+   "author": "Rafailov",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/a85b405ed65c6477a4fe8302b5e06ce7-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "JEKG4TPR",
+   "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+   "year": "2023",
+   "author": "Wang",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://iclr.cc/virtual/2023/poster/11718",
+   "post": "/posts/self-consistency/"
+  },
+  {
+   "id": "65C8TNIV",
+   "title": "Holistic Evaluation of Language Models",
+   "year": "2023",
+   "author": "Liang",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://openreview.net/forum?id=iO4LZibEqW",
    "post": ""
   },
   {
@@ -1351,17 +2238,56 @@
    "post": "/posts/step-back-prompting/"
   },
   {
-   "id": "blog:self-consistency",
-   "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+   "id": "QYWSDURR",
+   "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
    "year": "2022",
-   "author": "Xuezhi Wang",
+   "author": "Wei",
    "family": [],
    "task": [
     "generation"
    ],
    "kind": "method",
-   "url": "https://arxiv.org/abs/2203.11171",
-   "post": "/posts/self-consistency/"
+   "url": "https://openreview.net/forum?id=_VjQlMeSB_J",
+   "post": "/posts/chain-of-thought/"
+  },
+  {
+   "id": "HXHPYNQ3",
+   "title": "Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?",
+   "year": "2022",
+   "author": "Min",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "theory",
+   "url": "https://aclanthology.org/2022.emnlp-main.759/",
+   "post": "/posts/rethinking-the-role-of-demonstrations/"
+  },
+  {
+   "id": "U5288BYM",
+   "title": "MRKL Systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning",
+   "year": "2022",
+   "author": "Karpas",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2205.00445",
+   "post": ""
+  },
+  {
+   "id": "25EYB5TG",
+   "title": "Constitutional AI: Harmlessness from AI Feedback",
+   "year": "2022",
+   "author": "Bai",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2212.08073",
+   "post": ""
   },
   {
    "id": "YIEKZIJD",
@@ -1374,6 +2300,32 @@
    ],
    "kind": "theory",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/f7696a9b362ac5a51c3dc8f098b73923-Abstract.html",
+   "post": "/posts/assessing-generative-models-via-precision-and-re/"
+  },
+  {
+   "id": "6Y46KNA8",
+   "title": "SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing",
+   "year": "2018",
+   "author": "Kudo",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://aclanthology.org/D18-2012/",
+   "post": ""
+  },
+  {
+   "id": "DUD6SCUL",
+   "title": "Neural Machine Translation of Rare Words with Subword Units",
+   "year": "2016",
+   "author": "Sennrich",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://aclanthology.org/P16-1162/",
    "post": ""
   },
   {
@@ -1390,6 +2342,46 @@
    "post": ""
   },
   {
+   "id": "RLN6Q9WC",
+   "title": "Is Temperature the Creativity Parameter of Large Language Models?",
+   "year": "",
+   "author": "",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "theory",
+   "url": "https://openreview.net/forum?id=O92CfYm4Ge",
+   "post": "/posts/is-temperature-the-creativity-parameter-of/"
+  },
+  {
+   "id": "UQE93QYS",
+   "title": "Large Language Models Understand and Can Be Enhanced by Emotional Stimuli",
+   "year": "",
+   "author": "Li",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "",
+   "post": "/posts/large-language-models-understand-and-can-be/"
+  },
+  {
+   "id": "UAGKHYX3",
+   "title": "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success",
+   "year": "2025",
+   "author": "Kim",
+   "family": [],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://www.roboticsproceedings.org/rss21/p017.html",
+   "post": ""
+  },
+  {
    "id": "F4XL7MIV",
    "title": "A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications",
    "year": "2025",
@@ -1401,7 +2393,7 @@
    ],
    "kind": "survey",
    "url": "http://arxiv.org/abs/2402.07927",
-   "post": ""
+   "post": "/posts/systematic-survey-of-prompt-engineering-in/"
   },
   {
    "id": "U3HTLSQT",
@@ -1415,6 +2407,60 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Sun_Generative_Multimodal_Models_are_In-Context_Learners_CVPR_2024_paper.html",
+   "post": "/posts/generative-multimodal-models-are-in-context-lear/"
+  },
+  {
+   "id": "WGVEEPPP",
+   "title": "Gorilla: Large Language Model Connected with Massive APIs",
+   "year": "2024",
+   "author": "Patil",
+   "family": [],
+   "task": [
+    "generation",
+    "retrieval"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e4c61f578ff07830f5c37378dd3ecb0d-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "I5QC9VMM",
+   "title": "MemGPT: Towards LLMs as Operating Systems",
+   "year": "2023",
+   "author": "Packer",
+   "family": [],
+   "task": [
+    "generation",
+    "retrieval"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2310.08560",
+   "post": ""
+  },
+  {
+   "id": "Q2W9VNX9",
+   "title": "Targeted Review for AI-Assisted Biodiversity Surveys: Active Continuous-Score Occupancy Modeling",
+   "year": "2026",
+   "author": "Haucke",
+   "family": [],
+   "task": [
+    "recognition"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2609.25657",
+   "post": ""
+  },
+  {
+   "id": "WER4VHTW",
+   "title": "Scale-Sensitive Shattering: Learnability and Evaluability at Optimal Scale",
+   "year": "2026",
+   "author": "Aiyer",
+   "family": [],
+   "task": [
+    "recognition"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2605.13684",
    "post": ""
   },
   {
@@ -1428,7 +2474,7 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1007/978-3-031-72684-2_17",
-   "post": ""
+   "post": "/posts/rotary-position-embedding-for-vision-transformer/"
   },
   {
    "id": "TCCW2MC7",
@@ -1441,7 +2487,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656214/",
-   "post": ""
+   "post": "/posts/aeroblade-training-free-detection-of-latent-diff/"
   },
   {
    "id": "FAARIF25",
@@ -1454,7 +2500,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/879c5890a9d2ecdcb590c9674cda4a59-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/mitigating-spurious-correlations-via-disagreemen/"
   },
   {
    "id": "E895GJDA",
@@ -1467,7 +2513,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/abstract/document/10443531",
-   "post": ""
+   "post": "/posts/with-imbalanced-noisy-data-by-preventing-bias-in/"
   },
   {
    "id": "AXJAH7FZ",
@@ -1480,7 +2526,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=HjdMyivrRT",
-   "post": ""
+   "post": "/posts/extracting-clean-and-balanced-subset-for-noisy-l/"
   },
   {
    "id": "CZ4Z4CHM",
@@ -1493,7 +2539,7 @@
    ],
    "kind": "theory",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/58575be50c9b47902359920a4d5d1ab4-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/unified-framework-for-u-net-design-and-analysis/"
   },
   {
    "id": "83WHJY54",
@@ -1506,7 +2552,7 @@
    ],
    "kind": "benchmark",
    "url": "http://arxiv.org/abs/2111.00880",
-   "post": ""
+   "post": "/posts/benchmarks-for-corruption-invariant-person-re-id/"
   },
   {
    "id": "2A4DKFFR",
@@ -1519,7 +2565,7 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1007/978-3-031-20077-9_17",
-   "post": ""
+   "post": "/posts/exploring-plain-vision-transformer-backbones-for/"
   },
   {
    "id": "X9XSH3FB",
@@ -1532,7 +2578,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v139/bertasius21a.html",
-   "post": ""
+   "post": "/posts/is-space-time-attention-all-you-need-for-video-u/"
   },
   {
    "id": "XIATGU6Y",
@@ -1545,7 +2591,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2021/html/Liu_Swin_Transformer_Hierarchical_Vision_Transformer_Using_Shifted_Windows_ICCV_2021_paper",
-   "post": ""
+   "post": "/posts/swin-transformer-hierarchical-vision-transformer/"
   },
   {
    "id": "E5G8UVX3",
@@ -1558,7 +2604,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2021/html/Wu_Rethinking_and_Improving_Relative_Position_Encoding_for_Vision_Transformer_ICCV_2021_paper.html",
-   "post": ""
+   "post": "/posts/rethinking-and-improving-relative-position-encod/"
   },
   {
    "id": "KBLVDMMF",
@@ -1571,7 +2617,20 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9711226/",
-   "post": ""
+   "post": "/posts/vision-transformers-for-dense-prediction/"
+  },
+  {
+   "id": "QR6VFW6Y",
+   "title": "Uncertainty-based Traffic Accident Anticipation with Spatio-Temporal Relational Learning",
+   "year": "2020",
+   "author": "Bao",
+   "family": [],
+   "task": [
+    "recognition"
+   ],
+   "kind": "method",
+   "url": "https://dl.acm.org/doi/10.1145/3394171.3413827",
+   "post": "/posts/uncertainty-based-traffic-accident-anticipation/"
   },
   {
    "id": "4ZMNLNSC",
@@ -1584,7 +2643,7 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1007/978-3-030-58452-8_13",
-   "post": ""
+   "post": "/posts/end-to-end-object-detection-with-transformers/"
   },
   {
    "id": "MXXPYWE8",
@@ -1597,7 +2656,7 @@
    ],
    "kind": "benchmark",
    "url": "https://ieeexplore.ieee.org/document/8814205/?arnumber=8814205",
-   "post": ""
+   "post": "/posts/weather-influence-and-classification-with-automo/"
   },
   {
    "id": "7QWHH9SL",
@@ -1610,7 +2669,7 @@
    ],
    "kind": "benchmark",
    "url": "https://ieeexplore.ieee.org/document/8500543/?arnumber=8500543",
-   "post": ""
+   "post": "/posts/benchmark-for-lidar-sensors-in-fog-is-detection/"
   },
   {
    "id": "CW4HMRYT",
@@ -1623,7 +2682,7 @@
    ],
    "kind": "method",
    "url": "http://ieeexplore.ieee.org/document/7780460/",
-   "post": ""
+   "post": "/posts/you-only-look-once-unified-real-time-object-dete/"
   },
   {
    "id": "9E288B47",
@@ -1649,7 +2708,7 @@
    ],
    "kind": "theory",
    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0925231215001241",
-   "post": ""
+   "post": "/posts/effect-of-label-noise-in-the-complexity-of-class/"
   },
   {
    "id": "DXPS4I9L",
@@ -1676,7 +2735,7 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1007/978-3-031-73347-5_14",
-   "post": ""
+   "post": "/posts/videomamba-state-space-model-for-efficient-video/"
   },
   {
    "id": "blog:larger-language-models-icl",
@@ -1704,7 +2763,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=YicbFdNTTy&utm_campaign=f86497ed3a-EMAIL_CAMPAIGN_2019_04_24_03_18_COPY_01&utm_medium=email&utm_source=Deep%20Learning%20Weekly&utm_term=0_384567b42d-f86497ed3a-72965345",
-   "post": ""
+   "post": "/posts/image-is-worth-16x16-words-transformers-for-imag/"
   },
   {
    "id": "blog:alexnet",
@@ -1732,7 +2791,85 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9157107/",
+   "post": "/posts/seeing-through-fog-without-seeing-fog-deep-multi/"
+  },
+  {
+   "id": "TVNRBA5M",
+   "title": "Pretraining Data Scale Reverses the Muon-AdamW Fine-Tuning Gap",
+   "year": "2026",
+   "author": "Li",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2611.03633",
    "post": ""
+  },
+  {
+   "id": "2JEV3T4T",
+   "title": "The Planning Limits of Latent World Models",
+   "year": "2026",
+   "author": "Alrasheed",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2609.39235",
+   "post": ""
+  },
+  {
+   "id": "NMNYACSG",
+   "title": "π*₀.₆: a VLA That Learns From Experience",
+   "year": "2026",
+   "author": "Amin",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://www.roboticsproceedings.org/rss22/p087.html",
+   "post": ""
+  },
+  {
+   "id": "X6BM4G4L",
+   "title": "LAP: Language-Action Pre-training Enables Zero-Shot Cross-Embodiment Transfer",
+   "year": "2026",
+   "author": "Zha",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://www.roboticsproceedings.org/rss22/p203.html",
+   "post": ""
+  },
+  {
+   "id": "HPSGVTR7",
+   "title": "ALAM: Algebraically Consistent Latent Action Model for Vision-Language-Action Models",
+   "year": "2026",
+   "author": "Tang",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2605.10819",
+   "post": ""
+  },
+  {
+   "id": "45EKRTQW",
+   "title": "Geometry-aware similarity metrics for neural representations on Riemannian and statistical manifolds",
+   "year": "2026",
+   "author": "Cayco-Gajic",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2603.28764",
+   "post": "/posts/geometry-aware-similarity-metrics/"
   },
   {
    "id": "Q7NV38VA",
@@ -1745,6 +2882,45 @@
    ],
    "kind": "theory",
    "url": "http://arxiv.org/abs/2503.05321",
+   "post": "/posts/riemannian-metric-learning-closer-to-you-than-yo/"
+  },
+  {
+   "id": "M6FQN9H8",
+   "title": "Mastering diverse control tasks through world models",
+   "year": "2025",
+   "author": "Hafner",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://www.nature.com/articles/s41586-025-08744-2",
+   "post": ""
+  },
+  {
+   "id": "MM7IER9Y",
+   "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+   "year": "2025",
+   "author": "Assran",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2506.09985",
+   "post": ""
+  },
+  {
+   "id": "8TZ4YSKL",
+   "title": "An Anatomy of Vision-Language-Action Models: From Modules to Milestones and Challenges",
+   "year": "2025",
+   "author": "Xu",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "survey",
+   "url": "https://arxiv.org/abs/2512.11362",
    "post": ""
   },
   {
@@ -1758,7 +2934,7 @@
    ],
    "kind": "survey",
    "url": "http://arxiv.org/abs/2410.12843",
-   "post": ""
+   "post": "/posts/exploring-prompt-engineering/"
   },
   {
    "id": "JW6RYESP",
@@ -1771,7 +2947,7 @@
    ],
    "kind": "theory",
    "url": "https://openreview.net/forum?id=nYjAzwor9R",
-   "post": ""
+   "post": "/posts/tree-wasserstein-distance-for-high-dimensional-d/"
   },
   {
    "id": "4B3D6TBT",
@@ -1784,7 +2960,7 @@
    ],
    "kind": "method",
    "url": "http://jmlr.org/papers/v25/23-0870.html",
-   "post": ""
+   "post": "/posts/scaling-instruction-finetuned-language-models/"
   },
   {
    "id": "JH5X374S",
@@ -1797,6 +2973,58 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=Wr3UuEx72f",
+   "post": "/posts/larp-tokenizing-videos-with-a-learned-autoregres/"
+  },
+  {
+   "id": "VT9LCI8D",
+   "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+   "year": "2024",
+   "author": "Su",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://www.sciencedirect.com/science/article/pii/S0925231223011864",
+   "post": ""
+  },
+  {
+   "id": "DIKNW4X6",
+   "title": "TD-MPC2: Scalable, Robust World Models for Continuous Control",
+   "year": "2024",
+   "author": "Hansen",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/cf73d57b6dcda32b293df7c2d5341f49-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "3VD7NJER",
+   "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
+   "year": "2024",
+   "author": "O’Neill",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "benchmark",
+   "url": "https://doi.org/10.1109/ICRA57147.2024.10611477",
+   "post": ""
+  },
+  {
+   "id": "JH5UM3G2",
+   "title": "Evaluating Real-World Robot Manipulation Policies in Simulation",
+   "year": "2024",
+   "author": "Li",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "benchmark",
+   "url": "https://arxiv.org/abs/2405.05941",
    "post": ""
   },
   {
@@ -1823,7 +3051,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Bahl_Affordances_From_Human_Videos_as_a_Versatile_Representation_for_Robotics_CVPR_2023_paper.html",
-   "post": ""
+   "post": "/posts/affordances-from-human-videos-as-a-versatile-rep/"
   },
   {
    "id": "LXUKHZ2G",
@@ -1836,7 +3064,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=-K7-1WvKO3F",
-   "post": ""
+   "post": "/posts/vint-a-foundation-model-for-visual-navigation/"
   },
   {
    "id": "GT65G3GE",
@@ -1849,7 +3077,7 @@
    ],
    "kind": "survey",
    "url": "http://arxiv.org/abs/2312.07843",
-   "post": ""
+   "post": "/posts/foundation-models-in-robotics-applications-chall/"
   },
   {
    "id": "RHITCTD9",
@@ -1862,7 +3090,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=a68SUt6zFt",
-   "post": ""
+   "post": "/posts/dinov2-learning-robust-visual-features-without-s/"
   },
   {
    "id": "I254KCVX",
@@ -1875,6 +3103,32 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/0df1738319f8c6e15b58cb16ea3cfa57-Abstract-Conference.html",
+   "post": "/posts/language-quantized-autoencoders/"
+  },
+  {
+   "id": "IVTJWDVK",
+   "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+   "year": "2023",
+   "author": "Brohan",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://www.roboticsproceedings.org/rss19/p025.html",
+   "post": ""
+  },
+  {
+   "id": "A7CQ9Q4B",
+   "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
+   "year": "2023",
+   "author": "Liu",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "benchmark",
+   "url": "https://arxiv.org/abs/2306.03310",
    "post": ""
   },
   {
@@ -1888,7 +3142,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=dRHW9-QFj9",
-   "post": ""
+   "post": "/posts/cacti-a-framework-for-scalable-multi-task-multi/"
   },
   {
    "id": "SADYU92U",
@@ -1901,7 +3155,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2022/html/He_Masked_Autoencoders_Are_Scalable_Vision_Learners_CVPR_2022_paper",
-   "post": ""
+   "post": "/posts/masked-autoencoders-are-scalable-vision-learners/"
   },
   {
    "id": "UTEICH63",
@@ -1914,7 +3168,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2104.03602",
-   "post": ""
+   "post": "/posts/sit-self-supervised-vision-transformer/"
   },
   {
    "id": "TLFQRBZU",
@@ -1927,7 +3181,7 @@
    ],
    "kind": "survey",
    "url": "https://dl.acm.org/doi/10.1145/3386252",
-   "post": ""
+   "post": "/posts/generalizing-from-a-few-examples-a-survey-on-few/"
   },
   {
    "id": "JA5SUV7L",
@@ -1953,7 +3207,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=R8sQPpGCv0",
-   "post": ""
+   "post": "/posts/train-short-test-long-attention-with-linear-bias/"
   },
   {
    "id": "J5WPV6UL",
@@ -1966,7 +3220,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v139/radford21a.html",
-   "post": ""
+   "post": "/posts/transferable-visual-models-from-natural-language/"
   },
   {
    "id": "7YPYMV4U",
@@ -1979,7 +3233,7 @@
    ],
    "kind": "method",
    "url": "https://aclanthology.org/2020.acl-main.664/",
-   "post": ""
+   "post": "/posts/improving-image-captioning-with-better-use-of-ca/"
   },
   {
    "id": "6IAX6BRI",
@@ -1992,7 +3246,7 @@
    ],
    "kind": "survey",
    "url": "https://dl.acm.org/doi/10.14778/3415478.3415562",
-   "post": ""
+   "post": "/posts/data-collection-and-quality-challenges-for-deep/"
   },
   {
    "id": "B9ZAAWZ8",
@@ -2005,7 +3259,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2020/hash/fcbc95ccdd551da181207c0c1400c655-Abstract.html",
-   "post": ""
+   "post": "/posts/big-self-supervised-models-are-strong-semi-super/"
   },
   {
    "id": "LKNT4ZCD",
@@ -2018,7 +3272,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v119/chen20j.html",
-   "post": ""
+   "post": "/posts/simple-framework-for-contrastive-learning-of-vis/"
   },
   {
    "id": "K3C2A7JR",
@@ -2031,6 +3285,19 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2020/hash/f3ada80d5c4ee70142b17b8192b2958e-Abstract.html",
+   "post": "/posts/bootstrap-your-own-latent-a-new-approach-to-self/"
+  },
+  {
+   "id": "97AB32RA",
+   "title": "Mastering Atari, Go, chess and shogi by planning with a learned model",
+   "year": "2020",
+   "author": "Schrittwieser",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://www.nature.com/articles/s41586-020-03051-4",
    "post": ""
   },
   {
@@ -2057,7 +3324,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v97/lee19d.html",
-   "post": ""
+   "post": "/posts/set-transformer-a-framework-for-attention-based/"
   },
   {
    "id": "CMC4WW32",
@@ -2070,7 +3337,7 @@
    ],
    "kind": "method",
    "url": "https://linkinghub.elsevier.com/retrieve/pii/S0021999118307125",
-   "post": ""
+   "post": "/posts/physics-informed-neural-networks-a-deep-learning/"
   },
   {
    "id": "X34J5PQ8",
@@ -2096,7 +3363,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/f22e4747da1aa27e363d86d40ff442fe-Abstract.html",
-   "post": ""
+   "post": "/posts/sets/"
   },
   {
    "id": "4DICWHVN",
@@ -2109,7 +3376,20 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html",
-   "post": "/posts/paper-review-transformer/"
+   "post": "/posts/attention-is-all-you-need/"
+  },
+  {
+   "id": "7V3QUACN",
+   "title": "Deep Reinforcement Learning from Human Preferences",
+   "year": "2017",
+   "author": "Christiano",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html",
+   "post": ""
   },
   {
    "id": "IPIL3SWW",
@@ -2177,7 +3457,7 @@
    ],
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-3-031-19827-4_41",
-   "post": ""
+   "post": "/posts/visual-prompt-tuning/"
   },
   {
    "id": "A4KG2EPZ",
@@ -2205,7 +3485,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=z-l1kpDXs88",
-   "post": ""
+   "post": "/posts/tokenlearner-adaptive-space-time-tokenization-fo/"
   },
   {
    "id": "5GZUL7SQ",
@@ -2219,7 +3499,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9578813/",
-   "post": ""
+   "post": "/posts/unsupervised-pre-training-for-person-re-identifi/"
   },
   {
    "id": "PA6YIEEN",
@@ -2232,7 +3512,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2409.02045",
-   "post": ""
+   "post": "/posts/allweathernet-unified-image-enhancement-for-auto/"
   },
   {
    "id": "EV523PTD",
@@ -2245,7 +3525,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10204264/",
-   "post": ""
+   "post": "/posts/curricular-contrastive-regularization-for-physic/"
   },
   {
    "id": "K7HBRUHG",
@@ -2258,7 +3538,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10377848/",
-   "post": ""
+   "post": "/posts/retinexformer-one-stage-retinex-based-transforme/"
   },
   {
    "id": "NSMM3LJS",
@@ -2271,7 +3551,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10092769/?arnumber=10092769",
-   "post": ""
+   "post": "/posts/lmqformer-a-laplace-prior-guided-mask-query-tran/"
   },
   {
    "id": "MDWDE8DX",
@@ -2284,7 +3564,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9879599/",
-   "post": ""
+   "post": "/posts/fast-flexible-and-robust-low-light-image-enhance/"
   },
   {
    "id": "NV3ABYRB",
@@ -2297,7 +3577,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9577298/",
-   "post": ""
+   "post": "/posts/multi-stage-progressive-image-restoration/"
   },
   {
    "id": "K4IJXWED",
@@ -2310,7 +3590,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/8578177/",
-   "post": ""
+   "post": "/posts/density-aware-single-image-de-raining-using-a-mu/"
   },
   {
    "id": "BEB2QJ3X",
@@ -2323,7 +3603,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/8291596/?arnumber=8291596",
-   "post": ""
+   "post": "/posts/desnownet-context-aware-deep-network-for-snow-re/"
   },
   {
    "id": "99ZQKPT4",
@@ -2349,7 +3629,7 @@
    ],
    "kind": "method",
    "url": "https://ui.adsabs.harvard.edu/abs/2017ITIP...26.2944F",
-   "post": ""
+   "post": "/posts/clearing-the-skies-a-deep-network-architecture-f/"
   },
   {
    "id": "WNKNQFBV",
@@ -2362,6 +3642,32 @@
    ],
    "kind": "benchmark",
    "url": "https://research.utwente.nl/en/publications/towards-simulating-foggy-and-hazy-images-and-evaluating-their-aut",
+   "post": "/posts/simulating-foggy-and-hazy-images-and-evaluating/"
+  },
+  {
+   "id": "HK9JJ5NS",
+   "title": "ITER: Interaction-Aware Retrieval for Agentic Search",
+   "year": "2026",
+   "author": "Chen",
+   "family": [],
+   "task": [
+    "retrieval"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2608.27912",
+   "post": ""
+  },
+  {
+   "id": "NJY5FYN7",
+   "title": "RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn’t",
+   "year": "2026",
+   "author": "Liu",
+   "family": [],
+   "task": [
+    "retrieval"
+   ],
+   "kind": "method",
+   "url": "https://neurips.cc/virtual/2026/poster/151457",
    "post": ""
   },
   {
@@ -2375,7 +3681,7 @@
    ],
    "kind": "benchmark",
    "url": "http://ieeexplore.ieee.org/document/7410490/",
-   "post": ""
+   "post": "/posts/scalable-person-re-identification-a-benchmark/"
   },
   {
    "id": "blog:vector-database-scaling-paradox",
@@ -2448,6 +3754,20 @@
    "post": "/posts/agentic-rag-survey/"
   },
   {
+   "id": "SEWGB6NG",
+   "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+   "year": "2024",
+   "author": "Asai",
+   "family": [],
+   "task": [
+    "retrieval",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+   "post": "/posts/self-rag/"
+  },
+  {
    "id": "blog:modular-rag",
    "title": "Modular RAG: Transforming RAG Systems into LEGO-like Reconfigurable Frameworks",
    "year": "2024",
@@ -2460,6 +3780,20 @@
    "kind": "survey",
    "url": "https://arxiv.org/abs/2407.21059",
    "post": "/posts/modular-rag/"
+  },
+  {
+   "id": "WM6RFADH",
+   "title": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions",
+   "year": "2023",
+   "author": "Trivedi",
+   "family": [],
+   "task": [
+    "retrieval",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://aclanthology.org/2023.acl-long.557/",
+   "post": ""
   },
   {
    "id": "blog:lost-in-the-middle",
@@ -2490,18 +3824,46 @@
    "post": "/posts/rag-survey/"
   },
   {
-   "id": "blog:self-rag",
-   "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
-   "year": "2023",
-   "author": "Akari Asai",
+   "id": "HSSLSPBV",
+   "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+   "year": "2020",
+   "author": "Lewis",
    "family": [],
    "task": [
     "retrieval",
     "generation"
    ],
    "kind": "method",
-   "url": "https://arxiv.org/abs/2310.11511v1",
-   "post": "/posts/self-rag/"
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
+   "post": ""
+  },
+  {
+   "id": "G55FEIGR",
+   "title": "TAPIR: Tracking Any Point with per-frame Initialization and temporal Refinement",
+   "year": "2023",
+   "author": "Doersch",
+   "family": [],
+   "task": [
+    "retrieval",
+    "recognition"
+   ],
+   "kind": "method",
+   "url": "https://ieeexplore.ieee.org/document/10376999/",
+   "post": "/posts/tapir-tracking-any-point-with-per-frame-initiali/"
+  },
+  {
+   "id": "SVN6DKCI",
+   "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+   "year": "2020",
+   "author": "Karpukhin",
+   "family": [],
+   "task": [
+    "retrieval",
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://aclanthology.org/2020.emnlp-main.550/",
+   "post": ""
   },
   {
    "id": "ULQWJJTT",
@@ -2517,7 +3879,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2503.08594",
-   "post": ""
+   "post": "/posts/3d-point-cloud-generation-via-autoregressive-up/"
   },
   {
    "id": "YEEDM3SL",
@@ -2533,7 +3895,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content_WACV_2020/html/Sun_PointGrow_Autoregressively_Learned_Point_Cloud_Generation_with_Self-Attention_WACV_2020_paper.html",
-   "post": ""
+   "post": "/posts/pointgrow-autoregressively-learned-point-cloud-g/"
   },
   {
    "id": "LG7ZF73M",
@@ -2548,7 +3910,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2508.15772",
-   "post": ""
+   "post": "/posts/visual-autoregressive-modeling-for-instruction-g/"
   },
   {
    "id": "6WMNYEX8",
@@ -2563,6 +3925,186 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2503.23897",
+   "post": "/posts/training-free-text-guided-image-editing-with-vis/"
+  },
+  {
+   "id": "NV379YYA",
+   "title": "Efficient and Robust Drafting with Multi-Token Prediction",
+   "year": "2026",
+   "author": "Galgani",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2611.25813",
+   "post": ""
+  },
+  {
+   "id": "XLCPLV4R",
+   "title": "Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs",
+   "year": "2026",
+   "author": "Cheng",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://microarch.hosting.acm.org/micro59/program/",
+   "post": ""
+  },
+  {
+   "id": "R2TA5MDR",
+   "title": "Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention",
+   "year": "2026",
+   "author": "Kubicek",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2610.42147",
+   "post": ""
+  },
+  {
+   "id": "XEUVQ29B",
+   "title": "How Much Can Language Models Gain from Test-Time Computation?",
+   "year": "2026",
+   "author": "Yang",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "benchmark",
+   "url": "https://arxiv.org/abs/2610.01110",
+   "post": ""
+  },
+  {
+   "id": "62JKAV9D",
+   "title": "EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test",
+   "year": "2025",
+   "author": "Li",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c7b5a35ea98b62512a869c19ea7b03cb-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "JH8MPNMU",
+   "title": "Scaling LLM Test-Time Compute Optimally Can be More Effective than Scaling Parameters for Reasoning",
+   "year": "2025",
+   "author": "Snell",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "theory",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b623663fd9b874366f3ce019fdfdd44-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "XR8AH55X",
+   "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+   "year": "2024",
+   "author": "Zheng",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/724be4472168f31ba1c9ac630f15dec8-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "55Q38FUS",
+   "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+   "year": "2023",
+   "author": "Kwon",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://doi.org/10.1145/3600006.3613165",
+   "post": ""
+  },
+  {
+   "id": "38XDR6QW",
+   "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+   "year": "2023",
+   "author": "Ainslie",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://aclanthology.org/2023.emnlp-main.298/",
+   "post": ""
+  },
+  {
+   "id": "JGA9TKE3",
+   "title": "An empirical analysis of compute-optimal large language model training",
+   "year": "2022",
+   "author": "Hoffmann",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "theory",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/c1e2faff6f588870935f114ebe04a3e5-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "A7CX957A",
+   "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+   "year": "2019",
+   "author": "Shoeybi",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/1909.08053",
+   "post": ""
+  },
+  {
+   "id": "5E5GU6LF",
+   "title": "Demystifying Reinforcement Learning Post-Training of Language Models",
+   "year": "2026",
+   "author": "Clay",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2608.24949",
    "post": ""
   },
   {
@@ -2593,6 +4135,96 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2505.16130",
+   "post": "/posts/scalable-graph-generative-modeling-via-substruct/"
+  },
+  {
+   "id": "J9IIH8JT",
+   "title": "Qwen3 Technical Report",
+   "year": "2025",
+   "author": "Yang",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2505.09388",
+   "post": ""
+  },
+  {
+   "id": "7Y96C3P8",
+   "title": "Tülu 3: Pushing Frontiers in Open Language Model Post-Training",
+   "year": "2025",
+   "author": "Lambert",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://openreview.net/forum?id=i1uGbfHHpH",
+   "post": ""
+  },
+  {
+   "id": "HKS36GKV",
+   "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+   "year": "2025",
+   "author": "Guo",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://www.nature.com/articles/s41586-025-09422-z",
+   "post": ""
+  },
+  {
+   "id": "KS36BN49",
+   "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+   "year": "2025",
+   "author": "Kim",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlr.press/v270/kim25c.html",
+   "post": ""
+  },
+  {
+   "id": "DF47ULMF",
+   "title": "RynnVLA-002: A Unified Vision-Language-Action and World Model",
+   "year": "2025",
+   "author": "Cen",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2511.17502",
+   "post": ""
+  },
+  {
+   "id": "4NUIUIB3",
+   "title": "Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models",
+   "year": "2025",
+   "author": "Wang",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2512.13607",
    "post": ""
   },
   {
@@ -2623,7 +4255,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=LRkJwPIDuE",
-   "post": ""
+   "post": "/posts/videopoet-a-large-language-model-for-zero-shot-v/"
   },
   {
    "id": "GGURHU62",
@@ -2638,7 +4270,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2412.04431",
-   "post": ""
+   "post": "/posts/infinity-scaling-bitwise-autoregressive-modeling/"
   },
   {
    "id": "PEEVVV2A",
@@ -2653,7 +4285,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=jQP5o1VAVc",
-   "post": ""
+   "post": "/posts/fluid-scaling-autoregressive-text-to-image-gener/"
   },
   {
    "id": "ZPNT88WE",
@@ -2668,7 +4300,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=amDkNPVWcn",
-   "post": ""
+   "post": "/posts/denoising-autoregressive-transformers-for-scalab/"
   },
   {
    "id": "T53FYSLH",
@@ -2683,7 +4315,7 @@
    ],
    "kind": "survey",
    "url": "https://openreview.net/forum?id=1BqXkjNEGP",
-   "post": ""
+   "post": "/posts/autoregressive-models-in-vision-a-survey/"
   },
   {
    "id": "HQK76B6U",
@@ -2698,6 +4330,51 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=oORac1ZefA",
+   "post": "/posts/autoregressive-model-beats-diffusion-llama-for-s/"
+  },
+  {
+   "id": "WHL8T3JF",
+   "title": "OLMo: Accelerating the Science of Language Models",
+   "year": "2024",
+   "author": "Groeneveld",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://aclanthology.org/2024.acl-long.841/",
+   "post": ""
+  },
+  {
+   "id": "SN7FUETJ",
+   "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+   "year": "2024",
+   "author": "Shao",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2402.03300",
+   "post": ""
+  },
+  {
+   "id": "6GU9ULQN",
+   "title": "Genie: Generative Interactive Environments",
+   "year": "2024",
+   "author": "Bruce",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlr.press/v235/bruce24a.html",
    "post": ""
   },
   {
@@ -2713,7 +4390,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=gzqrANCF4g",
-   "post": ""
+   "post": "/posts/language-model-beats-diffusion-tokenizer-is-key/"
   },
   {
    "id": "QWJ6SM9G",
@@ -2728,7 +4405,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2309.02591",
-   "post": ""
+   "post": "/posts/scaling-autoregressive-multi-modal-models-pretra/"
   },
   {
    "id": "QW9M5GL5",
@@ -2743,7 +4420,7 @@
    ],
    "kind": "method",
    "url": "http://jmlr.org/papers/v24/22-1144.html",
-   "post": ""
+   "post": "/posts/palm-scaling-language-modeling-with-pathways/"
   },
   {
    "id": "37ND26UT",
@@ -2758,7 +4435,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Yu_MAGVIT_Masked_Generative_Video_Transformer_CVPR_2023_paper.html",
-   "post": ""
+   "post": "/posts/magvit-masked-generative-video-transformer/"
   },
   {
    "id": "LH9N65W2",
@@ -2773,7 +4450,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2302.13971",
-   "post": ""
+   "post": "/posts/llama-open-and-efficient-foundation-language-mod/"
   },
   {
    "id": "Z4KDQQ2N",
@@ -2788,7 +4465,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2307.09288",
-   "post": ""
+   "post": "/posts/llama-2-open-foundation-and-fine-tuned-chat-mode/"
   },
   {
    "id": "PUAZBJVX",
@@ -2803,7 +4480,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=rB6TpjAuSRy",
-   "post": ""
+   "post": "/posts/cogvideo-large-scale-pretraining-for-text-to-vid/"
   },
   {
    "id": "3WGXA2EN",
@@ -2818,7 +4495,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Chang_MaskGIT_Masked_Generative_Image_Transformer_CVPR_2022_paper.html",
-   "post": ""
+   "post": "/posts/maskgit-masked-generative-image-transformer/"
   },
   {
    "id": "K2X9WMHM",
@@ -2833,7 +4510,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=AFDcYJKhND",
-   "post": ""
+   "post": "/posts/scaling-autoregressive-models-for-content-rich-t/"
   },
   {
    "id": "YV4GRJ3S",
@@ -2848,7 +4525,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/6358cd0cd6607fdf4870595795eb1710-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/nuwa-infinity-autoregressive-over-autoregressive/"
   },
   {
    "id": "6YRY2CV4",
@@ -2863,7 +4540,7 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1007/978-3-031-19784-0_6",
-   "post": ""
+   "post": "/posts/make-a-scene-scene-based-text-to-image-generatio/"
   },
   {
    "id": "WA3NJE6B",
@@ -2878,6 +4555,21 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/6baec7c4ba0a8734ccbd528a8090cb1f-Abstract-Conference.html",
+   "post": "/posts/cogview2-faster-and-better-text-to-image-generat/"
+  },
+  {
+   "id": "Y4TXU57B",
+   "title": "Training language models to follow instructions with human feedback",
+   "year": "2022",
+   "author": "Ouyang",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/b1efde53be364a73914f58805a001731-Abstract-Conference.html",
    "post": ""
   },
   {
@@ -2893,7 +4585,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2104.14806",
-   "post": ""
+   "post": "/posts/godiva-generating-open-domain-videos-from-natura/"
   },
   {
    "id": "6V2UYDUJ",
@@ -2908,7 +4600,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v139/ramesh21a.html",
-   "post": ""
+   "post": "/posts/zero-shot-text-to-image-generation/"
   },
   {
    "id": "B8C8PXVN",
@@ -2926,6 +4618,21 @@
    "post": "/posts/vqgan/"
   },
   {
+   "id": "DNUKZICX",
+   "title": "Language Models are Few-Shot Learners",
+   "year": "2020",
+   "author": "Brown",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "http://arxiv.org/abs/2005.14165",
+   "post": "/posts/language-models-are-few-shot-learners/"
+  },
+  {
    "id": "32L7GG8B",
    "title": "Scaling Laws for Neural Language Models",
    "year": "2020",
@@ -2938,7 +4645,7 @@
    ],
    "kind": "theory",
    "url": "http://arxiv.org/abs/2001.08361",
-   "post": ""
+   "post": "/posts/scaling-laws-for-neural-language-models/"
   },
   {
    "id": "JULDMNU9",
@@ -2953,7 +4660,7 @@
    ],
    "kind": "theory",
    "url": "http://arxiv.org/abs/2010.14701",
-   "post": ""
+   "post": "/posts/scaling-laws-for-autoregressive-generative-model/"
   },
   {
    "id": "FT3UFPBP",
@@ -2968,7 +4675,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v80/parmar18a.html",
-   "post": ""
+   "post": "/posts/image-transformer/"
   },
   {
    "id": "3ZC9TKXE",
@@ -2983,7 +4690,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v80/chen18h.html",
-   "post": ""
+   "post": "/posts/pixelsnail-an-improved-autoregressive-generative/"
   },
   {
    "id": "9KVIWU98",
@@ -2998,7 +4705,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=BJrFC6ceg",
-   "post": ""
+   "post": "/posts/pixelcnn-improving-the-pixelcnn-with-discretized/"
   },
   {
    "id": "Z8RB4BFC",
@@ -3013,7 +4720,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2016/hash/b1301141feffabac455e1f90a7de2054-Abstract.html",
-   "post": ""
+   "post": "/posts/conditional-image-generation-with-pixelcnn-decod/"
   },
   {
    "id": "8FX9VTDL",
@@ -3028,7 +4735,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v48/oord16.html",
-   "post": ""
+   "post": "/posts/pixel-recurrent-neural-networks/"
   },
   {
    "id": "HH6CB5BF",
@@ -3044,7 +4751,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2501.04699",
-   "post": ""
+   "post": "/posts/editar-unified-conditional-generation-with-autor/"
   },
   {
    "id": "6US6BG2C",
@@ -3060,6 +4767,22 @@
    ],
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-3-031-19787-1_41",
+   "post": "/posts/nuwa-visual-synthesis-pre-training-for-neural-vi/"
+  },
+  {
+   "id": "ASPQJ7Y9",
+   "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+   "year": "2025",
+   "author": "Pertsch",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://www.roboticsproceedings.org/rss21/p012.html",
    "post": ""
   },
   {
@@ -3108,6 +4831,38 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=q5sOv4xQe4",
+   "post": "/posts/hart-efficient-visual-generation-with-hybrid-aut/"
+  },
+  {
+   "id": "968YN3R7",
+   "title": "DeepSeek-V3 Technical Report",
+   "year": "2024",
+   "author": "DeepSeek-AI",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2412.19437",
+   "post": ""
+  },
+  {
+   "id": "TYT4564V",
+   "title": "Fast Inference from Transformers via Speculative Decoding",
+   "year": "2023",
+   "author": "Leviathan",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlr.press/v202/leviathan23a.html",
    "post": ""
   },
   {
@@ -3140,7 +4895,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2405.09818",
-   "post": ""
+   "post": "/posts/chameleon-mixed-modal-early-fusion-foundation-mo/"
   },
   {
    "id": "BB8CHAB9",
@@ -3156,7 +4911,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wu_Janus_Decoupling_Visual_Encoding_for_Unified_Multimodal_Understanding_and_Generation_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/janus-decoupling-visual-encoding-for-unified-mul/"
   },
   {
    "id": "4LJ85EUA",
@@ -3172,7 +4927,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Lu_Unified-IO_2_Scaling_Autoregressive_Multimodal_Models_with_Vision_Language_Audio_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/unified-io-2-scaling-autoregressive-multimodal-m/"
   },
   {
    "id": "CCZIUKW6",
@@ -3188,7 +4943,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=osoGaCdzlP",
-   "post": ""
+   "post": "/posts/seed-x-multimodal-models-with-unified-multi-gran/"
   },
   {
    "id": "SIZ2F4RY",
@@ -3204,7 +4959,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=JsYfB6ouw0",
-   "post": ""
+   "post": "/posts/lumina-mgpt-illuminate-flexible-photorealistic-t/"
   },
   {
    "id": "CKZ3RCE4",
@@ -3220,7 +4975,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=xZnnoUYajo",
-   "post": ""
+   "post": "/posts/emu3-next-token-prediction-is-all-you-need/"
   },
   {
    "id": "HQHW89G7",
@@ -3236,7 +4991,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=E01k9048soZ",
-   "post": ""
+   "post": "/posts/unified-io-a-unified-model-for-vision-language-a/"
   },
   {
    "id": "BLCJYMR9",
@@ -3252,7 +5007,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/e91bf7dfba0477554994c6d64833e9d8-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/image-is-worth-32-tokens-for-reconstruction-and/"
   },
   {
    "id": "WNVHWH63",
@@ -3268,6 +5023,22 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2307.08041",
+   "post": "/posts/planting-a-seed-of-vision-in-large-language-mode/"
+  },
+  {
+   "id": "9U62I8WK",
+   "title": "Transformers are Sample-Efficient World Models",
+   "year": "2023",
+   "author": "Micheli",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation",
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://openreview.net/forum?id=vhFu1Acb0xb",
    "post": ""
   },
   {
@@ -3284,13 +5055,13 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v119/chen20s.html",
-   "post": ""
+   "post": "/posts/generative-pretraining-from-pixels/"
   },
   {
-   "id": "CVWMHP4S",
-   "title": "Language Models are Few-Shot Learners",
-   "year": "2020",
-   "author": "Brown",
+   "id": "QVGM4ES8",
+   "title": "A Neural Probabilistic Language Model",
+   "year": "2003",
+   "author": "Bengio",
    "family": [
     "autoregressive"
    ],
@@ -3299,8 +5070,38 @@
     "representation"
    ],
    "kind": "method",
-   "url": "https://proceedings.neurips.cc/paper/2020/hash/1457c0d6bfcb4967418bfb8ac142f64a-Abstract.html",
-   "post": "/posts/paper-review-transformer/"
+   "url": "https://www.jmlr.org/papers/v3/bengio03a.html",
+   "post": ""
+  },
+  {
+   "id": "IT78S3RA",
+   "title": "Data-Constrained Language Model Pretraining: Improved Regularization and Scaling Laws",
+   "year": "2026",
+   "author": "Xu",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2606.06888",
+   "post": ""
+  },
+  {
+   "id": "CE3AL86R",
+   "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+   "year": "2023",
+   "author": "Zitkovich",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlr.press/v229/zitkovich23a.html",
+   "post": ""
   },
   {
    "id": "3J4AF2N4",
@@ -3315,7 +5116,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=p-BhZSz59o4",
-   "post": ""
+   "post": "/posts/beit-bert-pre-training-of-image-transformers/"
   },
   {
    "id": "BI9FC3QW",
@@ -3330,7 +5131,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/1810.04805",
-   "post": ""
+   "post": "/posts/bert-pre-training-of-deep-bidirectional-transfor/"
   },
   {
    "id": "JXP2J5JJ",
@@ -3346,6 +5147,53 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Bai_Sequential_Modeling_Enables_Scalable_Learning_for_Large_Vision_Models_CVPR_2024_paper.html",
+   "post": "/posts/sequential-modeling-enables-scalable-learning-fo/"
+  },
+  {
+   "id": "J72IDU7Q",
+   "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+   "year": "2020",
+   "author": "Raffel",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "representation",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://www.jmlr.org/papers/v21/20-074.html",
+   "post": ""
+  },
+  {
+   "id": "HTTW8S9U",
+   "title": "Improving Language Understanding by Generative Pre-Training",
+   "year": "2018",
+   "author": "Radford",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "representation",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://openai.com/index/language-unsupervised/",
+   "post": "/posts/paper-review-transformer/"
+  },
+  {
+   "id": "RASQWKWV",
+   "title": "GRASP: GRanularity-Aware Search Policy for Agentic RAG",
+   "year": "2026",
+   "author": "Gandhi",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "retrieval"
+   ],
+   "kind": "method",
+   "url": "https://aclanthology.org/2026.findings-emnlp.1226/",
    "post": ""
   },
   {
@@ -3362,7 +5210,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=SI2hI0frk6",
-   "post": ""
+   "post": "/posts/transfusion-predict-the-next-token-and-diffuse-i/"
   },
   {
    "id": "TMY5D9BR",
@@ -3378,7 +5226,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2204.06125",
-   "post": ""
+   "post": "/posts/hierarchical-text-conditional-image-generation-w/"
   },
   {
    "id": "DHXZDVAK",
@@ -3394,7 +5242,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2021/hash/1cdf14d1e3699d61d237cf76ce1c2dca-Abstract.html",
-   "post": ""
+   "post": "/posts/imagebart-bidirectional-context-with-multinomial/"
   },
   {
    "id": "D85DP2QG",
@@ -3410,7 +5258,7 @@
    ],
    "kind": "method",
    "url": "",
-   "post": ""
+   "post": "/posts/denoising-token-prediction-in-masked-autoregress/"
   },
   {
    "id": "J2EWVGWW",
@@ -3427,7 +5275,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=o6Ynz6OIQ6",
-   "post": ""
+   "post": "/posts/show-o-one-single-transformer-to-unify-multimoda/"
   },
   {
    "id": "6NZT3QQP",
@@ -3443,7 +5291,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=JfLgvNe1tj",
-   "post": ""
+   "post": "/posts/flowar-scale-wise-autoregressive-image-generatio/"
   },
   {
    "id": "HM7S3DDX",
@@ -3459,7 +5307,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2021/hash/a4d92e2cd541fca87e4620aba658316d-Abstract.html",
-   "post": ""
+   "post": "/posts/cogview-mastering-text-to-image-generation-via-t/"
   },
   {
    "id": "MTXJJJXL",
@@ -3474,7 +5322,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10655870/",
-   "post": ""
+   "post": "/posts/diffusion-reflectance-map-single-image-stochasti/"
   },
   {
    "id": "7SGV9ZSB",
@@ -3489,7 +5337,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Wu_IPoD_Implicit_Field_Learning_with_Point_Diffusion_for_Generalizable_3D_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/ipod-implicit-field-learning-with-point-diffusio/"
   },
   {
    "id": "NCXQFSIR",
@@ -3504,7 +5352,23 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Xu_Bayesian_Diffusion_Models_for_3D_Shape_Reconstruction_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/bayesian-diffusion-models-for-3d-shape-reconstru/"
+  },
+  {
+   "id": "CTEG9MNF",
+   "title": "Viewpoint Textual Inversion: Discovering Scene Representations and 3D View Control in 2D Diffusion Models",
+   "year": "2025",
+   "author": "Leonardis",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "3d",
+    "editing"
+   ],
+   "kind": "method",
+   "url": "https://link.springer.com/10.1007/978-3-031-73039-9_24",
+   "post": "/posts/viewpoint-textual-inversion-discovering-scene-re/"
   },
   {
    "id": "TNDPNXG9",
@@ -3520,7 +5384,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657993/",
-   "post": ""
+   "post": "/posts/diffusion-handles-enabling-3d-edits-for-diffusio/"
   },
   {
    "id": "4FFXVFYZ",
@@ -3536,7 +5400,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10655920/",
-   "post": ""
+   "post": "/posts/consistdreamer-3d-consistent-2d-diffusion-for-hi/"
   },
   {
    "id": "FQZLJ575",
@@ -3552,7 +5416,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2306.07154",
-   "post": ""
+   "post": "/posts/instructp2p-learning-to-edit-3d-point-clouds-wit/"
   },
   {
    "id": "69HDLPI6",
@@ -3568,7 +5432,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=ymzyZ29H0r",
-   "post": ""
+   "post": "/posts/rethinking-metrics-and-diffusion-architecture-fo/"
   },
   {
    "id": "ST49S9IZ",
@@ -3600,7 +5464,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=BT9rsod6Hc",
-   "post": ""
+   "post": "/posts/quartet-of-diffusions-structure-aware-point-clou/"
   },
   {
    "id": "XFEGJSZ6",
@@ -3616,7 +5480,7 @@
    ],
    "kind": "method",
    "url": "https://dl.acm.org/doi/10.1145/3763330",
-   "post": ""
+   "post": "/posts/voyager-long-range-and-world-consistent-video-di/"
   },
   {
    "id": "WGKY3TWL",
@@ -3632,7 +5496,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yu_WonderWorld_Interactive_3D_Scene_Generation_from_a_Single_Image_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/wonderworld-interactive-3d-scene-generation-from/"
   },
   {
    "id": "XWUIMIU4",
@@ -3648,7 +5512,23 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=m1p0IQ8gZk",
-   "post": ""
+   "post": "/posts/realmdreamer-text-driven-3d-scene-generation-wit/"
+  },
+  {
+   "id": "XKJ4V6E3",
+   "title": "DreamScene360: Unconstrained Text-to-3D Scene Generation with Panoramic Gaussian Splatting",
+   "year": "2025",
+   "author": "Leonardis",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "3d",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://link.springer.com/10.1007/978-3-031-72658-3_19",
+   "post": "/posts/dreamscene360-unconstrained-text-to-3d-scene-gen/"
   },
   {
    "id": "YXSH7VV7",
@@ -3664,7 +5544,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Szymanowicz_Bolt3D_Generating_3D_Scenes_in_Seconds_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/bolt3d-generating-3d-scenes-in-seconds/"
   },
   {
    "id": "LKQVZHSE",
@@ -3680,7 +5560,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_SpatialCrafter_Unleashing_the_Imagination_of_Video_Diffusion_Models_for_Scene_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/spatialcrafter-unleashing-the-imagination-of-vid/"
   },
   {
    "id": "FG5WS29C",
@@ -3696,7 +5576,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_VistaDream_Sampling_multiview_consistent_images_for_single-view_scene_reconstruction_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/vistadream-sampling-multiview-consistent-images/"
   },
   {
    "id": "PN3U472S",
@@ -3712,7 +5592,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2505.09140",
-   "post": ""
+   "post": "/posts/topodit-3d-topology-aware-diffusion-transformer/"
   },
   {
    "id": "YI7LM8QY",
@@ -3728,7 +5608,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v270/ke25a.html",
-   "post": ""
+   "post": "/posts/3d-diffuser-actor-policy-diffusion-with-3d-scene/"
   },
   {
    "id": "XA34QJIT",
@@ -3744,7 +5624,7 @@
    ],
    "kind": "method",
    "url": "https://dl.acm.org/doi/10.1145/3721238.3730717",
-   "post": ""
+   "post": "/posts/pdt-point-distribution-transformation-with-diffu/"
   },
   {
    "id": "23MPGN4Z",
@@ -3760,7 +5640,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_SeaLion_Semantic_Part-Aware_Latent_Point_Diffusion_Models_for_3D_Generation_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/sealion-semantic-part-aware-latent-point-diffusi/"
   },
   {
    "id": "UJJH7G9Y",
@@ -3776,7 +5656,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Ren_TIGER_Time-Varying_Denoising_Model_for_3D_Point_Cloud_Generation_with_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/tiger-time-varying-denoising-model-for-3d-point/"
   },
   {
    "id": "7HP4A5U6",
@@ -3792,7 +5672,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10658393/",
-   "post": ""
+   "post": "/posts/consistnet-enforcing-3d-consistency-for-multi-vi/"
   },
   {
    "id": "538ZKAJY",
@@ -3808,7 +5688,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656970/",
-   "post": ""
+   "post": "/posts/diffassemble-a-unified-graph-diffusion-model-for/"
   },
   {
    "id": "AWAZJMTL",
@@ -3824,7 +5704,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Yu_WonderJourney_Going_from_Anywhere_to_Everywhere_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/wonderjourney-going-from-anywhere-to-everywhere/"
   },
   {
    "id": "Y5IMFFKU",
@@ -3840,7 +5720,23 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=SoUwcVplq4&noteId=Pzj2L4G0ag",
-   "post": ""
+   "post": "/posts/compc-completing-a-3d-point-cloud-with-2d-diffus/"
+  },
+  {
+   "id": "A9AABPV2",
+   "title": "Compositional 3D Scene Generation using Locally Conditioned Diffusion",
+   "year": "2024",
+   "author": "Po",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "3d",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://ieeexplore.ieee.org/abstract/document/10550742",
+   "post": "/posts/compositional-3d-scene-generation-using-locally/"
   },
   {
    "id": "5UKLCUTA",
@@ -3856,7 +5752,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Ren_XCube_Large-Scale_3D_Generative_Modeling_using_Sparse_Voxel_Hierarchies_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/xcube-large-scale-3d-generative-modeling-using-s/"
   },
   {
    "id": "3S3CCXT5",
@@ -3872,7 +5768,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=vA0vj1mY77",
-   "post": ""
+   "post": "/posts/mvdiffusion-enabling-holistic-multi-view-image-g/"
   },
   {
    "id": "299HB5CZ",
@@ -3888,7 +5784,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Chan_Generative_Novel_View_Synthesis_with_3D-Aware_Diffusion_Models_ICCV_2023_paper.html",
-   "post": ""
+   "post": "/posts/generative-novel-view-synthesis-with-3d-aware-di/"
   },
   {
    "id": "PRS48F8R",
@@ -3904,7 +5800,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=yMvmZaYJZW",
-   "post": ""
+   "post": "/posts/structdiffusion-language-guided-creation-of-phys/"
   },
   {
    "id": "75KD3PQU",
@@ -3920,7 +5816,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/284afdc2309f9667d2d4fb9290235b0c-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/point-cloud-completion-with-pretrained-text-to-i/"
   },
   {
    "id": "YLVSHJWQ",
@@ -3952,7 +5848,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=FjNys5c7VyY",
-   "post": ""
+   "post": "/posts/dreamfusion-text-to-3d-using-2d-diffusion/"
   },
   {
    "id": "B43WGSNU",
@@ -3968,7 +5864,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2212.08751",
-   "post": ""
+   "post": "/posts/point-e-a-system-for-generating-3d-point-clouds/"
   },
   {
    "id": "2B8VVZNI",
@@ -3984,7 +5880,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/40e56dabe12095a5fc44a6e4c3835948-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/lion-latent-point-diffusion-models-for-3d-shape/"
   },
   {
    "id": "Z825J44Y",
@@ -4000,7 +5896,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2021/html/Zhou_3D_Shape_Generation_and_Completion_Through_Point-Voxel_Diffusion_ICCV_2021_paper.html?ref=https://githubhelp.com",
-   "post": ""
+   "post": "/posts/3d-shape-generation-and-completion-through-point/"
   },
   {
    "id": "J8S6KK5F",
@@ -4016,7 +5912,7 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1007/978-3-030-58580-8_22",
-   "post": ""
+   "post": "/posts/gradient-fields-for-shape-generation/"
   },
   {
    "id": "6KX4HWI8",
@@ -4032,7 +5928,7 @@
    ],
    "kind": "method",
    "url": "",
-   "post": ""
+   "post": "/posts/pyramid-diffusion-for-fine-3d-large-scene-genera/"
   },
   {
    "id": "6R32H7LB",
@@ -4048,7 +5944,7 @@
    ],
    "kind": "method",
    "url": "",
-   "post": ""
+   "post": "/posts/edgediff-edge-aware-diffusion-network-for-buildi/"
   },
   {
    "id": "X4U4X7H9",
@@ -4065,7 +5961,24 @@
    ],
    "kind": "survey",
    "url": "https://onlinelibrary.wiley.com/doi/10.1111/cgf.15063",
-   "post": ""
+   "post": "/posts/state-of-the-art-on-diffusion-models-for-visual/"
+  },
+  {
+   "id": "T8UIFSK4",
+   "title": "ConTiCoM-3D: A Continuous-Time Consistency Model for 3D Point Cloud Generation",
+   "year": "2026",
+   "author": "Eilermann",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "3d",
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://openreview.net/forum?id=eyFFM7a3w8",
+   "post": "/posts/conticom-3d-a-continuous-time-consistency-model/"
   },
   {
    "id": "R9EVKZKT",
@@ -4082,7 +5995,7 @@
    ],
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-3-031-72907-2_21",
-   "post": ""
+   "post": "/posts/fast-training-of-diffusion-transformer-with-extr/"
   },
   {
    "id": "YMK6C9IB",
@@ -4099,7 +6012,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2503.13004",
-   "post": ""
+   "post": "/posts/tfdm-time-variant-frequency-based-point-cloud-di/"
   },
   {
    "id": "EZK3DK44",
@@ -4116,7 +6029,7 @@
    ],
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-3-031-72655-2_1",
-   "post": ""
+   "post": "/posts/neusdfusion-a-spatial-aware-generative-model-for/"
   },
   {
    "id": "VX35ZKSY",
@@ -4132,7 +6045,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_Atlantis_Enabling_Underwater_Depth_Estimation_with_Stable_Diffusion_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/atlantis-enabling-underwater-depth-estimation-wi/"
   },
   {
    "id": "2L6GIBYV",
@@ -4148,7 +6061,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Du_SuperPC_A_Single_Diffusion_Model_for_Point_Cloud_Completion_Upsampling_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/superpc-a-single-diffusion-model-for-point-cloud/"
   },
   {
    "id": "54Y38I2G",
@@ -4164,7 +6077,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wei_PCDreamer_Point_Cloud_Completion_Through_Multi-view_Diffusion_Priors_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/pcdreamer-point-cloud-completion-through-multi-v/"
   },
   {
    "id": "74MWESXJ",
@@ -4180,7 +6093,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/abstract/document/11246951",
-   "post": ""
+   "post": "/posts/diffssc-semantic-lidar-scan-completion-using-den/"
   },
   {
    "id": "SSAC5IPB",
@@ -4196,7 +6109,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wu_DIFIX3D_Improving_3D_Reconstructions_with_Single-Step_Diffusion_Models_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/difix3d-improving-3d-reconstructions-with-single/"
   },
   {
    "id": "IHIAEV9X",
@@ -4213,7 +6126,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Distilling_Diffusion_Models_to_Efficient_3D_LiDAR_Scene_Completion_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/distilling-diffusion-models-to-efficient-3d-lida/"
   },
   {
    "id": "BGIDF7QX",
@@ -4228,7 +6141,7 @@
    ],
    "kind": "theory",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/23c32cb7ac397f612b7c16aaa2bf0340-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/exploring-fixed-point-in-image-editing-theoretic/"
   },
   {
    "id": "33EKRRD2",
@@ -4243,7 +6156,7 @@
    ],
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32720",
-   "post": ""
+   "post": "/posts/click2mask-local-editing-with-dynamic-mask-gener/"
   },
   {
    "id": "V8NIYY2E",
@@ -4258,7 +6171,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2508.07519",
-   "post": ""
+   "post": "/posts/exploring-multimodal-diffusion-transformers-for/"
   },
   {
    "id": "CCUGKC2T",
@@ -4273,7 +6186,7 @@
    ],
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32304",
-   "post": ""
+   "post": "/posts/dit4edit-diffusion-transformer-for-image-editing/"
   },
   {
    "id": "FFYJTXZX",
@@ -4288,7 +6201,7 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1007/978-3-031-73411-3_23",
-   "post": ""
+   "post": "/posts/swapanything-enabling-arbitrary-object-swapping/"
   },
   {
    "id": "ZLG839JY",
@@ -4303,7 +6216,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10483816/",
-   "post": ""
+   "post": "/posts/iterative-multi-granular-image-editing-using-dif/"
   },
   {
    "id": "YENK9XSW",
@@ -4318,7 +6231,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656216/",
-   "post": ""
+   "post": "/posts/diffmorpher-unleashing-the-capability-of-diffusi/"
   },
   {
    "id": "XM3AYW35",
@@ -4333,7 +6246,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657449/",
-   "post": ""
+   "post": "/posts/edit-friendly-ddpm-noise-space-inversion-and-man/"
   },
   {
    "id": "VVZ86S2B",
@@ -4348,7 +6261,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Li_ZONE_Zero-Shot_Instruction-Guided_Local_Editing_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/zone-zero-shot-instruction-guided-local-editing/"
   },
   {
    "id": "T43QPN2T",
@@ -4363,7 +6276,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657048/",
-   "post": ""
+   "post": "/posts/contrastive-denoising-score-for-text-guided-late/"
   },
   {
    "id": "P4ZBBZ7Q",
@@ -4378,7 +6291,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657341/",
-   "post": ""
+   "post": "/posts/distraction-is-all-you-need-memory-efficient-ima/"
   },
   {
    "id": "L5VQT8E2",
@@ -4393,7 +6306,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657160/",
-   "post": ""
+   "post": "/posts/diffeditor-boosting-accuracy-and-flexibility-on/"
   },
   {
    "id": "KGBDIEJ5",
@@ -4408,7 +6321,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10658036/",
-   "post": ""
+   "post": "/posts/focus-on-your-instruction-fine-grained-and-multi/"
   },
   {
    "id": "JFZNA369",
@@ -4423,7 +6336,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656698/",
-   "post": ""
+   "post": "/posts/alchemist-parametric-control-of-material-propert/"
   },
   {
    "id": "HXQCC8WQ",
@@ -4439,6 +6352,21 @@
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656506/",
    "post": "/posts/drag-your-noise/"
+  },
+  {
+   "id": "C2UX8REF",
+   "title": "Lightning-Fast Image Inversion and Editing for Text-to-Image Diffusion Models",
+   "year": "2024",
+   "author": "Samuel",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "editing"
+   ],
+   "kind": "method",
+   "url": "https://openreview.net/forum?id=t9l63huPRt",
+   "post": "/posts/fixed-point-inversion-for-text-to-image-diffusio/"
   },
   {
    "id": "73AXRRNC",
@@ -4468,7 +6396,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656274/",
-   "post": ""
+   "post": "/posts/deadiff-an-efficient-stylization-diffusion-model/"
   },
   {
    "id": "U4JLJUEL",
@@ -4483,7 +6411,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=toKS7yGqYl",
-   "post": ""
+   "post": "/posts/zero-shot-video-editing-through-adaptive-sliding/"
   },
   {
    "id": "BKQNW8FF",
@@ -4498,7 +6426,7 @@
    ],
    "kind": "method",
    "url": "https://dl.acm.org/doi/10.1145/3680528.3687612",
-   "post": ""
+   "post": "/posts/turboedit-text-based-image-editing-using-few-ste/"
   },
   {
    "id": "X53YYGCY",
@@ -4513,7 +6441,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Lin_Text-Driven_Image_Editing_via_Learnable_Regions_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/text-driven-image-editing-via-learnable-regions/"
   },
   {
    "id": "93T7F5AA",
@@ -4528,7 +6456,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657402/",
-   "post": ""
+   "post": "/posts/referring-image-editing-object-level-image-editi/"
   },
   {
    "id": "WFU5HCT7",
@@ -4543,7 +6471,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10483814/",
-   "post": ""
+   "post": "/posts/proxedit-improving-tuning-free-real-image-editin/"
   },
   {
    "id": "7DKYW7SB",
@@ -4558,7 +6486,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10658470/",
-   "post": ""
+   "post": "/posts/pair-diffusion-a-comprehensive-multimodal-object/"
   },
   {
    "id": "WS8W4SUK",
@@ -4573,22 +6501,7 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1145/3664647.3681199",
-   "post": ""
-  },
-  {
-   "id": "C2UX8REF",
-   "title": "Lightning-Fast Image Inversion and Editing for Text-to-Image Diffusion Models",
-   "year": "2024",
-   "author": "Samuel",
-   "family": [
-    "diffusion"
-   ],
-   "task": [
-    "editing"
-   ],
-   "kind": "method",
-   "url": "https://openreview.net/forum?id=t9l63huPRt",
-   "post": ""
+   "post": "/posts/lomoe-localized-multi-object-editing-via-multi-d/"
   },
   {
    "id": "M7AWYPKE",
@@ -4618,7 +6531,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2306.05414",
-   "post": ""
+   "post": "/posts/improving-tuning-free-real-image-editing-with-pr/"
   },
   {
    "id": "QJ74EE3X",
@@ -4633,7 +6546,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10377809/",
-   "post": ""
+   "post": "/posts/delta-denoising-score/"
   },
   {
    "id": "Q6JQXC2E",
@@ -4663,22 +6576,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10376878/",
-   "post": ""
-  },
-  {
-   "id": "89MGLKLX",
-   "title": "Fixed-point Inversion for Text-to-image diffusion models",
-   "year": "2023",
-   "author": "Meiri",
-   "family": [
-    "diffusion"
-   ],
-   "task": [
-    "editing"
-   ],
-   "kind": "method",
-   "url": "https://openreview.net/forum?id=429H8ZQ0wa",
-   "post": ""
+   "post": "/posts/latent-space-of-stochastic-diffusion-models-for/"
   },
   {
    "id": "4JY3D8HD",
@@ -4708,7 +6606,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=OEL4FJMg1b",
-   "post": ""
+   "post": "/posts/dragondiffusion-enabling-drag-style-manipulation/"
   },
   {
    "id": "BQ344VWH",
@@ -4723,7 +6621,7 @@
    ],
    "kind": "method",
    "url": "https://dl.acm.org/doi/10.1145/3588432.3591513",
-   "post": ""
+   "post": "/posts/zero-shot-image-to-image-translation/"
   },
   {
    "id": "WB6L77MQ",
@@ -4738,7 +6636,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/1e75f7539cbde5de895fab238ff42519-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/visual-instruction-inversion-image-editing-via-i/"
   },
   {
    "id": "GPBYD3T3",
@@ -4753,7 +6651,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=FoMZ4ljhVw",
-   "post": ""
+   "post": "/posts/pnp-inversion-boosting-diffusion-based-editing-w/"
   },
   {
    "id": "PQQ97RRJ",
@@ -4783,7 +6681,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=dpcVXiMlcv",
-   "post": ""
+   "post": "/posts/object-aware-inversion-and-reassembly-for-image/"
   },
   {
    "id": "BVHGZXKK",
@@ -4813,7 +6711,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=mhgm0IXtHw",
-   "post": ""
+   "post": "/posts/noise-map-guidance-inversion-with-spatial-contex/"
   },
   {
    "id": "SD5L5232",
@@ -4858,7 +6756,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=5HLoTvVGDe",
-   "post": ""
+   "post": "/posts/dual-diffusion-implicit-bridges-for-image-to-ima/"
   },
   {
    "id": "9SCU6HAN",
@@ -4888,7 +6786,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=Nayau9fwXU",
-   "post": ""
+   "post": "/posts/diffusion-based-image-translation-using-disentan/"
   },
   {
    "id": "3YXJC4ZZ",
@@ -4903,7 +6801,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=_CDixzkzeyb",
-   "post": ""
+   "post": "/posts/prompt-to-prompt-image-editing-with-cross-attent/"
   },
   {
    "id": "S9BUGMLF",
@@ -4919,7 +6817,7 @@
    ],
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-3-031-72691-0_4",
-   "post": ""
+   "post": "/posts/lazy-diffusion-transformer-for-interactive-image/"
   },
   {
    "id": "36TLV2M5",
@@ -4934,7 +6832,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Han_SVDiff_Compact_Parameter_Space_for_Diffusion_Fine-Tuning_ICCV_2023_paper.html",
-   "post": ""
+   "post": "/posts/svdiff-compact-parameter-space-for-diffusion-fin/"
   },
   {
    "id": "ASQZSIVK",
@@ -4952,6 +6850,111 @@
    "post": "/posts/flexibility-trap/"
   },
   {
+   "id": "LM7MI2QD",
+   "title": "Back to Basics: Let Denoising Generative Models Denoise",
+   "year": "2026",
+   "author": "Li",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Li_Back_to_Basics_Let_Denoising_Generative_Models_Denoise_CVPR_2026_paper.html",
+   "post": ""
+  },
+  {
+   "id": "M3ADCMP3",
+   "title": "Rethinking the design space of Vanilla Pixel Diffusion Transformers",
+   "year": "2026",
+   "author": "Mukhopadhyay",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2610.23854",
+   "post": ""
+  },
+  {
+   "id": "Y3WN6ADQ",
+   "title": "Hierarchical Diffusion Transformer for End-to-End Image Generation",
+   "year": "2026",
+   "author": "Wu",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2611.22962",
+   "post": ""
+  },
+  {
+   "id": "IXK6IEPR",
+   "title": "Interactive World Simulation with Cosmos for Physical AI",
+   "year": "2026",
+   "author": "NVIDIA",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/",
+   "post": ""
+  },
+  {
+   "id": "W4BCSG6P",
+   "title": "Do World Action Models Generalize Better than VLAs? A Robustness Study",
+   "year": "2026",
+   "author": "Zhang",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2603.22078",
+   "post": ""
+  },
+  {
+   "id": "F2294LHR",
+   "title": "UniWAM: Unified World-Action Model",
+   "year": "2026",
+   "author": "Song",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2610.02054",
+   "post": ""
+  },
+  {
+   "id": "3JB8B78M",
+   "title": "World Action Models are Zero-shot Policies",
+   "year": "2026",
+   "author": "Ye",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2602.15922",
+   "post": ""
+  },
+  {
    "id": "H3F6AP3V",
    "title": "Diffusion Model Patching via Mixture-of-Prompts",
    "year": "2025",
@@ -4964,7 +6967,7 @@
    ],
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33871",
-   "post": ""
+   "post": "/posts/diffusion-model-patching-via-mixture-of-prompts/"
   },
   {
    "id": "8LCSQDRL",
@@ -4979,7 +6982,7 @@
    ],
    "kind": "survey",
    "url": "https://dl.acm.org/doi/10.1145/3696415",
-   "post": ""
+   "post": "/posts/survey-on-video-diffusion-models/"
   },
   {
    "id": "9M8QE8QU",
@@ -5024,7 +7027,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Um_Minority-Focused_Text-to-Image_Generation_via_Prompt_Optimization_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/minority-focused-text-to-image-generation-via-pr/"
   },
   {
    "id": "2DQ9L8AT",
@@ -5039,6 +7042,36 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/abstract/document/10794618",
+   "post": "/posts/migc-advanced-multi-instance-generation-controll/"
+  },
+  {
+   "id": "JBLLJXE9",
+   "title": "Training Agents Inside of Scalable World Models",
+   "year": "2025",
+   "author": "Hafner",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2509.24527",
+   "post": ""
+  },
+  {
+   "id": "QYUXWC34",
+   "title": "Diffusion policy: Visuomotor policy learning via action diffusion",
+   "year": "2025",
+   "author": "Chi",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://doi.org/10.1177/02783649241273668",
    "post": ""
   },
   {
@@ -5054,7 +7087,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=yAzN4tz7oI",
-   "post": ""
+   "post": "/posts/rdt-1b-a-diffusion-foundation-model-for-bimanual/"
   },
   {
    "id": "YQCHXF2J",
@@ -5069,7 +7102,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656949/",
-   "post": ""
+   "post": "/posts/analyzing-and-improving-the-training-dynamics-of/"
   },
   {
    "id": "VN57B5JH",
@@ -5084,7 +7117,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656936/",
-   "post": ""
+   "post": "/posts/balancing-act-distribution-guided-debiasing-in-d/"
   },
   {
    "id": "I5BECQ5J",
@@ -5099,7 +7132,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10655387/",
-   "post": ""
+   "post": "/posts/conform-contrast-is-all-you-need-for-high-fideli/"
   },
   {
    "id": "G9UWDEV8",
@@ -5114,7 +7147,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657407/",
-   "post": ""
+   "post": "/posts/don-t-drop-your-samples-coherence-aware-training/"
   },
   {
    "id": "9JQJBFPS",
@@ -5129,7 +7162,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656241/",
-   "post": ""
+   "post": "/posts/jedi-joint-image-diffusion-models-for-finetuning/"
   },
   {
    "id": "8SCBA7P9",
@@ -5144,7 +7177,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657791/",
-   "post": ""
+   "post": "/posts/instancediffusion-instance-level-control-for-ima/"
   },
   {
    "id": "7YII66ZP",
@@ -5159,7 +7192,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10655552/",
-   "post": ""
+   "post": "/posts/dream-diffusion-rectification-and-estimation-ada/"
   },
   {
    "id": "6QM25B7V",
@@ -5174,7 +7207,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656825/",
-   "post": ""
+   "post": "/posts/correcting-diffusion-generation-through-resampli/"
   },
   {
    "id": "24RI79TY",
@@ -5189,7 +7222,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656194/",
-   "post": ""
+   "post": "/posts/can-protective-perturbation-safeguard-personal-d/"
   },
   {
    "id": "TYQRR4RW",
@@ -5204,7 +7237,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5d2e24df9cfaad3189833b819c40b392-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/u-dits-downsample-tokens-in-u-shaped-diffusion-t/"
   },
   {
    "id": "VLXFELXV",
@@ -5219,7 +7252,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/abstract/document/10610665",
-   "post": ""
+   "post": "/posts/nomad-goal-masked-diffusion-policies-for-navigat/"
   },
   {
    "id": "K46WSEZ3",
@@ -5234,7 +7267,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2411.18301",
-   "post": ""
+   "post": "/posts/enhancing-mmdit-based-text-to-image-models-for-s/"
   },
   {
    "id": "4WSMW4Q8",
@@ -5249,7 +7282,7 @@
    ],
    "kind": "theory",
    "url": "https://proceedings.mlr.press/v235/wu24b.html",
-   "post": ""
+   "post": "/posts/theoretical-insights-for-diffusion-guidance-a-ca/"
   },
   {
    "id": "FTPAW2RY",
@@ -5264,7 +7297,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v235/ko24e.html",
-   "post": ""
+   "post": "/posts/stochastic-conditional-diffusion-models-for-robu/"
   },
   {
    "id": "ITAF4NG7",
@@ -5279,7 +7312,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_Residual_Denoising_Diffusion_Models_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/residual-denoising-diffusion-models/"
   },
   {
    "id": "Z739LNFC",
@@ -5294,7 +7327,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=tpYeermigp",
-   "post": ""
+   "post": "/posts/physics-informed-diffusion-models/"
   },
   {
    "id": "FG6VF35S",
@@ -5309,7 +7342,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10658090/",
-   "post": ""
+   "post": "/posts/personalized-residuals-for-concept-driven-text-t/"
   },
   {
    "id": "K5A5XGWH",
@@ -5324,7 +7357,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=PJqP0wyQek",
-   "post": ""
+   "post": "/posts/ms-diffusion-multi-subject-zero-shot-image-perso/"
   },
   {
    "id": "FWZTM57W",
@@ -5339,7 +7372,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10658514/",
-   "post": ""
+   "post": "/posts/migc-multi-instance-generation-controller-for-te/"
   },
   {
    "id": "EX93FHUT",
@@ -5354,7 +7387,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Skorokhodov_Hierarchical_Patch_Diffusion_Models_for_High-Resolution_Video_Generation_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/hierarchical-patch-diffusion-models-for-high-res/"
   },
   {
    "id": "52RASPIX",
@@ -5369,7 +7402,7 @@
    ],
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/28270",
-   "post": ""
+   "post": "/posts/generating-images-of-rare-concepts-using-pre-tra/"
   },
   {
    "id": "XAZDU4XQ",
@@ -5384,7 +7417,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Su_D4_Dataset_Distillation_via_Disentangled_Diffusion_Model_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/d-4-dataset-distillation-via-disentangled-diffus/"
   },
   {
    "id": "52TZ8F3H",
@@ -5399,7 +7432,7 @@
    ],
    "kind": "benchmark",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Gokaslan_CommonCanvas_Open_Diffusion_Models_Trained_on_Creative-Commons_Images_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/commoncanvas-open-diffusion-models-trained-on-cr/"
   },
   {
    "id": "H48ZZFGB",
@@ -5414,7 +7447,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/0d3090c00d6e877c6e7267efe2734e1b-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/adapting-diffusion-models-for-improved-prompt-co/"
   },
   {
    "id": "URUAHHZA",
@@ -5429,7 +7462,7 @@
    ],
    "kind": "survey",
    "url": "https://ieeexplore.ieee.org/abstract/document/10419041",
-   "post": ""
+   "post": "/posts/survey-on-generative-diffusion-models/"
   },
   {
    "id": "MW38TGAE",
@@ -5444,6 +7477,51 @@
    ],
    "kind": "survey",
    "url": "https://ieeexplore.ieee.org/document/10463372/?arnumber=10463372",
+   "post": "/posts/survey-of-text-to-image-diffusion-models-in-gene/"
+  },
+  {
+   "id": "YIP6S2ST",
+   "title": "Simple and Effective Masked Diffusion Language Models",
+   "year": "2024",
+   "author": "Sahoo",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/eb0b13cc515724ab8015bc978fdde0ad-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "CPRIAYFS",
+   "title": "Diffusion for World Modeling: Visual Details Matter in Atari",
+   "year": "2024",
+   "author": "Alonso",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/6bdde0373d53d4a501249547084bed43-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "CVXYP2R5",
+   "title": "CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation",
+   "year": "2024",
+   "author": "Li",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2411.19650",
    "post": ""
   },
   {
@@ -5489,7 +7567,7 @@
    ],
    "kind": "method",
    "url": "https://dl.acm.org/doi/10.1145/3592116",
-   "post": ""
+   "post": "/posts/attend-and-excite-attention-based-semantic-guida/"
   },
   {
    "id": "BDP4CXKG",
@@ -5504,7 +7582,7 @@
    ],
    "kind": "survey",
    "url": "https://ieeexplore.ieee.org/document/10081412/?arnumber=10081412",
-   "post": ""
+   "post": "/posts/diffusion-models-in-vision-a-survey/"
   },
   {
    "id": "4NE3SUL2",
@@ -5519,7 +7597,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2307.04787",
-   "post": ""
+   "post": "/posts/collaborative-score-distillation-for-consistent/"
   },
   {
    "id": "ICBC8Z7N",
@@ -5534,7 +7612,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2311.15127",
-   "post": ""
+   "post": "/posts/stable-video-diffusion-scaling-latent-video-diff/"
   },
   {
    "id": "IK5JBIEH",
@@ -5549,7 +7627,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/abstract/document/10114570",
-   "post": ""
+   "post": "/posts/dall-e-bot-introducing-web-scale-diffusion-model/"
   },
   {
    "id": "YHUE8GXI",
@@ -5564,7 +7642,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10204191/",
-   "post": ""
+   "post": "/posts/affordance-diffusion-synthesizing-hand-object-in/"
   },
   {
    "id": "GD7VUAKI",
@@ -5579,7 +7657,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2307.05977",
-   "post": ""
+   "post": "/posts/safe-self-distillation-of-internet-scale-text-to/"
   },
   {
    "id": "JU9QCV6N",
@@ -5594,7 +7672,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d33b177b69425e7685b0b1c05bd2a5e4-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/styledrop-text-to-image-synthesis-of-any-style/"
   },
   {
    "id": "NEUST8KB",
@@ -5624,7 +7702,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=di52zR8xgf",
-   "post": ""
+   "post": "/posts/sdxl-improving-latent-diffusion-models-for-high/"
   },
   {
    "id": "5MKC9KI4",
@@ -5654,7 +7732,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2301.10972",
-   "post": ""
+   "post": "/posts/the-importance-of-noise-scheduling-for-diffusion/"
   },
   {
    "id": "CQ8DHWR3",
@@ -5669,7 +7747,7 @@
    ],
    "kind": "method",
    "url": "https://aclanthology.org/2023.acl-long.73/",
-   "post": ""
+   "post": "/posts/nuwa-xl-diffusion-over-diffusion-for-extremely-l/"
   },
   {
    "id": "RSRP6RMA",
@@ -5699,7 +7777,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10376595/",
-   "post": ""
+   "post": "/posts/localizing-object-level-shape-variations-with-te/"
   },
   {
    "id": "4SZ65N3Y",
@@ -5714,7 +7792,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Choi_Perception_Prioritized_Training_of_Diffusion_Models_CVPR_2022_paper.html",
-   "post": ""
+   "post": "/posts/perception-prioritized-training-of-diffusion-mod/"
   },
   {
    "id": "6EVVUQY5",
@@ -5729,7 +7807,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v162/janner22a.html",
-   "post": ""
+   "post": "/posts/planning-with-diffusion-for-flexible-behavior-sy/"
   },
   {
    "id": "SPU33QX7",
@@ -5744,7 +7822,7 @@
    ],
    "kind": "theory",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/105112d52254f86d5854f3da734a52b4-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/riemannian-score-based-generative-modelling/"
   },
   {
    "id": "HWQQ2DQJ",
@@ -5759,7 +7837,7 @@
    ],
    "kind": "survey",
    "url": "http://arxiv.org/abs/2208.11970",
-   "post": ""
+   "post": "/posts/understanding-diffusion-models-a-unified-perspec/"
   },
   {
    "id": "2Z2TLGF3",
@@ -5774,7 +7852,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/ec795aeadae0b7d230fa35cbaf04c041-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/photorealistic-text-to-image-diffusion-models-wi/"
   },
   {
    "id": "CPBPYSQM",
@@ -5789,7 +7867,7 @@
    ],
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-3-031-19790-1_26",
-   "post": ""
+   "post": "/posts/compositional-visual-generation-with-composable/"
   },
   {
    "id": "VAFQG69C",
@@ -5820,6 +7898,21 @@
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2021/hash/49ad23d1ec9fa4bd8d77d02681df5cfa-Abstract.html",
    "post": "/posts/diffusion-models-beat-gans/"
+  },
+  {
+   "id": "HPFUDDAE",
+   "title": "Structured Denoising Diffusion Models in Discrete State-Spaces",
+   "year": "2021",
+   "author": "Austin",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper/2021/hash/958c530554f78bcd8e97125b70e6973d-Abstract.html",
+   "post": "/posts/structured-denoising-diffusion-models-in-discret/"
   },
   {
    "id": "7ZE5ANUM",
@@ -5909,7 +8002,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v37/sohl-dickstein15.html",
-   "post": ""
+   "post": "/posts/unsupervised-learning-using-nonequilibrium-therm/"
   },
   {
    "id": "WPLEZ3QG",
@@ -5940,7 +8033,7 @@
    ],
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-3-031-72627-9_3",
-   "post": ""
+   "post": "/posts/editable-image-elements-for-controllable-synthes/"
   },
   {
    "id": "RTA7T54V",
@@ -5956,7 +8049,7 @@
    ],
    "kind": "survey",
    "url": "https://ieeexplore.ieee.org/document/10884879/",
-   "post": ""
+   "post": "/posts/diffusion-model-based-image-editing-a-survey/"
   },
   {
    "id": "XM7VIP4I",
@@ -5972,7 +8065,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=E77uvbOTtp",
-   "post": ""
+   "post": "/posts/cfg-manifold-constrained-classifier-free-guidanc/"
   },
   {
    "id": "TWIB6FMD",
@@ -5988,7 +8081,7 @@
    ],
    "kind": "method",
    "url": "https://dl.acm.org/doi/10.1145/3610548.3618154",
-   "post": ""
+   "post": "/posts/break-a-scene-extracting-multiple-concepts-from/"
   },
   {
    "id": "RKGNWMKB",
@@ -6004,7 +8097,7 @@
    ],
    "kind": "method",
    "url": "https://dl.acm.org/doi/10.1145/3588432.3591506",
-   "post": ""
+   "post": "/posts/key-locked-rank-one-editing-for-text-to-image-pe/"
   },
   {
    "id": "DUIHJTEK",
@@ -6020,7 +8113,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10203856/",
-   "post": ""
+   "post": "/posts/multi-concept-customization-of-text-to-image-dif/"
   },
   {
    "id": "IXYW4GF4",
@@ -6036,6 +8129,71 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=NAQvF08TcyG",
+   "post": "/posts/image-is-worth-one-word-personalizing-text-to-im/"
+  },
+  {
+   "id": "MJRWZAQP",
+   "title": "Controllable Weather Synthesis and Removal with Video Diffusion Models",
+   "year": "2025",
+   "author": "Lin",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "editing",
+    "restoration"
+   ],
+   "kind": "method",
+   "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Lin_Controllable_Weather_Synthesis_and_Removal_with_Video_Diffusion_Models_ICCV_2025_paper.html",
+   "post": "/posts/controllable-weather-synthesis-and-removal-with/"
+  },
+  {
+   "id": "S9H65H6A",
+   "title": "Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding",
+   "year": "2026",
+   "author": "Wu",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5d8d4e6061c3ba96c240b7fa1ae3471d-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "ESRPF2BL",
+   "title": "On-Policy Codec Distillation for Efficient All-in-One Video Generation",
+   "year": "2026",
+   "author": "Wang",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2611.31184",
+   "post": ""
+  },
+  {
+   "id": "9ENNHT6H",
+   "title": "GigaWorld-Policy: An Efficient Action-Centered World--Action Model",
+   "year": "2026",
+   "author": "Ye",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2603.17240",
    "post": ""
   },
   {
@@ -6052,7 +8210,7 @@
    ],
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-3-031-72633-0_24",
-   "post": ""
+   "post": "/posts/efficient-diffusion-transformer-with-step-wise-d/"
   },
   {
    "id": "B3RPENY2",
@@ -6068,6 +8226,22 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Chen_Towards_Stabilized_and_Efficient_Diffusion_Transformers_through_Long-Skip-Connections_with_Spectral_ICCV_2025_paper.html",
+   "post": "/posts/stabilized-and-efficient-diffusion-transformers/"
+  },
+  {
+   "id": "PI59B3WA",
+   "title": "SANA: Efficient High-Resolution Text-to-Image Synthesis with Linear Diffusion Transformers",
+   "year": "2025",
+   "author": "Xie",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/34345e243156da67605d4b63d71c8d98-Abstract-Conference.html",
    "post": ""
   },
   {
@@ -6084,7 +8258,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10658428/",
-   "post": ""
+   "post": "/posts/attention-driven-training-free-efficiency-enhanc/"
   },
   {
    "id": "TQM9I3K9",
@@ -6116,7 +8290,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657720/",
-   "post": ""
+   "post": "/posts/accelerating-diffusion-sampling-with-optimized-t/"
   },
   {
    "id": "Q6BIK7U4",
@@ -6132,7 +8306,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10655337/",
-   "post": ""
+   "post": "/posts/act-diffusion-efficient-adversarial-consistency/"
   },
   {
    "id": "I96TW57A",
@@ -6148,7 +8322,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657352/",
-   "post": ""
+   "post": "/posts/distrifusion-distributed-parallel-inference-for/"
   },
   {
    "id": "FDLEM7QR",
@@ -6164,7 +8338,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2311.18257",
-   "post": ""
+   "post": "/posts/diffusion-models-without-attention/"
   },
   {
    "id": "C53BWSQ9",
@@ -6180,7 +8354,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656860/",
-   "post": ""
+   "post": "/posts/distilling-ode-solvers-of-diffusion-models-into/"
   },
   {
    "id": "97ZWLXN4",
@@ -6196,7 +8370,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10658293/",
-   "post": ""
+   "post": "/posts/clockwork-diffusion-efficient-generation-with-mo/"
   },
   {
    "id": "6E9UZ6PR",
@@ -6212,7 +8386,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657611/",
-   "post": ""
+   "post": "/posts/codi-conditional-diffusion-distillation-for-high/"
   },
   {
    "id": "38VNTRQ4",
@@ -6228,7 +8402,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657165/",
-   "post": ""
+   "post": "/posts/boosting-diffusion-models-with-moving-average-sa/"
   },
   {
    "id": "2YN6PE6J",
@@ -6244,7 +8418,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=taHwqSrbrb",
-   "post": ""
+   "post": "/posts/dynamic-diffusion-transformer/"
   },
   {
    "id": "RU24ZM7W",
@@ -6260,7 +8434,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/f0b1515be276f6ba82b4f2b25e50bef0-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/to-cache-accelerating-diffusion-transformer-via/"
   },
   {
    "id": "TCPBJRWP",
@@ -6276,7 +8450,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10657395/",
-   "post": ""
+   "post": "/posts/scedit-efficient-and-controllable-image-diffusio/"
   },
   {
    "id": "IKQLQQSW",
@@ -6292,7 +8466,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2406.01159",
-   "post": ""
+   "post": "/posts/dimba-transformer-mamba-diffusion-models/"
   },
   {
    "id": "E47PCK4A",
@@ -6340,6 +8514,22 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Wimbauer_Cache_Me_if_You_Can_Accelerating_Diffusion_Models_through_Block_CVPR_2024_paper.html",
+   "post": "/posts/cache-me-if-you-can-accelerating-diffusion-model/"
+  },
+  {
+   "id": "U9GS89VY",
+   "title": "One-step Diffusion with Distribution Matching Distillation",
+   "year": "2024",
+   "author": "Yin",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Yin_One-step_Diffusion_with_Distribution_Matching_Distillation_CVPR_2024_paper.html",
    "post": ""
   },
   {
@@ -6372,7 +8562,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=zMoNrajk2X",
-   "post": ""
+   "post": "/posts/cads-unleashing-the-diversity-of-diffusion-model/"
   },
   {
    "id": "H42CCD9N",
@@ -6388,7 +8578,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2023W/ECV/html/Bolya_Token_Merging_for_Fast_Stable_Diffusion_CVPRW_2023_paper.html",
-   "post": ""
+   "post": "/posts/token-merging-for-fast-stable-diffusion/"
   },
   {
    "id": "WNKQCZUD",
@@ -6404,7 +8594,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=vTBjBtGioE",
-   "post": ""
+   "post": "/posts/fast-training-of-diffusion-models-with-masked-tr/"
   },
   {
    "id": "X67FZS9Y",
@@ -6420,7 +8610,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Xie_DiffFit_Unlocking_Transferability_of_Large_Diffusion_Models_via_Simple_Parameter-efficient_ICCV_2023_paper.html",
-   "post": ""
+   "post": "/posts/difffit-unlocking-transferability-of-large-diffu/"
   },
   {
    "id": "G7AENVKV",
@@ -6436,7 +8626,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/41bcc9d3bddd9c90e1f44b29e26d97ff-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/snapfusion-text-to-image-diffusion-model-on-mobi/"
   },
   {
    "id": "N3E3CX9P",
@@ -6532,6 +8722,54 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10376904/",
+   "post": "/posts/diffumask-synthesizing-images-with-pixel-level-a/"
+  },
+  {
+   "id": "AVCT4RF9",
+   "title": "Diffusion Transformers with Representation Autoencoders",
+   "year": "2026",
+   "author": "Zheng",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3c4141c12660ad3625eb4ae845e0a6f9-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "UBGLW2SS",
+   "title": "Co-Evolving Latent Action World Models",
+   "year": "2026",
+   "author": "Wang",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlr.press/v306/wang26kz.html",
+   "post": ""
+  },
+  {
+   "id": "VRY26GIZ",
+   "title": "Robust-WAM: Bridging Generative Pretraining and Semantic Foresight in World-Action Models",
+   "year": "2026",
+   "author": "Yan",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2608.05903",
    "post": ""
   },
   {
@@ -6564,7 +8802,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656931/",
-   "post": ""
+   "post": "/posts/arbitrary-scale-image-generation-and-upsampling/"
   },
   {
    "id": "C327SGT6",
@@ -6579,7 +8817,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Kim_Derivative-Free_Diffusion_Manifold-Constrained_Gradient_for_Unified_XAI_CVPR_2025_paper.html",
-   "post": ""
+   "post": "/posts/derivative-free-diffusion-manifold-constrained-g/"
   },
   {
    "id": "4JXUKB7B",
@@ -6594,7 +8832,7 @@
    ],
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-981-96-2641-0_18",
-   "post": ""
+   "post": "/posts/exploring-cross-attention-maps-in-multi-modal-di/"
   },
   {
    "id": "4NDLQHM3",
@@ -6609,7 +8847,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656347/",
-   "post": ""
+   "post": "/posts/crowddiff-multi-hypothesis-crowd-density-estimat/"
   },
   {
    "id": "35WTR65Z",
@@ -6624,7 +8862,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Tian_Diffuse_Attend_and_Segment_Unsupervised_Zero-Shot_Segmentation_using_Stable_Diffusion_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/diffuse-attend-and-segment-unsupervised-zero-sho/"
   },
   {
    "id": "XNWFTAJG",
@@ -6639,6 +8877,21 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10376666/",
+   "post": "/posts/open-vocabulary-object-segmentation-with-diffusi/"
+  },
+  {
+   "id": "5HC8M3LG",
+   "title": "World Models as Native Latent Action Models",
+   "year": "2026",
+   "author": "Li",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2611.30898",
    "post": ""
   },
   {
@@ -6654,7 +8907,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Chen_Harnessing_Text-to-Image_Diffusion_Models_for_Point_Cloud_Self-Supervised_Learning_ICCV_2025_paper.html",
-   "post": ""
+   "post": "/posts/harnessing-text-to-image-diffusion-models-for-po/"
   },
   {
    "id": "4FS4R8NH",
@@ -6669,7 +8922,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=DAO2BFzMfy&referrer=%5Bthe%20profile%20of%20Yossi%20Gandelsman%5D(%2Fprofile%3Fid%3D~Yossi_Gandelsman2)",
-   "post": ""
+   "post": "/posts/interpreting-the-weight-space-of-customized-diff/"
   },
   {
    "id": "LXQVZ2N2",
@@ -6684,6 +8937,21 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Wei_De-Diffusion_Makes_Text_a_Strong_Cross-Modal_Interface_CVPR_2024_paper.html",
+   "post": "/posts/de-diffusion-makes-text-a-strong-cross-modal-int/"
+  },
+  {
+   "id": "DWJPFWUR",
+   "title": "Octo: An Open-Source Generalist Robot Policy",
+   "year": "2024",
+   "author": "Ghosh",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://www.roboticsproceedings.org/rss20/p090.html",
    "post": ""
   },
   {
@@ -6699,7 +8967,7 @@
    ],
    "kind": "theory",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/4bfcebedf7a2967c410b64670f27f904-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/understanding-the-latent-space-of-diffusion-mode/"
   },
   {
    "id": "YNDCQZJY",
@@ -6714,7 +8982,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656240/",
-   "post": ""
+   "post": "/posts/amodal-completion-via-progressive-mixed-context/"
   },
   {
    "id": "YI2SVXT9",
@@ -6729,7 +8997,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656833/",
-   "post": ""
+   "post": "/posts/diff-plugin-revitalizing-details-for-diffusion-b/"
   },
   {
    "id": "LWICSLBK",
@@ -6744,7 +9012,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10656364/",
-   "post": ""
+   "post": "/posts/genuine-knowledge-from-practice-diffusion-test-t/"
   },
   {
    "id": "3NDJ3WWI",
@@ -6759,7 +9027,7 @@
    ],
    "kind": "method",
    "url": "",
-   "post": ""
+   "post": "/posts/global-structure-aware-diffusion-process-for-low/"
   },
   {
    "id": "IHIATBCY",
@@ -6774,7 +9042,7 @@
    ],
    "kind": "survey",
    "url": "https://ieeexplore.ieee.org/document/10737883/?arnumber=10737883",
-   "post": ""
+   "post": "/posts/diffusion-models-image-super-resolution-and-ever/"
   },
   {
    "id": "IMCU67T5",
@@ -6789,7 +9057,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Liu_CDFormer_When_Degradation_Prediction_Embraces_Diffusion_Model_for_Blind_Image_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/cdformer-when-degradation-prediction-embraces-di/"
   },
   {
    "id": "7QCEWMID",
@@ -6804,7 +9072,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Rout_Beyond_First-Order_Tweedie_Solving_Inverse_Problems_using_Latent_Diffusion_CVPR_2024_paper.html",
-   "post": ""
+   "post": "/posts/beyond-first-order-tweedie-solving-inverse-probl/"
   },
   {
    "id": "P83TIWGI",
@@ -6819,7 +9087,7 @@
    ],
    "kind": "survey",
    "url": "http://arxiv.org/abs/2308.09388",
-   "post": ""
+   "post": "/posts/diffusion-models-for-image-restoration-and-enhan/"
   },
   {
    "id": "GHMIABNB",
@@ -6850,7 +9118,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10658596/",
-   "post": ""
+   "post": "/posts/equilibrium-diffusion-restoration-with-parallel/"
   },
   {
    "id": "6PIADMT4",
@@ -6865,6 +9133,103 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=mKtlzW0bWc",
+   "post": "/posts/compodiff-versatile-composed-image-retrieval-wit/"
+  },
+  {
+   "id": "M3X8ASBT",
+   "title": "Trajectory Forcing: Exploiting Diffusion Trajectories for Autoregressive Long Video Generation",
+   "year": "2026",
+   "author": "Wang",
+   "family": [
+    "diffusion",
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://neurips.cc/virtual/2026/poster/150864",
+   "post": ""
+  },
+  {
+   "id": "4D6G78FV",
+   "title": "Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models",
+   "year": "2025",
+   "author": "Arriola",
+   "family": [
+    "diffusion",
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/7ede97c3e082c6df10a8d6103a2eebd2-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "R7D2EG5X",
+   "title": "Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion",
+   "year": "2025",
+   "author": "Huang",
+   "family": [
+    "diffusion",
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f4823f831af67a3ef15e41a85434422a-Abstract-Conference.html",
+   "post": ""
+  },
+  {
+   "id": "9LWM8JSJ",
+   "title": "Cosmos World Foundation Model Platform for Physical AI",
+   "year": "2025",
+   "author": "NVIDIA",
+   "family": [
+    "diffusion",
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://research.nvidia.com/publication/2025-01_cosmos-world-foundation-model-platform-physical-ai",
+   "post": ""
+  },
+  {
+   "id": "WK3GGB7H",
+   "title": "Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion",
+   "year": "2024",
+   "author": "Chen",
+   "family": [
+    "diffusion",
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/2aee1c4159e48407d68fe16ae8e6e49e-Abstract-Conference.html",
+   "post": "/posts/diffusion-forcing-next-token-prediction-meets-fu/"
+  },
+  {
+   "id": "E44FP9PN",
+   "title": "From Slow Bidirectional to Fast Autoregressive Video Diffusion Models",
+   "year": "2025",
+   "author": "Yin",
+   "family": [
+    "diffusion",
+    "autoregressive"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yin_From_Slow_Bidirectional_to_Fast_Autoregressive_Video_Diffusion_Models_CVPR_2025_paper.html",
    "post": ""
   },
   {
@@ -6881,7 +9246,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v202/du23a.html",
-   "post": ""
+   "post": "/posts/reduce-reuse-recycle-compositional-generation-wi/"
   },
   {
    "id": "blog:PixelDiT",
@@ -6913,7 +9278,7 @@
    ],
    "kind": "theory",
    "url": "http://arxiv.org/abs/2506.02070",
-   "post": ""
+   "post": "/posts/introduction-to-flow-matching-and-diffusion-mode/"
   },
   {
    "id": "32EZSGNZ",
@@ -6929,6 +9294,23 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2021/hash/876f1f9954de0aa402d91bb988d12cd4-Abstract.html",
+   "post": "/posts/diffusion-normalizing-flow/"
+  },
+  {
+   "id": "J3C9BSSK",
+   "title": "One Step Diffusion via Shortcut Models",
+   "year": "2025",
+   "author": "Frans",
+   "family": [
+    "diffusion",
+    "flow"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/559a0998fab1d19b80e7e43a5852401c-Abstract-Conference.html",
    "post": ""
   },
   {
@@ -6946,7 +9328,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=SKj44I4rf0",
-   "post": ""
+   "post": "/posts/perflow-piecewise-rectified-flow-as-universal-pl/"
   },
   {
    "id": "QI2PJ3ES",
@@ -6962,6 +9344,23 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/10658059/",
+   "post": "/posts/diffusion-driven-gan-inversion-for-multi-modal-f/"
+  },
+  {
+   "id": "UWG4WRMP",
+   "title": "Improved Distribution Matching Distillation for Fast Image Synthesis",
+   "year": "2024",
+   "author": "Yin",
+   "family": [
+    "diffusion",
+    "gan"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/54dcf25318f9de5a7a01f0a4125c541e-Abstract-Conference.html",
    "post": ""
   },
   {
@@ -6978,7 +9377,7 @@
    ],
    "kind": "method",
    "url": "",
-   "post": ""
+   "post": "/posts/flow-to-the-mode-mode-seeking-diffusion-autoenco/"
   },
   {
    "id": "XAGWNLSB",
@@ -6993,7 +9392,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2021/hash/701d804549a4a23d3cae801dac6c2c75-Abstract.html",
-   "post": ""
+   "post": "/posts/controllable-and-compositional-generation-with-l/"
   },
   {
    "id": "blog:sliced-score-matching",
@@ -7024,6 +9423,38 @@
    ],
    "kind": "survey",
    "url": "",
+   "post": "/posts/tutorial-on-energy-based-learning/"
+  },
+  {
+   "id": "URA3JENF",
+   "title": "Native and Compact Structured Latents for 3D Generation",
+   "year": "2026",
+   "author": "Xiang",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "3d",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xiang_Native_and_Compact_Structured_Latents_for_3D_Generation_CVPR_2026_paper.html",
+   "post": ""
+  },
+  {
+   "id": "EGQBLPHA",
+   "title": "TokenFlow: Latent Token Rectified Flow Matching for 3D Point Cloud Generation",
+   "year": "2026",
+   "author": "Wang",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "3d",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2610.27418",
    "post": ""
   },
   {
@@ -7040,6 +9471,22 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2503.13479",
+   "post": "/posts/eagle-contextual-point-cloud-generation-via-adap/"
+  },
+  {
+   "id": "6HIXQH7A",
+   "title": "Structured 3D Latents for Scalable and Versatile 3D Generation",
+   "year": "2025",
+   "author": "Xiang",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "3d",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Xiang_Structured_3D_Latents_for_Scalable_and_Versatile_3D_Generation_CVPR_2025_paper.html",
    "post": ""
   },
   {
@@ -7056,7 +9503,7 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Wu_Fast_Point_Cloud_Generation_With_Straight_Flows_CVPR_2023_paper.html",
-   "post": ""
+   "post": "/posts/fast-point-cloud-generation-with-straight-flows/"
   },
   {
    "id": "3PZAN3CU",
@@ -7072,7 +9519,7 @@
    ],
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-3-030-58592-1_41",
-   "post": ""
+   "post": "/posts/discrete-point-flow-networks-for-efficient-point/"
   },
   {
    "id": "YCXG6DKJ",
@@ -7088,7 +9535,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2020/hash/bdbca288fee7f92f2bfa9f7012727740-Abstract.html",
-   "post": ""
+   "post": "/posts/softflow-probabilistic-framework-for-normalizing/"
   },
   {
    "id": "W9FEH5G9",
@@ -7104,6 +9551,21 @@
    ],
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Yang_PointFlow_3D_Point_Cloud_Generation_With_Continuous_Normalizing_Flows_ICCV_2019_paper.html",
+   "post": "/posts/pointflow-3d-point-cloud-generation-with-continu/"
+  },
+  {
+   "id": "S2H6X36X",
+   "title": "FlowEdit: Inversion-Free Text-Based Editing Using Pre-Trained Flow Models",
+   "year": "2025",
+   "author": "Kulikov",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "editing"
+   ],
+   "kind": "method",
+   "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Kulikov_FlowEdit_Inversion-Free_Text-Based_Editing_Using_Pre-Trained_Flow_Models_ICCV_2025_paper.html",
    "post": ""
   },
   {
@@ -7119,7 +9581,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=Hu0FSOSEyS",
-   "post": ""
+   "post": "/posts/semantic-image-inversion-and-editing-using-recti/"
   },
   {
    "id": "9FYEVV7E",
@@ -7134,6 +9596,111 @@
    ],
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/27998",
+   "post": "/posts/latent-space-editing-in-transformer-based-flow-m/"
+  },
+  {
+   "id": "7AVSJTGN",
+   "title": "FASTER: Rethinking Real-Time Flow VLAs",
+   "year": "2026",
+   "author": "Lu",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2603.19199",
+   "post": ""
+  },
+  {
+   "id": "X6QSTTIS",
+   "title": "${\\pi}_{0.7}$: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities",
+   "year": "2026",
+   "author": "Physical Intelligence",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2604.15483",
+   "post": ""
+  },
+  {
+   "id": "V74PF8VC",
+   "title": "Potential-Guided Flow Matching for Vision-Language-Action Policy Improvement",
+   "year": "2026",
+   "author": "Mei",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2606.04968",
+   "post": ""
+  },
+  {
+   "id": "TGVTG5K4",
+   "title": "Frequency-Conditioned Flow Matching for Vision-Language-Action Models",
+   "year": "2026",
+   "author": "Niu",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2609.10405",
+   "post": ""
+  },
+  {
+   "id": "4KVYTKJS",
+   "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
+   "year": "2025",
+   "author": "Black",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://www.roboticsproceedings.org/rss21/p010.html",
+   "post": ""
+  },
+  {
+   "id": "TRIJ54LU",
+   "title": "π₀.₅: a Vision-Language-Action Model with Open-World Generalization",
+   "year": "2025",
+   "author": "Black",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlr.press/v305/black25a.html",
+   "post": ""
+  },
+  {
+   "id": "CUHVLEA5",
+   "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+   "year": "2025",
+   "author": "NVIDIA",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2503.14734",
    "post": ""
   },
   {
@@ -7149,7 +9716,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/f381114cf5aba4e45552869863deaaa7-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/metric-flow-matching-for-smooth-interpolations-o/"
   },
   {
    "id": "ACY2IT2N",
@@ -7164,7 +9731,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/62a58f2130894e44e8a272c563a2c6f1-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/categorical-flow-matching-on-statistical-manifol/"
   },
   {
    "id": "8EVLNBNH",
@@ -7179,7 +9746,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/f0d629a734b56a642701bba7bc8bb3ed-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/discrete-flow-matching/"
   },
   {
    "id": "G5XJ4HGR",
@@ -7194,7 +9761,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/7343a5c976f8399880b695267f1f9e9f-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/improving-the-training-of-rectified-flows/"
   },
   {
    "id": "IYPL6RBT",
@@ -7209,7 +9776,7 @@
    ],
    "kind": "survey",
    "url": "https://openreview.net/forum?id=T0KOpdAxD9",
-   "post": ""
+   "post": "/posts/flow-matching-guide-and-code/"
   },
   {
    "id": "SNHGPA9D",
@@ -7224,7 +9791,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=g7ohDlTITL",
-   "post": ""
+   "post": "/posts/flow-matching-on-general-geometries/"
   },
   {
    "id": "6DZHP45K",
@@ -7269,7 +9836,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v97/ho19a.html",
-   "post": ""
+   "post": "/posts/flow-improving-flow-based-generative-models-with/"
   },
   {
    "id": "3EWU66DU",
@@ -7284,7 +9851,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2019/hash/5d0d5594d24f0f955548f0fc0ff83d10-Abstract.html",
-   "post": ""
+   "post": "/posts/residual-flows-for-invertible-generative-modelin/"
   },
   {
    "id": "LNEMTFB8",
@@ -7299,7 +9866,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2019/hash/7ac71d433f282034e088473244df8c02-Abstract.html",
-   "post": ""
+   "post": "/posts/neural-spline-flows/"
   },
   {
    "id": "FR6KCFR4",
@@ -7314,7 +9881,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/d139db6a236200b21cc7f752979132d0-Abstract.html",
-   "post": ""
+   "post": "/posts/glow-generative-flow-with-invertible-1x1-convolu/"
   },
   {
    "id": "62M5WLJG",
@@ -7329,7 +9896,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=rJxgknCcK7",
-   "post": ""
+   "post": "/posts/ffjord-free-form-continuous-dynamics-for-scalabl/"
   },
   {
    "id": "7WF4669M",
@@ -7344,6 +9911,102 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=HkpbnH9lx",
+   "post": "/posts/density-estimation-using-real-nvp/"
+  },
+  {
+   "id": "CSFY3TFK",
+   "title": "Improved Mean Flows: On the Challenges of Fastforward Generative Models",
+   "year": "2026",
+   "author": "Geng",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Geng_Improved_Mean_Flows_On_the_Challenges_of_Fastforward_Generative_Models_CVPR_2026_paper.html",
+   "post": ""
+  },
+  {
+   "id": "LF8PSQ2T",
+   "title": "Mean Flow Distillation: Robust and Stable Distillation for Flow Matching Models",
+   "year": "2026",
+   "author": "Zhao",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlr.press/v306/zhao26bx.html",
+   "post": ""
+  },
+  {
+   "id": "IYH7FM7H",
+   "title": "Expected Batch Optimal Transport Plans and Consequences for Flow Matching",
+   "year": "2026",
+   "author": "Boïté",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "theory",
+   "url": "https://openreview.net/forum?id=Drh2loVsgL",
+   "post": ""
+  },
+  {
+   "id": "N4HAYPD2",
+   "title": "Coupling Execution Horizon and Sampling Depth in Flow-Matching VLA Policies",
+   "year": "2026",
+   "author": "Yang",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2610.32102",
+   "post": ""
+  },
+  {
+   "id": "NJ934CE4",
+   "title": "SnapFlow: One-Step Action Generation for Flow-Matching VLAs via Progressive Self-Distillation",
+   "year": "2026",
+   "author": "Luan",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2604.05656",
+   "post": ""
+  },
+  {
+   "id": "VWLAJ7P9",
+   "title": "Mean Flows for One-step Generative Modeling",
+   "year": "2025",
+   "author": "Geng",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6d13e085b79d454da5910e4ca82a3d9d-Abstract-Conference.html",
    "post": ""
   },
   {
@@ -7376,7 +10039,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=66NzcRQuOq",
-   "post": ""
+   "post": "/posts/pyramidal-flow-matching-for-efficient-video-gene/"
   },
   {
    "id": "7BHCKAX6",
@@ -7392,7 +10055,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/2311.16507",
-   "post": ""
+   "post": "/posts/exploring-straighter-trajectories-of-flow-matchi/"
   },
   {
    "id": "XIB2XYZT",
@@ -7424,6 +10087,22 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v97/behrmann19a.html",
+   "post": "/posts/invertible-residual-networks/"
+  },
+  {
+   "id": "XEY4WMBN",
+   "title": "ChainFlow-VLA: Causal Flow Planning with Vision-Language Models",
+   "year": "2026",
+   "author": "Wang",
+   "family": [
+    "flow",
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2605.23270",
    "post": ""
   },
   {
@@ -7456,7 +10135,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v37/rezende15.html",
-   "post": ""
+   "post": "/posts/variational-inference-with-normalizing-flows/"
   },
   {
    "id": "KDM95Z3W",
@@ -7472,7 +10151,7 @@
    ],
    "kind": "method",
    "url": "http://arxiv.org/abs/1410.8516",
-   "post": ""
+   "post": "/posts/nice-non-linear-independent-components-estimatio/"
   },
   {
    "id": "MX6KBTRC",
@@ -7487,7 +10166,7 @@
    ],
    "kind": "survey",
    "url": "https://ieeexplore.ieee.org/document/9792208/",
-   "post": ""
+   "post": "/posts/gan-inversion-a-survey/"
   },
   {
    "id": "I3GPGMI8",
@@ -7502,7 +10181,7 @@
    ],
    "kind": "method",
    "url": "https://dl.acm.org/doi/10.1145/3588432.3591500",
-   "post": ""
+   "post": "/posts/drag-your-gan-interactive-point-based-manipulati/"
   },
   {
    "id": "JENVKVIC",
@@ -7517,7 +10196,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=B1xsqj09Fm&",
-   "post": ""
+   "post": "/posts/large-scale-gan-training-for-high-fidelity-natur/"
   },
   {
    "id": "LL6FV39E",
@@ -7532,7 +10211,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=BydrOIcle",
-   "post": ""
+   "post": "/posts/unrolled-generative-adversarial-networks/"
   },
   {
    "id": "2CWRGSZY",
@@ -7547,7 +10226,7 @@
    ],
    "kind": "method",
    "url": "http://ieeexplore.ieee.org/document/8099857/",
-   "post": ""
+   "post": "/posts/plug-play-generative-networks-conditional-iterat/"
   },
   {
    "id": "EJ3H3EX5",
@@ -7562,7 +10241,7 @@
    ],
    "kind": "survey",
    "url": "http://arxiv.org/abs/1701.00160",
-   "post": ""
+   "post": "/posts/nips-2016-tutorial-generative-adversarial-networ/"
   },
   {
    "id": "KPNZMLBA",
@@ -7577,7 +10256,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=B16Jem9xe",
-   "post": ""
+   "post": "/posts/in-implicit-generative-models/"
   },
   {
    "id": "ND7WIINB",
@@ -7592,7 +10271,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2014/hash/f033ed80deb0234979a61f95710dbe25-Abstract.html",
-   "post": ""
+   "post": "/posts/generative-adversarial-nets/"
   },
   {
    "id": "JTP68292",
@@ -7607,7 +10286,7 @@
    ],
    "kind": "method",
    "url": "https://ieeexplore.ieee.org/document/9016251/?arnumber=9016251",
-   "post": ""
+   "post": "/posts/gan-based-rain-noise-removal-from-single-image-c/"
   },
   {
    "id": "G3LGKK25",
@@ -7624,7 +10303,7 @@
    ],
    "kind": "survey",
    "url": "http://arxiv.org/abs/2502.11974",
-   "post": ""
+   "post": "/posts/image-inversion-a-survey-from-gans-to-diffusion/"
   },
   {
    "id": "TY658PG3",
@@ -7640,6 +10319,21 @@
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Xing_VideoVAE_Large_Motion_Video_Autoencoding_with_Cross-modal_Video_VAE_ICCV_2025_paper.html",
    "post": "/posts/videovae-plus/"
+  },
+  {
+   "id": "PPW5IR7W",
+   "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+   "year": "2023",
+   "author": "Zhao",
+   "family": [
+    "vae"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2304.13705",
+   "post": ""
   },
   {
    "id": "KQM8LY9L",
@@ -7686,6 +10380,22 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v258/sun25c.html",
+   "post": "/posts/geometry-aware-generative-autoencoders-for-warpe/"
+  },
+  {
+   "id": "J82AN55P",
+   "title": "Learning Latent Dynamics for Planning from Pixels",
+   "year": "2019",
+   "author": "Hafner",
+   "family": [
+    "vae"
+   ],
+   "task": [
+    "generation",
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.mlr.press/v97/hafner19a.html",
    "post": ""
   },
   {
@@ -7702,6 +10412,36 @@
    "kind": "method",
    "url": "http://arxiv.org/abs/1312.6114",
    "post": "/posts/auto-encoding-variational-bayes/"
+  },
+  {
+   "id": "CSJHQ7L5",
+   "title": "Mastering Atari with Discrete World Models",
+   "year": "2021",
+   "author": "Hafner",
+   "family": [
+    "vae"
+   ],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://openreview.net/forum?id=0oabwyZbOu",
+   "post": ""
+  },
+  {
+   "id": "7EKRFDUK",
+   "title": "Dream to Control: Learning Behaviors by Latent Imagination",
+   "year": "2020",
+   "author": "Hafner",
+   "family": [
+    "vae"
+   ],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://openreview.net/forum?id=S1lOTC4tDS",
+   "post": ""
   },
   {
    "id": "G286YVH2",
@@ -7731,6 +10471,22 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v32/mnih14.html",
+   "post": "/posts/neural-variational-inference-and-learning-in-bel/"
+  },
+  {
+   "id": "5QCYLWCG",
+   "title": "Recurrent World Models Facilitate Policy Evolution",
+   "year": "2018",
+   "author": "Ha",
+   "family": [
+    "vae"
+   ],
+   "task": [
+    "representation",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/2de5d16682c3c35007e4e92982f1a2ba-Abstract.html",
    "post": ""
   },
   {
@@ -7747,7 +10503,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2017/hash/7a98af17e63a0ac09ce2e96d03992fbc-Abstract.html",
-   "post": ""
+   "post": "/posts/neural-discrete-representation-learning/"
   }
  ]
 }

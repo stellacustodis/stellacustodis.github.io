@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, linear-attention, delta-rule, long-context, hybrid-attention]
 description: "Kimi Delta Attention의 채널별 망각과 KDA·MLA 하이브리드 구조를 수식, 구현, 실험, 비용 관점에서 정리한다."
+related: [deltanet, mamba, fast-weight-programmers, flashattention-fast-and-memory-efficient-exact-a, paper-review-transformer-variants]
 paper:
   authors: "Kimi Team"
   venue: "Technical Report"

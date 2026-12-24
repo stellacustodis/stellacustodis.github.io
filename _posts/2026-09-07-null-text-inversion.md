@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, image-editing, stable-diffusion, inversion]
 description: "사전학습 확산 모델의 가중치를 고정한 채 타임스텝별 null-text 임베딩을 최적화해 실제 이미지를 고충실도로 재구성하고 Prompt-to-Prompt 편집에 재사용하는 방법을 다룬다."
+related: [ddim, prompt-to-prompt-image-editing-with-cross-attent, cfg, edict, improving-tuning-free-real-image-editing-with-pr]
 paper:
   authors: "Ron Mokady* 1,2, Amir Hertz* 1,2, Kfir Aberman 1, Yael Pritch 1, Daniel Cohen-Or† 1,2 (* Equal contribution, † Performed this work while working at Google)"
   venue: "CVPR"

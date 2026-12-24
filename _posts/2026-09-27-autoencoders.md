@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, autoencoder, vae, representation-learning, generative-models]
 description: "오토인코더의 기본 원리부터 희소·잡음 제거·수축 제약, VAE와 WAE까지 잠재 표현을 학습하는 여러 방법을 정리한다. 각 방법의 목적 함수와 학습 경로, 응용 분야와 계산상 트레이드오프를 함께 살펴본다."
+related: [auto-encoding-variational-bayes, neural-discrete-representation-learning, variational-lossy-autoencoder, masked-autoencoders-are-scalable-vision-learners]
 paper:
   authors: "Dor Bank, Noam Koenigstein, Raja Giryes"
   url: "https://arxiv.org/abs/2003.05991v2"

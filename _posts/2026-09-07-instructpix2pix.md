@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, image-editing, instruction-following, stable-diffusion]
 description: "InstructPix2Pix는 합성한 대규모 이미지 편집 데이터로 학습해, 입력 이미지와 자연어 지시문만으로 편집 결과를 만드는 조건부 확산 모델이다. 이미지 구조 보존과 지시문 반영 강도를 분리한 CFG로 조절한다."
+related: [prompt-to-prompt-image-editing-with-cross-attent, cfg, focus-on-your-instruction-fine-grained-and-multi, zone-zero-shot-instruction-guided-local-editing, guiding-instruction-based-image-editing-via-mult]
 paper:
   authors: "Tim Brooks*, Aleksander Holynski*, Alexei A. Efros (*Denotes equal contribution)"
   venue: "CVPR"

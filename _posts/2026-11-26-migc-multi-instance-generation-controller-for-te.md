@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, text-to-image, layout-control, attention]
 description: "MIGC는 Stable Diffusion의 교차 어텐션에서 객체별 잔차를 계산하고, 배경 및 레이아웃 잔차와 결합해 여러 객체의 위치와 속성을 제어한다. COCO-MIG, COCO-Position, DrawBench의 평가 기준과 구성 요소별 실험 결과를 살펴본다."
+related: [migc-advanced-multi-instance-generation-controll, instancediffusion-instance-level-control-for-ima, ldm, attend-and-excite-attention-based-semantic-guida, enhancing-mmdit-based-text-to-image-models-for-s]
 paper:
   authors: "Dewei Zhou, You Li, Fan Ma, Xiaoting Zhang, Yi Yang"
   venue: "CVPR"

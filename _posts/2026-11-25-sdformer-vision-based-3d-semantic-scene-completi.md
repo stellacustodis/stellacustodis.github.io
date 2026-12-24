@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, semantic-scene-completion, stereo-matching, segment-anything, voxel-transformer]
 description: "SDFormer는 스테레오 깊이와 SAM 형상 단서로 기하 복셀과 의미 복셀을 구성한 뒤 교차 어텐션으로 융합한다. SemanticKITTI와 SSCBench-KITTI-360의 비교 결과를 점유 IoU와 클래스 mIoU로 나누어 살펴본다."
+related: [soap-vision-centric-3d-semantic-scene-completion, vlscene-vision-language-guidance-distillation-fo, disentangling-instance-and-scene-contexts-for-3d, vishall3d-monocular-semantic-scene-completion-fr]
 paper:
   authors: "Yujie Xue, Huilong Pi, Jiapeng Zhang, Yunchuan Qin, Zhuo Tang, Kenli Li, Ruihui Li"
   venue: "ICCV"

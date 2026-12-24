@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, multimodal, early-fusion, autoregressive, image-tokenization, transformer]
 description: "Chameleon이 이미지와 텍스트를 하나의 토큰 시퀀스로 학습하고 생성하는 방식과 7B·34B 모델의 학습 안정화 설정을 살펴본다. 혼합 응답에 대한 사람 평가와 텍스트·시각 벤치마크의 결과를 비교 조건과 함께 읽는다."
+related: [emu3-next-token-prediction-is-all-you-need, show-o-one-single-transformer-to-unify-multimoda, transfusion-predict-the-next-token-and-diffuse-i, lumina-mgpt-illuminate-flexible-photorealistic-t, scaling-autoregressive-multi-modal-models-pretra]
 paper:
   authors: "Chameleon Team"
   venue: "arXiv"

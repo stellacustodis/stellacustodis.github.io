@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, prompt-engineering, large-language-models, chain-of-thought, evaluation]
 description: "프롬프트 기법 15종을 비교한 문헌 조사다. 각 기법이 답을 생성할 때 쓰는 정보, 다음 단계로 넘기는 값, 추가로 드는 계산과 과제별 평가 지표를 살펴본다."
+related: [systematic-survey-of-prompt-engineering-in, chain-of-thought, language-models-are-few-shot-learners, step-back-prompting, large-language-models-understand-and-can-be]
 paper:
   url: "http://arxiv.org/abs/2410.12843"
   doi: "10.48550/arXiv.2410.12843"

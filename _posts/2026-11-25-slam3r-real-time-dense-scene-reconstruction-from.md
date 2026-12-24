@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, slam, 3d-reconstruction, multi-view, pointmap]
 description: "SLAM3R는 단안 RGB 영상의 짧은 윈도에서 픽셀별 3D 좌표를 예측하고, 앞서 등록한 프레임을 참조해 하나의 장면 좌표계에 통합한다. 7 Scenes와 Replica에서 재구성 오차와 처리율을 비교하고, 윈도 길이와 참조 프레임 검색이 두 지표에 미치는 영향을 살펴본다."
+related: [bolt3d-generating-3d-scenes-in-seconds, ipod-implicit-field-learning-with-point-diffusio, scenecompleter-dense-3d-scene-completion-for-gen, tapir-tracking-any-point-with-per-frame-initiali]
 paper:
   authors: "Yuzheng Liu, Siyan Dong, Shuzhe Wang, Yingda Yin, Yanchao Yang, Qingnan Fan, Baoquan Chen"
   venue: "CVPR"

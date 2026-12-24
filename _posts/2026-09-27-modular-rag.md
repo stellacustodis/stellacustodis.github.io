@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, rag, retrieval, orchestration, llm]
 description: "RAG 시스템을 모듈·하위 모듈·연산자로 분해하고, 라우팅·스케줄링·융합으로 실행 흐름을 재구성하는 Modular RAG 프레임워크를 살펴본다."
+related: [rag-survey, self-rag, agentic-rag-survey, llms-meet-vector-databases]
 paper:
   authors: "Yunfan Gao, Yun Xiong, Meng Wang, Haofen Wang"
   arxiv: "https://arxiv.org/abs/2407.21059"

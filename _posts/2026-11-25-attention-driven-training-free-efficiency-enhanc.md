@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, stable-diffusion, attention, token-pruning]
 description: "AT-EDM은 어텐션 맵으로 SD-XL의 토큰을 골라 재학습 없이 디노이징 단계당 연산량을 줄인다. 샘플링 시간은 어텐션 맵을 얻는 방식과 가지치기 위치에 따라 달라진다."
+related: [token-merging-for-fast-stable-diffusion, deepcache, evit-expediting-vision-transformers-via-token-re, dynamicvit-efficient-vision-transformers-with-dy, clockwork-diffusion-efficient-generation-with-mo]
 paper:
   authors: "Hongjie Wang, Difan Liu, Yan Kang, Yijun Li, Zhe Lin, Niraj K. Jha, Yuchen Liu"
   venue: "CVPR"

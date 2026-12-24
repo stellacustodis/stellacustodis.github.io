@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, distillation, lidar, point-cloud]
 description: "ScoreLiDAR는 LiDiff를 적은 샘플링 스텝으로 증류하고, 정답점과 핵심점 쌍의 거리로 장면의 기하 구조를 제약한다. SemanticKITTI와 KITTI-360에서 처리 시간과 복원 품질을 비교한다."
+related: [diffssc-semantic-lidar-scan-completion-using-den, scpnet-semantic-scene-completion-on-point-cloud, codi-conditional-diffusion-distillation-for-high, superpc-a-single-diffusion-model-for-point-cloud]
 paper:
   authors: "Shengyuan Zhang, An Zhao, Ling Yang, Zejian Li, Chenye Meng, Haoran Xu, Tianrun Chen, AnYang Wei, Perry Pengyun GU, Lingyun Sun"
   venue: "ICCV"

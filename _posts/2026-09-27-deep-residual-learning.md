@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, resnet, residual-learning, image-classification, object-detection]
 description: "잔차 학습이 깊은 신경망의 퇴화 문제를 어떻게 완화하는지 수식, 구조, ImageNet·CIFAR-10·탐지 실험으로 살펴본다."
+related: [batch-normalization-accelerating-deep-network-tr, alexnet, end-to-end-object-detection-with-transformers, invertible-residual-networks, swin-transformer-hierarchical-vision-transformer]
 paper:
   authors: "Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun"
   arxiv: "1512.03385"

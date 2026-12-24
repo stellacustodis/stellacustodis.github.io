@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, lidar, autonomous-driving, sensor-degradation, dataset]
 description: "실제 강우에서 수집한 라이다 스캔을 같은 위치의 맑은 날 기준 스캔과 비교한다. 정차·주행 스캔 쌍의 제작 과정과 방위 구간별 결측 개수 평가를 살펴본다."
+related: [canadian-adverse-driving-conditions-dataset, realistic-rainy-weather-simulation-for-lidars-in, weather-influence-and-classification-with-automo, libre-the-multiple-3d-lidar-dataset, robust-3d-object-detection-in-rainy-conditions]
 paper:
   authors: "Chen Zhang, Zefan Huang, Beatrix Xue Lin Tung, Marcelo H. Ang Jr. and Daniela Rus"
   venue: "2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"

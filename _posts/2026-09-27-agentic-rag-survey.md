@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, agentic-rag, retrieval-augmented-generation, multi-agent, information-retrieval]
 description: "에이전틱 RAG의 제어 구조와 주요 아키텍처를 정리하고, 검색 품질·실행 비용·중단 조건·과정 평가를 함께 설계해야 하는 이유를 살펴본다."
+related: [rag-survey, self-rag, modular-rag, tigervector]
 paper:
   authors: "Aditi Singh, Abul Ehtesham, Saket Kumar, Tala Talaei Khoei, Athanasios V. Vasilakos"
   arxiv: "2501.09136"

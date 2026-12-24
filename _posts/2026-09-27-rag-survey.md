@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, rag, information-retrieval, llm]
 description: "RAG의 발전 과정을 Naive·Advanced·Modular 패러다임으로 나누고, 검색·생성·증강 과정의 설계 선택과 평가 방법을 정리한 서베이를 살펴본다."
+related: [modular-rag, self-rag, agentic-rag-survey, llms-meet-vector-databases, lost-in-the-middle]
 paper:
   authors: "Yunfan Gao, Yun Xiong, Xinyu Gao, Kangxiang Jia, Jinliu Pan, Yuxi Bi, Yi Dai, Jiawei Sun, Meng Wang, and Haofen Wang"
   arxiv: "2312.10997v5"

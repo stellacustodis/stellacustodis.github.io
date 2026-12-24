@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, point-cloud, fourier-transform, voxelization, style-transfer]
 description: "색상 포인트 클라우드를 RGB와 점유 채널을 가진 복셀 격자로 바꾸고, 3차원 푸리에 변환의 진폭과 위상을 분류·스타일 전이·데이터 증강에 활용하는 방법을 살펴본다."
+related: [tfdm-time-variant-frequency-based-point-cloud-di, point-voxel-cnn-for-efficient-3d-deep-learning, pointnet-deep-learning-on-point-sets-for-3d-clas, learning-for-3d-point-clouds-a-survey]
 paper:
   authors: "Donghyun Kim, Hyunah Ko, Chanyoung Kim, Seong Jae Hwang"
   venue: "arXiv"

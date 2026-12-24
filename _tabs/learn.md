@@ -193,6 +193,235 @@ permalink: /learn/
 
 </section>
 
+<section class="learn-track" data-group="paper" data-short="3D 생성·Gaussian Splatting" markdown="1">
+
+## 3D 생성·Gaussian Splatting
+{: #learn-3d}
+
+### 장면 표현과 렌더링
+
+- [NeRF: 신경망으로 장면을 표현하고 새 시점 합성하기]({{ '/posts/nerf-representing-scenes-as-neural-radiance-fiel/' | relative_url }})
+- [3D Gaussian Splatting: 실시간 장면 렌더링의 원리]({{ '/posts/3d-gaussian-splatting-for-real-time-radiance-fie/' | relative_url }})
+- [2D Gaussian Splatting: 평면 가우시안으로 표면 복원하기]({{ '/posts/2d-gaussian-splatting-for-geometrically-accurate/' | relative_url }})
+
+### 확산 모델로 만드는 3D 장면과 새 시점
+
+- [DreamFusion: 2D 확산 모델로 텍스트에서 3D 만들기]({{ '/posts/dreamfusion-text-to-3d-using-2d-diffusion/' | relative_url }})
+- [Text2NeRF: 텍스트로 NeRF 3D 장면 만들기]({{ '/posts/text2nerf-text-driven-3d-scene-generation-with-n/' | relative_url }})
+- [RealmDreamer: 텍스트로 3D 가우시안 장면 만들기]({{ '/posts/realmdreamer-text-driven-3d-scene-generation-wit/' | relative_url }})
+- [DreamScene360: 텍스트로 360° 3D 장면 만들기]({{ '/posts/dreamscene360-unconstrained-text-to-3d-scene-gen/' | relative_url }})
+- [WonderJourney: 카메라를 따라 이어지는 3D 장면 생성]({{ '/posts/wonderjourney-going-from-anywhere-to-everywhere/' | relative_url }})
+- [WonderWorld: 사진 한 장에서 시작하는 대화형 3D 장면]({{ '/posts/wonderworld-interactive-3d-scene-generation-from/' | relative_url }})
+- [3D 인식 확산 모델: 일관된 새 시점 이미지 합성]({{ '/posts/generative-novel-view-synthesis-with-3d-aware-di/' | relative_url }})
+- [DIFIX3D+: 단일 스텝 확산으로 3D 복원 보정하기]({{ '/posts/difix3d-improving-3d-reconstructions-with-single/' | relative_url }})
+- [Bolt3D: 몇 초 만에 3D 가우시안 장면 만들기]({{ '/posts/bolt3d-generating-3d-scenes-in-seconds/' | relative_url }})
+
+### 점군 분석의 기본 구조
+
+- [PointNet: 점군을 직접 처리하는 3D 분류와 분할]({{ '/posts/pointnet-deep-learning-on-point-sets-for-3d-clas/' | relative_url }})
+- [PointNet++: 지역 구조를 배우는 계층적 점군 학습]({{ '/posts/pointnet-deep-hierarchical-feature-learning-on-p/' | relative_url }})
+- [DGCNN: EdgeConv로 점군의 그래프를 매층 다시 그리기]({{ '/posts/dynamic-graph-cnn-for-learning-on-point-clouds/' | relative_url }})
+- [Point Transformer: 벡터 어텐션으로 3D 점군 처리]({{ '/posts/point-transformer/' | relative_url }})
+- [Point Transformer V3: 점군 직렬화로 단순하고 빠르게]({{ '/posts/point-transformer-v3-simpler-faster-stronger/' | relative_url }})
+
+### 3D 형상과 점군 생성
+
+- [PointFlow: 연속 정규화 흐름으로 3D 점군 생성하기]({{ '/posts/pointflow-3d-point-cloud-generation-with-continu/' | relative_url }})
+- [Point-Voxel Diffusion: 3D 형상 생성과 완성]({{ '/posts/3d-shape-generation-and-completion-through-point/' | relative_url }})
+- [LION: 잠재 점 확산으로 3D 형상 생성하기]({{ '/posts/lion-latent-point-diffusion-models-for-3d-shape/' | relative_url }})
+- [Point·E: 텍스트에서 3D 점군 빠르게 만들기]({{ '/posts/point-e-a-system-for-generating-3d-point-clouds/' | relative_url }})
+- [XCube: 희소 복셀 계층으로 큰 3D 장면 생성하기]({{ '/posts/xcube-large-scale-3d-generative-modeling-using-s/' | relative_url }})
+- [TopoDiT-3D: 위상 정보를 넣은 3D 점군 생성]({{ '/posts/topodit-3d-topology-aware-diffusion-transformer/' | relative_url }})
+
+### 점군 완성
+
+- [3D 점군 완성 서베이: 딥러닝 방법과 평가 지표 비교]({{ '/posts/comprehensive-review-of-deep-learning-based-3d-p/' | relative_url }})
+- [PCDreamer: 다중 시점 확산으로 점군 완성하기]({{ '/posts/pcdreamer-point-cloud-completion-through-multi-v/' | relative_url }})
+- [ComPC: 2D 확산 모델로 3D 점군 완성하기]({{ '/posts/compc-completing-a-3d-point-cloud-with-2d-diffus/' | relative_url }})
+- [SuperPC: 점군 완성·업샘플링·노이즈 제거를 한 모델로]({{ '/posts/superpc-a-single-diffusion-model-for-point-cloud/' | relative_url }})
+
+</section>
+
+<section class="learn-track" data-group="paper" data-short="이미지 편집·Inversion" markdown="1">
+
+## 이미지 편집·Inversion 심화
+{: #learn-inversion}
+
+### 전체 지형 잡기
+
+- [확산 모델 이미지 편집 서베이: 방법 분류와 EditEval]({{ '/posts/diffusion-model-based-image-editing-a-survey/' | relative_url }})
+- [이미지 역변환 서베이: GAN부터 확산 모델까지]({{ '/posts/image-inversion-a-survey-from-gans-to-diffusion/' | relative_url }})
+- [GAN 역변환 서베이: 실제 이미지를 잠재 코드로 옮기기]({{ '/posts/gan-inversion-a-survey/' | relative_url }})
+
+### 실제 이미지를 잠재 공간으로 되돌리기
+
+- [Edit Friendly DDPM: 편집하기 좋은 노이즈 공간 역변환]({{ '/posts/edit-friendly-ddpm-noise-space-inversion-and-man/' | relative_url }})
+- [PnP Inversion: 코드 세 줄로 개선하는 확산 편집]({{ '/posts/pnp-inversion-boosting-diffusion-based-editing-w/' | relative_url }})
+- [GNRI: 고정점 잔차로 푸는 텍스트-이미지 확산 역변환]({{ '/posts/fixed-point-inversion-for-text-to-image-diffusio/' | relative_url }})
+- [Noise Map Guidance: 공간 문맥을 살린 이미지 역변환]({{ '/posts/noise-map-guidance-inversion-with-spatial-contex/' | relative_url }})
+- [ProxNPI·ProxMasaCtrl: 튜닝 없는 실제 이미지 편집]({{ '/posts/improving-tuning-free-real-image-editing-with-pr/' | relative_url }})
+- [RF-Inversion: Flux로 이미지 역변환과 편집하기]({{ '/posts/semantic-image-inversion-and-editing-using-recti/' | relative_url }})
+
+### 어텐션과 점수 증류로 편집하기
+
+- [Prompt-to-Prompt: 교차 어텐션 제어로 이미지 편집]({{ '/posts/prompt-to-prompt-image-editing-with-cross-attent/' | relative_url }})
+- [pix2pix-zero: 학습 없이 하는 이미지 변환]({{ '/posts/zero-shot-image-to-image-translation/' | relative_url }})
+- [Delta Denoising Score: 원본을 지키는 텍스트 이미지 편집]({{ '/posts/delta-denoising-score/' | relative_url }})
+- [Contrastive Denoising Score: 구조를 지키는 텍스트 편집]({{ '/posts/contrastive-denoising-score-for-text-guided-late/' | relative_url }})
+
+### 드래그와 영역 단위 편집
+
+- [DragGAN: 점을 끌어서 이미지 편집하기]({{ '/posts/drag-your-gan-interactive-point-based-manipulati/' | relative_url }})
+- [DragonDiffusion: 확산 모델에서 드래그로 이미지 편집]({{ '/posts/dragondiffusion-enabling-drag-style-manipulation/' | relative_url }})
+- [Click2Mask: 클릭 한 번으로 하는 국소 이미지 편집]({{ '/posts/click2mask-local-editing-with-dynamic-mask-gener/' | relative_url }})
+- [LoMOE: 여러 객체를 한 번에 바꾸는 확산 편집]({{ '/posts/lomoe-localized-multi-object-editing-via-multi-d/' | relative_url }})
+
+### 개인화
+
+- [Textual Inversion: 사진 몇 장을 단어 하나로 학습하기]({{ '/posts/image-is-worth-one-word-personalizing-text-to-im/' | relative_url }})
+- [Custom Diffusion: 여러 개념을 함께 개인화하기]({{ '/posts/multi-concept-customization-of-text-to-image-dif/' | relative_url }})
+- [Break-A-Scene: 사진 한 장에서 여러 개념 학습하기]({{ '/posts/break-a-scene-extracting-multiple-concepts-from/' | relative_url }})
+- [MS-Diffusion: 여러 피사체를 배치하는 제로샷 개인화]({{ '/posts/ms-diffusion-multi-subject-zero-shot-image-perso/' | relative_url }})
+
+### DiT와 자기회귀 모델에서의 편집
+
+- [DiT4Edit: 확산 트랜스포머로 이미지 편집하기]({{ '/posts/dit4edit-diffusion-transformer-for-image-editing/' | relative_url }})
+- [MM-DiT 이미지 편집: 어텐션 네 블록의 역할 분석]({{ '/posts/exploring-multimodal-diffusion-transformers-for/' | relative_url }})
+- [VAREdit: 시각 자기회귀 모델로 지시문 기반 이미지 편집]({{ '/posts/visual-autoregressive-modeling-for-instruction-g/' | relative_url }})
+- [AREdit: 시각 자기회귀 모델로 학습 없이 이미지 편집]({{ '/posts/training-free-text-guided-image-editing-with-vis/' | relative_url }})
+
+</section>
+
+<section class="learn-track" data-group="paper" data-short="자율주행·악천후 LiDAR" markdown="1">
+
+## 자율주행·악천후·LiDAR
+{: #learn-driving}
+
+### 악천후가 LiDAR에 주는 영향
+
+- [LiDAR 악천후 인지 서베이: 비·안개·눈 대응 연구]({{ '/posts/survey-on-lidar-perception-in-adverse-weather-co/' | relative_url }})
+- [안개 속 LiDAR 벤치마크: 센서 인식 거리는 얼마나 줄까]({{ '/posts/benchmark-for-lidar-sensors-in-fog-is-detection/' | relative_url }})
+- [LiDAR 날씨 분류: 안개와 비가 점군에 주는 영향]({{ '/posts/weather-influence-and-classification-with-automo/' | relative_url }})
+- [Seeing Through Fog: 악천후를 위한 다중 센서 융합 검출]({{ '/posts/seeing-through-fog-without-seeing-fog-deep-multi/' | relative_url }})
+
+### 안개·눈·비 시뮬레이션
+
+- [LiDAR 안개 시뮬레이션: 악천후 3D 객체 검출 개선]({{ '/posts/fog-simulation-ona-real-lidar-point-clouds-for-3/' | relative_url }})
+- [LiDAR 강설 시뮬레이션: 눈 오는 날 3D 객체 검출 개선]({{ '/posts/lidar-snowfall-simulation-for-robust-3d-object-d/' | relative_url }})
+- [LISA: 물리 기반 LiDAR 비·눈·안개 증강]({{ '/posts/lidar-light-scattering-augmentation-lisa-physics/' | relative_url }})
+- [안개 입자 분포: 악천후 LiDAR 3D 객체 검출 영향]({{ '/posts/effect-of-fog-particle-size-distribution-on-3d-o/' | relative_url }})
+- [LiDAR 도로 비산수: 젖은 도로 물보라 시뮬레이션]({{ '/posts/simulating-road-spray-effects-in-automotive-lida/' | relative_url }})
+- [CARLA LiDAR 강우 시뮬레이션: 물보라와 반사 강도 재현]({{ '/posts/realistic-rainy-weather-simulation-for-lidars-in/' | relative_url }})
+
+### 강건한 3D 객체 검출과 점군 복원
+
+- [CenterPoint: 중심점으로 하는 3D 객체 검출과 추적]({{ '/posts/center-based-3d-object-detection-and-tracking/' | relative_url }})
+- [PV-RCNN++: 점과 복셀을 결합한 3D 객체 검출]({{ '/posts/pv-rcnn-point-voxel-feature-set-abstraction-with/' | relative_url }})
+- [강우 3D 객체 검출: LiDAR 물보라 잡음 걸러내기]({{ '/posts/robust-3d-object-detection-in-rainy-conditions/' | relative_url }})
+- [DRET·SRKD: 비 오는 날에도 강한 LiDAR 3D 검출]({{ '/posts/sunshine-to-rainstorm-cross-weather-knowledge-di/' | relative_url }})
+- [TripleMixer: 악천후 LiDAR 점군의 날씨 잡음 제거]({{ '/posts/triplemixer-a-3d-point-cloud-denoising-model-for/' | relative_url }})
+
+### 데이터셋
+
+- [LIBRE: 3D LiDAR 10종 비교 데이터셋]({{ '/posts/libre-the-multiple-3d-lidar-dataset/' | relative_url }})
+- [CADC: 캐나다 겨울 자율주행 데이터셋]({{ '/posts/canadian-adverse-driving-conditions-dataset/' | relative_url }})
+- [SMART-Degradation: 비 오는 날 LiDAR 성능 저하 데이터셋]({{ '/posts/smart-degradation-a-dataset-for-lidar-degradatio/' | relative_url }})
+
+### 3D 의미 장면 완성
+
+- [SCPNet: LiDAR 한 프레임으로 의미 장면 완성]({{ '/posts/scpnet-semantic-scene-completion-on-point-cloud/' | relative_url }})
+- [DiffSSC: 확산 모델로 LiDAR 의미 장면 완성하기]({{ '/posts/diffssc-semantic-lidar-scan-completion-using-den/' | relative_url }})
+- [DISC: 개체와 장면을 나눈 3D 의미 장면 완성]({{ '/posts/disentangling-instance-and-scene-contexts-for-3d/' | relative_url }})
+- [SOAP: 가려진 영역을 보정하는 3D 의미 장면 완성]({{ '/posts/soap-vision-centric-3d-semantic-scene-completion/' | relative_url }})
+- [VLScene: 시각언어 지식 증류로 3D 의미 장면 완성]({{ '/posts/vlscene-vision-language-guidance-distillation-fo/' | relative_url }})
+
+</section>
+
+<section class="learn-track" data-group="paper" data-short="멀티모달·VLM" markdown="1">
+
+## 멀티모달·VLM
+{: #learn-multimodal}
+
+### 이미지와 텍스트를 잇는 표현
+
+- [CLIP: 제로샷 분류와 프롬프트 앙상블, 강건성 실험]({{ '/posts/transferable-visual-models-from-natural-language/' | relative_url }})
+- [ViT: 이미지를 패치로 나눠 Transformer로 분류하기]({{ '/posts/image-is-worth-16x16-words-transformers-for-imag/' | relative_url }})
+- [De-Diffusion: 이미지를 텍스트로 압축해 모델 연결하기]({{ '/posts/de-diffusion-makes-text-a-strong-cross-modal-int/' | relative_url }})
+
+### 이미지 토큰으로 생성하는 자기회귀 모델
+
+- [DALL·E: 제로샷 텍스트-이미지 생성의 원리]({{ '/posts/zero-shot-text-to-image-generation/' | relative_url }})
+- [Parti: 20B 자기회귀 모델로 텍스트에서 이미지 생성]({{ '/posts/scaling-autoregressive-models-for-content-rich-t/' | relative_url }})
+- [LlamaGen: 자기회귀 Llama로 이미지 생성하기]({{ '/posts/autoregressive-model-beats-diffusion-llama-for-s/' | relative_url }})
+- [Infinity: 비트 단위 자기회귀로 고해상도 이미지 생성]({{ '/posts/infinity-scaling-bitwise-autoregressive-modeling/' | relative_url }})
+- [Fluid: 연속 토큰으로 키우는 자기회귀 이미지 생성]({{ '/posts/fluid-scaling-autoregressive-text-to-image-gener/' | relative_url }})
+
+### 이해와 생성을 함께 다루는 통합 모델
+
+- [Unified-IO: 비전과 언어 과제를 한 모델로 풀기]({{ '/posts/unified-io-a-unified-model-for-vision-language-a/' | relative_url }})
+- [Unified-IO 2: 이미지·언어·오디오·행동 통합 모델]({{ '/posts/unified-io-2-scaling-autoregressive-multimodal-m/' | relative_url }})
+- [Chameleon: 이미지와 텍스트를 한 토큰 시퀀스로 학습]({{ '/posts/chameleon-mixed-modal-early-fusion-foundation-mo/' | relative_url }})
+- [Emu3: 다음 토큰 예측으로 이미지·영상·텍스트 통합]({{ '/posts/emu3-next-token-prediction-is-all-you-need/' | relative_url }})
+- [Transfusion: 텍스트 예측과 이미지 확산을 한 모델로]({{ '/posts/transfusion-predict-the-next-token-and-diffuse-i/' | relative_url }})
+- [Show-o: 이해와 생성을 하나로 합친 Transformer]({{ '/posts/show-o-one-single-transformer-to-unify-multimoda/' | relative_url }})
+- [Janus: 이미지 이해와 생성의 인코딩을 나눈 통합 모델]({{ '/posts/janus-decoupling-visual-encoding-for-unified-mul/' | relative_url }})
+- [SEED-X: 여러 해상도로 이해하고 생성하는 멀티모달 모델]({{ '/posts/seed-x-multimodal-models-with-unified-multi-gran/' | relative_url }})
+
+### 멀티모달 LLM으로 이미지 편집하기
+
+- [MGIE: 멀티모달 LLM으로 이미지 편집 지시 구체화하기]({{ '/posts/guiding-instruction-based-image-editing-via-mult/' | relative_url }})
+- [SmartEdit: 멀티모달 LLM으로 복잡한 편집 지시 이해하기]({{ '/posts/smartedit-exploring-complex-instruction-based-im/' | relative_url }})
+
+### 로봇과 행동으로의 확장
+
+- [로봇 파운데이션 모델 서베이: 지각·계획·제어의 활용과 과제]({{ '/posts/foundation-models-in-robotics-applications-chall/' | relative_url }})
+- [RDT-1B: 양팔 로봇 조작을 위한 확산 기반 모델]({{ '/posts/rdt-1b-a-diffusion-foundation-model-for-bimanual/' | relative_url }})
+- [3D Diffuser Actor: 3D 장면으로 로봇 궤적 생성하기]({{ '/posts/3d-diffuser-actor-policy-diffusion-with-3d-scene/' | relative_url }})
+
+</section>
+
+<section class="learn-track" data-group="paper" data-short="LLM 추론·프롬프팅" markdown="1">
+
+## LLM 추론·프롬프팅
+{: #learn-reasoning}
+
+### 언어 모델의 확장
+
+- [Attention Is All You Need: Transformer 구조와 수식]({{ '/posts/attention-is-all-you-need/' | relative_url }})
+- [BERT: 양방향 Transformer 사전학습과 미세조정]({{ '/posts/bert-pre-training-of-deep-bidirectional-transfor/' | relative_url }})
+- [GPT-3: 퓨샷 학습과 모델 크기의 효과]({{ '/posts/language-models-are-few-shot-learners/' | relative_url }})
+- [Scaling Law: 언어 모델 크기·데이터·연산량의 법칙]({{ '/posts/scaling-laws-for-neural-language-models/' | relative_url }})
+- [PaLM: Pathways로 학습한 540B 언어 모델]({{ '/posts/palm-scaling-language-modeling-with-pathways/' | relative_url }})
+- [LLaMA: 추론 효율을 노린 7B~65B 공개 언어 모델]({{ '/posts/llama-open-and-efficient-foundation-language-mod/' | relative_url }})
+- [Llama 2: 사전학습부터 Chat 모델의 RLHF까지]({{ '/posts/llama-2-open-foundation-and-fine-tuned-chat-mode/' | relative_url }})
+
+### 문맥 내 학습과 지시 튜닝
+
+- [인컨텍스트 학습: 예시의 정답 레이블은 얼마나 중요한가]({{ '/posts/rethinking-the-role-of-demonstrations/' | relative_url }})
+- [Flan: 지시 파인튜닝을 과제·모델·CoT로 확장하기]({{ '/posts/scaling-instruction-finetuned-language-models/' | relative_url }})
+
+### 추론을 끌어내는 프롬프트
+
+- [Chain-of-Thought: 중간 추론 예시로 LLM 추론 끌어내기]({{ '/posts/chain-of-thought/' | relative_url }})
+- [프롬프트 엔지니어링 서베이: 기법별 원리와 추론 비용]({{ '/posts/systematic-survey-of-prompt-engineering-in/' | relative_url }})
+- [프롬프트 엔지니어링: 기법 15종 비교와 SWOT 분석]({{ '/posts/exploring-prompt-engineering/' | relative_url }})
+- [EmotionPrompt: 감정적 문구가 LLM 답변을 바꿀까]({{ '/posts/large-language-models-understand-and-can-be/' | relative_url }})
+- [프롬프트 공손도: 영어·중국어·일본어 LLM 성능 비교]({{ '/posts/should-we-respect-llms-a-cross-lingual-study-on/' | relative_url }})
+
+### 샘플링 온도와 출력의 변화
+
+- [LLM 온도: 샘플링 온도가 문제 풀이 정답률에 주는 영향]({{ '/posts/effect-of-sampling-temperature-on-problem/' | relative_url }})
+- [LLM 온도와 창의성: 온도를 높이면 더 창의적일까]({{ '/posts/is-temperature-the-creativity-parameter-of/' | relative_url }})
+
+### 어텐션 효율과 사후학습
+
+- [FlashAttention: GPU 메모리 접근을 줄인 빠른 어텐션]({{ '/posts/flashattention-fast-and-memory-efficient-exact-a/' | relative_url }})
+- [ALiBi: 짧게 학습하고 길게 쓰는 위치 인코딩]({{ '/posts/train-short-test-long-attention-with-linear-bias/' | relative_url }})
+- [MoH: 토큰마다 필요한 어텐션 헤드만 쓰기]({{ '/posts/moh/' | relative_url }})
+- [Deletion Tuning: 가중치를 지워서 하는 LLM 사후학습]({{ '/posts/deleting-weights/' | relative_url }})
+
+</section>
+
 <section class="learn-track" data-group="practice" data-short="데이터·머신러닝" markdown="1">
 
 ## SKALA 데이터·머신러닝

@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, video-generation, spectral-motion, image-animation]
 description: "단일 이미지에서 픽셀 궤적의 저주파 스펙트럼을 예측하고, 이를 영상 기반 렌더링과 결합해 장기적으로 일관된 움직임을 생성하는 Generative Image Dynamics를 정리한다."
+related: [ldm, stable-video-diffusion-scaling-latent-video-diff, survey-on-video-diffusion-models, tapir-tracking-any-point-with-per-frame-initiali]
 paper:
   zotero_key: "NBXMRQLA"
   authors: "Zhengqi Li, Richard Tucker, Noah Snavely, Aleksander Holynski"

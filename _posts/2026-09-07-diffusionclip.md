@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-model, clip, image-manipulation]
 description: "DiffusionCLIP은 결정론적 DDIM 경로와 directional CLIP loss를 결합해 실제 이미지를 텍스트로 조작한다. 입력 보존과 강한 편집 사이의 균형, 다중 속성 결합의 수식과 실험 결과를 정리한다."
+related: [ddim, transferable-visual-models-from-natural-language, diffusion-models-beat-gans, latent-space-of-stochastic-diffusion-models-for, diffusion-based-image-translation-using-disentan]
 paper:
   authors: "Gwanghyun Kim, Taesung Kwon, Jong Chul Ye"
   code: "https://github.com/gwang-kim/DiffusionCLIP.git"

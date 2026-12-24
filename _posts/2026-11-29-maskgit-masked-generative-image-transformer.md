@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, image-generation, masked-modeling, transformer, vector-quantization]
 description: "MaskGIT는 가려진 이미지 토큰을 병렬로 예측하고, 신뢰도가 낮은 위치를 다시 가려 반복해서 채운다. 마스크 스케줄이 ImageNet 생성 품질과 디코딩 횟수에 미치는 영향, 초기 마스크를 활용한 편집 실험을 살펴본다."
+related: [vqgan, hmar, magvit-masked-generative-video-transformer, denoising-token-prediction-in-masked-autoregress, image-is-worth-32-tokens-for-reconstruction-and]
 paper:
   authors: "Huiwen Chang, Han Zhang, Lu Jiang, Ce Liu, William T. Freeman"
   venue: "CVPR"

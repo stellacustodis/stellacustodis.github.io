@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, image-generation, spatial-conditioning, attribute-binding]
 description: "InstanceDiffusion은 점, 스크리블, 상자, 마스크를 객체별 설명과 결합해 이미지 생성의 위치와 속성을 제어한다. UniFusion, ScaleU, Multi-instance Sampler가 조건을 반영하는 방식과 COCO·LVIS 평가를 살펴본다."
+related: [migc-multi-instance-generation-controller-for-te, migc-advanced-multi-instance-generation-controll, ldm, ms-diffusion-multi-subject-zero-shot-image-perso, multidiffusion]
 paper:
   authors: "Xudong Wang, Trevor Darrell, Sai Saketh Rambhatla, Rohit Girdhar, Ishan Misra"
   venue: "CVPR"

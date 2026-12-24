@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, gan-inversion, face-generation, multimodal, 3d-aware]
 description: "ControlNet이 텍스트와 시각 조건에서 얻은 특징을 StyleGAN과 EG3D의 잠재 코드로 옮기는 방법을 살펴본다. CelebAMask-HQ 실험에서 마스크 정합도와 FID가 어떻게 달라지는지 비교한다."
+related: [gan-inversion-a-survey, image-inversion-a-survey-from-gans-to-diffusion, drag-your-gan-interactive-point-based-manipulati, ldm]
 paper:
   authors: "Jihyun Kim, Changjae Oh, Hoseok Do, Soohyun Kim, Kwanghoon Sohn"
   venue: "CVPR"

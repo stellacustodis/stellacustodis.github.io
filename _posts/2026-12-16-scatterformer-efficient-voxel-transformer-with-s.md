@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, linear-attention, voxel-transformer, point-cloud, 3d-object-detection]
 description: "ScatterFormer는 복셀 수가 다른 윈도를 패딩 없이 처리한다. 윈도별 키·값 집계와 축 방향 합성곱으로 LiDAR 포인트 클라우드의 3D 객체를 검출한다."
+related: [center-based-3d-object-detection-and-tracking, pv-rcnn-point-voxel-feature-set-abstraction-with, point-transformer-v3-simpler-faster-stronger, swin-transformer-hierarchical-vision-transformer, fast-weight-programmers]
 paper:
   authors: "Chenhang He, Ruihuang Li, Guowen Zhang, and Lei Zhang"
   venue: "ECCV 2024, LNCS 15087, pp. 74–92, 2025"

@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, semantic-scene-completion, monocular-vision, voxel-occupancy, masked-autoencoder]
 description: "VisHall3D는 단일 RGB 이미지에서 가시 영역의 점유를 먼저 예측하고, 그 결과와 정련된 특징을 이용해 전체 3차원 장면을 완성한다. 시각 경계의 거리 인코딩과 OcclusionMAE의 이웃값 교란이 점유 IoU와 의미 mIoU에 미치는 영향을 살펴본다."
+related: [disentangling-instance-and-scene-contexts-for-3d, vlscene-vision-language-guidance-distillation-fo, masked-autoencoders-are-scalable-vision-learners, soap-vision-centric-3d-semantic-scene-completion]
 paper:
   authors: "Haoang Lu, Yuanqi Su*, Xiaoning Zhang, Longjun Gao, Yu Xue, Le Wang"
   venue: "ICCV 2025"

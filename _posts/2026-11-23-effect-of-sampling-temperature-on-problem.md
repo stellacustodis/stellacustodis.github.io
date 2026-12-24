@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, large-language-models, sampling-temperature, prompt-engineering, model-evaluation]
 description: "GPT-3.5 Turbo는 온도 0.0~1.0에서 객관식 풀이의 표현이 다양해져도 시험 평균 정답률은 비교적 안정적이었다. LSAT-AR과 SAT-Math에서는 같은 문항을 열 번 풀었을 때의 정답률 분포가 달라졌다."
+related: [is-temperature-the-creativity-parameter-of, self-consistency, systematic-survey-of-prompt-engineering-in, chain-of-thought]
 paper:
   url: "https://aclanthology.org/2024.findings-emnlp.432/"
   doi: "10.18653/v1/2024.findings-emnlp.432"

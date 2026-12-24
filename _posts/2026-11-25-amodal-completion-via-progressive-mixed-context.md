@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, amodal-completion, diffusion, inpainting, occlusion]
 description: "사전학습된 확산 인페인팅 모델로 가려진 물체를 완성하는 방법을 살펴본다. 가림 영역을 좁히고 디노이징 도중 배경 맥락을 바꾸는 설계를 실험 결과와 함께 설명한다."
+related: [ldm, break-a-scene-extracting-multiple-concepts-from, instascene-towards-complete-3d-instance-decompos, visual-prompting-via-image-inpainting]
 paper:
   authors: "Katherine Xu, Lingzhi Zhang, Jianbo Shi"
   venue: "CVPR"

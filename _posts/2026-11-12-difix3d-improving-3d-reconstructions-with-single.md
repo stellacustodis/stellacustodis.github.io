@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-models, novel-view-synthesis, nerf, 3dgs, 3d-reconstruction]
 description: "DIFIX3D+는 단일 스텝 확산 모델로 중간 시점의 렌더링을 보정해 3D 표현을 점진적으로 갱신하고, 최종 렌더링에 남은 아티팩트를 줄인다."
+related: [3d-gaussian-splatting-for-real-time-radiance-fie, nerf-representing-scenes-as-neural-radiance-fiel, generative-novel-view-synthesis-with-3d-aware-di, spatialcrafter-unleashing-the-imagination-of-vid, scenecompleter-dense-3d-scene-completion-for-gen]
 paper:
   authors: "Jay Zhangjie Wu, Yuxuan Zhang, Haithem Turki, Xuanchi Ren, Jun Gao, Mike Zheng Shou, Sanja Fidler, Zan Gojcic, Huan Ling"
   venue: "CVPR"

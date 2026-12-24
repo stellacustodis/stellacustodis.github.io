@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-model, inference-acceleration, feature-cache, unet]
 description: "DeepCache는 인접 디노이징 스텝의 고수준 특징을 캐시해 U-Net의 반복 계산을 줄인다. 재학습 없이 추론 속도를 높이는 원리와 품질·연산량의 트레이드오프를 살펴본다."
+related: [cache-me-if-you-can-accelerating-diffusion-model, to-cache-accelerating-diffusion-transformer-via, clockwork-diffusion-efficient-generation-with-mo, token-merging-for-fast-stable-diffusion, stabilized-and-efficient-diffusion-transformers]
 paper:
   zotero_key: "3BQ8KSFN"
   authors: "Xinyin Ma, Gongfan Fang, Xinchao Wang"

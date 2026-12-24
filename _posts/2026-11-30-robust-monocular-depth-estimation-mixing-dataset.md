@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, monocular-depth-estimation, dataset-mixing, multi-objective-optimization, zero-shot-transfer]
 description: "시차의 배율과 오프셋을 정렬해 서로 다른 깊이 레이블을 함께 학습하고, 데이터셋 혼합 전략을 여섯 외부 평가셋에서 비교한 연구다."
+related: [vision-transformers-for-dense-prediction, atlantis-enabling-underwater-depth-estimation-wi, geometric-alignment-and-prior-modulation-for-vie, text2nerf-text-driven-3d-scene-generation-with-n]
 paper:
   authors: "René Ranftl, Katrin Lasinger, David Hafner, Konrad Schindler, Vladlen Koltun"
   venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence, Vol. 44, No. 3, March 2022"

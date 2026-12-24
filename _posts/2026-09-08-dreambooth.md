@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-model, text-to-image, personalization, fine-tuning]
 description: "DreamBooth가 사진 3~5장으로 특정 피사체를 텍스트-투-이미지 확산 모델에 학습하는 방법을 살펴본다. 고유 식별자와 사전 보존 손실의 역할, 정량 결과와 구현 비용을 함께 정리한다."
+related: [image-is-worth-one-word-personalizing-text-to-im, multi-concept-customization-of-text-to-image-dif, svdiff-compact-parameter-space-for-diffusion-fin, ms-diffusion-multi-subject-zero-shot-image-perso, key-locked-rank-one-editing-for-text-to-image-pe]
 paper:
   zotero_key: "ULPQ7Z5W"
   authors: "Nataniel Ruiz, Yuanzhen Li, Varun Jampani, Yael Pritch, Michael Rubinstein, Kfir Aberman"

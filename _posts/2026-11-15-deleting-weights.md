@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, llm, post-training, pruning, parameter-efficient-fine-tuning]
 description: "Deletion Tuning의 연속 마스크 학습과 이진 마스크 배포, GRPO·SFT·SDFT의 성능 비교, 저장량과 망각의 측정 범위를 설명한다."
+related: [flexibility-trap, llama-2-open-foundation-and-fine-tuned-chat-mode, paper-review-alignment-scaling, svdiff-compact-parameter-space-for-diffusion-fin]
 paper:
   authors: "Jack Lu, Zhenbang Yang, Mike Lasby, Tejas Pote, Yani Ioannou, Mengye Ren"
   url: "https://agenticlearning.ai/deleting-weights/"

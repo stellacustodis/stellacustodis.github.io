@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, vector-search, graph-database, hnsw, rag]
 description: "TigerVector가 분산 그래프 데이터베이스 안에서 벡터 검색과 그래프 탐색을 결합하는 방법을 살펴본다. 분산 인덱스, 트랜잭션 갱신, 하이브리드 검색 실험을 중심으로 설계와 비용을 정리한다."
+related: [comprehensive-survey-vector-database, llms-meet-vector-databases, vector-database-scaling-paradox, agentic-rag-survey]
 paper:
   authors: "Shige Liu, Zhifang Zeng, Li Chen, Adil Ainihaer, Arun Ramasami, Songting Chen, Yu Xu, Mingxi Wu, Jianguo Wang"
   venue: "SIGMOD 2025 Industrial Track (accepted)"

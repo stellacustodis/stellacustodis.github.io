@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion-models, 3d-editing, depth-estimation, activation-guidance]
 description: "단일 이미지의 깊이로 확산 모델의 중간 활성화를 3D에서 변환하고, 이를 참조해 물체를 편집하는 Diffusion Handles를 살펴본다. 전경·배경 가이던스의 설계와 합성 깊이 벤치마크의 평가 조건을 정리한다."
+related: [masactrl, vision-transformers-for-dense-prediction, dragondiffusion-enabling-drag-style-manipulation, plug-and-play-diffusion-features, viewpoint-textual-inversion-discovering-scene-re]
 paper:
   authors: "Karran Pandey, Paul Guerrero, Matheus Gadelha, Yannick Hold-Geoffroy, Karan Singh, Niloy J. Mitra"
   venue: "CVPR"

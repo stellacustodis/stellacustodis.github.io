@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, accident-anticipation, graph-convolution, bayesian-neural-networks, uncertainty-estimation]
 description: "블랙박스 영상에서 객체 간 관계를 학습하고, 같은 장면에 대한 베이지안 신경망의 예측이 얼마나 갈리는지 측정한다. DAD의 최고 AP 기준 실험에서 이 불일치의 증가에 벌점을 주는 순위 손실을 제거하자 AP가 7.62%p 낮아졌다."
+related: [dynamic-graph-cnn-for-learning-on-point-clouds, seeing-through-fog-without-seeing-fog-deep-multi, is-space-time-attention-all-you-need-for-video-u]
 paper:
   doi: "10.1145/3394171.3413827"
   authors: "Wentao Bao, Qi Yu, and Yu Kong"

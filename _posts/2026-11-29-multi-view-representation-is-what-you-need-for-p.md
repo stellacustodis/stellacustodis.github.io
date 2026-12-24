@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, point-cloud, multi-view, knowledge-transfer, pre-training]
 description: "MVNet은 포인트 클라우드에서 계산한 점별 특징을 두 카메라 뷰에 투영해 2D 교사 모델의 특징과 정렬하고, 뷰 사이의 픽셀 대응을 예측한다. 두 학습 신호가 ScanNet 의미 분할에서 어떻게 기여하는지 살펴본다."
+related: [harnessing-text-to-image-diffusion-models-for-po, unsupervised-point-cloud-representation-learning, pointnet-deep-hierarchical-feature-learning-on-p, point-transformer]
 paper:
   authors: "Siming Yan, Chen Song, Youkang Kong, Qixing Huang"
   venue: "ICLR 2024"

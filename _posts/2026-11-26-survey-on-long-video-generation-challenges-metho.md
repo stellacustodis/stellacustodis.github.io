@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, video-generation, diffusion, autoregressive, evaluation]
 description: "장편 영상 생성의 두 전략인 분할 정복과 시간적 자기회귀를 살펴보고, 영상의 연속성을 높이는 설계와 데이터셋·평가 지표를 정리한다."
+related: [survey-on-video-diffusion-models, nuwa-xl-diffusion-over-diffusion-for-extremely-l, stable-video-diffusion-scaling-latent-video-diff, videopoet-a-large-language-model-for-zero-shot-v]
 paper:
   authors: "Chengxuan Li, Di Huang, Zeyu Lu, Yang Xiao, Qingqi Pei, Lei Bai"
   venue: "arXiv"

@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, reasoning, chain-of-thought, decoding, self-consistency]
 description: "여러 추론 경로를 샘플링한 뒤 최종 답을 다수결로 집계하는 자기 일관성 디코딩의 원리와 성능, 구현 조건, 추론 비용을 살펴본다."
+related: [chain-of-thought, step-back-prompting, palm-scaling-language-modeling-with-pathways, effect-of-sampling-temperature-on-problem]
 paper:
   authors: "Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed H. Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou"
   venue: "ICLR 2023"

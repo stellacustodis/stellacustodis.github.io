@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, point-tracking, tap-vid, video-correspondence, computer-vision]
 description: "TAPIR는 프레임별 전역 매칭으로 잡은 초기 궤적을 시간축 depthwise 합성곱으로 반복 정제하는 점 추적 모델이다. TAP-Vid-DAVIS에서 AJ를 PIPs의 42.0에서 61.3으로 높였고, 구성 요소별 ablation과 궤적 기반 정지 사진 애니메이션까지 다룬다."
+related: [drag-your-gan-interactive-point-based-manipulati, generative-image-dynamics, is-space-time-attention-all-you-need-for-video-u]
 paper:
   authors: "Carl Doersch, Yi Yang, Mel Vecerik, Dilara Gokay, Ankush Gupta, Yusuf Aytar, Joao Carreira, Andrew Zisserman"
   venue: "ICCV"

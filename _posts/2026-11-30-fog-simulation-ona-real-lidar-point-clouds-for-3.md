@@ -8,6 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, lidar, 3d-object-detection, fog-simulation, data-augmentation]
 description: "맑은 날 라이다 점군에 신호 감쇠와 물방울 후방산란을 적용해 학습 데이터를 증강한다. 실제 짙은 안개에서 개선된 검출 성능과 날씨·클래스별 예외를 살펴본다."
+related: [lidar-snowfall-simulation-for-robust-3d-object-d, lidar-light-scattering-augmentation-lisa-physics, seeing-through-fog-without-seeing-fog-deep-multi, effect-of-fog-particle-size-distribution-on-3d-o, simulating-realistic-rain-snow-and-fog-variation]
 paper:
   authors: "Martin Hahner, Christos Sakaridis, Dengxin Dai, Luc Van Gool"
   code: "www.trace.ethz.ch/lidar_fog_simulation"
