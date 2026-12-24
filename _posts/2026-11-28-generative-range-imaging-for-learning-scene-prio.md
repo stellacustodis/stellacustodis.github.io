@@ -1,5 +1,6 @@
 ---
 title: "Generative Range Imaging for Learning Scene Priors of 3D LiDAR Data"
+seo_title: "LiDAR 거리 영상 생성 논문 리뷰: 반사 누락까지 학습하는 장면 사전"
 date: 2026-11-28 16:05:24 +0900
 permalink: /posts/generative-range-imaging-for-learning-scene-prio/
 categories:

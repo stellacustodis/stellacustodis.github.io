@@ -1,5 +1,6 @@
 ---
 title: "Point Transformer V2: Grouped Vector Attention and Partition-based Pooling"
+seo_title: "Point Transformer V2 논문 리뷰: 그룹 벡터 어텐션과 격자 풀링"
 date: 2026-11-30 01:22:05 +0900
 permalink: /posts/point-transformer-v2-grouped-vector-attention-an/
 categories:

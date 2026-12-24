@@ -1,5 +1,6 @@
 ---
 title: "PixelSNAIL: An Improved Autoregressive Generative Model"
+seo_title: "PixelSNAIL 논문 리뷰: 셀프 어텐션을 더한 자기회귀 이미지 모델"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/pixelsnail-an-improved-autoregressive-generative/
 categories:

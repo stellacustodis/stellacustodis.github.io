@@ -1,5 +1,6 @@
 ---
 title: "DiffFit: Unlocking Transferability of Large Diffusion Models via Simple Parameter-Efficient Fine-Tuning"
+seo_title: "DiffFit 논문 리뷰: 파라미터 0.12%만 학습하는 DiT 미세조정"
 date: 2026-11-28 18:32:52 +0900
 permalink: /posts/difffit-unlocking-transferability-of-large-diffu/
 categories:

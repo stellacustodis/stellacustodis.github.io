@@ -1,5 +1,6 @@
 ---
 title: "Diffusion Normalizing Flow"
+seo_title: "DiffFlow 논문 리뷰: 정규화 흐름과 확산을 결합한 생성 모델"
 date: 2026-11-30 03:33:22 +0900
 permalink: /posts/diffusion-normalizing-flow/
 categories:

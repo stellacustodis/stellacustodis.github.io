@@ -1,5 +1,6 @@
 ---
 title: "Editable Image Elements for Controllable Synthesis"
+seo_title: "Editable Image Elements 논문 리뷰: 이미지 조각을 옮기고 지우는 편집"
 date: 2026-11-24 00:15:33 +0900
 permalink: /posts/editable-image-elements-for-controllable-synthes/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Pixel Recurrent Neural Networks"
+seo_title: "PixelRNN 논문 리뷰: 픽셀을 순서대로 예측하는 이미지 생성"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/pixel-recurrent-neural-networks/
 categories:

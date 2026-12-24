@@ -1,5 +1,6 @@
 ---
 title: "Generative Multimodal Models are In-Context Learners"
+seo_title: "Emu2 논문 리뷰: 인컨텍스트 학습을 하는 생성형 멀티모달 모델"
 date: 2026-11-26 08:14:59 +0900
 permalink: /posts/generative-multimodal-models-are-in-context-lear/
 categories:

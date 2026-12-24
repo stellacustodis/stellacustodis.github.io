@@ -1,5 +1,6 @@
 ---
 title: "Boosting Diffusion Models with Moving Average Sampling in Frequency Domain"
+seo_title: "MASF 논문 리뷰: 주파수 영역 이동 평균으로 확산 샘플링 개선"
 date: 2026-11-25 22:20:36 +0900
 permalink: /posts/boosting-diffusion-models-with-moving-average-sa/
 categories:

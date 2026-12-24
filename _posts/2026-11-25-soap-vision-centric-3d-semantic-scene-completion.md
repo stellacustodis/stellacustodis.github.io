@@ -1,5 +1,6 @@
 ---
 title: "SOAP: Vision-Centric 3D Semantic Scene Completion with Scene-Adaptive Decoder and Occluded Region-Aware View Projection"
+seo_title: "SOAP 논문 리뷰: 가려진 영역을 보정하는 3D 의미 장면 완성"
 date: 2026-11-25 16:54:36 +0900
 permalink: /posts/soap-vision-centric-3d-semantic-scene-completion/
 categories:

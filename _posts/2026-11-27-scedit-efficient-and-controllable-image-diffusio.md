@@ -1,5 +1,6 @@
 ---
 title: "SCEdit: Efficient and Controllable Image Diffusion Generation via Skip Connection Editing"
+seo_title: "SCEdit 논문 리뷰: 스킵 연결만 편집하는 효율적 확산 튜닝"
 date: 2026-11-27 10:09:00 +0900
 permalink: /posts/scedit-efficient-and-controllable-image-diffusio/
 categories:

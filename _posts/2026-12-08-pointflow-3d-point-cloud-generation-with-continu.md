@@ -1,5 +1,6 @@
 ---
 title: "PointFlow: 3D Point Cloud Generation with Continuous Normalizing Flows"
+seo_title: "PointFlow 논문 리뷰: 연속 정규화 흐름으로 3D 점군 생성하기"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/pointflow-3d-point-cloud-generation-with-continu/
 categories:

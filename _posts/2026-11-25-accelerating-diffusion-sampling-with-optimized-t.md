@@ -1,5 +1,6 @@
 ---
 title: "Accelerating Diffusion Sampling with Optimized Time Steps"
+seo_title: "확산 시간 격자 최적화 논문 리뷰: 적은 스텝의 샘플링 품질 높이기"
 date: 2026-11-25 21:19:41 +0900
 permalink: /posts/accelerating-diffusion-sampling-with-optimized-t/
 categories:

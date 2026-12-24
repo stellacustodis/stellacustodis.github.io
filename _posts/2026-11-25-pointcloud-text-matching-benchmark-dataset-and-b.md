@@ -1,5 +1,6 @@
 ---
 title: "PointCloud-Text Matching: Benchmark Dataset and Baseline"
+seo_title: "RoMa 논문 리뷰: 점군-텍스트 검색 벤치마크와 기준 모델"
 date: 2026-11-25 12:28:14 +0900
 permalink: /posts/pointcloud-text-matching-benchmark-dataset-and-b/
 categories:

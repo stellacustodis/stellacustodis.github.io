@@ -1,5 +1,6 @@
 ---
 title: "Diffusion Models in Vision: A Survey"
+seo_title: "비전 확산 모델 서베이 논문 리뷰: DDPM·NCSN·SDE 비교"
 date: 2026-11-28 13:18:02 +0900
 permalink: /posts/diffusion-models-in-vision-a-survey/
 categories:

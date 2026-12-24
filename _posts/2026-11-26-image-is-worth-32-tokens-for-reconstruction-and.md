@@ -1,5 +1,6 @@
 ---
 title: "An Image is Worth 32 Tokens for Reconstruction and Generation"
+seo_title: "TiTok 논문 리뷰: 이미지 한 장을 32개 토큰으로 표현하기"
 date: 2026-11-26 02:41:07 +0900
 permalink: /posts/image-is-worth-32-tokens-for-reconstruction-and/
 categories:

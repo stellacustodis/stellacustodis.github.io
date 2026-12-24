@@ -1,5 +1,6 @@
 ---
 title: "Exploring Multimodal Diffusion Transformers for Enhanced Prompt-based Image Editing"
+seo_title: "MM-DiT 이미지 편집 논문 리뷰: 어텐션 네 블록의 역할 분석"
 date: 2026-11-24 15:03:49 +0900
 permalink: /posts/exploring-multimodal-diffusion-transformers-for/
 categories:

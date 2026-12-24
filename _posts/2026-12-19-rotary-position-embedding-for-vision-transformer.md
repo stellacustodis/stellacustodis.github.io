@@ -1,5 +1,6 @@
 ---
 title: "Rotary Position Embedding for Vision Transformer"
+seo_title: "ViT용 RoPE 논문 리뷰: 2D 회전 위치 임베딩과 해상도 확장"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/rotary-position-embedding-for-vision-transformer/
 categories:

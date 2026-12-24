@@ -1,5 +1,6 @@
 ---
 title: "Point Cloud Based Scene Segmentation: A Survey"
+seo_title: "점군 의미 분할 서베이 논문 리뷰: 자율주행 LiDAR 표현 방식 비교"
 date: 2026-11-25 12:19:20 +0900
 permalink: /posts/point-cloud-based-scene-segmentation-a-survey/
 categories:

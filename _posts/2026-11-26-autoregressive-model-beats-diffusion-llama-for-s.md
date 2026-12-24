@@ -1,5 +1,6 @@
 ---
 title: "Autoregressive Model Beats Diffusion: Llama for Scalable Image Generation"
+seo_title: "LlamaGen 논문 리뷰: 자기회귀 Llama로 이미지 생성하기"
 date: 2026-11-26 02:55:12 +0900
 permalink: /posts/autoregressive-model-beats-diffusion-llama-for-s/
 categories:

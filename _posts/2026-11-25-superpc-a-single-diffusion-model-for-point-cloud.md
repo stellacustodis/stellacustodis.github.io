@@ -1,5 +1,6 @@
 ---
 title: "SuperPC: A Single Diffusion Model for Point Cloud Completion, Upsampling, Denoising, and Colorization"
+seo_title: "SuperPC 논문 리뷰: 점군 완성·업샘플링·노이즈 제거를 한 모델로"
 date: 2026-11-25 17:09:50 +0900
 permalink: /posts/superpc-a-single-diffusion-model-for-point-cloud/
 categories:

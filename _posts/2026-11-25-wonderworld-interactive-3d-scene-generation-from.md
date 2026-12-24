@@ -1,5 +1,6 @@
 ---
 title: "WonderWorld: Interactive 3D Scene Generation from a Single Image"
+seo_title: "WonderWorld 논문 리뷰: 사진 한 장에서 시작하는 대화형 3D 장면"
 date: 2026-11-25 21:06:34 +0900
 permalink: /posts/wonderworld-interactive-3d-scene-generation-from/
 categories:

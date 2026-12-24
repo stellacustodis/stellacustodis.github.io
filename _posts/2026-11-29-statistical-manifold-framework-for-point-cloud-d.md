@@ -1,5 +1,6 @@
 ---
 title: "A Statistical Manifold Framework for Point Cloud Data"
+seo_title: "점군 통계 다양체 논문 리뷰: 피셔 정보 계량으로 형상 비교하기"
 date: 2026-11-29 23:58:33 +0900
 permalink: /posts/statistical-manifold-framework-for-point-cloud-d/
 categories:

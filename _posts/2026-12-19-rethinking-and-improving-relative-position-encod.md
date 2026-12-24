@@ -1,5 +1,6 @@
 ---
 title: "Rethinking and Improving Relative Position Encoding for Vision Transformer"
+seo_title: "iRPE 논문 리뷰: Vision Transformer의 상대 위치 인코딩"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/rethinking-and-improving-relative-position-encod/
 categories:

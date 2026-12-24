@@ -1,5 +1,6 @@
 ---
 title: "Open-vocabulary Object Segmentation with Diffusion Models"
+seo_title: "개방 어휘 분할 논문 리뷰: Stable Diffusion으로 객체 마스크 얻기"
 date: 2026-11-29 02:30:37 +0900
 permalink: /posts/open-vocabulary-object-segmentation-with-diffusi/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Referring Image Editing: Object-level Image Editing via Referring Expressions"
+seo_title: "ReferDiffusion 논문 리뷰: 말로 지목한 객체만 편집하기"
 date: 2026-11-27 09:20:27 +0900
 permalink: /posts/referring-image-editing-object-level-image-editi/
 categories:

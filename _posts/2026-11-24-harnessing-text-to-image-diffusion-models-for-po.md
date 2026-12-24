@@ -1,5 +1,6 @@
 ---
 title: "Harnessing Text-to-Image Diffusion Models for Point Cloud Self-Supervised Learning"
+seo_title: "PointSD 논문 리뷰: Stable Diffusion으로 점군 백본 사전학습하기"
 date: 2026-11-24 00:07:09 +0900
 permalink: /posts/harnessing-text-to-image-diffusion-models-for-po/
 categories:

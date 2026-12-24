@@ -1,5 +1,6 @@
 ---
 title: "Janus: Decoupling Visual Encoding for Unified Multimodal Understanding and Generation"
+seo_title: "Janus 논문 리뷰: 이미지 이해와 생성의 인코딩을 나눈 통합 모델"
 date: 2026-11-24 00:54:50 +0900
 permalink: /posts/janus-decoupling-visual-encoding-for-unified-mul/
 categories:

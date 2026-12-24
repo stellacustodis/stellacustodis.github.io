@@ -1,5 +1,6 @@
 ---
 title: "Unsupervised Pre-training for Person Re-identification"
+seo_title: "LUPerson 논문 리뷰: 사람 재식별을 위한 비지도 사전학습"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/unsupervised-pre-training-for-person-re-identifi/
 categories:

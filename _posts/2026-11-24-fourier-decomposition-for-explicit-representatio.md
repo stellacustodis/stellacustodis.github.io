@@ -1,5 +1,6 @@
 ---
 title: "Fourier Decomposition for Explicit Representation of 3D Point Cloud Attributes"
+seo_title: "점군 푸리에 분해 논문 리뷰: 색상 점군의 진폭과 위상 활용하기"
 date: 2026-11-24 16:19:03 +0900
 permalink: /posts/fourier-decomposition-for-explicit-representatio/
 categories:

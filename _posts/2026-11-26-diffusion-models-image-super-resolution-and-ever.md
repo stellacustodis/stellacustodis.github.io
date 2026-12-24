@@ -1,5 +1,6 @@
 ---
 title: "Diffusion Models, Image Super-Resolution, and Everything: A Survey"
+seo_title: "확산 초해상도 서베이 논문 리뷰: 조건화부터 샘플링 비용까지"
 date: 2026-11-26 04:43:36 +0900
 permalink: /posts/diffusion-models-image-super-resolution-and-ever/
 categories:

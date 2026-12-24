@@ -1,5 +1,6 @@
 ---
 title: "Language Models are Few-Shot Learners"
+seo_title: "GPT-3 논문 리뷰: 퓨샷 학습과 모델 크기의 효과"
 date: 2026-11-23 01:03:02 +0900
 permalink: /posts/language-models-are-few-shot-learners/
 categories:

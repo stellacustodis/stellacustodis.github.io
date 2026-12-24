@@ -1,5 +1,6 @@
 ---
 title: "Seeing Through Fog Without Seeing Fog: Deep Multimodal Sensor Fusion in Unseen Adverse Weather"
+seo_title: "Seeing Through Fog 논문 리뷰: 악천후를 위한 다중 센서 융합 검출"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/seeing-through-fog-without-seeing-fog-deep-multi/
 categories:

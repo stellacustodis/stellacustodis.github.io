@@ -1,5 +1,6 @@
 ---
 title: "Fog Simulation on Real LiDAR Point Clouds for 3D Object Detection in Adverse Weather"
+seo_title: "LiDAR 안개 시뮬레이션 논문 리뷰: 악천후 3D 객체 검출 개선"
 date: 2026-11-30 03:34:04 +0900
 permalink: /posts/fog-simulation-ona-real-lidar-point-clouds-for-3/
 categories:

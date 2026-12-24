@@ -1,5 +1,6 @@
 ---
 title: "Quartet of Diffusions: Structure-Aware Point Cloud Generation through Part and Symmetry Guidance"
+seo_title: "Quartet of Diffusions 논문 리뷰: 부품과 대칭을 살린 점군 생성"
 date: 2026-11-25 14:03:09 +0900
 permalink: /posts/quartet-of-diffusions-structure-aware-point-clou/
 categories:

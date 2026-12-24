@@ -1,5 +1,6 @@
 ---
 title: "EAGLE: Contextual Point Cloud Generation via Adaptive Continuous Normalizing Flow with Self-Attention"
+seo_title: "EAGLE 논문 리뷰: 자기 어텐션을 더한 CNF 점군 생성"
 date: 2026-11-23 23:53:54 +0900
 permalink: /posts/eagle-contextual-point-cloud-generation-via-adap/
 categories:

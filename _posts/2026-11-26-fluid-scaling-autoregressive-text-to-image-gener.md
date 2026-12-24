@@ -1,5 +1,6 @@
 ---
 title: "Fluid: Scaling Autoregressive Text-to-Image Generative Models with Continuous Tokens"
+seo_title: "Fluid 논문 리뷰: 연속 토큰으로 키우는 자기회귀 이미지 생성"
 date: 2026-11-26 05:41:14 +0900
 permalink: /posts/fluid-scaling-autoregressive-text-to-image-gener/
 categories:

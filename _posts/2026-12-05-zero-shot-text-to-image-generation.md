@@ -1,5 +1,6 @@
 ---
 title: "Zero-Shot Text-to-Image Generation"
+seo_title: "DALL·E 논문 리뷰: 제로샷 텍스트-이미지 생성의 원리"
 date: 2026-12-05 10:00:00 +0900
 permalink: /posts/zero-shot-text-to-image-generation/
 categories:

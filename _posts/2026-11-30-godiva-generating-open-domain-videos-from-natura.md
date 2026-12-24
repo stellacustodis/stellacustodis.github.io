@@ -1,5 +1,6 @@
 ---
 title: "GODIVA: Generating Open-DomaIn Videos from nAtural Descriptions"
+seo_title: "GODIVA 논문 리뷰: 자연어 설명으로 비디오 생성하기"
 date: 2026-11-30 03:51:36 +0900
 permalink: /posts/godiva-generating-open-domain-videos-from-natura/
 categories:

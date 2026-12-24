@@ -1,5 +1,6 @@
 ---
 title: "Planting a SEED of Vision in Large Language Model"
+seo_title: "SEED 논문 리뷰: LLM이 읽고 쓰는 이미지 토크나이저"
 date: 2026-11-29 03:12:26 +0900
 permalink: /posts/planting-a-seed-of-vision-in-large-language-mode/
 categories:

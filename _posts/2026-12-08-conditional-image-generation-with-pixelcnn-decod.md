@@ -1,5 +1,6 @@
 ---
 title: "Conditional Image Generation with PixelCNN Decoders"
+seo_title: "Gated PixelCNN 논문 리뷰: 조건부 이미지 생성과 게이트 합성곱"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/conditional-image-generation-with-pixelcnn-decod/
 categories:

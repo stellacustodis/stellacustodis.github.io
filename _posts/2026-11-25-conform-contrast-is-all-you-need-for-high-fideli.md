@@ -1,5 +1,6 @@
 ---
 title: "CONFORM: Contrast is All You Need For High-Fidelity Text-to-Image Diffusion Models"
+seo_title: "CONFORM 논문 리뷰: 대조 손실로 텍스트-이미지 정합 높이기"
 date: 2026-11-25 22:37:53 +0900
 permalink: /posts/conform-contrast-is-all-you-need-for-high-fideli/
 categories:

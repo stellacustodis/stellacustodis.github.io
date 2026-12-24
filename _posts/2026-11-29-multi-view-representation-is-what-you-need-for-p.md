@@ -1,5 +1,6 @@
 ---
 title: "MULTI-VIEW REPRESENTATION IS WHAT YOU NEED FOR POINT-CLOUD PRE-TRAINING"
+seo_title: "MVNet 논문 리뷰: 다중 시점 표현으로 점군 사전학습하기"
 date: 2026-11-29 00:17:59 +0900
 permalink: /posts/multi-view-representation-is-what-you-need-for-p/
 categories:

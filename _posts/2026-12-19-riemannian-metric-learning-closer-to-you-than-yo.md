@@ -1,5 +1,6 @@
 ---
 title: "Riemannian Metric Learning: Closer to You than You Imagine"
+seo_title: "리만 계량 학습 논문 리뷰: 거리 계량 학습의 일반화"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/riemannian-metric-learning-closer-to-you-than-yo/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Learning Transferable Visual Models From Natural Language Supervision"
+seo_title: "CLIP 논문 리뷰: 제로샷 분류와 프롬프트 앙상블, 강건성 실험"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/transferable-visual-models-from-natural-language/
 categories:

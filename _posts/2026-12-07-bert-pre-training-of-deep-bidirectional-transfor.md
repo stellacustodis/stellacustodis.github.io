@@ -1,5 +1,6 @@
 ---
 title: "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+seo_title: "BERT 논문 리뷰: 양방향 Transformer 사전학습과 미세조정"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/bert-pre-training-of-deep-bidirectional-transfor/
 categories:

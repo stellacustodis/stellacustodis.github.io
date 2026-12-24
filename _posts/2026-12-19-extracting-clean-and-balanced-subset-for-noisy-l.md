@@ -1,5 +1,6 @@
 ---
 title: "Extracting Clean and Balanced Subset for Noisy Long-tailed Classification"
+seo_title: "롱테일 노이즈 레이블 논문 리뷰: 최적 수송으로 깨끗한 표본 고르기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/extracting-clean-and-balanced-subset-for-noisy-l/
 categories:

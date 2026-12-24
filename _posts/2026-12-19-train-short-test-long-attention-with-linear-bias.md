@@ -1,5 +1,6 @@
 ---
 title: "Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation"
+seo_title: "ALiBi 논문 리뷰: 짧게 학습하고 길게 쓰는 위치 인코딩"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/train-short-test-long-attention-with-linear-bias/
 categories:

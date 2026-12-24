@@ -1,5 +1,6 @@
 ---
 title: "NICE: Non-linear Independent Components Estimation"
+seo_title: "NICE 논문 리뷰: 덧셈 결합층으로 만든 가역 생성 모델"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/nice-non-linear-independent-components-estimatio/
 categories:

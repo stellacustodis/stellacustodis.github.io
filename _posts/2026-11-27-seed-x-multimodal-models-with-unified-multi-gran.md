@@ -1,5 +1,6 @@
 ---
 title: "SEED-X: Multimodal Models with Unified Multi-granularity Comprehension and Generation"
+seo_title: "SEED-X 논문 리뷰: 여러 해상도로 이해하고 생성하는 멀티모달 모델"
 date: 2026-11-27 10:23:22 +0900
 permalink: /posts/seed-x-multimodal-models-with-unified-multi-gran/
 categories:

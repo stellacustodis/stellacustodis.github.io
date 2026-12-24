@@ -1,5 +1,6 @@
 ---
 title: "Beyond First-Order Tweedie: Solving Inverse Problems using Latent Diffusion"
+seo_title: "STSL 논문 리뷰: 잠재 확산으로 역문제를 푸는 2차 Tweedie 근사"
 date: 2026-11-26 03:16:24 +0900
 permalink: /posts/beyond-first-order-tweedie-solving-inverse-probl/
 categories:

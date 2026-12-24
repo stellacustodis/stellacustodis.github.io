@@ -1,5 +1,6 @@
 ---
 title: "SpatialCrafter: Unleashing the Imagination of Video Diffusion Models for Scene Reconstruction from Limited Observations"
+seo_title: "SpatialCrafter 논문 리뷰: 비디오 확산으로 적은 사진에서 장면 복원"
 date: 2026-11-25 17:05:48 +0900
 permalink: /posts/spatialcrafter-unleashing-the-imagination-of-vid/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Diffusion Model Patching via Mixture-of-Prompts"
+seo_title: "DMP 논문 리뷰: 프롬프트 혼합으로 수렴한 확산 모델 개선하기"
 date: 2026-11-23 00:00:00 +0900
 permalink: /posts/diffusion-model-patching-via-mixture-of-prompts/
 categories:

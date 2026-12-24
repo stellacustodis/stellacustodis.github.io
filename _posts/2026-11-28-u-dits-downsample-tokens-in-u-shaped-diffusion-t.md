@@ -1,5 +1,6 @@
 ---
 title: "U-DiTs: Downsample Tokens in U-Shaped Diffusion Transformers"
+seo_title: "U-DiT 논문 리뷰: 토큰 다운샘플링을 더한 U자형 확산 Transformer"
 date: 2026-11-28 07:32:44 +0900
 permalink: /posts/u-dits-downsample-tokens-in-u-shaped-diffusion-t/
 categories:

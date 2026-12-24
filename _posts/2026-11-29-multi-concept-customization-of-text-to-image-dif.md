@@ -1,5 +1,6 @@
 ---
 title: "Multi-Concept Customization of Text-to-Image Diffusion"
+seo_title: "Custom Diffusion 논문 리뷰: 여러 개념을 함께 개인화하기"
 date: 2026-11-29 00:27:13 +0900
 permalink: /posts/multi-concept-customization-of-text-to-image-dif/
 categories:

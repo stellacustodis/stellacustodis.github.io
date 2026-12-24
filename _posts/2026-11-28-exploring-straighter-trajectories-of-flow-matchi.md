@@ -1,5 +1,6 @@
 ---
 title: "Straighter Flow Matching via a Diffusion-Based Coupling Prior"
+seo_title: "StraightFM 논문 리뷰: 확산 모델 짝짓기로 더 곧은 플로 매칭"
 date: 2026-11-28 14:42:37 +0900
 permalink: /posts/exploring-straighter-trajectories-of-flow-matchi/
 categories:

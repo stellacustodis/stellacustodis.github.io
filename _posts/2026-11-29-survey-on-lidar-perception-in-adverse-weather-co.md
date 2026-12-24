@@ -1,5 +1,6 @@
 ---
 title: "Survey on LiDAR Perception in Adverse Weather Conditions"
+seo_title: "LiDAR 악천후 인지 서베이 논문 리뷰: 비·안개·눈 대응 연구"
 date: 2026-11-29 21:20:02 +0900
 permalink: /posts/survey-on-lidar-perception-in-adverse-weather-co/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "PointGrow: Autoregressively Learned Point Cloud Generation with Self-Attention"
+seo_title: "PointGrow 논문 리뷰: 점을 하나씩 그리는 자기회귀 점군 생성"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/pointgrow-autoregressively-learned-point-cloud-g/
 categories:

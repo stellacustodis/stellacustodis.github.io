@@ -1,5 +1,6 @@
 ---
 title: "3D Diffuser Actor: Policy Diffusion with 3D Scene Representations"
+seo_title: "3D Diffuser Actor 논문 리뷰: 3D 장면으로 로봇 궤적 생성하기"
 date: 2026-11-24 01:39:41 +0900
 permalink: /posts/3d-diffuser-actor-policy-diffusion-with-3d-scene/
 categories:

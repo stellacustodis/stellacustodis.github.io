@@ -1,5 +1,6 @@
 ---
 title: "LLaMA: Open and Efficient Foundation Language Models"
+seo_title: "LLaMA 논문 리뷰: 추론 효율을 노린 7B~65B 공개 언어 모델"
 date: 2026-11-28 22:56:05 +0900
 permalink: /posts/llama-open-and-efficient-foundation-language-mod/
 categories:

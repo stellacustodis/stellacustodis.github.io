@@ -1,5 +1,6 @@
 ---
 title: "Minority-Focused Text-to-Image Generation via Prompt Optimization"
+seo_title: "MinorityPrompt 논문 리뷰: 드문 특징을 끌어내는 이미지 생성"
 date: 2026-11-25 10:21:08 +0900
 permalink: /posts/minority-focused-text-to-image-generation-via-pr/
 categories:

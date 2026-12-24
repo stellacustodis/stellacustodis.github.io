@@ -1,5 +1,6 @@
 ---
 title: "ViNT: A Foundation Model for Visual Navigation"
+seo_title: "ViNT 논문 리뷰: 여러 로봇에 쓰는 시각 주행 기반 모델"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/vint-a-foundation-model-for-visual-navigation/
 categories:

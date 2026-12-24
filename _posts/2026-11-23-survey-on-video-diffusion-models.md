@@ -1,5 +1,6 @@
 ---
 title: "A Survey on Video Diffusion Models"
+seo_title: "비디오 확산 모델 서베이 논문 리뷰: 영상 생성·제어와 평가"
 date: 2026-11-23 12:31:26 +0900
 permalink: /posts/survey-on-video-diffusion-models/
 categories:

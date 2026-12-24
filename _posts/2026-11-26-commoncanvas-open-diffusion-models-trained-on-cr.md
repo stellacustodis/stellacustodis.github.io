@@ -1,5 +1,6 @@
 ---
 title: "CommonCanvas: Open Diffusion Models Trained on Creative-Commons Images"
+seo_title: "CommonCanvas 논문 리뷰: CC 라이선스 이미지로 학습한 확산 모델"
 date: 2026-11-26 03:50:22 +0900
 permalink: /posts/commoncanvas-open-diffusion-models-trained-on-cr/
 categories:

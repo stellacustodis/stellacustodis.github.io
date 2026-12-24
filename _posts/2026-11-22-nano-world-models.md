@@ -1,5 +1,6 @@
 ---
 title: "Nano World Models: A Minimalist Implementation of Future Video Prediction"
+seo_title: "NanoWM 논문 리뷰: 확산 포싱으로 만드는 작은 월드 모델"
 date: 2026-11-22 22:13:03 +0900
 permalink: /posts/nano-world-models/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Chameleon: Mixed-Modal Early-Fusion Foundation Models"
+seo_title: "Chameleon 논문 리뷰: 이미지와 텍스트를 한 토큰 시퀀스로 학습"
 date: 2026-11-23 14:07:10 +0900
 permalink: /posts/chameleon-mixed-modal-early-fusion-foundation-mo/
 categories:

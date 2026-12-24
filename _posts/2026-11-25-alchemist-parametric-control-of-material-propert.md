@@ -1,5 +1,6 @@
 ---
 title: "Alchemist: Parametric Control of Material Properties with Diffusion Models"
+seo_title: "Alchemist 논문 리뷰: 사진 속 물체의 재질을 확산 모델로 조절하기"
 date: 2026-11-25 21:24:14 +0900
 permalink: /posts/alchemist-parametric-control-of-material-propert/
 categories:

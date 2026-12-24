@@ -1,5 +1,6 @@
 ---
 title: "SwapAnything: Enabling Arbitrary Object Swapping in Personalized Image Editing"
+seo_title: "SwapAnything 논문 리뷰: 사진 속 물체를 원하는 물체로 바꾸기"
 date: 2026-11-25 17:15:35 +0900
 permalink: /posts/swapanything-enabling-arbitrary-object-swapping/
 categories:

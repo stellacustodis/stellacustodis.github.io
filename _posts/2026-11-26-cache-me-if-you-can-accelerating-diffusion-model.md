@@ -1,5 +1,6 @@
 ---
 title: "Cache Me if You Can: Accelerating Diffusion Models through Block Caching"
+seo_title: "Block Caching 논문 리뷰: 블록 재사용으로 확산 모델 가속하기"
 date: 2026-11-26 03:22:18 +0900
 permalink: /posts/cache-me-if-you-can-accelerating-diffusion-model/
 categories:

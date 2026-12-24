@@ -1,5 +1,6 @@
 ---
 title: "Point Transformer"
+seo_title: "Point Transformer 논문 리뷰: 벡터 어텐션으로 3D 점군 처리"
 date: 2026-12-05 10:00:00 +0900
 permalink: /posts/point-transformer/
 categories:

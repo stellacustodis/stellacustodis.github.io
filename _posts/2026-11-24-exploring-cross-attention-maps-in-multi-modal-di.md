@@ -1,5 +1,6 @@
 ---
 title: "Exploring Cross-Attention Maps in Multi-modal Diffusion Transformers for Training-Free Semantic Segmentation"
+seo_title: "MM-DiT 교차 어텐션 논문 리뷰: 학습 없이 하는 의미 분할"
 date: 2026-11-24 05:11:33 +0900
 permalink: /posts/exploring-cross-attention-maps-in-multi-modal-di/
 categories:

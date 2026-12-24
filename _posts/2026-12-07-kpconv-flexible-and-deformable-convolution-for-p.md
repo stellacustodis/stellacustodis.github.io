@@ -1,5 +1,6 @@
 ---
 title: "KPConv: Flexible and Deformable Convolution for Point Clouds"
+seo_title: "KPConv 논문 리뷰: 커널점으로 하는 점군 합성곱"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/kpconv-flexible-and-deformable-convolution-for-p/
 categories:

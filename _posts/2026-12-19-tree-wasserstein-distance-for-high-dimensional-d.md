@@ -1,5 +1,6 @@
 ---
 title: "Tree-Wasserstein Distance for High Dimensional Data with a Latent Feature Hierarchy"
+seo_title: "Tree-Wasserstein 거리 논문 리뷰: 특징 계층으로 고차원 데이터 비교"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/tree-wasserstein-distance-for-high-dimensional-d/
 categories:

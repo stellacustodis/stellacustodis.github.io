@@ -1,5 +1,6 @@
 ---
 title: "ShapeNet: An Information-Rich 3D Model Repository"
+seo_title: "ShapeNet 논문 리뷰: 3D 모델 데이터셋의 구성과 주석"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/shapenet-an-information-rich-3d-model-repository/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Flow++: Improving Flow-Based Generative Models with Variational Dequantization and Architecture Design"
+seo_title: "Flow++ 논문 리뷰: 변분 디퀀타이제이션으로 개선한 흐름 모델"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/flow-improving-flow-based-generative-models-with/
 categories:

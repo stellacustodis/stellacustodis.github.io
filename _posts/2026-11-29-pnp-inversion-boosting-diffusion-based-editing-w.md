@@ -1,5 +1,6 @@
 ---
 title: "PnP Inversion: Boosting Diffusion-based Editing with 3 Lines of Code"
+seo_title: "PnP Inversion 논문 리뷰: 코드 세 줄로 개선하는 확산 편집"
 date: 2026-11-29 04:07:42 +0900
 permalink: /posts/pnp-inversion-boosting-diffusion-based-editing-w/
 categories:

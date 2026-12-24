@@ -1,5 +1,6 @@
 ---
 title: "DIFFUSION-BASED IMAGE TRANSLATION USING DISENTANGLED STYLE AND CONTENT REPRESENTATION"
+seo_title: "DiffuseIT 논문 리뷰: 스타일과 내용을 분리한 이미지 변환"
 date: 2026-11-29 22:51:02 +0900
 permalink: /posts/diffusion-based-image-translation-using-disentan/
 categories:

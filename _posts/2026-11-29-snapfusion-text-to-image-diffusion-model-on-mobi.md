@@ -1,5 +1,6 @@
 ---
 title: "SnapFusion: Text-to-Image Diffusion Model on Mobile Devices within Two Seconds"
+seo_title: "SnapFusion 논문 리뷰: 모바일에서 2초 안에 이미지 생성하기"
 date: 2026-11-29 20:54:13 +0900
 permalink: /posts/snapfusion-text-to-image-diffusion-model-on-mobi/
 categories:

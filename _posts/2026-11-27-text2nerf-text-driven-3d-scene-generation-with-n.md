@@ -1,5 +1,6 @@
 ---
 title: "Text2NeRF: Text-Driven 3D Scene Generation With Neural Radiance Fields"
+seo_title: "Text2NeRF 논문 리뷰: 텍스트로 NeRF 3D 장면 만들기"
 date: 2026-11-27 14:58:53 +0900
 permalink: /posts/text2nerf-text-driven-3d-scene-generation-with-n/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "MVDiffusion: Enabling Holistic Multi-view Image Generation with Correspondence-Aware Diffusion"
+seo_title: "MVDiffusion 논문 리뷰: 픽셀 대응으로 일관된 다중 시점 생성"
 date: 2026-11-29 01:23:45 +0900
 permalink: /posts/mvdiffusion-enabling-holistic-multi-view-image-g/
 categories:

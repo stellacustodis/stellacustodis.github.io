@@ -1,5 +1,6 @@
 ---
 title: "NeuSDFusion: A Spatial-Aware Generative Model for 3D Shape Completion, Reconstruction, and Generation"
+seo_title: "NeuSDFusion 논문 리뷰: 세 평면과 잠재 확산으로 3D 형상 생성·완성"
 date: 2026-11-25 10:52:25 +0900
 permalink: /posts/neusdfusion-a-spatial-aware-generative-model-for/
 categories:

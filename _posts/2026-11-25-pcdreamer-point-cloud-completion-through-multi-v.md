@@ -1,5 +1,6 @@
 ---
 title: "PCDreamer: Point Cloud Completion Through Multi-view Diffusion Priors"
+seo_title: "PCDreamer 논문 리뷰: 다중 시점 확산으로 점군 완성하기"
 date: 2026-11-25 11:34:00 +0900
 permalink: /posts/pcdreamer-point-cloud-completion-through-multi-v/
 categories:

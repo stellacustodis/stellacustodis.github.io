@@ -1,5 +1,6 @@
 ---
 title: "Point·E: A System for Generating 3D Point Clouds from Complex Prompts"
+seo_title: "Point·E 논문 리뷰: 텍스트에서 3D 점군 빠르게 만들기"
 date: 2026-11-30 01:22:36 +0900
 permalink: /posts/point-e-a-system-for-generating-3d-point-clouds/
 categories:

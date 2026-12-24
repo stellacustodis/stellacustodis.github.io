@@ -1,5 +1,6 @@
 ---
 title: "COMPC: COMPLETING A 3D POINT CLOUD WITH 2D DIFFUSION PRIORS"
+seo_title: "ComPC 논문 리뷰: 2D 확산 모델로 3D 점군 완성하기"
 date: 2026-11-26 03:58:29 +0900
 permalink: /posts/compc-completing-a-3d-point-cloud-with-2d-diffus/
 categories:

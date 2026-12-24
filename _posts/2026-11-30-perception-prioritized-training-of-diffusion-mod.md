@@ -1,5 +1,6 @@
 ---
 title: "Perception Prioritized Training of Diffusion Models"
+seo_title: "P2 가중치 논문 리뷰: 지각을 우선하는 확산 모델 학습"
 date: 2026-11-30 00:59:41 +0900
 permalink: /posts/perception-prioritized-training-of-diffusion-mod/
 categories:

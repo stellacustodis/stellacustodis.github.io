@@ -1,5 +1,6 @@
 ---
 title: "Collaborative Score Distillation for Consistent Visual Synthesis"
+seo_title: "Collaborative Score Distillation 논문 리뷰: 일관된 영상·3D 편집"
 date: 2026-11-28 11:36:06 +0900
 permalink: /posts/collaborative-score-distillation-for-consistent/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Exploring Plain Vision Transformer Backbones for Object Detection"
+seo_title: "ViTDet 논문 리뷰: 평범한 ViT를 객체 검출 백본으로 쓰기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/exploring-plain-vision-transformer-backbones-for/
 categories:

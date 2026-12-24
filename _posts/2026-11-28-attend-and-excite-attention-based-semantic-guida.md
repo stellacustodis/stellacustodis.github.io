@@ -1,5 +1,6 @@
 ---
 title: "Attend-and-Excite: Attention-Based Semantic Guidance for Text-to-Image Diffusion Models"
+seo_title: "Attend-and-Excite 논문 리뷰: 어텐션 보정으로 누락된 대상 살리기"
 date: 2026-11-28 10:35:34 +0900
 permalink: /posts/attend-and-excite-attention-based-semantic-guida/
 categories:

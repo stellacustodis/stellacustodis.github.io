@@ -1,5 +1,6 @@
 ---
 title: "CompoDiff: Versatile Composed Image Retrieval With Latent Diffusion"
+seo_title: "CompoDiff 논문 리뷰: 잠재 확산으로 하는 합성 이미지 검색"
 date: 2026-11-26 04:03:14 +0900
 permalink: /posts/compodiff-versatile-composed-image-retrieval-wit/
 categories:

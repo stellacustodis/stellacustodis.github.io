@@ -1,5 +1,6 @@
 ---
 title: "Riemannian Score-Based Generative Modelling"
+seo_title: "리만 스코어 생성 모델 논문 리뷰: 다양체 위의 확산"
 date: 2026-11-30 01:47:43 +0900
 permalink: /posts/riemannian-score-based-generative-modelling/
 categories:

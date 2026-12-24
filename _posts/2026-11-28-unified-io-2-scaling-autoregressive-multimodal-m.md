@@ -1,5 +1,6 @@
 ---
 title: "Unified-IO 2: Scaling Autoregressive Multimodal Models with Vision, Language, Audio, and Action"
+seo_title: "Unified-IO 2 논문 리뷰: 이미지·언어·오디오·행동 통합 모델"
 date: 2026-11-28 07:45:31 +0900
 permalink: /posts/unified-io-2-scaling-autoregressive-multimodal-m/
 categories:

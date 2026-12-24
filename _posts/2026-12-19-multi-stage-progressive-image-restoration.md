@@ -1,5 +1,6 @@
 ---
 title: "Multi-Stage Progressive Image Restoration"
+seo_title: "MPRNet 논문 리뷰: 세 단계로 나눠 푸는 이미지 복원"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/multi-stage-progressive-image-restoration/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Diffusion Models Without Attention"
+seo_title: "DiffuSSM 논문 리뷰: 어텐션 없이 상태 공간 모델로 확산하기"
 date: 2026-11-26 00:05:37 +0900
 permalink: /posts/diffusion-models-without-attention/
 categories:

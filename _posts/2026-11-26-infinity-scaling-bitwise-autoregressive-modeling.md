@@ -1,5 +1,6 @@
 ---
 title: "Infinity∞: Scaling Bitwise AutoRegressive Modeling for High-Resolution Image Synthesis"
+seo_title: "Infinity 논문 리뷰: 비트 단위 자기회귀로 고해상도 이미지 생성"
 date: 2026-11-26 10:51:05 +0900
 permalink: /posts/infinity-scaling-bitwise-autoregressive-modeling/
 categories:

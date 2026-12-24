@@ -1,5 +1,6 @@
 ---
 title: "SCPNet: Semantic Scene Completion on Point Cloud"
+seo_title: "SCPNet 논문 리뷰: LiDAR 한 프레임으로 의미 장면 완성"
 date: 2026-11-29 20:55:29 +0900
 permalink: /posts/scpnet-semantic-scene-completion-on-point-cloud/
 categories:

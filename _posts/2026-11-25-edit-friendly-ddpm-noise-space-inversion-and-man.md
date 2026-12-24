@@ -1,5 +1,6 @@
 ---
 title: "An Edit Friendly DDPM Noise Space: Inversion and Manipulations"
+seo_title: "Edit Friendly DDPM 논문 리뷰: 편집하기 좋은 노이즈 공간 역변환"
 date: 2026-11-25 21:41:36 +0900
 permalink: /posts/edit-friendly-ddpm-noise-space-inversion-and-man/
 categories:

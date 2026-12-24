@@ -1,5 +1,6 @@
 ---
 title: "LoMOE: Localized Multi-Object Editing via Diffusion"
+seo_title: "LoMOE 논문 리뷰: 여러 객체를 한 번에 바꾸는 확산 편집"
 date: 2026-11-26 13:58:02 +0900
 permalink: /posts/lomoe-localized-multi-object-editing-via-multi-d/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Distilling Diffusion Models to Efficient 3D LiDAR Scene Completion"
+seo_title: "ScoreLiDAR 논문 리뷰: 증류로 빨라진 3D LiDAR 장면 완성"
 date: 2026-11-24 03:58:53 +0900
 permalink: /posts/distilling-diffusion-models-to-efficient-3d-lida/
 categories:

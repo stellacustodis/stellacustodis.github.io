@@ -1,5 +1,6 @@
 ---
 title: "Convolution in the Cloud: Learning Deformable Kernels in 3D Graph Convolution Networks for Point Cloud Analysis"
+seo_title: "3D-GCN 논문 리뷰: 변형 가능한 커널로 점군 합성곱하기"
 date: 2026-12-05 10:00:00 +0900
 permalink: /posts/convolution-in-the-cloud-learning-deformable-ker/
 categories:

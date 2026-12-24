@@ -1,5 +1,6 @@
 ---
 title: "Llama 2: Open Foundation and Fine-Tuned Chat Models"
+seo_title: "Llama 2 논문 리뷰: 사전학습부터 Chat 모델의 RLHF까지"
 date: 2026-11-28 23:19:07 +0900
 permalink: /posts/llama-2-open-foundation-and-fine-tuned-chat-mode/
 categories:

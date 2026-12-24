@@ -1,5 +1,6 @@
 ---
 title: "Generalizing from a Few Examples: A Survey on Few-shot Learning"
+seo_title: "퓨샷 학습 서베이 논문 리뷰: 데이터·모델·알고리즘 관점의 분류"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/generalizing-from-a-few-examples-a-survey-on-few/
 categories:

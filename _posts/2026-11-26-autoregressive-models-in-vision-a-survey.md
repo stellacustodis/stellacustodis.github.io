@@ -1,5 +1,6 @@
 ---
 title: "Autoregressive Models in Vision: A Survey"
+seo_title: "시각 자기회귀 모델 서베이 논문 리뷰: 픽셀·토큰·스케일 예측 비교"
 date: 2026-11-26 03:03:59 +0900
 permalink: /posts/autoregressive-models-in-vision-a-survey/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Balancing Act: Distribution-Guided Debiasing in Diffusion Models"
+seo_title: "확산 모델 편향 완화 논문 리뷰: 목표 속성 분포로 생성 유도하기"
 date: 2026-11-25 22:11:16 +0900
 permalink: /posts/balancing-act-distribution-guided-debiasing-in-d/
 categories:

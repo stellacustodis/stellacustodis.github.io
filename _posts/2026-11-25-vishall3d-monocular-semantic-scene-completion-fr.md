@@ -1,5 +1,6 @@
 ---
 title: "VisHall3D: Monocular Semantic Scene Completion from Reconstructing the Visible Regions to Hallucinating the Invisible Regions"
+seo_title: "VisHall3D 논문 리뷰: 보이는 영역부터 채우는 단안 3D 장면 완성"
 date: 2026-11-25 18:12:45 +0900
 permalink: /posts/vishall3d-monocular-semantic-scene-completion-fr/
 categories:

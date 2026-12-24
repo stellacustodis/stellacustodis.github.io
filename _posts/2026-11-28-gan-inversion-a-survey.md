@@ -1,5 +1,6 @@
 ---
 title: "GAN Inversion: A Survey"
+seo_title: "GAN 역변환 서베이 논문 리뷰: 실제 이미지를 잠재 코드로 옮기기"
 date: 2026-11-28 15:17:42 +0900
 permalink: /posts/gan-inversion-a-survey/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Neural Discrete Representation Learning"
+seo_title: "VQ-VAE 논문 리뷰: 코드북으로 배우는 이산 잠재 표현"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/neural-discrete-representation-learning/
 categories:

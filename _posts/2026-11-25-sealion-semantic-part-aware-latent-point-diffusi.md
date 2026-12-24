@@ -1,5 +1,6 @@
 ---
 title: "SeaLion: Semantic Part-Aware Latent Point Diffusion Models for 3D Generation"
+seo_title: "SeaLion 논문 리뷰: 파트 분할까지 함께 하는 3D 점군 생성"
 date: 2026-11-25 16:29:31 +0900
 permalink: /posts/sealion-semantic-part-aware-latent-point-diffusi/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "ProxEdit: Improving Tuning-Free Real Image Editing with Proximal Guidance"
+seo_title: "ProxEdit 논문 리뷰: 튜닝 없이 실제 이미지 편집하기"
 date: 2026-11-26 00:00:00 +0900
 permalink: /posts/proxedit-improving-tuning-free-real-image-editin/
 categories:

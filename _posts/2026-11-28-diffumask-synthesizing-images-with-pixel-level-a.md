@@ -1,5 +1,6 @@
 ---
 title: "DiffuMask: Synthesizing Images with Pixel-level Annotations for Semantic Segmentation Using Diffusion Models"
+seo_title: "DiffuMask 논문 리뷰: 확산 모델로 의미 분할 학습 데이터 만들기"
 date: 2026-11-28 12:27:42 +0900
 permalink: /posts/diffumask-synthesizing-images-with-pixel-level-a/
 categories:

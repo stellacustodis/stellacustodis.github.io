@@ -1,5 +1,6 @@
 ---
 title: "MIGC: Multi-Instance Generation Controller for Text-to-Image Synthesis"
+seo_title: "MIGC 논문 리뷰: 여러 객체의 위치와 속성을 제어하는 이미지 생성"
 date: 2026-11-26 14:48:34 +0900
 permalink: /posts/migc-multi-instance-generation-controller-for-te/
 categories:

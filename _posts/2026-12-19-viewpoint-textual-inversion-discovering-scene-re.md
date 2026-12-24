@@ -1,5 +1,6 @@
 ---
 title: "Viewpoint Textual Inversion: Discovering Scene Representations and 3D View Control in 2D Diffusion Models"
+seo_title: "ViewNeTI 논문 리뷰: 단어 임베딩에서 3D 시점 토큰 찾기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/viewpoint-textual-inversion-discovering-scene-re/
 categories:

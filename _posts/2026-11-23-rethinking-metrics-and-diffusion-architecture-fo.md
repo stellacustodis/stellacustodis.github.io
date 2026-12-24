@@ -1,5 +1,6 @@
 ---
 title: "Rethinking Metrics and Diffusion Architecture for 3D Point Cloud Generation"
+seo_title: "DiPT 논문 리뷰: 3D 점군 생성 평가지표와 확산 구조 다시 보기"
 date: 2026-11-23 07:52:04 +0900
 permalink: /posts/rethinking-metrics-and-diffusion-architecture-fo/
 categories:

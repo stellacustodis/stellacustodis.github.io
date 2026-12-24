@@ -1,5 +1,6 @@
 ---
 title: "DiffMorpher: Unleashing the Capability of Diffusion Models for Image Morphing"
+seo_title: "DiffMorpher 논문 리뷰: LoRA 보간으로 만드는 이미지 모핑"
 date: 2026-11-25 23:56:48 +0900
 permalink: /posts/diffmorpher-unleashing-the-capability-of-diffusi/
 categories:

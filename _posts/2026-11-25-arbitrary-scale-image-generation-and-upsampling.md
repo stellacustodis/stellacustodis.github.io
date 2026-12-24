@@ -1,5 +1,6 @@
 ---
 title: "Arbitrary-Scale Image Generation and Upsampling using Latent Diffusion Model and Implicit Neural Decoder"
+seo_title: "임의 배율 이미지 생성 논문 리뷰: 잠재 확산과 좌표별 디코더"
 date: 2026-11-25 22:00:11 +0900
 permalink: /posts/arbitrary-scale-image-generation-and-upsampling/
 categories:

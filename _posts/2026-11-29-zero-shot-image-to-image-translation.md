@@ -1,5 +1,6 @@
 ---
 title: "Zero-shot Image-to-Image Translation"
+seo_title: "pix2pix-zero 논문 리뷰: 학습 없이 하는 이미지 변환"
 date: 2026-11-29 22:13:14 +0900
 permalink: /posts/zero-shot-image-to-image-translation/
 categories:

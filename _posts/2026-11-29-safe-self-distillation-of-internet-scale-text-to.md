@@ -1,5 +1,6 @@
 ---
 title: "Towards Safe Self-Distillation of Internet-Scale Text-to-Image Diffusion Models"
+seo_title: "SDD 논문 리뷰: Stable Diffusion에서 유해 개념 지우기"
 date: 2026-11-29 21:45:30 +0900
 permalink: /posts/safe-self-distillation-of-internet-scale-text-to/
 categories:

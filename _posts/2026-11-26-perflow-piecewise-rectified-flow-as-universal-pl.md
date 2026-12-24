@@ -1,5 +1,6 @@
 ---
 title: "PeRFlow: Piecewise Rectified Flow as Universal Plug-and-Play Accelerator"
+seo_title: "PeRFlow 논문 리뷰: 구간별 직선화로 확산 모델 가속하기"
 date: 2026-11-26 16:32:43 +0900
 permalink: /posts/perflow-piecewise-rectified-flow-as-universal-pl/
 categories:

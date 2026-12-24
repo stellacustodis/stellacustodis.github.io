@@ -1,5 +1,6 @@
 ---
 title: "Data Collection and Quality Challenges for Deep Learning"
+seo_title: "딥러닝 데이터 품질 논문 리뷰: 수집부터 정제와 강건 학습까지"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/data-collection-and-quality-challenges-for-deep/
 categories:

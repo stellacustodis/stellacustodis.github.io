@@ -1,5 +1,6 @@
 ---
 title: "Visual Prompt Tuning"
+seo_title: "Visual Prompt Tuning 논문 리뷰: 프롬프트만 학습하는 ViT 튜닝"
 date: 2026-12-01 00:00:00 +0900
 permalink: /posts/visual-prompt-tuning/
 categories:

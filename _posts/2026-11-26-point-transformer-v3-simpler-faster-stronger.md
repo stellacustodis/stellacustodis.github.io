@@ -1,5 +1,6 @@
 ---
 title: "Point Transformer V3: Simpler, Faster, Stronger"
+seo_title: "Point Transformer V3 논문 리뷰: 점군 직렬화로 단순하고 빠르게"
 date: 2026-11-26 17:53:26 +0900
 permalink: /posts/point-transformer-v3-simpler-faster-stronger/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Image Transformer"
+seo_title: "Image Transformer 논문 리뷰: 국소 어텐션으로 픽셀 생성하기"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/image-transformer/
 categories:

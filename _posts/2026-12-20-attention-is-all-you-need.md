@@ -1,5 +1,6 @@
 ---
 title: "Attention Is All You Need"
+seo_title: "Attention Is All You Need 논문 리뷰: Transformer 구조와 수식"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/attention-is-all-you-need/
 categories:

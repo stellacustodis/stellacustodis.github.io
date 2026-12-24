@@ -1,5 +1,6 @@
 ---
 title: "Analyzing and Improving the Training Dynamics of Diffusion Models"
+seo_title: "EDM2 논문 리뷰: 확산 모델의 학습 동역학과 사후 EMA"
 date: 2026-11-25 21:48:57 +0900
 permalink: /posts/analyzing-and-improving-the-training-dynamics-of/
 categories:

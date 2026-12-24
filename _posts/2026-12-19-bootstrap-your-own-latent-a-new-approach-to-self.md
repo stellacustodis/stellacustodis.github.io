@@ -1,5 +1,6 @@
 ---
 title: "Bootstrap Your Own Latent: A New Approach to Self-Supervised Learning"
+seo_title: "BYOL 논문 리뷰: 음성 쌍 없이 배우는 자기지도 학습"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/bootstrap-your-own-latent-a-new-approach-to-self/
 categories:

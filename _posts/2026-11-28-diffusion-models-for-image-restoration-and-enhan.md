@@ -1,5 +1,6 @@
 ---
 title: "Diffusion Models for Image Restoration and Enhancement: A Comprehensive Survey"
+seo_title: "확산 기반 이미지 복원 서베이 논문 리뷰: 방법과 벤치마크 비교"
 date: 2026-11-28 13:16:32 +0900
 permalink: /posts/diffusion-models-for-image-restoration-and-enhan/
 categories:

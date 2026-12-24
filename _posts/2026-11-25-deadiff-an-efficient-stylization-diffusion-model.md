@@ -1,5 +1,6 @@
 ---
 title: "DEADiff: An Efficient Stylization Diffusion Model with Disentangled Representations"
+seo_title: "DEADiff 논문 리뷰: 스타일과 의미를 분리한 이미지 스타일화"
 date: 2026-11-25 23:14:12 +0900
 permalink: /posts/deadiff-an-efficient-stylization-diffusion-model/
 categories:

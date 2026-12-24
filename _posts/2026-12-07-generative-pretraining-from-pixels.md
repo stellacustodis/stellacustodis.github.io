@@ -1,5 +1,6 @@
 ---
 title: "Generative Pretraining from Pixels"
+seo_title: "iGPT 논문 리뷰: 픽셀 예측만으로 이미지 표현 학습하기"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/generative-pretraining-from-pixels/
 categories:

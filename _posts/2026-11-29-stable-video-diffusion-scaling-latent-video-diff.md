@@ -1,5 +1,6 @@
 ---
 title: "Stable Video Diffusion: Scaling Latent Video Diffusion Models to Large Datasets"
+seo_title: "Stable Video Diffusion 논문 리뷰: 데이터 선별로 키운 비디오 생성"
 date: 2026-11-29 20:58:39 +0900
 permalink: /posts/stable-video-diffusion-scaling-latent-video-diff/
 categories:

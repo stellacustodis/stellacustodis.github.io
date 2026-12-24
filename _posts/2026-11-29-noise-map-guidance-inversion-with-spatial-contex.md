@@ -1,5 +1,6 @@
 ---
 title: "NOISE MAP GUIDANCE: INVERSION WITH SPATIAL CONTEXT FOR REAL IMAGE EDITING"
+seo_title: "Noise Map Guidance 논문 리뷰: 공간 문맥을 살린 이미지 역변환"
 date: 2026-11-29 01:26:31 +0900
 permalink: /posts/noise-map-guidance-inversion-with-spatial-contex/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Understanding Diffusion Models: A Unified Perspective"
+seo_title: "확산 모델 통합 해설 논문 리뷰: VAE에서 스코어·가이던스까지"
 date: 2026-11-30 02:23:19 +0900
 permalink: /posts/understanding-diffusion-models-a-unified-perspec/
 categories:

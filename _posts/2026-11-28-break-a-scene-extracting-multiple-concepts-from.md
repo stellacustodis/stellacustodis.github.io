@@ -1,5 +1,6 @@
 ---
 title: "Break-A-Scene: Extracting Multiple Concepts from a Single Image"
+seo_title: "Break-A-Scene 논문 리뷰: 사진 한 장에서 여러 개념 학습하기"
 date: 2026-11-28 11:19:05 +0900
 permalink: /posts/break-a-scene-extracting-multiple-concepts-from/
 categories:

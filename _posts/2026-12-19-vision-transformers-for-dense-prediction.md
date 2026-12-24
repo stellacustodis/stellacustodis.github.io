@@ -1,5 +1,6 @@
 ---
 title: "Vision Transformers for Dense Prediction"
+seo_title: "DPT 논문 리뷰: ViT로 깊이 추정과 의미 분할하기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/vision-transformers-for-dense-prediction/
 categories:

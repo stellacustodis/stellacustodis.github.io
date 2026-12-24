@@ -1,5 +1,6 @@
 ---
 title: "Planning with Diffusion for Flexible Behavior Synthesis"
+seo_title: "Diffuser 논문 리뷰: 확산 모델로 행동 계획 세우기"
 date: 2026-11-30 01:11:09 +0900
 permalink: /posts/planning-with-diffusion-for-flexible-behavior-sy/
 categories:

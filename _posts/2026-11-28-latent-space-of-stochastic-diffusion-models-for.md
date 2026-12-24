@@ -1,5 +1,6 @@
 ---
 title: "A Latent Space of Stochastic Diffusion Models for Zero-Shot Image Editing and Guidance"
+seo_title: "CycleDiffusion 논문 리뷰: 확률적 확산의 잠재 공간과 제로샷 편집"
 date: 2026-11-28 00:00:00 +0900
 permalink: /posts/latent-space-of-stochastic-diffusion-models-for/
 categories:

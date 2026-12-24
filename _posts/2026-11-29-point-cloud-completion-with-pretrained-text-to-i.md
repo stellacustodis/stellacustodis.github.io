@@ -1,5 +1,6 @@
 ---
 title: "Point-Cloud Completion with Pretrained Text-to-image Diffusion Models"
+seo_title: "SDS-Complete 논문 리뷰: 이미지 확산 모델로 부분 점군 완성하기"
 date: 2026-11-29 19:11:04 +0900
 permalink: /posts/point-cloud-completion-with-pretrained-text-to-i/
 categories:

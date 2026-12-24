@@ -1,5 +1,6 @@
 ---
 title: "Sequential Modeling Enables Scalable Learning for Large Vision Models"
+seo_title: "대형 시각 모델(LVM) 논문 리뷰: 언어 없이 시각 시퀀스로 학습"
 date: 2026-11-27 11:02:39 +0900
 permalink: /posts/sequential-modeling-enables-scalable-learning-fo/
 categories:

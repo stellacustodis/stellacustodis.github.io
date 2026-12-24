@@ -1,5 +1,6 @@
 ---
 title: "FFJORD: Free-form Continuous Dynamics for Scalable Reversible Generative Models"
+seo_title: "FFJORD 논문 리뷰: 구조 제약 없는 연속 정규화 흐름"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/ffjord-free-form-continuous-dynamics-for-scalabl/
 categories:

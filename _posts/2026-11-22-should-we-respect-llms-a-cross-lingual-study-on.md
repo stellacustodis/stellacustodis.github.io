@@ -1,5 +1,6 @@
 ---
 title: "Should We Respect LLMs? A Cross-Lingual Study on the Influence of Prompt Politeness on LLM Performance"
+seo_title: "프롬프트 공손도 논문 리뷰: 영어·중국어·일본어 LLM 성능 비교"
 date: 2026-11-22 23:25:11 +0900
 permalink: /posts/should-we-respect-llms-a-cross-lingual-study-on/
 categories:

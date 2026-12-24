@@ -1,5 +1,6 @@
 ---
 title: "Unsupervised Point Cloud Representation Learning with Deep Neural Networks: A Survey"
+seo_title: "점군 비지도 표현 학습 서베이 논문 리뷰: 네 접근과 전이 효과"
 date: 2026-11-29 22:03:08 +0900
 permalink: /posts/unsupervised-point-cloud-representation-learning/
 categories:

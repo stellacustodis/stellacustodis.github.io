@@ -1,5 +1,6 @@
 ---
 title: "Retinexformer: One-stage Retinex-based Transformer for Low-light Image Enhancement"
+seo_title: "Retinexformer 논문 리뷰: 한 단계 Transformer로 저조도 영상 개선"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/retinexformer-one-stage-retinex-based-transforme/
 categories:

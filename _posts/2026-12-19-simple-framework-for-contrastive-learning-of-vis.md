@@ -1,5 +1,6 @@
 ---
 title: "A Simple Framework for Contrastive Learning of Visual Representations"
+seo_title: "SimCLR 논문 리뷰: 대조 학습의 증강·배치·투영 헤드"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/simple-framework-for-contrastive-learning-of-vis/
 categories:

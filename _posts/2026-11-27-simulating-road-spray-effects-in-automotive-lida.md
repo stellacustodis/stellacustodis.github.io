@@ -1,5 +1,6 @@
 ---
 title: "Simulating Road Spray Effects in Automotive Lidar Sensor Models"
+seo_title: "LiDAR 도로 비산수 논문 리뷰: 젖은 도로 물보라 시뮬레이션"
 date: 2026-11-27 12:31:09 +0900
 permalink: /posts/simulating-road-spray-effects-in-automotive-lida/
 categories:

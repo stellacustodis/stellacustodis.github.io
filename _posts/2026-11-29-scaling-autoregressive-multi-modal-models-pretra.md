@@ -1,5 +1,6 @@
 ---
 title: "Scaling Autoregressive Multi-Modal Models: Pretraining and Instruction Tuning"
+seo_title: "CM3Leon 논문 리뷰: 자기회귀 멀티모달 사전학습과 지시 튜닝"
 date: 2026-11-29 20:06:50 +0900
 permalink: /posts/scaling-autoregressive-multi-modal-models-pretra/
 categories:

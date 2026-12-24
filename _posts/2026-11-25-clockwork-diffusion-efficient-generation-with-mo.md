@@ -1,5 +1,6 @@
 ---
 title: "Clockwork Diffusion: Efficient Generation With Model-Step Distillation"
+seo_title: "Clockwork Diffusion 논문 리뷰: 저해상도 연산을 재사용하는 확산"
 date: 2026-11-25 22:33:41 +0900
 permalink: /posts/clockwork-diffusion-efficient-generation-with-mo/
 categories:

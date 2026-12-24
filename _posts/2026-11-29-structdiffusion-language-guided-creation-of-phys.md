@@ -1,5 +1,6 @@
 ---
 title: "StructDiffusion: Language-Guided Creation of Physically-Valid Structures using Unseen Objects"
+seo_title: "StructDiffusion 논문 리뷰: 언어 지시로 물체를 배치하는 로봇"
 date: 2026-11-29 21:04:19 +0900
 permalink: /posts/structdiffusion-language-guided-creation-of-phys/
 categories:

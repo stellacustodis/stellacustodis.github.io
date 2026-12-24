@@ -1,5 +1,6 @@
 ---
 title: "Visual Prompting via Image Inpainting"
+seo_title: "Visual Prompting 논문 리뷰: 이미지 빈칸 채우기로 과제 지시하기"
 date: 2026-11-30 02:45:13 +0900
 permalink: /posts/visual-prompting-via-image-inpainting/
 categories:

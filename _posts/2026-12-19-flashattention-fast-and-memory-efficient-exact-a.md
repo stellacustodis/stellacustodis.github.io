@@ -1,5 +1,6 @@
 ---
 title: "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness"
+seo_title: "FlashAttention 논문 리뷰: GPU 메모리 접근을 줄인 빠른 어텐션"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/flashattention-fast-and-memory-efficient-exact-a/
 categories:

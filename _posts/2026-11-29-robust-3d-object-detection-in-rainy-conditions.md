@@ -1,5 +1,6 @@
 ---
 title: "Towards Robust 3D Object Detection In Rainy Conditions"
+seo_title: "강우 3D 객체 검출 논문 리뷰: LiDAR 물보라 잡음 걸러내기"
 date: 2026-11-29 21:37:23 +0900
 permalink: /posts/robust-3d-object-detection-in-rainy-conditions/
 categories:

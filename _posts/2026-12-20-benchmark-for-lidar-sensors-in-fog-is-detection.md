@@ -1,5 +1,6 @@
 ---
 title: "A Benchmark for Lidar Sensors in Fog: Is Detection Breaking Down?"
+seo_title: "안개 속 LiDAR 벤치마크 논문 리뷰: 센서 인식 거리는 얼마나 줄까"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/benchmark-for-lidar-sensors-in-fog-is-detection/
 categories:

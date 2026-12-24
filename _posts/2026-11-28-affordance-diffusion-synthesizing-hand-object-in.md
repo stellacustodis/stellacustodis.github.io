@@ -1,5 +1,6 @@
 ---
 title: "Affordance Diffusion: Synthesizing Hand-Object Interactions"
+seo_title: "Affordance Diffusion 논문 리뷰: 물체를 잡는 손 이미지 합성하기"
 date: 2026-11-28 17:26:12 +0900
 permalink: /posts/affordance-diffusion-synthesizing-hand-object-in/
 categories:

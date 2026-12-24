@@ -1,5 +1,6 @@
 ---
 title: "Derivative-Free Diffusion Manifold-Constrained Gradient for Unified XAI"
+seo_title: "FreeMCG 논문 리뷰: 확산 모델로 분류기의 판단 설명하기"
 date: 2026-11-23 14:44:44 +0900
 permalink: /posts/derivative-free-diffusion-manifold-constrained-g/
 categories:

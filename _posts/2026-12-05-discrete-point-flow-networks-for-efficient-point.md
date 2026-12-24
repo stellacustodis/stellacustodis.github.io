@@ -1,5 +1,6 @@
 ---
 title: "Discrete Point Flow Networks for Efficient Point Cloud Generation"
+seo_title: "DPF-Net 논문 리뷰: 이산 정규화 흐름으로 빠른 점군 생성"
 date: 2026-12-05 10:00:00 +0900
 permalink: /posts/discrete-point-flow-networks-for-efficient-point/
 categories:

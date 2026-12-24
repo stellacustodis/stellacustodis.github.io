@@ -1,5 +1,6 @@
 ---
 title: "DALL-E-Bot: Introducing Web-Scale Diffusion Models to Robotics"
+seo_title: "DALL-E-Bot 논문 리뷰: 이미지 생성 모델로 로봇 물체 배치하기"
 date: 2026-11-28 18:17:20 +0900
 permalink: /posts/dall-e-bot-introducing-web-scale-diffusion-model/
 categories:

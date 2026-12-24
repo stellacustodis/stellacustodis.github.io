@@ -1,5 +1,6 @@
 ---
 title: "Lidar Light Scattering Augmentation (LISA): Physics-based Simulation of Adverse Weather Conditions for 3D Object Detection"
+seo_title: "LISA 논문 리뷰: 물리 기반 LiDAR 비·눈·안개 증강"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/lidar-light-scattering-augmentation-lisa-physics/
 categories:

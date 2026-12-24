@@ -1,5 +1,6 @@
 ---
 title: "Bolt3D: Generating 3D Scenes in Seconds"
+seo_title: "Bolt3D 논문 리뷰: 몇 초 만에 3D 가우시안 장면 만들기"
 date: 2026-11-24 02:12:10 +0900
 permalink: /posts/bolt3d-generating-3d-scenes-in-seconds/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Visual Autoregressive Modeling for Instruction-Guided Image Editing"
+seo_title: "VAREdit 논문 리뷰: 시각 자기회귀 모델로 지시문 기반 이미지 편집"
 date: 2026-11-25 18:28:15 +0900
 permalink: /posts/visual-autoregressive-modeling-for-instruction-g/
 categories:

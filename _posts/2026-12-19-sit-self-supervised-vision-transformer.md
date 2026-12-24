@@ -1,5 +1,6 @@
 ---
 title: "SiT: Self-supervised vIsion Transformer"
+seo_title: "SiT 논문 리뷰: 마스크 복원과 대조 학습으로 ViT 사전학습"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/sit-self-supervised-vision-transformer/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Enhancing Robustness of LiDAR-Based Perception in Adverse Weather using Point Cloud Augmentations"
+seo_title: "LiDAR 악천후 증강 논문 리뷰: 맑은 날 데이터로 안개·눈·비 대비"
 date: 2026-11-28 19:25:30 +0900
 permalink: /posts/enhancing-robustness-of-lidar-based-perception-i/
 categories:

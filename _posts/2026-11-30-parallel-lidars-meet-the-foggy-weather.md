@@ -1,5 +1,6 @@
 ---
 title: "Parallel LiDARs Meet the Foggy Weather"
+seo_title: "LiDAR 안개 모델링 논문 리뷰: 안개가 3D 객체 검출에 주는 영향"
 date: 2026-11-30 00:59:15 +0900
 permalink: /posts/parallel-lidars-meet-the-foggy-weather/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Compositional 3D Scene Generation using Locally Conditioned Diffusion"
+seo_title: "국소 조건 확산 논문 리뷰: 박스와 텍스트로 3D 장면 구도 잡기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/compositional-3d-scene-generation-using-locally/
 categories:

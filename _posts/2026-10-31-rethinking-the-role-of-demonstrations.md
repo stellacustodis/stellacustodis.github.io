@@ -1,5 +1,6 @@
 ---
 title: "Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?"
+seo_title: "인컨텍스트 학습 논문 리뷰: 예시의 정답 레이블은 얼마나 중요한가"
 date: 2026-10-31 12:36:21 +0900
 permalink: /posts/rethinking-the-role-of-demonstrations/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Token Merging: Your ViT But Faster"
+seo_title: "ToMe 논문 리뷰: 비슷한 토큰을 합쳐 ViT 빠르게 만들기"
 date: 2026-11-29 23:26:39 +0900
 permalink: /posts/token-merging-your-vit-but-faster/
 categories:

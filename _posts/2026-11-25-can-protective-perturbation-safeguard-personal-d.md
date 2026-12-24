@@ -1,5 +1,6 @@
 ---
 title: "Can Protective Perturbation Safeguard Personal Data from Being Exploited by Stable Diffusion?"
+seo_title: "GrIDPure 논문 리뷰: 보호 섭동은 Stable Diffusion 악용을 막을까"
 date: 2026-11-25 22:18:51 +0900
 permalink: /posts/can-protective-perturbation-safeguard-personal-d/
 categories:

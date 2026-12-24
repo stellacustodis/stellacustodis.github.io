@@ -1,5 +1,6 @@
 ---
 title: "LiDAR Snowfall Simulation for Robust 3D Object Detection"
+seo_title: "LiDAR 강설 시뮬레이션 논문 리뷰: 눈 오는 날 3D 객체 검출 개선"
 date: 2026-12-24 00:00:00 +0900
 permalink: /posts/lidar-snowfall-simulation-for-robust-3d-object-d/
 categories:

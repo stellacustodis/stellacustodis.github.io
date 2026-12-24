@@ -1,5 +1,6 @@
 ---
 title: "Geodesic Self-Attention for 3D Point Clouds"
+seo_title: "Point-GT 논문 리뷰: 측지 거리로 계산하는 3D 점군 어텐션"
 date: 2026-11-30 00:12:32 +0900
 permalink: /posts/geodesic-self-attention-for-3d-point-clouds/
 categories:

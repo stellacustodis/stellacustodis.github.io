@@ -1,5 +1,6 @@
 ---
 title: "SmartEdit: Exploring Complex Instruction-based Image Editing with Multimodal Large Language Models"
+seo_title: "SmartEdit 논문 리뷰: 멀티모달 LLM으로 복잡한 편집 지시 이해하기"
 date: 2026-11-27 12:27:06 +0900
 permalink: /posts/smartedit-exploring-complex-instruction-based-im/
 categories:

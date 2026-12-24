@@ -1,5 +1,6 @@
 ---
 title: "Scaling Autoregressive Models for Content-Rich Text-to-Image Generation"
+seo_title: "Parti 논문 리뷰: 20B 자기회귀 모델로 텍스트에서 이미지 생성"
 date: 2026-11-30 01:46:58 +0900
 permalink: /posts/scaling-autoregressive-models-for-content-rich-t/
 categories:

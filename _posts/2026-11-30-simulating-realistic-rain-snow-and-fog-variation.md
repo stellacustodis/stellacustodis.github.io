@@ -1,5 +1,6 @@
 ---
 title: "Simulating Realistic Rain, Snow, and Fog Variations For Comprehensive Performance Characterization of LiDAR Perception"
+seo_title: "LiDAR 비·눈·안개 시뮬레이션 논문 리뷰: 검출 성능 변화 분석"
 date: 2026-11-30 01:54:15 +0900
 permalink: /posts/simulating-realistic-rain-snow-and-fog-variation/
 categories:

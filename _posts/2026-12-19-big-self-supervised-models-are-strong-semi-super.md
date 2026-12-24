@@ -1,5 +1,6 @@
 ---
 title: "Big Self-Supervised Models are Strong Semi-Supervised Learners"
+seo_title: "SimCLRv2 논문 리뷰: 레이블 1%로 하는 반지도 학습"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/big-self-supervised-models-are-strong-semi-super/
 categories:

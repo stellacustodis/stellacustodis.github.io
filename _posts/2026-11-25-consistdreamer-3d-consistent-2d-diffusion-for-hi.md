@@ -1,5 +1,6 @@
 ---
 title: "ConsistDreamer: 3D-Consistent 2D Diffusion for High-Fidelity Scene Editing"
+seo_title: "ConsistDreamer 논문 리뷰: 2D 확산으로 일관되게 3D 장면 편집하기"
 date: 2026-11-25 22:49:40 +0900
 permalink: /posts/consistdreamer-3d-consistent-2d-diffusion-for-hi/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Generative Adversarial Nets"
+seo_title: "GAN 논문 리뷰: 생성자와 판별자의 미니맥스 게임"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/generative-adversarial-nets/
 categories:

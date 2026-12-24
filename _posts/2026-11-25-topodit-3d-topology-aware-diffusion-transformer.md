@@ -1,5 +1,6 @@
 ---
 title: "TopoDiT-3D: Topology-Aware Diffusion Transformer with Bottleneck Structure for 3D Point Cloud Generation"
+seo_title: "TopoDiT-3D 논문 리뷰: 위상 정보를 넣은 3D 점군 생성"
 date: 2026-11-25 17:32:07 +0900
 permalink: /posts/topodit-3d-topology-aware-diffusion-transformer/
 categories:

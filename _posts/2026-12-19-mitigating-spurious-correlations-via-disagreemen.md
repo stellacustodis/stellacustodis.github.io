@@ -1,5 +1,6 @@
 ---
 title: "Mitigating Spurious Correlations via Disagreement Probability"
+seo_title: "DPR 논문 리뷰: 편향 레이블 없이 허위 상관 줄이기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/mitigating-spurious-correlations-via-disagreemen/
 categories:

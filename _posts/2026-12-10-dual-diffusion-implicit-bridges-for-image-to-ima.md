@@ -1,5 +1,6 @@
 ---
 title: "DUAL DIFFUSION IMPLICIT BRIDGES FOR IMAGE-TO-IMAGE TRANSLATION"
+seo_title: "DDIB 논문 리뷰: 두 확산 모델을 이어 이미지 변환하기"
 date: 2026-12-10 00:00:00 +0900
 permalink: /posts/dual-diffusion-implicit-bridges-for-image-to-ima/
 categories:

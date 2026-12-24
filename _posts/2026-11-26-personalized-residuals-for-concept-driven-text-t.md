@@ -1,5 +1,6 @@
 ---
 title: "Personalized Residuals for Concept-Driven Text-to-Image Generation"
+seo_title: "Personalized Residuals 논문 리뷰: 저랭크 잔차로 피사체 개인화"
 date: 2026-11-26 16:33:17 +0900
 permalink: /posts/personalized-residuals-for-concept-driven-text-t/
 categories:

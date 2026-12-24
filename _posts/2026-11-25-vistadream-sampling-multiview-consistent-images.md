@@ -1,5 +1,6 @@
 ---
 title: "VistaDream: Sampling multiview consistent images for single-view scene reconstruction"
+seo_title: "VistaDream 논문 리뷰: 사진 한 장으로 3D 장면 복원하기"
 date: 2026-11-25 18:13:38 +0900
 permalink: /posts/vistadream-sampling-multiview-consistent-images/
 categories:

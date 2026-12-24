@@ -1,5 +1,6 @@
 ---
 title: "DREAM: Diffusion Rectification and Estimation-Adaptive Models"
+seo_title: "DREAM 논문 리뷰: 학습과 샘플링의 차이를 줄이는 확산 초해상도"
 date: 2026-11-26 00:56:16 +0900
 permalink: /posts/dream-diffusion-rectification-and-estimation-ada/
 categories:

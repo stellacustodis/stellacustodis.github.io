@@ -1,5 +1,6 @@
 ---
 title: "Image Inversion: A Survey from GANs to Diffusion and Beyond"
+seo_title: "이미지 역변환 서베이 논문 리뷰: GAN부터 확산 모델까지"
 date: 2026-11-24 00:45:29 +0900
 permalink: /posts/image-inversion-a-survey-from-gans-to-diffusion/
 categories:

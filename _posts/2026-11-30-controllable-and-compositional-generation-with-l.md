@@ -1,5 +1,6 @@
 ---
 title: "Controllable and Compositional Generation with Latent-Space Energy-Based Models"
+seo_title: "LACE 논문 리뷰: 잠재 공간 에너지 모델로 제어하는 생성"
 date: 2026-11-30 03:29:19 +0900
 permalink: /posts/controllable-and-compositional-generation-with-l/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "The Surprising Effectiveness of Deleting Weights in LLM Post-Training"
+seo_title: "Deletion Tuning 논문 리뷰: 가중치를 지워서 하는 LLM 사후학습"
 date: 2026-11-15 01:04:17 +0900
 permalink: /posts/deleting-weights/
 categories:

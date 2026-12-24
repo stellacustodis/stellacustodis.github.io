@@ -1,5 +1,6 @@
 ---
 title: "Compositional Visual Generation with Composable Diffusion Models"
+seo_title: "Composable Diffusion 논문 리뷰: 여러 개념을 조합하는 이미지 생성"
 date: 2026-11-29 23:58:39 +0900
 permalink: /posts/compositional-visual-generation-with-composable/
 categories:

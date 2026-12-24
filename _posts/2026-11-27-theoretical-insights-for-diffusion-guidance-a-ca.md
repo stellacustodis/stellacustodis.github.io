@@ -1,5 +1,6 @@
 ---
 title: "Theoretical Insights for Diffusion Guidance: A Case Study for Gaussian Mixture Models"
+seo_title: "확산 가이던스 이론 논문 리뷰: 가우시안 혼합으로 본 효과와 한계"
 date: 2026-11-27 16:46:57 +0900
 permalink: /posts/theoretical-insights-for-diffusion-guidance-a-ca/
 categories:

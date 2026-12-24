@@ -1,5 +1,6 @@
 ---
 title: "Denoising Token Prediction in Masked Autoregressive Models"
+seo_title: "De-MAR 논문 리뷰: 마스크 자기회귀에 디노이징 더하기"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/denoising-token-prediction-in-masked-autoregress/
 categories:

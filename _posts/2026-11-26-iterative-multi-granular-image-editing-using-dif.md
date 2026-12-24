@@ -1,5 +1,6 @@
 ---
 title: "Iterative Multi-granular Image Editing using Diffusion Models"
+seo_title: "EMILIE 논문 리뷰: 연속 지시로 반복하는 이미지 편집"
 date: 2026-11-26 01:16:24 +0900
 permalink: /posts/iterative-multi-granular-image-editing-using-dif/
 categories:

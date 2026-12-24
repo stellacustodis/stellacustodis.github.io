@@ -1,5 +1,6 @@
 ---
 title: "DiffEditor: Boosting Accuracy and Flexibility on Diffusion-based Image Editing"
+seo_title: "DiffEditor 논문 리뷰: 확산 기반 이미지 편집의 정확도와 유연성"
 date: 2026-11-25 23:42:47 +0900
 permalink: /posts/diffeditor-boosting-accuracy-and-flexibility-on/
 categories:

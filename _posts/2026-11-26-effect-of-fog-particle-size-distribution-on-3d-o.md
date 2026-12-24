@@ -1,5 +1,6 @@
 ---
 title: "Effect of Fog Particle Size Distribution on 3D Object Detection Under Adverse Weather Conditions"
+seo_title: "안개 입자 분포 논문 리뷰: 악천후 LiDAR 3D 객체 검출 영향"
 date: 2026-11-26 05:04:50 +0900
 permalink: /posts/effect-of-fog-particle-size-distribution-on-3d-o/
 categories:

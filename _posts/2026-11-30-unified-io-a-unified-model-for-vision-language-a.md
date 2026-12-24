@@ -1,5 +1,6 @@
 ---
 title: "UNIFIED-IO: A UNIFIED MODEL FOR VISION, LANGUAGE, AND MULTI-MODAL TASKS"
+seo_title: "Unified-IO 논문 리뷰: 비전과 언어 과제를 한 모델로 풀기"
 date: 2026-11-30 02:27:16 +0900
 permalink: /posts/unified-io-a-unified-model-for-vision-language-a/
 categories:

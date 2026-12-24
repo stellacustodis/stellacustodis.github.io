@@ -1,5 +1,6 @@
 ---
 title: "3D Shape Generation and Completion through Point-Voxel Diffusion"
+seo_title: "Point-Voxel Diffusion 논문 리뷰: 3D 형상 생성과 완성"
 date: 2026-11-30 02:46:14 +0900
 permalink: /posts/3d-shape-generation-and-completion-through-point/
 categories:

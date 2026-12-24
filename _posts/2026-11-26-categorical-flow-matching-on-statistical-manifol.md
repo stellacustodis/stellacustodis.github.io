@@ -1,5 +1,6 @@
 ---
 title: "Categorical Flow Matching on Statistical Manifolds"
+seo_title: "Statistical Flow Matching 논문 리뷰: 범주형 분포의 측지선 학습"
 date: 2026-11-26 03:30:37 +0900
 permalink: /posts/categorical-flow-matching-on-statistical-manifol/
 categories:

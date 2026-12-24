@@ -1,5 +1,6 @@
 ---
 title: "Large Language Models Understand and Can Be Enhanced by Emotional Stimuli"
+seo_title: "EmotionPrompt 논문 리뷰: 감정적 문구가 LLM 답변을 바꿀까"
 date: 2026-11-23 01:40:48 +0900
 permalink: /posts/large-language-models-understand-and-can-be/
 categories:

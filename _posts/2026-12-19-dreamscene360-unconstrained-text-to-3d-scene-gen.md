@@ -1,5 +1,6 @@
 ---
 title: "DreamScene360: Unconstrained Text-to-3D Scene Generation with Panoramic Gaussian Splatting"
+seo_title: "DreamScene360 논문 리뷰: 텍스트로 360° 3D 장면 만들기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/dreamscene360-unconstrained-text-to-3d-scene-gen/
 categories:

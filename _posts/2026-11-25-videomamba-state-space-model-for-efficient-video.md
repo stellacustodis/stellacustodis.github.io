@@ -1,5 +1,6 @@
 ---
 title: "VideoMamba: State Space Model for Efficient Video Understanding"
+seo_title: "VideoMamba 논문 리뷰: 상태 공간 모델로 영상 이해하기"
 date: 2026-11-25 18:04:32 +0900
 permalink: /posts/videomamba-state-space-model-for-efficient-video/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Unrolled Generative Adversarial Networks"
+seo_title: "Unrolled GAN 논문 리뷰: 판별기를 펼쳐 모드 붕괴 줄이기"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/unrolled-generative-adversarial-networks/
 categories:

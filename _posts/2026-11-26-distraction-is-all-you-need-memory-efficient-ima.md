@@ -1,5 +1,6 @@
 ---
 title: "Distraction is All You Need: Memory-Efficient Image Immunization against Diffusion-Based Image Editing"
+seo_title: "이미지 면역화 논문 리뷰: 확산 모델의 무단 편집 막기"
 date: 2026-11-26 00:00:00 +0900
 permalink: /posts/distraction-is-all-you-need-memory-efficient-ima/
 categories:

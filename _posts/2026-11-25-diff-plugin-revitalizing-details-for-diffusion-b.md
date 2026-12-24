@@ -1,5 +1,6 @@
 ---
 title: "Diff-Plugin: Revitalizing Details for Diffusion-based Low-level Tasks"
+seo_title: "Diff-Plugin 논문 리뷰: 저수준 영상 작업용 확산 플러그인"
 date: 2026-11-25 23:37:35 +0900
 permalink: /posts/diff-plugin-revitalizing-details-for-diffusion-b/
 categories:

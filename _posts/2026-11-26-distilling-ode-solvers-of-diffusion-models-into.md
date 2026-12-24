@@ -1,5 +1,6 @@
 ---
 title: "Distilling ODE Solvers of Diffusion Models into Smaller Steps"
+seo_title: "D-ODE 논문 리뷰: 확산 ODE solver를 적은 스텝으로 증류하기"
 date: 2026-11-26 00:25:47 +0900
 permalink: /posts/distilling-ode-solvers-of-diffusion-models-into/
 categories:

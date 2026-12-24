@@ -1,5 +1,6 @@
 ---
 title: "GENERATOR MATCHING: GENERATIVE MODELING WITH ARBITRARY MARKOV PROCESSES"
+seo_title: "Generator Matching 논문 리뷰: 임의의 마르코프 과정으로 생성하기"
 date: 2026-11-26 11:50:35 +0900
 permalink: /posts/generator-matching-generative-modeling-with-arbi/
 categories:

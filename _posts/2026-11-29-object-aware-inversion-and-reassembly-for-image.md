@@ -1,5 +1,6 @@
 ---
 title: "OBJECT-AWARE INVERSION AND REASSEMBLY FOR IMAGE EDITING"
+seo_title: "OIR 논문 리뷰: 객체별 역변환과 재조립으로 이미지 편집"
 date: 2026-11-29 02:27:26 +0900
 permalink: /posts/object-aware-inversion-and-reassembly-for-image/
 categories:

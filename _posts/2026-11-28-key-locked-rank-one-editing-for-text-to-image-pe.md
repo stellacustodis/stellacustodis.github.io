@@ -1,5 +1,6 @@
 ---
 title: "Key-Locked Rank One Editing for Text-to-Image Personalization"
+seo_title: "Perfusion 논문 리뷰: 키를 고정한 랭크 1 편집으로 이미지 개인화"
 date: 2026-11-28 17:23:43 +0900
 permalink: /posts/key-locked-rank-one-editing-for-text-to-image-pe/
 categories:

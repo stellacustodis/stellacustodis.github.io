@@ -1,5 +1,6 @@
 ---
 title: "ZONE: Zero-Shot Instruction-Guided Local Editing"
+seo_title: "ZONE 논문 리뷰: 지시문만으로 하는 제로샷 국소 이미지 편집"
 date: 2026-11-26 01:44:54 +0900
 permalink: /posts/zone-zero-shot-instruction-guided-local-editing/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "LION: Latent Point Diffusion Models for 3D Shape Generation"
+seo_title: "LION 논문 리뷰: 잠재 점 확산으로 3D 형상 생성하기"
 date: 2026-11-30 00:20:01 +0900
 permalink: /posts/lion-latent-point-diffusion-models-for-3d-shape/
 categories:

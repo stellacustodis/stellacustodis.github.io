@@ -1,5 +1,6 @@
 ---
 title: "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation"
+seo_title: "PointNet 논문 리뷰: 점군을 직접 처리하는 3D 분류와 분할"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/pointnet-deep-learning-on-point-sets-for-3d-clas/
 categories:

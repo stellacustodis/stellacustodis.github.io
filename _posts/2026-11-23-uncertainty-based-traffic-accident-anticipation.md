@@ -1,5 +1,6 @@
 ---
 title: "Uncertainty-based Traffic Accident Anticipation with Spatio-Temporal Relational Learning"
+seo_title: "교통사고 예측 논문 리뷰: 블랙박스 영상과 베이지안 불확실성"
 date: 2026-11-23 01:23:07 +0900
 permalink: /posts/uncertainty-based-traffic-accident-anticipation/
 categories:

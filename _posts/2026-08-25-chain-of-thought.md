@@ -1,5 +1,6 @@
 ---
 title: "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"
+seo_title: "Chain-of-Thought 논문 리뷰: 중간 추론 예시로 LLM 추론 끌어내기"
 date: 2026-08-25 21:00:00 +0900
 permalink: /posts/chain-of-thought/
 categories:

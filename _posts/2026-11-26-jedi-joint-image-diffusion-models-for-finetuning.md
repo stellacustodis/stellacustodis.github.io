@@ -1,5 +1,6 @@
 ---
 title: "JeDi: Joint-Image Diffusion Models for Finetuning-Free Personalized Text-to-Image Generation"
+seo_title: "JeDi 논문 리뷰: 미세조정 없이 하는 개인화 이미지 생성"
 date: 2026-11-26 01:27:22 +0900
 permalink: /posts/jedi-joint-image-diffusion-models-for-finetuning/
 categories:

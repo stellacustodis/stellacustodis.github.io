@@ -1,5 +1,6 @@
 ---
 title: "Towards Stabilized and Efficient Diffusion Transformers through Long-Skip-Connections with Spectral Constraints"
+seo_title: "Skip-DiT 논문 리뷰: 긴 스킵 연결로 DiT 안정화와 가속하기"
 date: 2026-11-25 17:37:27 +0900
 permalink: /posts/stabilized-and-efficient-diffusion-transformers/
 categories:

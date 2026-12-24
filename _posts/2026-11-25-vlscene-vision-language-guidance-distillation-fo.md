@@ -1,5 +1,6 @@
 ---
 title: "VLScene: Vision-Language Guidance Distillation for Camera-Based 3D Semantic Scene Completion"
+seo_title: "VLScene 논문 리뷰: 시각언어 지식 증류로 3D 의미 장면 완성"
 date: 2026-11-25 20:59:54 +0900
 permalink: /posts/vlscene-vision-language-guidance-distillation-fo/
 categories:

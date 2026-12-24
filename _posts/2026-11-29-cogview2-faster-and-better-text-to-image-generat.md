@@ -1,5 +1,6 @@
 ---
 title: "CogView2: Faster and Better Text-to-Image Generation via Hierarchical Transformers"
+seo_title: "CogView2 논문 리뷰: 계층적 Transformer로 빠른 이미지 생성"
 date: 2026-11-29 23:47:54 +0900
 permalink: /posts/cogview2-faster-and-better-text-to-image-generat/
 categories:

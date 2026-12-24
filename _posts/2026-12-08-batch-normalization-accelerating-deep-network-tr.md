@@ -1,5 +1,6 @@
 ---
 title: "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift"
+seo_title: "Batch Normalization 논문 리뷰: 배치 정규화의 원리와 학습 가속"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/batch-normalization-accelerating-deep-network-tr/
 categories:

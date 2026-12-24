@@ -1,5 +1,6 @@
 ---
 title: "Language Quantized AutoEncoders: Towards Unsupervised Text-Image Alignment"
+seo_title: "LQAE 논문 리뷰: 이미지를 언어 토큰으로 바꾸는 비지도 정렬"
 date: 2026-11-23 00:07:38 +0900
 permalink: /posts/language-quantized-autoencoders/
 categories:

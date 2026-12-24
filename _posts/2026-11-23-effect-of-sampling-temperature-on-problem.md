@@ -1,5 +1,6 @@
 ---
 title: "The Effect of Sampling Temperature on Problem Solving in Large Language Models"
+seo_title: "LLM 온도 논문 리뷰: 샘플링 온도가 문제 풀이 정답률에 주는 영향"
 date: 2026-11-23 00:04:35 +0900
 permalink: /posts/effect-of-sampling-temperature-on-problem/
 categories:

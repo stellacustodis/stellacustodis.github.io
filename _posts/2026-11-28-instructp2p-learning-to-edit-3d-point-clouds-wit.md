@@ -1,5 +1,6 @@
 ---
 title: "InstructP2P: Learning to Edit 3D Point Clouds with Text Instructions"
+seo_title: "InstructP2P 논문 리뷰: 텍스트 지시로 3D 점군 편집하기"
 date: 2026-11-28 22:10:39 +0900
 permalink: /posts/instructp2p-learning-to-edit-3d-point-clouds-wit/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Affordances from Human Videos as a Versatile Representation for Robotics"
+seo_title: "VRB 논문 리뷰: 사람 영상에서 로봇이 쓸 어포던스 배우기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/affordances-from-human-videos-as-a-versatile-rep/
 categories:

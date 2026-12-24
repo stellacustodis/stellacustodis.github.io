@@ -1,5 +1,6 @@
 ---
 title: "Transformers without Normalization"
+seo_title: "Dynamic Tanh 논문 리뷰: 정규화 층 없는 Transformer"
 date: 2026-11-25 17:51:02 +0900
 permalink: /posts/transformers-without-normalization/
 categories:

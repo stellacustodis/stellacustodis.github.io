@@ -1,5 +1,6 @@
 ---
 title: "DENOISING AUTOREGRESSIVE TRANSFORMERS FOR SCALABLE TEXT-TO-IMAGE GENERATION"
+seo_title: "DART 논문 리뷰: 잡음 제거와 자기회귀를 합친 이미지 생성"
 date: 2026-11-26 04:31:00 +0900
 permalink: /posts/denoising-autoregressive-transformers-for-scalab/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "PixelCNN++: Improving the PixelCNN with Discretized Logistic Mixture Likelihood and Other Modifications"
+seo_title: "PixelCNN++ 논문 리뷰: 로지스틱 혼합 우도로 PixelCNN 개선하기"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/pixelcnn-improving-the-pixelcnn-with-discretized/
 categories:

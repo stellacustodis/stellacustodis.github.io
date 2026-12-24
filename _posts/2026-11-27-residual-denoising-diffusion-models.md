@@ -1,5 +1,6 @@
 ---
 title: "Residual Denoising Diffusion Models"
+seo_title: "RDDM 논문 리뷰: 잔차와 잡음을 나눈 확산으로 영상 복원"
 date: 2026-11-27 09:46:46 +0900
 permalink: /posts/residual-denoising-diffusion-models/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Comprehensive Review of Deep Learning-Based 3D Point Cloud Completion Processing and Analysis"
+seo_title: "3D 점군 완성 서베이 논문 리뷰: 딥러닝 방법과 평가 지표 비교"
 date: 2026-11-29 22:33:41 +0900
 permalink: /posts/comprehensive-review-of-deep-learning-based-3d-p/
 categories:

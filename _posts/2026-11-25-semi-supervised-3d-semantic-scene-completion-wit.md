@@ -1,5 +1,6 @@
 ---
 title: "Semi-supervised 3D Semantic Scene Completion with 2D Vision Foundation Model Guidance"
+seo_title: "VFG-SSC 논문 리뷰: 2D 기반 모델로 돕는 준지도 3D 장면 완성"
 date: 2026-11-25 16:45:52 +0900
 permalink: /posts/semi-supervised-3d-semantic-scene-completion-wit/
 categories:

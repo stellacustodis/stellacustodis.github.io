@@ -1,5 +1,6 @@
 ---
 title: "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows"
+seo_title: "Swin Transformer 논문 리뷰: 이동 창 어텐션과 계층 구조"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/swin-transformer-hierarchical-vision-transformer/
 categories:

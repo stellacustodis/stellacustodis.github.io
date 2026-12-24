@@ -1,5 +1,6 @@
 ---
 title: "Stochastic Conditional Diffusion Models for Robust Semantic Image Synthesis"
+seo_title: "SCDM 논문 리뷰: 손상된 시맨틱 지도에도 강한 이미지 합성"
 date: 2026-11-27 14:35:15 +0900
 permalink: /posts/stochastic-conditional-diffusion-models-for-robu/
 categories:

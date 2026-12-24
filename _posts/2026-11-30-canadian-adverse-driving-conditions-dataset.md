@@ -1,5 +1,6 @@
 ---
 title: "Canadian Adverse Driving Conditions Dataset"
+seo_title: "CADC 논문 리뷰: 캐나다 겨울 자율주행 데이터셋"
 date: 2026-11-30 03:02:46 +0900
 permalink: /posts/canadian-adverse-driving-conditions-dataset/
 categories:

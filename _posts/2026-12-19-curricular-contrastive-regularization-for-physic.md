@@ -1,5 +1,6 @@
 ---
 title: "Curricular Contrastive Regularization for Physics-aware Single Image Dehazing"
+seo_title: "C2PNet 논문 리뷰: 대비 정규화로 단일 이미지 안개 제거"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/curricular-contrastive-regularization-for-physic/
 categories:

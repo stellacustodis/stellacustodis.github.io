@@ -1,5 +1,6 @@
 ---
 title: "Metric Flow Matching for Smooth Interpolations on the Data Manifold"
+seo_title: "Metric Flow Matching 논문 리뷰: 데이터 다양체를 따르는 보간"
 date: 2026-11-26 15:54:08 +0900
 permalink: /posts/metric-flow-matching-for-smooth-interpolations-o/
 categories:

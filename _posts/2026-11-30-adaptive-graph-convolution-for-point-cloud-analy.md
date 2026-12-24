@@ -1,5 +1,6 @@
 ---
 title: "Adaptive Graph Convolution for Point Cloud Analysis"
+seo_title: "AdaptConv 논문 리뷰: 점군을 위한 적응형 그래프 합성곱"
 date: 2026-11-30 03:01:06 +0900
 permalink: /posts/adaptive-graph-convolution-for-point-cloud-analy/
 categories:

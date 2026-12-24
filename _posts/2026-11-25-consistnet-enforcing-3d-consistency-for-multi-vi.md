@@ -1,5 +1,6 @@
 ---
 title: "ConsistNet: Enforcing 3D Consistency for Multi-view Images Diffusion"
+seo_title: "ConsistNet 논문 리뷰: 다중 시점 이미지 생성의 3D 일관성"
 date: 2026-11-25 22:56:59 +0900
 permalink: /posts/consistnet-enforcing-3d-consistency-for-multi-vi/
 categories:

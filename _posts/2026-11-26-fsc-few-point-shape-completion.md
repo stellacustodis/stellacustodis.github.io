@@ -1,5 +1,6 @@
 ---
 title: "FSC: Few-point Shape Completion"
+seo_title: "FSC 논문 리뷰: 점 64개로도 하는 3D 형상 완성"
 date: 2026-11-26 05:51:49 +0900
 permalink: /posts/fsc-few-point-shape-completion/
 categories:

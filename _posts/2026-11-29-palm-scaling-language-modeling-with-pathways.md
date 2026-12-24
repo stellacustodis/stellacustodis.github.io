@@ -1,5 +1,6 @@
 ---
 title: "PaLM: Scaling Language Modeling with Pathways"
+seo_title: "PaLM 논문 리뷰: Pathways로 학습한 540B 언어 모델"
 date: 2026-11-29 04:19:23 +0900
 permalink: /posts/palm-scaling-language-modeling-with-pathways/
 categories:

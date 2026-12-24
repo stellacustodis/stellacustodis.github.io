@@ -1,5 +1,6 @@
 ---
 title: "Learning-to-Cache: Accelerating Diffusion Transformer via Layer Caching"
+seo_title: "Learning-to-Cache 논문 리뷰: 레이어 캐싱으로 DiT 가속하기"
 date: 2026-11-26 13:17:08 +0900
 permalink: /posts/to-cache-accelerating-diffusion-transformer-via/
 categories:

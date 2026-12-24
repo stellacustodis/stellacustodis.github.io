@@ -1,5 +1,6 @@
 ---
 title: "State of the Art on Diffusion Models for Visual Computing"
+seo_title: "비주얼 컴퓨팅 확산 모델 서베이 논문 리뷰: 비디오·3D·4D 생성"
 date: 2026-11-27 13:31:40 +0900
 permalink: /posts/state-of-the-art-on-diffusion-models-for-visual/
 categories:

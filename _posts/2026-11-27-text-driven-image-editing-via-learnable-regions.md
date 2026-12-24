@@ -1,5 +1,6 @@
 ---
 title: "Text-Driven Image Editing via Learnable Regions"
+seo_title: "Learnable Regions 논문 리뷰: 마스크 없이 하는 텍스트 이미지 편집"
 date: 2026-11-27 14:10:18 +0900
 permalink: /posts/text-driven-image-editing-via-learnable-regions/
 categories:

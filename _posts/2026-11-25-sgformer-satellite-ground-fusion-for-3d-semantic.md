@@ -1,5 +1,6 @@
 ---
 title: "SGFormer: Satellite-Ground Fusion for 3D Semantic Scene Completion"
+seo_title: "SGFormer 논문 리뷰: 위성과 지상 영상을 합친 3D 의미 장면 완성"
 date: 2026-11-25 16:36:13 +0900
 permalink: /posts/sgformer-satellite-ground-fusion-for-3d-semantic/
 categories:

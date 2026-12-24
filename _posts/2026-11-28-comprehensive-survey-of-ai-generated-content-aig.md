@@ -1,5 +1,6 @@
 ---
 title: "A Comprehensive Survey of AI-Generated Content (AIGC): A History of Generative AI from GAN to ChatGPT"
+seo_title: "AIGC 서베이 논문 리뷰: GAN에서 ChatGPT까지 생성 AI의 역사"
 date: 2026-11-28 10:17:01 +0900
 permalink: /posts/comprehensive-survey-of-ai-generated-content-aig/
 categories:

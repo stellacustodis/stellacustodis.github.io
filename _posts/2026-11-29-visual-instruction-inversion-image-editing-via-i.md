@@ -1,5 +1,6 @@
 ---
 title: "Visual Instruction Inversion: Image Editing via Visual Prompting"
+seo_title: "VISII 논문 리뷰: 편집 전후 사진으로 지시를 배우는 이미지 편집"
 date: 2026-11-29 22:04:21 +0900
 permalink: /posts/visual-instruction-inversion-image-editing-via-i/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "4D Spatio-Temporal ConvNets: Minkowski Convolutional Neural Networks"
+seo_title: "MinkowskiNet 논문 리뷰: 희소 합성곱으로 4D 시공간 처리하기"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/4d-spatio-temporal-convnets-minkowski-convolutio/
 categories:

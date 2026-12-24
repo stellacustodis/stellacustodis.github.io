@@ -1,5 +1,6 @@
 ---
 title: "BEiT: BERT Pre-Training of Image Transformers"
+seo_title: "BEiT 논문 리뷰: 마스크 이미지 모델링으로 ViT 사전학습하기"
 date: 2026-12-05 10:00:00 +0900
 permalink: /posts/beit-bert-pre-training-of-image-transformers/
 categories:

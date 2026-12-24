@@ -1,5 +1,6 @@
 ---
 title: "Disentangling Instance and Scene Contexts for 3D Semantic Scene Completion"
+seo_title: "DISC 논문 리뷰: 개체와 장면을 나눈 3D 의미 장면 완성"
 date: 2026-11-24 03:19:49 +0900
 permalink: /posts/disentangling-instance-and-scene-contexts-for-3d/
 categories:

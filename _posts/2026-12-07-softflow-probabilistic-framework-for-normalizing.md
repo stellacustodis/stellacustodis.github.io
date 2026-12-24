@@ -1,5 +1,6 @@
 ---
 title: "SoftFlow: Probabilistic Framework for Normalizing Flow on Manifolds"
+seo_title: "SoftFlow 논문 리뷰: 다양체 데이터를 위한 정규화 흐름"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/softflow-probabilistic-framework-for-normalizing/
 categories:

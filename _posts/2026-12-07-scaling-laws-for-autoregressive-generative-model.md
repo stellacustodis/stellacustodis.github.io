@@ -1,5 +1,6 @@
 ---
 title: "Scaling Laws for Autoregressive Generative Modeling"
+seo_title: "자기회귀 생성 Scaling Law 논문 리뷰: 이미지·비디오·수학의 법칙"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/scaling-laws-for-autoregressive-generative-model/
 categories:

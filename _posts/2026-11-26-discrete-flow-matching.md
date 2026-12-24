@@ -1,5 +1,6 @@
 ---
 title: "Discrete Flow Matching"
+seo_title: "Discrete Flow Matching 논문 리뷰: 텍스트·코드 같은 이산 데이터 생성"
 date: 2026-11-26 04:59:42 +0900
 permalink: /posts/discrete-flow-matching/
 categories:

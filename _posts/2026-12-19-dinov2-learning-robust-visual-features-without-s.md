@@ -1,5 +1,6 @@
 ---
 title: "DINOv2: Learning Robust Visual Features without Supervision"
+seo_title: "DINOv2 논문 리뷰: 파인튜닝 없이 쓰는 자기지도 시각 특징"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/dinov2-learning-robust-visual-features-without-s/
 categories:

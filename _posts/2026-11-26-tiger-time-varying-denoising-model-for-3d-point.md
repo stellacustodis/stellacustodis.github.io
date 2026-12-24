@@ -1,5 +1,6 @@
 ---
 title: "TIGER: Time-Varying Denoising Model for 3D Point Cloud Generation with Diffusion Process"
+seo_title: "TIGER 논문 리뷰: 시점마다 가중치를 바꾸는 3D 점군 확산"
 date: 2026-11-26 01:42:10 +0900
 permalink: /posts/tiger-time-varying-denoising-model-for-3d-point/
 categories:

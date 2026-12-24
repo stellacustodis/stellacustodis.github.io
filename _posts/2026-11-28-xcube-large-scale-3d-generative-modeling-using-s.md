@@ -1,5 +1,6 @@
 ---
 title: "XCube: Large-Scale 3D Generative Modeling using Sparse Voxel Hierarchies"
+seo_title: "XCube 논문 리뷰: 희소 복셀 계층으로 큰 3D 장면 생성하기"
 date: 2026-11-28 08:40:12 +0900
 permalink: /posts/xcube-large-scale-3d-generative-modeling-using-s/
 categories:

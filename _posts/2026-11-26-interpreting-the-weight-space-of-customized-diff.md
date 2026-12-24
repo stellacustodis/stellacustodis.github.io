@@ -1,5 +1,6 @@
 ---
 title: "Interpreting the Weight Space of Customized Diffusion Models"
+seo_title: "weights2weights 논문 리뷰: 개인화 확산 모델의 가중치 공간 해석"
 date: 2026-11-26 12:06:41 +0900
 permalink: /posts/interpreting-the-weight-space-of-customized-diff/
 categories:

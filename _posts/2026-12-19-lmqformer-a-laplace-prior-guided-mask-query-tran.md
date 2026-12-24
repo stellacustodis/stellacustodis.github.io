@@ -1,5 +1,6 @@
 ---
 title: "LMQFormer: A Laplace-Prior-Guided Mask Query Transformer for Lightweight Snow Removal"
+seo_title: "LMQFormer 논문 리뷰: 가벼운 Transformer로 눈 제거하기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/lmqformer-a-laplace-prior-guided-mask-query-tran/
 categories:

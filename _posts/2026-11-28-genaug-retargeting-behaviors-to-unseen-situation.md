@@ -1,5 +1,6 @@
 ---
 title: "GenAug: Retargeting behaviors to unseen situations via Generative Augmentation"
+seo_title: "GenAug 논문 리뷰: 생성 증강으로 처음 보는 장면의 로봇 학습"
 date: 2026-11-28 15:32:57 +0900
 permalink: /posts/genaug-retargeting-behaviors-to-unseen-situation/
 categories:

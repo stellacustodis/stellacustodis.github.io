@@ -1,5 +1,6 @@
 ---
 title: "TRANSFUSION: PREDICT THE NEXT TOKEN AND DIFFUSE IMAGES WITH ONE MULTI-MODAL MODEL"
+seo_title: "Transfusion 논문 리뷰: 텍스트 예측과 이미지 확산을 한 모델로"
 date: 2026-11-27 16:13:35 +0900
 permalink: /posts/transfusion-predict-the-next-token-and-diffuse-i/
 categories:

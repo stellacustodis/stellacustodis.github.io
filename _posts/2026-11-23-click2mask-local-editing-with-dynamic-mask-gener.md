@@ -1,5 +1,6 @@
 ---
 title: "Click2Mask: Local Editing with Dynamic Mask Generation"
+seo_title: "Click2Mask 논문 리뷰: 클릭 한 번으로 하는 국소 이미지 편집"
 date: 2026-11-23 13:47:02 +0900
 permalink: /posts/click2mask-local-editing-with-dynamic-mask-gener/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Scaling Instruction-Finetuned Language Models"
+seo_title: "Flan 논문 리뷰: 지시 파인튜닝을 과제·모델·CoT로 확장하기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/scaling-instruction-finetuned-language-models/
 categories:

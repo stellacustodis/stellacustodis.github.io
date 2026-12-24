@@ -1,5 +1,6 @@
 ---
 title: "MS-DIFFUSION: MULTI-SUBJECT ZERO-SHOT IMAGE PERSONALIZATION WITH LAYOUT GUIDANCE"
+seo_title: "MS-Diffusion 논문 리뷰: 여러 피사체를 배치하는 제로샷 개인화"
 date: 2026-11-26 15:20:14 +0900
 permalink: /posts/ms-diffusion-multi-subject-zero-shot-image-perso/
 categories:

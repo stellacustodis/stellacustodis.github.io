@@ -1,5 +1,6 @@
 ---
 title: "Lazy Diffusion Transformer for Interactive Image Editing"
+seo_title: "LazyDiffusion 논문 리뷰: 필요한 패치만 그리는 대화형 이미지 편집"
 date: 2026-11-25 09:33:55 +0900
 permalink: /posts/lazy-diffusion-transformer-for-interactive-image/
 categories:

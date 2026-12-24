@@ -1,5 +1,6 @@
 ---
 title: "RGB2Point: 3D Point Cloud Generation from Single RGB Images"
+seo_title: "RGB2Point 논문 리뷰: 사진 한 장으로 3D 점군 예측하기"
 date: 2026-11-25 15:03:15 +0900
 permalink: /posts/rgb2point-3d-point-cloud-generation-from-single/
 categories:

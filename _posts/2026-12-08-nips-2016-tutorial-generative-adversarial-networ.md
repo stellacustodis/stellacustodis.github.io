@@ -1,5 +1,6 @@
 ---
 title: "NIPS 2016 Tutorial: Generative Adversarial Networks"
+seo_title: "GAN 튜토리얼 논문 리뷰: Goodfellow가 설명한 원리와 모드 붕괴"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/nips-2016-tutorial-generative-adversarial-networ/
 categories:

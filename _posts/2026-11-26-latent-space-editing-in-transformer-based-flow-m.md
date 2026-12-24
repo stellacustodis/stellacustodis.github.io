@@ -1,5 +1,6 @@
 ---
 title: "Latent Space Editing in Transformer-Based Flow Matching"
+seo_title: "U-ViT Flow Matching 편집 논문 리뷰: 잠재 공간에서 이미지 편집"
 date: 2026-11-26 12:41:14 +0900
 permalink: /posts/latent-space-editing-in-transformer-based-flow-m/
 categories:

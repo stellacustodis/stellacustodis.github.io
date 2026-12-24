@@ -1,5 +1,6 @@
 ---
 title: "Improving Tuning-Free Real Image Editing with Proximal Guidance"
+seo_title: "ProxNPI·ProxMasaCtrl 논문 리뷰: 튜닝 없는 실제 이미지 편집"
 date: 2026-11-28 16:32:45 +0900
 permalink: /posts/improving-tuning-free-real-image-editing-with-pr/
 categories:

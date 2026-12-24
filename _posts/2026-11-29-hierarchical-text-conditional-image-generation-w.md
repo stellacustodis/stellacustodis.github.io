@@ -1,5 +1,6 @@
 ---
 title: "Hierarchical Text-Conditional Image Generation with CLIP Latents"
+seo_title: "unCLIP 논문 리뷰: CLIP 이미지 임베딩으로 그림 생성하기"
 date: 2026-11-29 23:14:13 +0900
 permalink: /posts/hierarchical-text-conditional-image-generation-w/
 categories:

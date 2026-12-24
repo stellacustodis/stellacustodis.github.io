@@ -1,5 +1,6 @@
 ---
 title: "GUIDING INSTRUCTION-BASED IMAGE EDITING VIA MULTIMODAL LARGE LANGUAGE MODELS"
+seo_title: "MGIE 논문 리뷰: 멀티모달 LLM으로 이미지 편집 지시 구체화하기"
 date: 2026-11-28 16:26:15 +0900
 permalink: /posts/guiding-instruction-based-image-editing-via-mult/
 categories:

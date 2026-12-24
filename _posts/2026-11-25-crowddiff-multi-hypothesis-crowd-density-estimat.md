@@ -1,5 +1,6 @@
 ---
 title: "CrowdDiff: Multi-hypothesis Crowd Density Estimation using Diffusion Models"
+seo_title: "CrowdDiff 논문 리뷰: 확산 모델로 군중 수 세기"
 date: 2026-11-25 23:16:33 +0900
 permalink: /posts/crowddiff-multi-hypothesis-crowd-density-estimat/
 categories:

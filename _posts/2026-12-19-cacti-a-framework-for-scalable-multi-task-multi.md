@@ -1,5 +1,6 @@
 ---
 title: "CACTI: A Framework for Scalable Multi-Task Multi-Scene Visual Imitation Learning"
+seo_title: "CACTI 논문 리뷰: 적은 시연으로 여러 과제를 배우는 로봇 학습"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/cacti-a-framework-for-scalable-multi-task-multi/
 categories:

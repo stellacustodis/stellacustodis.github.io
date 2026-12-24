@@ -1,5 +1,6 @@
 ---
 title: "Diffusion Handles Enabling 3D Edits for Diffusion Models by Lifting Activations to 3D"
+seo_title: "Diffusion Handles 논문 리뷰: 활성화를 3D로 옮겨 사진 속 물체 편집"
 date: 2026-11-25 23:57:10 +0900
 permalink: /posts/diffusion-handles-enabling-3d-edits-for-diffusio/
 categories:

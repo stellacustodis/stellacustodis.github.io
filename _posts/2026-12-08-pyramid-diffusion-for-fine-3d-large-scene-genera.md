@@ -1,5 +1,6 @@
 ---
 title: "Pyramid Diffusion for Fine 3D Large Scene Generation"
+seo_title: "Pyramid Discrete Diffusion 논문 리뷰: 대형 3D 장면 단계별 생성"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/pyramid-diffusion-for-fine-3d-large-scene-genera/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Towards Simulating Foggy and Hazy Images and Evaluating Their Authenticity"
+seo_title: "FoHIS 논문 리뷰: 맑은 사진에 안개를 합성하고 사실성 평가하기"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/simulating-foggy-and-hazy-images-and-evaluating/
 categories:

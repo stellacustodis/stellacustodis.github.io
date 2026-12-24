@@ -1,5 +1,6 @@
 ---
 title: "SHOW-O: ONE SINGLE TRANSFORMER TO UNIFY MULTIMODAL UNDERSTANDING AND GENERATION"
+seo_title: "Show-o 논문 리뷰: 이해와 생성을 하나로 합친 Transformer"
 date: 2026-11-27 12:01:52 +0900
 permalink: /posts/show-o-one-single-transformer-to-unify-multimoda/
 categories:

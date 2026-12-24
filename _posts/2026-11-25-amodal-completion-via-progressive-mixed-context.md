@@ -1,5 +1,6 @@
 ---
 title: "Amodal Completion via Progressive Mixed Context Diffusion"
+seo_title: "Amodal Completion 논문 리뷰: 확산 인페인팅으로 가려진 물체 완성"
 date: 2026-11-25 21:40:07 +0900
 permalink: /posts/amodal-completion-via-progressive-mixed-context/
 categories:

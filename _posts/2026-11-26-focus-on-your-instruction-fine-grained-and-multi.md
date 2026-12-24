@@ -1,5 +1,6 @@
 ---
 title: "Focus on Your Instruction: Fine-grained and Multi-instruction Image Editing by Attention Modulation"
+seo_title: "FoI 논문 리뷰: 어텐션 조절로 여러 편집 지시를 정확히 반영하기"
 date: 2026-11-26 00:55:33 +0900
 permalink: /posts/focus-on-your-instruction-fine-grained-and-multi/
 categories:

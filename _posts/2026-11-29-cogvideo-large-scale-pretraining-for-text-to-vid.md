@@ -1,5 +1,6 @@
 ---
 title: "CogVideo: Large-scale Pretraining for Text-to-Video Generation via Transformers"
+seo_title: "CogVideo 논문 리뷰: Transformer 기반 텍스트-비디오 생성"
 date: 2026-11-29 22:25:36 +0900
 permalink: /posts/cogvideo-large-scale-pretraining-for-text-to-vid/
 categories:

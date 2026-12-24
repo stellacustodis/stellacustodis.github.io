@@ -1,5 +1,6 @@
 ---
 title: "LIBRE: The Multiple 3D LiDAR Dataset"
+seo_title: "LIBRE 논문 리뷰: 3D LiDAR 10종 비교 데이터셋"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/libre-the-multiple-3d-lidar-dataset/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "IPoD: Implicit Field Learning with Point Diffusion for Generalizable 3D Object Reconstruction from Single RGB-D Images"
+seo_title: "IPoD 논문 리뷰: 점 확산과 거리장으로 단일 RGB-D 3D 복원"
 date: 2026-11-26 12:21:28 +0900
 permalink: /posts/ipod-implicit-field-learning-with-point-diffusio/
 categories:

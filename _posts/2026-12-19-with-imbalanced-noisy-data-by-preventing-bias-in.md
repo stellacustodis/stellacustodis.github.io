@@ -1,5 +1,6 @@
 ---
 title: "Learning with Imbalanced Noisy Data by Preventing Bias in Sample Selection"
+seo_title: "불균형 노이즈 레이블 논문 리뷰: 클래스별로 표본을 고르는 CBS"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/with-imbalanced-noisy-data-by-preventing-bias-in/
 categories:

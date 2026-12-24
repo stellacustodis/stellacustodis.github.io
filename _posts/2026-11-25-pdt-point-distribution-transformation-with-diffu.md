@@ -1,5 +1,6 @@
 ---
 title: "PDT: Point Distribution Transformation with Diffusion Models"
+seo_title: "PDT 논문 리뷰: 확산 모델로 점의 분포를 원하는 구조로 바꾸기"
 date: 2026-11-25 12:00:52 +0900
 permalink: /posts/pdt-point-distribution-transformation-with-diffu/
 categories:

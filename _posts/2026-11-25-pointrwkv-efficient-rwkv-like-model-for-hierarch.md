@@ -1,5 +1,6 @@
 ---
 title: "PointRWKV: Efficient RWKV-Like Model for Hierarchical Point Cloud Learning"
+seo_title: "PointRWKV 논문 리뷰: RWKV로 점군을 효율적으로 학습하기"
 date: 2026-11-25 13:18:27 +0900
 permalink: /posts/pointrwkv-efficient-rwkv-like-model-for-hierarch/
 categories:

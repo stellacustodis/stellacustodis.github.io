@@ -1,5 +1,6 @@
 ---
 title: "D⁴M: Dataset Distillation via Disentangled Diffusion Model"
+seo_title: "D⁴M 논문 리뷰: 확산 모델로 데이터셋 증류하기"
 date: 2026-11-26 04:08:23 +0900
 permalink: /posts/d-4-dataset-distillation-via-disentangled-diffus/
 categories:

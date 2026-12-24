@@ -1,5 +1,6 @@
 ---
 title: "Is Temperature the Creativity Parameter of Large Language Models?"
+seo_title: "LLM 온도와 창의성 논문 리뷰: 온도를 높이면 더 창의적일까"
 date: 2026-11-23 00:27:22 +0900
 permalink: /posts/is-temperature-the-creativity-parameter-of/
 categories:

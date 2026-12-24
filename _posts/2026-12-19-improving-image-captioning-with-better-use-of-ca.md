@@ -1,5 +1,6 @@
 ---
 title: "Improving Image Captioning with Better Use of Captions"
+seo_title: "이미지 캡셔닝 논문 리뷰: 캡션에서 시각 관계 그래프 배우기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/improving-image-captioning-with-better-use-of-ca/
 categories:

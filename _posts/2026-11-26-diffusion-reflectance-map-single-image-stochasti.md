@@ -1,5 +1,6 @@
 ---
 title: "Diffusion Reflectance Map: Single-Image Stochastic Inverse Rendering of Illumination and Reflectance"
+seo_title: "DRMNet 논문 리뷰: 사진 한 장으로 조명과 재질 추정하기"
 date: 2026-11-26 00:16:54 +0900
 permalink: /posts/diffusion-reflectance-map-single-image-stochasti/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Improving the Training of Rectified Flows"
+seo_title: "Rectified Flow 학습 개선 논문 리뷰: Reflow 한 번으로 빠른 생성"
 date: 2026-11-26 11:36:13 +0900
 permalink: /posts/improving-the-training-of-rectified-flows/
 categories:

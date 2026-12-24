@@ -1,5 +1,6 @@
 ---
 title: "Diffusion Model-Based Image Editing: A Survey"
+seo_title: "확산 모델 이미지 편집 서베이 논문 리뷰: 방법 분류와 EditEval"
 date: 2026-11-23 15:28:47 +0900
 permalink: /posts/diffusion-model-based-image-editing-a-survey/
 categories:

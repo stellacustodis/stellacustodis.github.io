@@ -1,5 +1,6 @@
 ---
 title: "Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation"
+seo_title: "Voyager 논문 리뷰: 일관된 RGB-D 영상으로 탐험 가능한 3D 장면"
 date: 2026-11-25 20:59:58 +0900
 permalink: /posts/voyager-long-range-and-world-consistent-video-di/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "MIGC++: Advanced Multi-Instance Generation Controller for Image Synthesis"
+seo_title: "MIGC++ 논문 리뷰: 여러 물체의 위치와 속성을 제어하는 이미지 생성"
 date: 2026-11-25 09:47:55 +0900
 permalink: /posts/migc-advanced-multi-instance-generation-controll/
 categories:

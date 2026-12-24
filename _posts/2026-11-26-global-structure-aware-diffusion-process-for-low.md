@@ -1,5 +1,6 @@
 ---
 title: "Global Structure-Aware Diffusion Process for Low-Light Image Enhancement"
+seo_title: "저조도 영상 개선 논문 리뷰: 전역 구조를 고려한 확산 모델"
 date: 2026-11-26 09:51:47 +0900
 permalink: /posts/global-structure-aware-diffusion-process-for-low/
 categories:

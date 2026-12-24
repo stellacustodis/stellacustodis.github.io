@@ -1,5 +1,6 @@
 ---
 title: "DistriFusion: Distributed Parallel Inference for High-Resolution Diffusion Models"
+seo_title: "DistriFusion 논문 리뷰: 여러 GPU로 고해상도 확산 병렬 추론"
 date: 2026-11-26 00:36:53 +0900
 permalink: /posts/distrifusion-distributed-parallel-inference-for/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "TokenLearner: Adaptive Space-Time Tokenization for Videos"
+seo_title: "TokenLearner 논문 리뷰: 토큰 8개로 줄이는 비디오 Transformer"
 date: 2026-12-05 10:00:00 +0900
 permalink: /posts/tokenlearner-adaptive-space-time-tokenization-fo/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Scalable Person Re-identification: A Benchmark"
+seo_title: "Market-1501 논문 리뷰: 사람 재식별 벤치마크와 mAP 평가"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/scalable-person-re-identification-a-benchmark/
 categories:

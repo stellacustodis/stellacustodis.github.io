@@ -1,5 +1,6 @@
 ---
 title: "Genuine Knowledge from Practice: Diffusion Test-Time Adaptation for Video Adverse Weather Removal"
+seo_title: "Diff-TTA 논문 리뷰: 시험 시점 적응으로 영상 속 악천후 제거"
 date: 2026-11-26 01:09:09 +0900
 permalink: /posts/genuine-knowledge-from-practice-diffusion-test-t/
 categories:

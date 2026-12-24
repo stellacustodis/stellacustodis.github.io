@@ -1,5 +1,6 @@
 ---
 title: "Density-aware Single Image De-raining using a Multi-stream Dense Network"
+seo_title: "DID-MDN 논문 리뷰: 비의 밀도를 구분하는 단일 이미지 비 제거"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/density-aware-single-image-de-raining-using-a-mu/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "ConTiCoM-3D: A Continuous-Time Consistency Model for 3D Point Cloud Generation"
+seo_title: "ConTiCoM-3D 논문 리뷰: 1~2스텝으로 3D 점군 생성하기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/conticom-3d-a-continuous-time-consistency-model/
 categories:

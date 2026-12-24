@@ -1,5 +1,6 @@
 ---
 title: "SDXL: IMPROVING LATENT DIFFUSION MODELS FOR HIGH-RESOLUTION IMAGE SYNTHESIS"
+seo_title: "SDXL 논문 리뷰: 고해상도 이미지 생성을 위한 잠재 확산 개선"
 date: 2026-11-29 21:12:54 +0900
 permalink: /posts/sdxl-improving-latent-diffusion-models-for-high/
 categories:

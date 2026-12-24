@@ -1,5 +1,6 @@
 ---
 title: "DRAGONDIFFUSION: ENABLING DRAG-STYLE MANIPULATION ON DIFFUSION MODELS"
+seo_title: "DragonDiffusion 논문 리뷰: 확산 모델에서 드래그로 이미지 편집"
 date: 2026-11-28 14:02:03 +0900
 permalink: /posts/dragondiffusion-enabling-drag-style-manipulation/
 categories:

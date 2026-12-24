@@ -1,5 +1,6 @@
 ---
 title: "LARP: Tokenizing Videos with a Learned Autoregressive Generative Prior"
+seo_title: "LARP 논문 리뷰: 자기회귀 생성에 맞춘 비디오 토크나이저"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/larp-tokenizing-videos-with-a-learned-autoregres/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "SEMANTIC IMAGE INVERSION AND EDITING USING RECTIFIED STOCHASTIC DIFFERENTIAL EQUATIONS"
+seo_title: "RF-Inversion 논문 리뷰: Flux로 이미지 역변환과 편집하기"
 date: 2026-11-27 11:47:29 +0900
 permalink: /posts/semantic-image-inversion-and-editing-using-recti/
 categories:

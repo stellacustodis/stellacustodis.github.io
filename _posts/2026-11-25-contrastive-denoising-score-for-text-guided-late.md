@@ -1,5 +1,6 @@
 ---
 title: "Contrastive Denoising Score for Text-guided Latent Diffusion Image Editing"
+seo_title: "Contrastive Denoising Score 논문 리뷰: 구조를 지키는 텍스트 편집"
 date: 2026-11-25 22:56:21 +0900
 permalink: /posts/contrastive-denoising-score-for-text-guided-late/
 categories:

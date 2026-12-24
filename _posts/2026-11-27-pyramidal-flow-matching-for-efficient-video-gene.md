@@ -1,5 +1,6 @@
 ---
 title: "PYRAMIDAL FLOW MATCHING FOR EFFICIENT VIDEO GENERATIVE MODELING"
+seo_title: "Pyramidal Flow Matching 논문 리뷰: 해상도 피라미드로 비디오 생성"
 date: 2026-11-27 08:21:37 +0900
 permalink: /posts/pyramidal-flow-matching-for-efficient-video-gene/
 categories:

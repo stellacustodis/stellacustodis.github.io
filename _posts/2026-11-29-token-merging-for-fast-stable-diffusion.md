@@ -1,5 +1,6 @@
 ---
 title: "Token Merging for Fast Stable Diffusion"
+seo_title: "ToMe for SD 논문 리뷰: 토큰 병합으로 Stable Diffusion 가속"
 date: 2026-11-29 21:35:35 +0900
 permalink: /posts/token-merging-for-fast-stable-diffusion/
 categories:

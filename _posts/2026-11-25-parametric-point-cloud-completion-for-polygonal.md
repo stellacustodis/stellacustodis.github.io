@@ -1,5 +1,6 @@
 ---
 title: "Parametric Point Cloud Completion for Polygonal Surface Reconstruction"
+seo_title: "PaCo 논문 리뷰: 평면 파라미터로 점군 완성과 다각형 표면 복원"
 date: 2026-11-25 11:09:59 +0900
 permalink: /posts/parametric-point-cloud-completion-for-polygonal/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "A Tutorial on Energy-Based Learning"
+seo_title: "에너지 기반 학습 튜토리얼 논문 리뷰: 에너지와 손실 함수의 원리"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/tutorial-on-energy-based-learning/
 categories:

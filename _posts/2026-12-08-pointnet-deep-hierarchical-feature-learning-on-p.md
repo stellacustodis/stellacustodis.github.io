@@ -1,5 +1,6 @@
 ---
 title: "PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space"
+seo_title: "PointNet++ 논문 리뷰: 지역 구조를 배우는 계층적 점군 학습"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/pointnet-deep-hierarchical-feature-learning-on-p/
 categories:

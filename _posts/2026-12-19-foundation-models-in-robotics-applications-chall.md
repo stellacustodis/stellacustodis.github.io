@@ -1,5 +1,6 @@
 ---
 title: "Foundation Models in Robotics: Applications, Challenges, and the Future"
+seo_title: "로봇 파운데이션 모델 서베이 논문 리뷰: 지각·계획·제어의 활용과 과제"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/foundation-models-in-robotics-applications-chall/
 categories:

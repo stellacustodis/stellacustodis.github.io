@@ -1,5 +1,6 @@
 ---
 title: "Feed-Forward SceneDINO for Unsupervised Semantic Scene Completion"
+seo_title: "SceneDINO 논문 리뷰: 사진 한 장으로 하는 비지도 3D 장면 완성"
 date: 2026-11-24 15:21:07 +0900
 permalink: /posts/feed-forward-scenedino-for-unsupervised-semantic/
 categories:

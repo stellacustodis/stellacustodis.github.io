@@ -1,5 +1,6 @@
 ---
 title: "PV-RCNN++: Point-Voxel Feature Set Abstraction With Local Vector Representation for 3D Object Detection"
+seo_title: "PV-RCNN++ 논문 리뷰: 점과 복셀을 결합한 3D 객체 검출"
 date: 2026-11-29 20:21:31 +0900
 permalink: /posts/pv-rcnn-point-voxel-feature-set-abstraction-with/
 categories:

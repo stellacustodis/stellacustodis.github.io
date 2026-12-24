@@ -1,5 +1,6 @@
 ---
 title: "Exploring Fixed Point in Image Editing: Theoretical Support and Convergence Optimization"
+seo_title: "DDIM 역변환 고정점 논문 리뷰: 이미지 편집의 수렴 조건"
 date: 2026-11-24 05:39:52 +0900
 permalink: /posts/exploring-fixed-point-in-image-editing-theoretic/
 categories:

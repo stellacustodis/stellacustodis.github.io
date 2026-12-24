@@ -1,5 +1,6 @@
 ---
 title: "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
+seo_title: "ViT 논문 리뷰: 이미지를 패치로 나눠 Transformer로 분류하기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/image-is-worth-16x16-words-transformers-for-imag/
 categories:

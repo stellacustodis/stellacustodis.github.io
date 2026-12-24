@@ -1,5 +1,6 @@
 ---
 title: "Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold"
+seo_title: "DragGAN 논문 리뷰: 점을 끌어서 이미지 편집하기"
 date: 2026-11-28 13:48:08 +0900
 permalink: /posts/drag-your-gan-interactive-point-based-manipulati/
 categories:

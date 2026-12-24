@@ -1,5 +1,6 @@
 ---
 title: "Advances in 3D Generation: A Survey"
+seo_title: "3D 생성 서베이 논문 리뷰: 장면 표현과 생성 방법 총정리"
 date: 2026-11-26 02:33:13 +0900
 permalink: /posts/advances-in-3d-generation-a-survey/
 categories:

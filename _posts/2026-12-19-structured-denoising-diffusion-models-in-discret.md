@@ -1,5 +1,6 @@
 ---
 title: "Structured Denoising Diffusion Models in Discrete State-Spaces"
+seo_title: "D3PM 논문 리뷰: 텍스트와 이미지를 위한 이산 확산 모델"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/structured-denoising-diffusion-models-in-discret/
 categories:

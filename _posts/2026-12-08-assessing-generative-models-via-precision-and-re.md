@@ -1,5 +1,6 @@
 ---
 title: "Assessing Generative Models via Precision and Recall"
+seo_title: "생성 모델 Precision·Recall 논문 리뷰: FID 하나로 부족한 이유"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/assessing-generative-models-via-precision-and-re/
 categories:

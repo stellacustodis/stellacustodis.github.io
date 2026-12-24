@@ -1,5 +1,6 @@
 ---
 title: "RealmDreamer: Text-Driven 3D Scene Generation with Inpainting and Depth Diffusion"
+seo_title: "RealmDreamer 논문 리뷰: 텍스트로 3D 가우시안 장면 만들기"
 date: 2026-11-25 14:07:26 +0900
 permalink: /posts/realmdreamer-text-driven-3d-scene-generation-wit/
 categories:

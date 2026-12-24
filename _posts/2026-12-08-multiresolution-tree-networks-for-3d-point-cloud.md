@@ -1,5 +1,6 @@
 ---
 title: "Multiresolution Tree Networks for 3D Point Cloud Processing"
+seo_title: "MRTNet 논문 리뷰: 다중 해상도 트리로 3D 점군 처리하기"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/multiresolution-tree-networks-for-3d-point-cloud/
 categories:

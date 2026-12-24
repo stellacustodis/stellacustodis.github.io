@@ -1,5 +1,6 @@
 ---
 title: "Fast Training of Diffusion Transformer with Extreme Masking for 3D Point Clouds Generation"
+seo_title: "FastDiT-3D 논문 리뷰: 극단적 마스킹으로 3D 점군 생성 빠르게 학습"
 date: 2026-11-24 14:53:51 +0900
 permalink: /posts/fast-training-of-diffusion-transformer-with-extr/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Delta Denoising Score"
+seo_title: "Delta Denoising Score 논문 리뷰: 원본을 지키는 텍스트 이미지 편집"
 date: 2026-11-28 11:24:02 +0900
 permalink: /posts/delta-denoising-score/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "De-Diffusion Makes Text a Strong Cross-Modal Interface"
+seo_title: "De-Diffusion 논문 리뷰: 이미지를 텍스트로 압축해 모델 연결하기"
 date: 2026-11-26 04:16:45 +0900
 permalink: /posts/de-diffusion-makes-text-a-strong-cross-modal-int/
 categories:

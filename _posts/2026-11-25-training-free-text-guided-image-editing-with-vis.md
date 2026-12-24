@@ -1,5 +1,6 @@
 ---
 title: "Training-Free Text-Guided Image Editing with Visual Autoregressive Model"
+seo_title: "AREdit 논문 리뷰: 시각 자기회귀 모델로 학습 없이 이미지 편집"
 date: 2026-11-25 17:49:44 +0900
 permalink: /posts/training-free-text-guided-image-editing-with-vis/
 categories:

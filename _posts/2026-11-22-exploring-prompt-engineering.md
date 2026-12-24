@@ -1,5 +1,6 @@
 ---
 title: "Exploring Prompt Engineering: A Systematic Review with SWOT Analysis"
+seo_title: "프롬프트 엔지니어링 논문 리뷰: 기법 15종 비교와 SWOT 분석"
 date: 2026-11-22 23:15:32 +0900
 permalink: /posts/exploring-prompt-engineering/
 categories:

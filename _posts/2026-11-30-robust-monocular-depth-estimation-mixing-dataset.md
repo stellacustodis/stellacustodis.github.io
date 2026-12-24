@@ -1,5 +1,6 @@
 ---
 title: "Towards Robust Monocular Depth Estimation: Mixing Datasets for Zero-Shot Cross-Dataset Transfer"
+seo_title: "MiDaS 논문 리뷰: 데이터셋을 섞어 배우는 제로샷 단안 깊이 추정"
 date: 2026-11-30 02:18:25 +0900
 permalink: /posts/robust-monocular-depth-estimation-mixing-dataset/
 categories:

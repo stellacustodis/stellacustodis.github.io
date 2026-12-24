@@ -1,5 +1,6 @@
 ---
 title: "A Survey of Text-to-Image Diffusion Models in Generative AI"
+seo_title: "텍스트-이미지 확산 모델 서베이 논문 리뷰: 가이던스와 평가, 편향"
 date: 2026-11-26 02:01:14 +0900
 permalink: /posts/survey-of-text-to-image-diffusion-models-in-gene/
 categories:

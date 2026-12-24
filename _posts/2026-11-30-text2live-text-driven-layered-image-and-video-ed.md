@@ -1,5 +1,6 @@
 ---
 title: "Text2LIVE: Text-Driven Layered Image and Video Editing"
+seo_title: "Text2LIVE 논문 리뷰: 텍스트로 이미지와 영상에 레이어 편집하기"
 date: 2026-11-30 02:04:49 +0900
 permalink: /posts/text2live-text-driven-layered-image-and-video-ed/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "SceneCompleter: Dense 3D Scene Completion for Generative Novel View Synthesis"
+seo_title: "SceneCompleter 논문 리뷰: 새 시점 합성을 위한 3D 장면 완성"
 date: 2026-11-25 16:14:11 +0900
 permalink: /posts/scenecompleter-dense-3d-scene-completion-for-gen/
 categories:

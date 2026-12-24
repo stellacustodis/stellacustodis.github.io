@@ -1,5 +1,6 @@
 ---
 title: "NoMaD: Goal Masked Diffusion Policies for Navigation and Exploration"
+seo_title: "NoMaD 논문 리뷰: 로봇 탐색과 주행을 하나로 묶은 확산 정책"
 date: 2026-11-26 14:59:21 +0900
 permalink: /posts/nomad-goal-masked-diffusion-policies-for-navigat/
 categories:

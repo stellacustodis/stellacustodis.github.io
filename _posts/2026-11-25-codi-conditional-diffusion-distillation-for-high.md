@@ -1,5 +1,6 @@
 ---
 title: "CoDi: Conditional Diffusion Distillation for Higher-Fidelity and Faster Image Generation"
+seo_title: "CoDi 논문 리뷰: 조건 추가와 증류를 함께 하는 확산 모델"
 date: 2026-11-25 22:39:31 +0900
 permalink: /posts/codi-conditional-diffusion-distillation-for-high/
 categories:

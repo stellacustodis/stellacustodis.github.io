@@ -1,5 +1,6 @@
 ---
 title: "HART: EFFICIENT VISUAL GENERATION WITH HYBRID AUTOREGRESSIVE TRANSFORMER"
+seo_title: "HART 논문 리뷰: 이산 토큰과 잔차 확산을 합친 고해상도 생성"
 date: 2026-11-26 09:13:04 +0900
 permalink: /posts/hart-efficient-visual-generation-with-hybrid-aut/
 categories:

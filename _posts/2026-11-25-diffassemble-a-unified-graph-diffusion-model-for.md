@@ -1,5 +1,6 @@
 ---
 title: "DiffAssemble: A Unified Graph-Diffusion Model for 2D and 3D Reassembly"
+seo_title: "DiffAssemble 논문 리뷰: 2D 퍼즐과 3D 파편을 확산으로 재조립"
 date: 2026-11-25 23:36:47 +0900
 permalink: /posts/diffassemble-a-unified-graph-diffusion-model-for/
 categories:

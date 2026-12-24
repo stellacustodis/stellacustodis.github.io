@@ -1,5 +1,6 @@
 ---
 title: "Glow: Generative Flow with Invertible 1×1 Convolutions"
+seo_title: "Glow 논문 리뷰: 가역 1×1 합성곱을 쓰는 흐름 생성 모델"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/glow-generative-flow-with-invertible-1x1-convolu/
 categories:

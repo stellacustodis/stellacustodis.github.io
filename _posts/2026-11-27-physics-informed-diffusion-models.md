@@ -1,5 +1,6 @@
 ---
 title: "PHYSICS-INFORMED DIFFUSION MODELS"
+seo_title: "PIDM 논문 리뷰: 물리 방정식을 학습에 넣은 확산 모델"
 date: 2026-11-27 09:14:55 +0900
 permalink: /posts/physics-informed-diffusion-models/
 categories:

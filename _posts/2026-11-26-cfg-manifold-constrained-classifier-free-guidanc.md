@@ -1,5 +1,6 @@
 ---
 title: "CFG++: MANIFOLD-CONSTRAINED CLASSIFIER FREE GUIDANCE FOR DIFFUSION MODELS"
+seo_title: "CFG++ 논문 리뷰: 다양체를 벗어나지 않는 Classifier-Free Guidance"
 date: 2026-11-26 03:45:43 +0900
 permalink: /posts/cfg-manifold-constrained-classifier-free-guidanc/
 categories:

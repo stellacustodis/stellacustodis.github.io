@@ -1,5 +1,6 @@
 ---
 title: "Riemann-based Multi-scale Attention Reasoning Network for Text-3D Retrieval"
+seo_title: "RMARN 논문 리뷰: 리만 기하를 이용한 텍스트-3D 검색"
 date: 2026-11-25 15:10:41 +0900
 permalink: /posts/riemann-based-multi-scale-attention-reasoning-ne/
 categories:

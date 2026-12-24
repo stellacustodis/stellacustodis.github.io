@@ -1,5 +1,6 @@
 ---
 title: "ScatterFormer: Efficient Voxel Transformer with Scattered Linear Attention"
+seo_title: "ScatterFormer 논문 리뷰: 선형 어텐션으로 LiDAR 3D 객체 검출"
 date: 2026-12-16 00:00:00 +0900
 permalink: /posts/scatterformer-efficient-voxel-transformer-with-s/
 categories:

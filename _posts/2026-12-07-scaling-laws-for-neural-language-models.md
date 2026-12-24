@@ -1,5 +1,6 @@
 ---
 title: "Scaling Laws for Neural Language Models"
+seo_title: "Scaling Law 논문 리뷰: 언어 모델 크기·데이터·연산량의 법칙"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/scaling-laws-for-neural-language-models/
 categories:

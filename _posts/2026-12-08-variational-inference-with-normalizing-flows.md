@@ -1,5 +1,6 @@
 ---
 title: "Variational Inference with Normalizing Flows"
+seo_title: "Normalizing Flows 변분 추론 논문 리뷰: 평면·방사 흐름의 원리"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/variational-inference-with-normalizing-flows/
 categories:

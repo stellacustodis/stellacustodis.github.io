@@ -1,5 +1,6 @@
 ---
 title: "WonderJourney: Going from Anywhere to Everywhere"
+seo_title: "WonderJourney 논문 리뷰: 카메라를 따라 이어지는 3D 장면 생성"
 date: 2026-11-28 08:06:48 +0900
 permalink: /posts/wonderjourney-going-from-anywhere-to-everywhere/
 categories:

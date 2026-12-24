@@ -1,5 +1,6 @@
 ---
 title: "CogView: Mastering Text-to-Image Generation via Transformers"
+seo_title: "CogView 논문 리뷰: Transformer로 텍스트에서 이미지 만들기"
 date: 2026-11-30 03:08:01 +0900
 permalink: /posts/cogview-mastering-text-to-image-generation-via-t/
 categories:

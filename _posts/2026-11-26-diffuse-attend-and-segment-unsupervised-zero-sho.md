@@ -1,5 +1,6 @@
 ---
 title: "Diffuse, Attend, and Segment: Unsupervised Zero-Shot Segmentation using Stable Diffusion"
+seo_title: "DiffSeg 논문 리뷰: Stable Diffusion으로 제로샷 이미지 분할"
 date: 2026-11-26 04:26:37 +0900
 permalink: /posts/diffuse-attend-and-segment-unsupervised-zero-sho/
 categories:

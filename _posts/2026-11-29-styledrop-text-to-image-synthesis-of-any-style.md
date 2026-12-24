@@ -1,5 +1,6 @@
 ---
 title: "StyleDrop: Text-to-Image Generation in Any Style"
+seo_title: "StyleDrop 논문 리뷰: 원하는 스타일로 이미지 생성하기"
 date: 2026-11-29 21:20:09 +0900
 permalink: /posts/styledrop-text-to-image-synthesis-of-any-style/
 categories:

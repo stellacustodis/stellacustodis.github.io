@@ -1,5 +1,6 @@
 ---
 title: "Point-Voxel CNN for Efficient 3D Deep Learning"
+seo_title: "PVCNN 논문 리뷰: 점과 복셀을 결합한 효율적 3D 딥러닝"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/point-voxel-cnn-for-efficient-3d-deep-learning/
 categories:

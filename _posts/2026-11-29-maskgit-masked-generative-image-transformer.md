@@ -1,5 +1,6 @@
 ---
 title: "MaskGIT: Masked Generative Image Transformer"
+seo_title: "MaskGIT 논문 리뷰: 마스크 토큰을 병렬로 채우는 이미지 생성"
 date: 2026-11-29 23:15:01 +0900
 permalink: /posts/maskgit-masked-generative-image-transformer/
 categories:

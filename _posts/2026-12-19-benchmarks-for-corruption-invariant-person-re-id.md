@@ -1,5 +1,6 @@
 ---
 title: "Benchmarks for Corruption Invariant Person Re-identification"
+seo_title: "사람 재식별 오염 벤치마크 논문 리뷰: ReID 강건성 평가와 CIL"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/benchmarks-for-corruption-invariant-person-re-id/
 categories:

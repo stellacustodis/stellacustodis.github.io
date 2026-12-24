@@ -1,5 +1,6 @@
 ---
 title: "Localizing Object-level Shape Variations with Text-to-Image Diffusion Models"
+seo_title: "객체 형상 변형 논문 리뷰: 확산 모델로 원하는 물체 모양만 바꾸기"
 date: 2026-11-28 23:30:42 +0900
 permalink: /posts/localizing-object-level-shape-variations-with-te/
 categories:

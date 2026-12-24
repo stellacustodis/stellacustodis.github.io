@@ -1,5 +1,6 @@
 ---
 title: "PAIR Diffusion: A Comprehensive Multimodal Object-Level Image Editor"
+seo_title: "PAIR Diffusion 논문 리뷰: 구조와 외형을 나눈 객체 단위 편집"
 date: 2026-11-26 16:02:02 +0900
 permalink: /posts/pair-diffusion-a-comprehensive-multimodal-object/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "3D Gaussian Splatting for Real-Time Radiance Field Rendering"
+seo_title: "3D Gaussian Splatting 논문 리뷰: 실시간 장면 렌더링의 원리"
 date: 2026-11-28 09:30:49 +0900
 permalink: /posts/3d-gaussian-splatting-for-real-time-radiance-fie/
 categories:

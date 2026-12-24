@@ -1,5 +1,6 @@
 ---
 title: "Is Space-Time Attention All You Need for Video Understanding?"
+seo_title: "TimeSformer 논문 리뷰: 비디오 시공간 어텐션의 학습 설정과 실험"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/is-space-time-attention-all-you-need-for-video-u/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Realistic Rainy Weather Simulation for LiDARs in CARLA Simulator"
+seo_title: "CARLA LiDAR 강우 시뮬레이션 논문 리뷰: 물보라와 반사 강도 재현"
 date: 2026-11-27 08:35:32 +0900
 permalink: /posts/realistic-rainy-weather-simulation-for-lidars-in/
 categories:

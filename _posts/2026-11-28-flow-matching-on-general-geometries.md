@@ -1,5 +1,6 @@
 ---
 title: "FLOW MATCHING ON GENERAL GEOMETRIES"
+seo_title: "Riemannian Flow Matching 논문 리뷰: 일반 기하 위의 흐름 매칭"
 date: 2026-11-28 21:10:02 +0900
 permalink: /posts/flow-matching-on-general-geometries/
 categories:

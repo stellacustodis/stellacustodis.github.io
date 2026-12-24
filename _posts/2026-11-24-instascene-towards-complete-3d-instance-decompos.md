@@ -1,5 +1,6 @@
 ---
 title: "InstaScene: Towards Complete 3D Instance Decomposition and Reconstruction from Cluttered Scenes"
+seo_title: "InstaScene 논문 리뷰: 복잡한 장면에서 3D 물체 분리·복원하기"
 date: 2026-11-24 17:25:50 +0900
 permalink: /posts/instascene-towards-complete-3d-instance-decompos/
 categories:

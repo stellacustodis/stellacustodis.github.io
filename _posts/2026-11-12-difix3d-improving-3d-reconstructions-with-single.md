@@ -1,5 +1,6 @@
 ---
 title: "DIFIX3D+: Improving 3D Reconstructions with Single-Step Diffusion Models"
+seo_title: "DIFIX3D+ 논문 리뷰: 단일 스텝 확산으로 3D 복원 보정하기"
 date: 2026-11-12 00:00:00 +0900
 permalink: /posts/difix3d-improving-3d-reconstructions-with-single/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "CDFormer: When Degradation Prediction Embraces Diffusion Model for Blind Image Super-Resolution"
+seo_title: "CDFormer 논문 리뷰: 확산으로 열화를 추정하는 블라인드 초해상도"
 date: 2026-11-26 03:36:50 +0900
 permalink: /posts/cdformer-when-degradation-prediction-embraces-di/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "FlowAR: Scale-wise Autoregressive Image Generation Meets Flow Matching"
+seo_title: "FlowAR 논문 리뷰: 스케일별 자기회귀와 플로 매칭의 결합"
 date: 2026-11-24 16:11:58 +0900
 permalink: /posts/flowar-scale-wise-autoregressive-image-generatio/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "LIGHTNING-FAST IMAGE INVERSION AND EDITING FOR TEXT-TO-IMAGE DIFFUSION MODELS"
+seo_title: "GNRI 논문 리뷰: 뉴턴 방법으로 빠른 이미지 역변환과 편집"
 date: 2026-11-26 14:13:15 +0900
 permalink: /posts/lightning-fast-image-inversion-and-editing-for-t/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Deep Unsupervised Learning using Nonequilibrium Thermodynamics"
+seo_title: "확산 확률 모형 논문 리뷰: 비평형 열역학으로 만든 생성 모델"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/unsupervised-learning-using-nonequilibrium-therm/
 categories:

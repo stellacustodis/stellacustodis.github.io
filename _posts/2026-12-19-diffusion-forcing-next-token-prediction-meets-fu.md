@@ -1,5 +1,6 @@
 ---
 title: "Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion"
+seo_title: "Diffusion Forcing 논문 리뷰: 다음 토큰 예측과 시퀀스 확산의 결합"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/diffusion-forcing-next-token-prediction-meets-fu/
 categories:

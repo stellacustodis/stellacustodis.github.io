@@ -1,5 +1,6 @@
 ---
 title: "Learning Gradient Fields for Shape Generation"
+seo_title: "ShapeGF 논문 리뷰: 그래디언트 장으로 3D 형상 생성하기"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/gradient-fields-for-shape-generation/
 categories:

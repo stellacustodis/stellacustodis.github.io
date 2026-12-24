@@ -1,5 +1,6 @@
 ---
 title: "An Image is Worth One Word: Personalizing Text-to-Image Generation using Textual Inversion"
+seo_title: "Textual Inversion 논문 리뷰: 사진 몇 장을 단어 하나로 학습하기"
 date: 2026-11-29 22:23:50 +0900
 permalink: /posts/image-is-worth-one-word-personalizing-text-to-im/
 categories:

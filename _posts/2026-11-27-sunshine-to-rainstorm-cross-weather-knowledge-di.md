@@ -1,5 +1,6 @@
 ---
 title: "Sunshine to Rainstorm: Cross-Weather Knowledge Distillation for Robust 3D Object Detection"
+seo_title: "DRET·SRKD 논문 리뷰: 비 오는 날에도 강한 LiDAR 3D 검출"
 date: 2026-11-27 13:56:27 +0900
 permalink: /posts/sunshine-to-rainstorm-cross-weather-knowledge-di/
 categories:

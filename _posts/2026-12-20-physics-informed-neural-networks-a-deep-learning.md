@@ -1,5 +1,6 @@
 ---
 title: "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations"
+seo_title: "PINN 논문 리뷰: 물리 법칙을 손실에 넣어 편미분방정식 풀기"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/physics-informed-neural-networks-a-deep-learning/
 categories:

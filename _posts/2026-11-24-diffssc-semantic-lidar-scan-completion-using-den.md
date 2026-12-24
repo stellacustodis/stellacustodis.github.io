@@ -1,5 +1,6 @@
 ---
 title: "DiffSSC: Semantic LiDAR Scan Completion using Denoising Diffusion Probabilistic Models"
+seo_title: "DiffSSC 논문 리뷰: 확산 모델로 LiDAR 의미 장면 완성하기"
 date: 2026-11-24 02:49:12 +0900
 permalink: /posts/diffssc-semantic-lidar-scan-completion-using-den/
 categories:

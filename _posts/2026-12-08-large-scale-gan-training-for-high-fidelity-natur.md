@@ -1,5 +1,6 @@
 ---
 title: "Large Scale GAN Training for High Fidelity Natural Image Synthesis"
+seo_title: "BigGAN 논문 리뷰: 대규모 GAN 학습과 절단 트릭"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/large-scale-gan-training-for-high-fidelity-natur/
 categories:

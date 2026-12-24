@@ -1,5 +1,6 @@
 ---
 title: "VideoPoet: A Large Language Model for Zero-Shot Video Generation"
+seo_title: "VideoPoet 논문 리뷰: LLM으로 하는 제로샷 비디오 생성"
 date: 2026-11-28 08:18:26 +0900
 permalink: /posts/videopoet-a-large-language-model-for-zero-shot-v/
 categories:

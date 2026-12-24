@@ -1,5 +1,6 @@
 ---
 title: "Correcting Diffusion Generation through Resampling"
+seo_title: "확산 재표본화 논문 리뷰: 입자 필터링으로 생성 오류 바로잡기"
 date: 2026-11-25 23:10:07 +0900
 permalink: /posts/correcting-diffusion-generation-through-resampli/
 categories:

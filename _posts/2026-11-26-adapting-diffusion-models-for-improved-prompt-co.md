@@ -1,5 +1,6 @@
 ---
 title: "Adapting Diffusion Models for Improved Prompt Compliance and Controllable Image Synthesis"
+seo_title: "FG-DM 논문 리뷰: 프롬프트를 더 잘 따르는 제어 가능한 확산 모델"
 date: 2026-11-26 02:26:45 +0900
 permalink: /posts/adapting-diffusion-models-for-improved-prompt-co/
 categories:

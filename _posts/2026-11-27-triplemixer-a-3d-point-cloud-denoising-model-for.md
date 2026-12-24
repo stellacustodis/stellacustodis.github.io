@@ -1,5 +1,6 @@
 ---
 title: "TripleMixer: A 3D Point Cloud Denoising Model for Adverse Weather"
+seo_title: "TripleMixer 논문 리뷰: 악천후 LiDAR 점군의 날씨 잡음 제거"
 date: 2026-11-27 16:58:50 +0900
 permalink: /posts/triplemixer-a-3d-point-cloud-denoising-model-for/
 categories:

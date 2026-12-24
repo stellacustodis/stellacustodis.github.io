@@ -1,5 +1,6 @@
 ---
 title: "Reduce, Reuse, Recycle: Compositional Generation with Energy-Based Diffusion Models and MCMC"
+seo_title: "Reduce, Reuse, Recycle 논문 리뷰: 에너지 기반 확산과 MCMC 합성"
 date: 2026-11-29 20:33:56 +0900
 permalink: /posts/reduce-reuse-recycle-compositional-generation-wi/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Dimba: Transformer-Mamba Diffusion Models"
+seo_title: "Dimba 논문 리뷰: Transformer와 Mamba를 섞은 확산 모델"
 date: 2026-11-26 04:44:09 +0900
 permalink: /posts/dimba-transformer-mamba-diffusion-models/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Make-A-Scene: Scene-Based Text-to-Image Generation with Human Priors"
+seo_title: "Make-A-Scene 논문 리뷰: 장면 배치로 제어하는 이미지 생성"
 date: 2026-11-30 00:29:15 +0900
 permalink: /posts/make-a-scene-scene-based-text-to-image-generatio/
 categories:

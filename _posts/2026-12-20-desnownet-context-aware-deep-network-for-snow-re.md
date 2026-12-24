@@ -1,5 +1,6 @@
 ---
 title: "DesnowNet: Context-Aware Deep Network for Snow Removal"
+seo_title: "DesnowNet 논문 리뷰: 사진 속 눈 제거와 Snow100K 데이터셋"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/desnownet-context-aware-deep-network-for-snow-re/
 categories:

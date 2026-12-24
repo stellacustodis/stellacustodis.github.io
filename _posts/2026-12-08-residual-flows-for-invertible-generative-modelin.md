@@ -1,5 +1,6 @@
 ---
 title: "Residual Flows for Invertible Generative Modeling"
+seo_title: "Residual Flows 논문 리뷰: 편향 없는 추정으로 개선한 가역 생성 모델"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/residual-flows-for-invertible-generative-modelin/
 categories:

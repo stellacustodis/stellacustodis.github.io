@@ -1,5 +1,6 @@
 ---
 title: "InstanceDiffusion: Instance-level Control for Image Generation"
+seo_title: "InstanceDiffusion 논문 리뷰: 객체마다 위치와 속성을 제어하는 생성"
 date: 2026-11-26 01:19:07 +0900
 permalink: /posts/instancediffusion-instance-level-control-for-ima/
 categories:

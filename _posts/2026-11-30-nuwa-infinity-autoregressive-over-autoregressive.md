@@ -1,5 +1,6 @@
 ---
 title: "NUWA-Infinity: Autoregressive over Autoregressive Generation for Infinite Visual Synthesis"
+seo_title: "NUWA-Infinity 논문 리뷰: 끝없이 큰 이미지와 긴 영상 생성"
 date: 2026-11-30 00:42:42 +0900
 permalink: /posts/nuwa-infinity-autoregressive-over-autoregressive/
 categories:

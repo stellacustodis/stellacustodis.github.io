@@ -1,5 +1,6 @@
 ---
 title: "Dynamic Graph CNN for Learning on Point Clouds"
+seo_title: "DGCNN 논문 리뷰: EdgeConv로 점군의 그래프를 매층 다시 그리기"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/dynamic-graph-cnn-for-learning-on-point-clouds/
 categories:

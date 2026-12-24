@@ -1,5 +1,6 @@
 ---
 title: "DYNAMIC DIFFUSION TRANSFORMER"
+seo_title: "DyDiT 논문 리뷰: 시점과 패치마다 연산량을 바꾸는 DiT"
 date: 2026-11-26 05:06:01 +0900
 permalink: /posts/dynamic-diffusion-transformer/
 categories:

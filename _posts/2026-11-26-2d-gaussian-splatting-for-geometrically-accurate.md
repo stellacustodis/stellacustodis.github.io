@@ -1,5 +1,6 @@
 ---
 title: "2D Gaussian Splatting for Geometrically Accurate Radiance Fields"
+seo_title: "2D Gaussian Splatting 논문 리뷰: 평면 가우시안으로 표면 복원하기"
 date: 2026-11-26 02:02:49 +0900
 permalink: /posts/2d-gaussian-splatting-for-geometrically-accurate/
 categories:

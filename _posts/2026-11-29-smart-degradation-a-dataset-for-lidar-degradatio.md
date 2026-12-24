@@ -1,5 +1,6 @@
 ---
 title: "SMART-Degradation: A Dataset for LiDAR Degradation Evaluation in Rain"
+seo_title: "SMART-Degradation 논문 리뷰: 비 오는 날 LiDAR 성능 저하 데이터셋"
 date: 2026-11-29 20:44:06 +0900
 permalink: /posts/smart-degradation-a-dataset-for-lidar-degradatio/
 categories:

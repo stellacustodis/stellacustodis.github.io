@@ -1,5 +1,6 @@
 ---
 title: "Attention-Driven Training-Free Efficiency Enhancement of Diffusion Models"
+seo_title: "AT-EDM 논문 리뷰: 재학습 없이 SD-XL 토큰 가지치기"
 date: 2026-11-25 21:58:46 +0900
 permalink: /posts/attention-driven-training-free-efficiency-enhanc/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "ImageBART: Bidirectional Context with Multinomial Diffusion for Autoregressive Image Synthesis"
+seo_title: "ImageBART 논문 리뷰: 다항 확산으로 양방향 문맥 활용하기"
 date: 2026-12-05 10:00:00 +0900
 permalink: /posts/imagebart-bidirectional-context-with-multinomial/
 categories:

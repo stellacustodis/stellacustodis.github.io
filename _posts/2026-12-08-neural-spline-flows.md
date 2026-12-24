@@ -1,5 +1,6 @@
 ---
 title: "Neural Spline Flows"
+seo_title: "Neural Spline Flows 논문 리뷰: 스플라인으로 유연한 정규화 흐름"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/neural-spline-flows/
 categories:

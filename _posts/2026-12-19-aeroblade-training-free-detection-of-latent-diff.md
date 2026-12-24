@@ -1,5 +1,6 @@
 ---
 title: "AEROBLADE: Training-Free Detection of Latent Diffusion Images Using Autoencoder Reconstruction Error"
+seo_title: "AEROBLADE 논문 리뷰: 학습 없이 AI 생성 이미지 탐지하기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/aeroblade-training-free-detection-of-latent-diff/
 categories:

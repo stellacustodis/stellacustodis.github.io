@@ -1,5 +1,6 @@
 ---
 title: "Geometry-Aware Generative Autoencoders for Warped Riemannian Metric Learning and Generative Modeling on Data Manifolds"
+seo_title: "GAGA 논문 리뷰: 데이터 매니폴드의 거리를 보존하는 생성 오토인코더"
 date: 2026-11-25 09:09:06 +0900
 permalink: /posts/geometry-aware-generative-autoencoders-for-warpe/
 categories:

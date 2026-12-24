@@ -1,5 +1,6 @@
 ---
 title: "Deep Learning for 3D Point Clouds: A Survey"
+seo_title: "3D 점군 딥러닝 서베이 논문 리뷰: 분류·검출·분할 총정리"
 date: 2026-11-30 03:30:31 +0900
 permalink: /posts/learning-for-3d-point-clouds-a-survey/
 categories:

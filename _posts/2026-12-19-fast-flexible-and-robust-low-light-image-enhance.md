@@ -1,5 +1,6 @@
 ---
 title: "Toward Fast, Flexible, and Robust Low-Light Image Enhancement"
+seo_title: "SCI 논문 리뷰: 빠르고 가벼운 비지도 저조도 영상 개선"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/fast-flexible-and-robust-low-light-image-enhance/
 categories:

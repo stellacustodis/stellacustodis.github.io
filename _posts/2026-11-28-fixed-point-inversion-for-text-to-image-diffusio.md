@@ -1,5 +1,6 @@
 ---
 title: "LIGHTNING-FAST IMAGE INVERSION AND EDITING FOR TEXT-TO-IMAGE DIFFUSION MODELS"
+seo_title: "GNRI 논문 리뷰: 고정점 잔차로 푸는 텍스트-이미지 확산 역변환"
 date: 2026-11-28 15:10:09 +0900
 permalink: /posts/fixed-point-inversion-for-text-to-image-diffusio/
 categories:

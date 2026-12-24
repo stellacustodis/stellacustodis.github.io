@@ -1,5 +1,6 @@
 ---
 title: "You Only Look Once: Unified, Real-Time Object Detection"
+seo_title: "YOLO 논문 리뷰: 한 번에 끝내는 실시간 객체 검출"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/you-only-look-once-unified-real-time-object-dete/
 categories:

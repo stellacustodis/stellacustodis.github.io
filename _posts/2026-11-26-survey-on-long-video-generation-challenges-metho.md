@@ -1,5 +1,6 @@
 ---
 title: "A Survey on Long Video Generation: Challenges, Methods, and Prospects"
+seo_title: "장편 비디오 생성 서베이 논문 리뷰: 분할 정복과 자기회귀 전략"
 date: 2026-11-26 02:18:57 +0900
 permalink: /posts/survey-on-long-video-generation-challenges-metho/
 categories:

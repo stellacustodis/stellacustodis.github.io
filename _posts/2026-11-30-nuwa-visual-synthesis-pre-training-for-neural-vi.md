@@ -1,5 +1,6 @@
 ---
 title: "NÜWA: Visual Synthesis Pre-training for Neural visUal World creAtion"
+seo_title: "NÜWA 논문 리뷰: 이미지와 비디오 생성을 함께 사전학습하기"
 date: 2026-11-30 00:47:11 +0900
 permalink: /posts/nuwa-visual-synthesis-pre-training-for-neural-vi/
 categories:

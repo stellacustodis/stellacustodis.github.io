@@ -1,5 +1,6 @@
 ---
 title: "EdgeDiff: Edge-aware Diffusion Network for Building Reconstruction from Point Clouds"
+seo_title: "EdgeDiff 논문 리뷰: 점군에서 건물 와이어프레임 복원하기"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/edgediff-edge-aware-diffusion-network-for-buildi/
 categories:

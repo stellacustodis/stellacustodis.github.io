@@ -1,5 +1,6 @@
 ---
 title: "Diffusion-driven GAN Inversion for Multi-Modal Face Image Generation"
+seo_title: "확산 기반 GAN 역변환 논문 리뷰: 텍스트와 마스크로 얼굴 생성하기"
 date: 2026-11-26 00:00:00 +0900
 permalink: /posts/diffusion-driven-gan-inversion-for-multi-modal-f/
 categories:

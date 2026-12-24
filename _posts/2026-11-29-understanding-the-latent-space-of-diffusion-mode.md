@@ -1,5 +1,6 @@
 ---
 title: "Understanding the Latent Space of Diffusion Models through the Lens of Riemannian Geometry"
+seo_title: "확산 잠재 공간 논문 리뷰: 리만 기하로 이해하는 이미지 편집"
 date: 2026-11-29 00:00:00 +0900
 permalink: /posts/understanding-the-latent-space-of-diffusion-mode/
 categories:

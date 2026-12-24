@@ -1,5 +1,6 @@
 ---
 title: "TAPIR: Tracking Any Point with per-frame Initialization and temporal Refinement"
+seo_title: "TAPIR 논문 리뷰: 영상 속 임의의 점 추적하기"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/tapir-tracking-any-point-with-per-frame-initiali/
 categories:

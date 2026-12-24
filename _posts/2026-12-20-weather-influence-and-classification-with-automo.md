@@ -1,5 +1,6 @@
 ---
 title: "Weather Influence and Classification with Automotive Lidar Sensors"
+seo_title: "LiDAR 날씨 분류 논문 리뷰: 안개와 비가 점군에 주는 영향"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/weather-influence-and-classification-with-automo/
 categories:

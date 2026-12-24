@@ -1,5 +1,6 @@
 ---
 title: "Masked Autoencoders Are Scalable Vision Learners"
+seo_title: "MAE 논문 리뷰: 패치 75%를 가리고 배우는 ViT 사전학습"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/masked-autoencoders-are-scalable-vision-learners/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "An Introduction to Flow Matching and Diffusion Models"
+seo_title: "Flow Matching과 확산 모델 입문 논문 리뷰: 벡터장 학습의 원리"
 date: 2026-11-23 13:27:06 +0900
 permalink: /posts/introduction-to-flow-matching-and-diffusion-mode/
 categories:

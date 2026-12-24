@@ -1,5 +1,6 @@
 ---
 title: "GenPC: Zero-shot Point Cloud Completion via 3D Generative Priors"
+seo_title: "GenPC 논문 리뷰: 3D 생성 모델로 하는 제로샷 점군 완성"
 date: 2026-11-24 16:41:58 +0900
 permalink: /posts/genpc-zero-shot-point-cloud-completion-via-3d-ge/
 categories:

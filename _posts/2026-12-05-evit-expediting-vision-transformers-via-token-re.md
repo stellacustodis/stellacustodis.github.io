@@ -1,5 +1,6 @@
 ---
 title: "Not All Patches are What You Need: Expediting Vision Transformers via Token Reorganizations"
+seo_title: "EViT 논문 리뷰: 토큰 재구성으로 ViT 빠르게 만들기"
 date: 2026-12-05 10:00:00 +0900
 permalink: /posts/evit-expediting-vision-transformers-via-token-re/
 categories:

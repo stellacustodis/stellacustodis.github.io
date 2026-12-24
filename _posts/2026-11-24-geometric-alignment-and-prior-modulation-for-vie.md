@@ -1,5 +1,6 @@
 ---
 title: "Geometric Alignment and Prior Modulation for View-Guided Point Cloud Completion on Unseen Categories"
+seo_title: "GAPM 논문 리뷰: 이미지를 참고해 처음 보는 범주의 점군 완성하기"
 date: 2026-11-24 17:17:32 +0900
 permalink: /posts/geometric-alignment-and-prior-modulation-for-vie/
 categories:

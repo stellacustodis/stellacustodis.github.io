@@ -1,5 +1,6 @@
 ---
 title: "Bayesian Diffusion Models for 3D Shape Reconstruction"
+seo_title: "BDM 논문 리뷰: 베이지안 확산으로 사진에서 3D 형상 복원"
 date: 2026-11-26 03:04:25 +0900
 permalink: /posts/bayesian-diffusion-models-for-3d-shape-reconstru/
 categories:

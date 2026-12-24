@@ -1,5 +1,6 @@
 ---
 title: "Effect of label noise in the complexity of classification problems"
+seo_title: "레이블 노이즈 논문 리뷰: 분류 문제의 복잡도 지표에 주는 영향"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/effect-of-label-noise-in-the-complexity-of-class/
 categories:

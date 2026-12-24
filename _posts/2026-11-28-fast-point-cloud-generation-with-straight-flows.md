@@ -1,5 +1,6 @@
 ---
 title: "Fast Point Cloud Generation with Straight Flows"
+seo_title: "Point Straight Flow 논문 리뷰: 한 스텝으로 3D 점군 생성하기"
 date: 2026-11-28 19:37:42 +0900
 permalink: /posts/fast-point-cloud-generation-with-straight-flows/
 categories:

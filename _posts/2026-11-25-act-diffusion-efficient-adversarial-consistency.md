@@ -1,5 +1,6 @@
 ---
 title: "ACT-Diffusion: Efficient Adversarial Consistency Training for One-step Diffusion Models"
+seo_title: "ACT-Diffusion 논문 리뷰: 판별기를 더한 한 단계 일관성 학습"
 date: 2026-11-25 21:26:28 +0900
 permalink: /posts/act-diffusion-efficient-adversarial-consistency/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Generating Images of Rare Concepts Using Pre-trained Diffusion Models"
+seo_title: "SeedSelect 논문 리뷰: 초기 노이즈를 골라 희귀 개념 이미지 생성"
 date: 2026-11-26 07:58:36 +0900
 permalink: /posts/generating-images-of-rare-concepts-using-pre-tra/
 categories:

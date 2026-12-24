@@ -1,5 +1,6 @@
 ---
 title: "Density estimation using Real NVP"
+seo_title: "Real NVP 논문 리뷰: 아핀 커플링으로 정확한 밀도 추정"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/density-estimation-using-real-nvp/
 categories:

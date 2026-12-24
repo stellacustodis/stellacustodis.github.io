@@ -1,5 +1,6 @@
 ---
 title: "Clearing the Skies: A deep network architecture for single-image rain removal"
+seo_title: "DerainNet 논문 리뷰: CNN으로 사진 속 빗줄기 지우기"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/clearing-the-skies-a-deep-network-architecture-f/
 categories:

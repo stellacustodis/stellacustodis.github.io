@@ -1,5 +1,6 @@
 ---
 title: "Revisiting Point Cloud Completion: Are We Ready For The Real-World?"
+seo_title: "RealPC 논문 리뷰: 점군 완성 모델은 실제 환경에서도 통할까"
 date: 2026-11-25 14:32:12 +0900
 permalink: /posts/revisiting-point-cloud-completion-are-we-ready-f/
 categories:

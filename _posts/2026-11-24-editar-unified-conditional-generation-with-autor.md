@@ -1,5 +1,6 @@
 ---
 title: "EditAR: Unified Conditional Generation with Autoregressive Models"
+seo_title: "EditAR 논문 리뷰: 자기회귀 모델로 통합한 이미지 편집과 조건부 생성"
 date: 2026-11-24 04:19:07 +0900
 permalink: /posts/editar-unified-conditional-generation-with-autor/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Evaluating and Improving Compositional Text-to-Visual Generation"
+seo_title: "GenAI-Bench 논문 리뷰: 텍스트-이미지·영상 정합성 평가와 VQAScore"
 date: 2026-11-26 05:24:08 +0900
 permalink: /posts/evaluating-and-improving-compositional-text-to-v/
 categories:

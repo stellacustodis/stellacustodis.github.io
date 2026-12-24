@@ -1,5 +1,6 @@
 ---
 title: "A Unified Framework for U-Net Design and Analysis"
+seo_title: "U-Net 통합 이론 논문 리뷰: U-Net 설계와 Multi-ResNet"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/unified-framework-for-u-net-design-and-analysis/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "SVDiff: Compact Parameter Space for Diffusion Fine-Tuning"
+seo_title: "SVDiff 논문 리뷰: 특잇값만 학습하는 확산 모델 미세조정"
 date: 2026-11-29 21:24:54 +0900
 permalink: /posts/svdiff-compact-parameter-space-for-diffusion-fin/
 categories:

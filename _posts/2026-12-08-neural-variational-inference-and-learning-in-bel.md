@@ -1,5 +1,6 @@
 ---
 title: "Neural Variational Inference and Learning in Belief Networks"
+seo_title: "NVIL 논문 리뷰: 이산 잠재변수 신경망의 변분 추론"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/neural-variational-inference-and-learning-in-bel/
 categories:

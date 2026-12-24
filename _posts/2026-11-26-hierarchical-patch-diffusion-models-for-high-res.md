@@ -1,5 +1,6 @@
 ---
 title: "Hierarchical Patch Diffusion Models for High-Resolution Video Generation"
+seo_title: "계층적 패치 확산 논문 리뷰: 고해상도 비디오를 효율적으로 생성"
 date: 2026-11-26 11:01:13 +0900
 permalink: /posts/hierarchical-patch-diffusion-models-for-high-res/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "On the Importance of Noise Scheduling for Diffusion Models"
+seo_title: "노이즈 스케줄 논문 리뷰: 해상도별 확산 모델 잡음 설정의 중요성"
 date: 2026-11-29 02:19:46 +0900
 permalink: /posts/the-importance-of-noise-scheduling-for-diffusion/
 categories:

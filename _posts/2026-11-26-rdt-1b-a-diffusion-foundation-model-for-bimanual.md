@@ -1,5 +1,6 @@
 ---
 title: "RDT-1B: A DIFFUSION FOUNDATION MODEL FOR BIMANUAL MANIPULATION"
+seo_title: "RDT-1B 논문 리뷰: 양팔 로봇 조작을 위한 확산 기반 모델"
 date: 2026-11-26 01:41:02 +0900
 permalink: /posts/rdt-1b-a-diffusion-foundation-model-for-bimanual/
 categories:

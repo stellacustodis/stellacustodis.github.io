@@ -1,5 +1,6 @@
 ---
 title: "MAGVIT: Masked Generative Video Transformer"
+seo_title: "MAGVIT 논문 리뷰: 마스크 토큰으로 여러 영상 생성 과제 풀기"
 date: 2026-10-28 00:00:00 +0900
 permalink: /posts/magvit-masked-generative-video-transformer/
 categories:

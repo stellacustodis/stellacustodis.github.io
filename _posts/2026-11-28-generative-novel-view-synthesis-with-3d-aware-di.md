@@ -1,5 +1,6 @@
 ---
 title: "Generative Novel View Synthesis with 3D-Aware Diffusion Models"
+seo_title: "3D 인식 확산 모델 논문 리뷰: 일관된 새 시점 이미지 합성"
 date: 2026-11-28 20:51:26 +0900
 permalink: /posts/generative-novel-view-synthesis-with-3d-aware-di/
 categories:

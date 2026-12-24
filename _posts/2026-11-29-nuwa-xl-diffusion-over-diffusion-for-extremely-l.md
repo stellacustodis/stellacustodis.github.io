@@ -1,5 +1,6 @@
 ---
 title: "NUWA-XL: Diffusion over Diffusion for eXtremely Long Video Generation"
+seo_title: "NUWA-XL 논문 리뷰: 확산 위의 확산으로 긴 비디오 생성"
 date: 2026-11-29 01:35:15 +0900
 permalink: /posts/nuwa-xl-diffusion-over-diffusion-for-extremely-l/
 categories:

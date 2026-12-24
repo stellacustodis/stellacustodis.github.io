@@ -1,5 +1,6 @@
 ---
 title: "Atlantis: Enabling Underwater Depth Estimation with Stable Diffusion"
+seo_title: "Atlantis 논문 리뷰: Stable Diffusion으로 수중 깊이 추정 학습하기"
 date: 2026-11-26 02:43:09 +0900
 permalink: /posts/atlantis-enabling-underwater-depth-estimation-wi/
 categories:

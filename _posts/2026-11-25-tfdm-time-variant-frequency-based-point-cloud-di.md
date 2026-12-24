@@ -1,5 +1,6 @@
 ---
 title: "TFDM: Time-Variant Frequency-Based Point Cloud Diffusion with Mamba"
+seo_title: "TFDM 논문 리뷰: 주파수와 Mamba를 활용한 점군 확산 모델"
 date: 2026-11-25 17:27:59 +0900
 permalink: /posts/tfdm-time-variant-frequency-based-point-cloud-di/
 categories:

@@ -1,5 +1,6 @@
 ---
 title: "Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks"
+seo_title: "Set Transformer 논문 리뷰: 집합을 다루는 순열 불변 어텐션"
 date: 2026-12-20 10:00:00 +0900
 permalink: /posts/set-transformer-a-framework-for-attention-based/
 categories:

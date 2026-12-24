@@ -1,5 +1,6 @@
 ---
 title: "3D Point Cloud Generation via Autoregressive Up-sampling"
+seo_title: "PointARU 논문 리뷰: 다음 스케일 예측으로 3D 점군 생성하기"
 date: 2026-11-24 02:03:02 +0900
 permalink: /posts/3d-point-cloud-generation-via-autoregressive-up/
 categories:

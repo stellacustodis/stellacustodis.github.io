@@ -1,5 +1,6 @@
 ---
 title: "LUMINA-MGPT: ILLUMINATE FLEXIBLE PHOTOREALISTIC TEXT-TO-IMAGE GENERATION WITH MULTIMODAL GENERATIVE PRETRAINING"
+seo_title: "Lumina-mGPT 논문 리뷰: 자기회귀로 다양한 비율의 이미지 생성"
 date: 2026-11-26 16:22:22 +0900
 permalink: /posts/lumina-mgpt-illuminate-flexible-photorealistic-t/
 categories:

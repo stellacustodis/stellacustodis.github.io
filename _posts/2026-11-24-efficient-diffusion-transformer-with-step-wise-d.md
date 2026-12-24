@@ -1,5 +1,6 @@
 ---
 title: "Efficient Diffusion Transformer with Step-wise Dynamic Attention Mediators"
+seo_title: "어텐션 중계 토큰 논문 리뷰: DiT 어텐션 연산을 단계별로 줄이기"
 date: 2026-11-24 05:08:41 +0900
 permalink: /posts/efficient-diffusion-transformer-with-step-wise-d/
 categories:

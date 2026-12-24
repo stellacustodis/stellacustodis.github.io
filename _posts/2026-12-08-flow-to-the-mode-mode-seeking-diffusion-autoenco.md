@@ -1,5 +1,6 @@
 ---
 title: "Flow to the Mode: Mode-Seeking Diffusion Autoencoders for State-of-the-Art Image Tokenization"
+seo_title: "FlowMo 논문 리뷰: 확산 오토인코더로 만드는 이미지 토크나이저"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/flow-to-the-mode-mode-seeking-diffusion-autoenco/
 categories:

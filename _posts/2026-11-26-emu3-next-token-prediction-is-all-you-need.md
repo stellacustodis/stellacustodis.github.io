@@ -1,5 +1,6 @@
 ---
 title: "Emu3: Next-Token Prediction is All You Need"
+seo_title: "Emu3 논문 리뷰: 다음 토큰 예측으로 이미지·영상·텍스트 통합"
 date: 2026-11-26 05:23:56 +0900
 permalink: /posts/emu3-next-token-prediction-is-all-you-need/
 categories:

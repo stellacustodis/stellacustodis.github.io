@@ -1,5 +1,6 @@
 ---
 title: "Plug & Play Generative Networks: Conditional Iterative Generation of Images in Latent Space"
+seo_title: "PPGN 논문 리뷰: 잠재 공간에서 반복 생성하는 조건부 이미지"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/plug-play-generative-networks-conditional-iterat/
 categories:

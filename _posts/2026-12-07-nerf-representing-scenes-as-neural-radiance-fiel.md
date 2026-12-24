@@ -1,5 +1,6 @@
 ---
 title: "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis"
+seo_title: "NeRF 논문 리뷰: 신경망으로 장면을 표현하고 새 시점 합성하기"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/nerf-representing-scenes-as-neural-radiance-fiel/
 categories:

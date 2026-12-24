@@ -1,5 +1,6 @@
 ---
 title: "Scalable Graph Generative Modeling via Substructure Sequences"
+seo_title: "G2PM 논문 리뷰: 부분구조 시퀀스로 사전학습하는 그래프 모델"
 date: 2026-11-25 15:57:41 +0900
 permalink: /posts/scalable-graph-generative-modeling-via-substruct/
 categories:

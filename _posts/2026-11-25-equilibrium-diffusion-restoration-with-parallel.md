@@ -1,5 +1,6 @@
 ---
 title: "Deep Equilibrium Diffusion Restoration with Parallel Sampling"
+seo_title: "DeqIR 논문 리뷰: 고정점과 병렬 샘플링으로 빠른 확산 영상 복원"
 date: 2026-11-25 23:36:00 +0900
 permalink: /posts/equilibrium-diffusion-restoration-with-parallel/
 categories:

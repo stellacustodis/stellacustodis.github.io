@@ -1,5 +1,6 @@
 ---
 title: "Flow Matching Guide and Code"
+seo_title: "Flow Matching Guide 논문 리뷰: 기초 원리부터 이산·다양체 확장까지"
 date: 2026-11-26 08:04:57 +0900
 permalink: /posts/flow-matching-guide-and-code/
 categories:

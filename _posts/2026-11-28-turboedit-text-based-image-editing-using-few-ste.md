@@ -1,5 +1,6 @@
 ---
 title: "TurboEdit: Text-Based Image Editing Using Few-Step Diffusion Models"
+seo_title: "TurboEdit 논문 리뷰: SDXL-Turbo로 3~4스텝 이미지 편집"
 date: 2026-11-28 07:15:54 +0900
 permalink: /posts/turboedit-text-based-image-editing-using-few-ste/
 categories:

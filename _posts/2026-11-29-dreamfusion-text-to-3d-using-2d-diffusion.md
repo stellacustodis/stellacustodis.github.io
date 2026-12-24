@@ -1,5 +1,6 @@
 ---
 title: "DREAMFUSION: TEXT-TO-3D USING 2D DIFFUSION"
+seo_title: "DreamFusion 논문 리뷰: 2D 확산 모델로 텍스트에서 3D 만들기"
 date: 2026-11-29 22:56:03 +0900
 permalink: /posts/dreamfusion-text-to-3d-using-2d-diffusion/
 categories:

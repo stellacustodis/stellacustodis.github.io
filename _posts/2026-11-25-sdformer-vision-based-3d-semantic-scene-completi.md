@@ -1,5 +1,6 @@
 ---
 title: "SDFormer: Vision-based 3D Semantic Scene Completion via SAM-assisted Dual-channel Voxel Transformer"
+seo_title: "SDFormer 논문 리뷰: SAM을 활용한 비전 기반 3D 의미 장면 완성"
 date: 2026-11-25 16:16:46 +0900
 permalink: /posts/sdformer-vision-based-3d-semantic-scene-completi/
 categories:

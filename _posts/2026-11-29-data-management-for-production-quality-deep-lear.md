@@ -1,5 +1,6 @@
 ---
 title: "Data management for production quality deep learning models: Challenges and solutions"
+seo_title: "딥러닝 데이터 관리 논문 리뷰: 현장 과제 20개와 해결책"
 date: 2026-11-29 22:33:35 +0900
 permalink: /posts/data-management-for-production-quality-deep-lear/
 categories:

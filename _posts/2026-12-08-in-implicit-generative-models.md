@@ -1,5 +1,6 @@
 ---
 title: "Learning in Implicit Generative Models"
+seo_title: "암묵적 생성 모델 논문 리뷰: 밀도비 추정으로 이해하는 GAN"
 date: 2026-12-08 10:00:00 +0900
 permalink: /posts/in-implicit-generative-models/
 categories:

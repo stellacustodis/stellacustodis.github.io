@@ -1,5 +1,6 @@
 ---
 title: "DiT4Edit: Diffusion Transformer for Image Editing"
+seo_title: "DiT4Edit 논문 리뷰: 확산 트랜스포머로 이미지 편집하기"
 date: 2026-11-24 04:10:18 +0900
 permalink: /posts/dit4edit-diffusion-transformer-for-image-editing/
 categories:

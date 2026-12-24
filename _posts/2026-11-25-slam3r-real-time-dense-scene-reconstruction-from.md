@@ -1,5 +1,6 @@
 ---
 title: "SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos"
+seo_title: "SLAM3R 논문 리뷰: 단안 RGB 영상으로 실시간 3D 장면 복원"
 date: 2026-11-25 16:49:22 +0900
 permalink: /posts/slam3r-real-time-dense-scene-reconstruction-from/
 categories:

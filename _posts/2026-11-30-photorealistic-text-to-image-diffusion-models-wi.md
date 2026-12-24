@@ -1,5 +1,6 @@
 ---
 title: "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding"
+seo_title: "Imagen 논문 리뷰: 큰 언어 모델로 사실적인 이미지 생성하기"
 date: 2026-11-30 01:02:44 +0900
 permalink: /posts/photorealistic-text-to-image-diffusion-models-wi/
 categories:

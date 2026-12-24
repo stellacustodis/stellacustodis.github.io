@@ -1,5 +1,6 @@
 ---
 title: "A Survey on Generative Diffusion Models"
+seo_title: "생성 확산 모델 서베이 논문 리뷰: DDPM·SDE와 샘플링 가속"
 date: 2026-11-26 02:07:53 +0900
 permalink: /posts/survey-on-generative-diffusion-models/
 categories:

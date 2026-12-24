@@ -1,5 +1,6 @@
 ---
 title: "A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications"
+seo_title: "프롬프트 엔지니어링 서베이 논문 리뷰: 기법별 원리와 추론 비용"
 date: 2026-11-22 21:49:50 +0900
 permalink: /posts/systematic-survey-of-prompt-engineering-in/
 categories:

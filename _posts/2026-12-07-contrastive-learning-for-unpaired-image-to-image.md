@@ -1,5 +1,6 @@
 ---
 title: "Contrastive Learning for Unpaired Image-to-Image Translation"
+seo_title: "CUT 논문 리뷰: 대조 학습으로 짝 없는 이미지 변환하기"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/contrastive-learning-for-unpaired-image-to-image/
 categories:

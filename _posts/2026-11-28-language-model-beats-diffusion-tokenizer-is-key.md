@@ -1,5 +1,6 @@
 ---
 title: "LANGUAGE MODEL BEATS DIFFUSION — TOKENIZER IS KEY TO VISUAL GENERATION"
+seo_title: "MAGVIT-v2 논문 리뷰: 토크나이저로 확산 모델을 넘은 언어 모델"
 date: 2026-11-28 17:30:08 +0900
 permalink: /posts/language-model-beats-diffusion-tokenizer-is-key/
 categories:

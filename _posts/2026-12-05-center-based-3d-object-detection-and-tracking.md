@@ -1,5 +1,6 @@
 ---
 title: "Center-based 3D Object Detection and Tracking"
+seo_title: "CenterPoint 논문 리뷰: 중심점으로 하는 3D 객체 검출과 추적"
 date: 2026-12-05 10:00:00 +0900
 permalink: /posts/center-based-3d-object-detection-and-tracking/
 categories:

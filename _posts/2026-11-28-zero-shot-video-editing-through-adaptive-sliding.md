@@ -1,5 +1,6 @@
 ---
 title: "Adaptive Sliding Score Distillation for Zero-Shot Video Editing"
+seo_title: "ASSD 논문 리뷰: 스코어 증류로 하는 제로샷 비디오 편집"
 date: 2026-11-28 09:18:00 +0900
 permalink: /posts/zero-shot-video-editing-through-adaptive-sliding/
 categories:

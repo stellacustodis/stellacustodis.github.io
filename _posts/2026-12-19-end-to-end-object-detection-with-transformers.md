@@ -1,5 +1,6 @@
 ---
 title: "End-to-End Object Detection with Transformers"
+seo_title: "DETR 논문 리뷰: 앵커와 NMS가 없는 Transformer 객체 검출"
 date: 2026-12-19 10:00:00 +0900
 permalink: /posts/end-to-end-object-detection-with-transformers/
 categories:

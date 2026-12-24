@@ -1,5 +1,6 @@
 ---
 title: "Enhancing MMDiT-Based Text-to-Image Models for Similar Subject Generation"
+seo_title: "MMDiT 유사 피사체 생성 논문 리뷰: 비슷한 물체가 섞이는 문제 풀기"
 date: 2026-11-26 05:26:22 +0900
 permalink: /posts/enhancing-mmdit-based-text-to-image-models-for-s/
 categories:

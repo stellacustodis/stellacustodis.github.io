@@ -1,5 +1,6 @@
 ---
 title: "PROMPT-TO-PROMPT IMAGE EDITING WITH CROSS-ATTENTION CONTROL"
+seo_title: "Prompt-to-Prompt 논문 리뷰: 교차 어텐션 제어로 이미지 편집"
 date: 2026-11-30 01:34:40 +0900
 permalink: /posts/prompt-to-prompt-image-editing-with-cross-attent/
 categories:

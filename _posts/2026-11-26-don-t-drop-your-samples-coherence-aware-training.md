@@ -1,5 +1,6 @@
 ---
 title: "Don’t drop your samples! Coherence-aware training benefits Conditional diffusion"
+seo_title: "Coherence-Aware Diffusion 논문 리뷰: 어긋난 캡션도 학습에 쓰기"
 date: 2026-11-26 00:47:25 +0900
 permalink: /posts/don-t-drop-your-samples-coherence-aware-training/
 categories:

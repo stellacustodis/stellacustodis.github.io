@@ -1,5 +1,6 @@
 ---
 title: "Invertible Residual Networks"
+seo_title: "i-ResNet 논문 리뷰: ResNet을 되돌릴 수 있게 만드는 조건"
 date: 2026-12-07 10:00:00 +0900
 permalink: /posts/invertible-residual-networks/
 categories:

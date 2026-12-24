@@ -1,5 +1,6 @@
 ---
 title: "DynamicViT: Efficient Vision Transformers with Dynamic Token Sparsification"
+seo_title: "DynamicViT 논문 리뷰: 덜 중요한 토큰을 버려 ViT 가속하기"
 date: 2026-12-05 10:00:00 +0900
 permalink: /posts/dynamicvit-efficient-vision-transformers-with-dy/
 categories:
