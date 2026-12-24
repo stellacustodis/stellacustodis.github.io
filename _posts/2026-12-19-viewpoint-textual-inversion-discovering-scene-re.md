@@ -8,7 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, textual-inversion, diffusion-models, novel-view-synthesis, interpretability]
 description: "Stable Diffusion의 단어 임베딩 공간에서 카메라 시점을 바꾸는 3D 시점 토큰을 찾는 ViewNeTI를 정리한다. 단일 장면의 연속 시점 다양체, 다장면 사전학습을 통한 일반화, DTU 단일 이미지 새 시점 합성 결과와 그 한계를 다룬다."
-related: [image-is-worth-one-word-personalizing-text-to-im, prompt-to-prompt-image-editing-with-cross-attent, break-a-scene-extracting-multiple-concepts-from, ldm]
+related: [image-is-worth-one-word-personalizing-text-to-im, prompt-to-prompt-image-editing-with-cross-attent, break-a-scene-extracting-multiple-concepts-from, ldm, dreamfusion-text-to-3d-using-2d-diffusion, generative-novel-view-synthesis-with-3d-aware-di]
 paper:
   authors: "James Burgess, Kuan-Chieh Wang, Serena Yeung-Levy"
   code: "https://github.com/jmhb0/view_neti"

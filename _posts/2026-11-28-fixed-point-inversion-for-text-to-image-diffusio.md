@@ -8,7 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, diffusion, image-inversion, image-editing, newton-raphson, flow-matching]
 description: "GNRI는 결정론적 이미지 반전의 고정점 잔차에 전이 분포의 유도 항을 더하고 좌표별 뉴턴 갱신으로 노이즈 시드를 찾는다. COCO 복원과 PIE-Bench 편집 실험에서 반전 시간과 이미지 품질을 비교한다."
-related: [ddim, flow-matching]
+related: [ddim, flow-matching, image-inversion-a-survey-from-gans-to-diffusion, diffusion-model-based-image-editing-a-survey]
 paper:
   authors: "Dvir Samuel, Barak Meiri, Haggai Maron, Yoad Tewel, Nir Darshan, Shai Avidan, Gal Chechik, Rami Ben-Ari"
   venue: "ICLR 2025"
