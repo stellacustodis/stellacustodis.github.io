@@ -73,10 +73,6 @@
   position: relative;
 }
 
-#knowledge-graph > .graph-toolbar > .graph-edge-filter {
-  flex-basis: 11rem;
-}
-
 #knowledge-graph > .graph-toolbar > .graph-search {
   flex: 2 1 12rem;
 }
@@ -185,7 +181,7 @@
   visibility: hidden;
 }
 
-.graph-node.has-label .graph-node-label {
+.graph-node-label.has-label {
   visibility: visible;
 }
 
@@ -518,7 +514,7 @@
   padding: 0;
 }
 
-/* Category quick chips */
+/* Quick chips */
 .graph-chips {
   display: flex;
   gap: 0.4rem;
@@ -613,12 +609,71 @@
 
 /* Quieter edges and nodes so structure shows through */
 #knowledge-graph .graph-edge {
-  stroke: color-mix(in srgb, var(--text-muted-color) 30%, transparent);
+  stroke: color-mix(in srgb, var(--text-muted-color) 34%, transparent);
 }
 
-#knowledge-graph .graph-edge.is-related {
+#knowledge-graph #graph-viewport:not(.is-map) .graph-edge {
+  vector-effect: non-scaling-stroke;
+}
+
+#knowledge-graph .graph-edge.is-active {
   stroke: var(--kg-accent);
-  stroke-opacity: 0.7;
+  stroke-width: 1.8;
+}
+
+#knowledge-graph .graph-edge.is-dimmed {
+  opacity: 0.25;
+}
+
+#knowledge-graph #graph-viewport.is-entering {
+  animation: kg-enter 220ms var(--kg-ease);
+}
+
+@keyframes kg-enter {
+  from { opacity: 0; }
+}
+
+/* Topic map */
+#knowledge-graph .graph-topic circle {
+  stroke-width: 0;
+}
+
+#knowledge-graph .graph-topic .graph-topic__base {
+  fill: var(--card-bg, var(--main-bg));
+}
+
+#knowledge-graph .graph-topic .graph-topic__fill {
+  fill: color-mix(in srgb, var(--topic) 20%, transparent);
+  stroke: color-mix(in srgb, var(--topic) 70%, transparent);
+  stroke-width: 1.5;
+  transition: fill 140ms var(--kg-ease);
+}
+
+#knowledge-graph .graph-topic:hover .graph-topic__fill,
+#knowledge-graph .graph-topic:focus-visible .graph-topic__fill {
+  fill: color-mix(in srgb, var(--topic) 34%, transparent);
+  stroke: var(--topic);
+  stroke-width: 2.5;
+}
+
+#knowledge-graph .graph-topic.is-dimmed {
+  opacity: 0.35;
+}
+
+.graph-topic__label {
+  fill: var(--heading-color);
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  pointer-events: none;
+  text-anchor: middle;
+}
+
+.graph-topic__count {
+  fill: var(--text-muted-color);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0;
 }
 
 #knowledge-graph .graph-node circle {
@@ -641,9 +696,59 @@
 
 #knowledge-graph .graph-node-label {
   fill: var(--heading-color);
-  font-size: 10px;
+  font-size: var(--label-size, 11px);
   stroke: var(--card-bg, var(--main-bg));
-  stroke-width: 3px;
+  stroke-width: 0.3em;
+}
+
+/* Where am I: back to the map, topic name */
+.graph-path {
+  position: absolute;
+  top: 0.75rem;
+  left: 3.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  max-width: calc(100% - 4.25rem);
+  color: var(--heading-color);
+  font-size: 0.88rem;
+}
+
+.graph-path[hidden] {
+  display: none;
+}
+
+.graph-path strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.graph-path button {
+  flex: 0 0 auto;
+  height: 2rem;
+  padding: 0 0.75rem;
+  border: 1px solid var(--kg-divider);
+  border-radius: 0.45rem;
+  background: var(--card-bg, var(--main-bg));
+  color: var(--text-color);
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.graph-path button:hover {
+  border-color: var(--kg-accent-line);
+  color: var(--kg-accent);
+}
+
+.graph-path button:focus-visible {
+  outline: 2px solid var(--kg-accent);
+  outline-offset: 2px;
+}
+
+.graph-topics {
+  flex-wrap: wrap;
+  margin: 0.75rem 0 0;
 }
 
 /* Floating detail panel */
@@ -727,7 +832,25 @@
   transition: background-color 140ms var(--kg-ease), color 140ms var(--kg-ease);
 }
 
-#knowledge-graph .graph-tag:hover {
+#knowledge-graph .graph-tag.is-single {
+  cursor: default;
+}
+
+.graph-more {
+  margin-top: 0.55rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--kg-accent);
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.graph-more:hover {
+  text-decoration: underline;
+}
+
+#knowledge-graph button.graph-tag:hover {
   background: var(--kg-accent-soft);
   color: var(--kg-accent);
 }
@@ -740,10 +863,6 @@
 #knowledge-graph .graph-neighbor-list button:hover,
 #knowledge-graph .graph-neighbor-list button:focus-visible {
   text-decoration: none;
-}
-
-#knowledge-graph .graph-legend {
-  margin-top: 0.6rem;
 }
 
 @media (max-width: 850px) {
@@ -765,20 +884,38 @@
   #knowledge-graph > .graph-toolbar {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 2.45rem;
     grid-template-areas:
-      "search search reset"
-      "cat    tag    tag"
-      "mode   mode   mode";
+      "search search search"
+      "tag    tag    reset";
   }
 
   #knowledge-graph > .graph-toolbar > .graph-search { grid-area: search; }
-  #knowledge-graph > .graph-toolbar > label:has(#graph-category) { grid-area: cat; }
-  #knowledge-graph > .graph-toolbar > label:has(#graph-tag) { grid-area: tag; }
-  #knowledge-graph > .graph-toolbar > .graph-edge-filter { grid-area: mode; }
+  #knowledge-graph > .graph-toolbar > .graph-tag-filter { grid-area: tag; }
   #knowledge-graph > .graph-toolbar > .graph-reset { grid-area: reset; width: 2.45rem; }
 
   #knowledge-graph .graph-canvas-wrap {
     height: auto;
     min-height: 0;
+  }
+
+  #knowledge-graph #graph-canvas {
+    height: 34rem;
+  }
+
+  /* 주제 지도에서는 위아래로 밀면 페이지가 움직인다. */
+  #knowledge-graph #graph-canvas:has(.is-map) {
+    touch-action: pan-y;
+  }
+
+  /* 휴대폰에서는 확대 버튼을 아래쪽에 가로로 두어 지도와 겹치지 않게 한다. */
+  #knowledge-graph .graph-stage .graph-zoom {
+    position: static;
+    flex-direction: row;
+    padding: 0 0.75rem 0.75rem;
+  }
+
+  .graph-path {
+    left: 0.75rem;
+    max-width: calc(100% - 1.5rem);
   }
 }
 
@@ -791,7 +928,12 @@
 
 @media (prefers-reduced-motion: reduce) {
   .graph-quick,
-  #knowledge-graph .graph-tag {
+  #knowledge-graph .graph-tag,
+  #knowledge-graph .graph-topic .graph-topic__fill {
     transition: none;
+  }
+
+  #knowledge-graph #graph-viewport.is-entering {
+    animation: none;
   }
 }

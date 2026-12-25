@@ -11,12 +11,12 @@ permalink: /graph/
 <div class="knowledge-graph" id="knowledge-graph">
   <header class="graph-intro">
     <p>
-      글 사이의 연결을 한눈에 봅니다. 점선은 본문 참조·관련 글 지정 같은 직접 연결,
-      실선은 공통 태그, 색은 상위 카테고리입니다.
+      글을 주제별로 묶은 지도입니다. 주제를 누르면 그 안의 글이 펼쳐지고,
+      선은 본문 링크나 관련 글 지정으로 직접 이어진 글을 뜻합니다.
     </p>
     <div class="graph-stats" aria-label="그래프 통계">
-      <span><strong id="graph-post-count">{{ site.posts | size }}</strong> posts</span>
-      <span><strong id="graph-edge-count">0</strong> connections</span>
+      <span>글 <strong id="graph-post-count">{{ site.posts | size }}</strong></span>
+      <span>직접 연결 <strong id="graph-edge-count">0</strong></span>
     </div>
   </header>
 
@@ -26,41 +26,24 @@ permalink: /graph/
       <input id="graph-search" type="search" aria-label="글 검색" placeholder="제목이나 태그 검색" autocomplete="off">
     </label>
 
-    <label>
-      <select id="graph-category" aria-label="카테고리 필터">
-        <option value="">모든 카테고리</option>
-      </select>
-    </label>
-
-    <label>
+    <label class="graph-tag-filter">
       <select id="graph-tag" aria-label="태그 필터">
         <option value="">모든 태그</option>
       </select>
     </label>
 
-    <label class="graph-edge-filter">
-      <select id="graph-edge-mode" aria-label="연결 기준">
-        <option value="all">전체 연결</option>
-        <option value="explicit">본문 참조·직접 연결만</option>
-        <option value="tags">공통 태그만</option>
-      </select>
-    </label>
-
-    <button id="graph-reset" type="button" class="graph-button graph-reset" aria-label="필터 초기화" title="필터 초기화">
+    <button id="graph-reset" type="button" class="graph-button graph-reset" aria-label="처음 화면으로" title="처음 화면으로">
       <i class="fas fa-rotate-left" aria-hidden="true"></i>
     </button>
   </div>
 
-  <div id="graph-category-chips" class="graph-chips" role="group" aria-label="카테고리 빠른 선택"></div>
-
   <section class="graph-stage" aria-label="게시글 관계 그래프">
     <div class="graph-canvas-wrap">
-      <svg id="graph-canvas" role="group" aria-labelledby="graph-title graph-description">
-        <title id="graph-title">게시글 관계 그래프</title>
-        <desc id="graph-description">본문 참조, 관련 글 연결, 공통 태그로 게시글을 연결한 그래프</desc>
+      <svg id="graph-canvas" role="group" aria-label="주제별 게시글 그래프">
         <g id="graph-viewport">
           <g id="graph-edges"></g>
           <g id="graph-nodes"></g>
+          <g id="graph-labels"></g>
         </g>
       </svg>
 
@@ -70,12 +53,15 @@ permalink: /graph/
         <button id="graph-fit" type="button" aria-label="화면에 맞추기"><i class="fas fa-expand" aria-hidden="true"></i></button>
       </div>
 
-      <aside class="graph-detail" id="graph-detail" aria-live="polite" hidden></aside>
+      <nav id="graph-path" class="graph-path" aria-label="그래프 위치" hidden>
+        <button id="graph-back" type="button"><i class="fas fa-arrow-left" aria-hidden="true"></i> 전체 주제</button>
+        <strong id="graph-path-title"></strong>
+      </nav>
 
-      <p id="graph-empty" class="graph-empty" hidden>조건에 맞는 글이 없습니다.</p>
+      <aside class="graph-detail" id="graph-detail" aria-live="polite" hidden></aside>
     </div>
-    <p class="graph-help">드래그로 이동 · 휠로 확대·축소 · 노드를 누르면 연결 정보 · 더블클릭하면 글로 이동</p>
-    <div id="graph-legend" class="graph-legend" aria-label="카테고리 색상 범례"></div>
+    <p id="graph-help" class="graph-help"></p>
+    <div id="graph-topics" class="graph-chips graph-topics" role="group" aria-label="주제 바로 가기"></div>
   </section>
 
   <noscript>
@@ -129,6 +115,7 @@ permalink: /graph/
     {
       "id": {{ post.url | jsonify }},
       "title": {{ post.title | jsonify }},
+      "seo": {{ post.seo_title | jsonify }},
       "url": {{ post.url | relative_url | jsonify }},
       "date": {{ post.date | date: "%Y-%m-%d" | jsonify }},
       "categories": {{ post.categories | default: empty | jsonify }},
@@ -141,4 +128,15 @@ permalink: /graph/
 ]
 {%- endcapture -%}
 <script id="graph-data" type="application/json">{{ graph_payload | replace: '<', '\u003c' }}</script>
+{%- comment -%} 논문 글의 주제는 라이브러리 분류(task, family)의 첫 값으로 정한다. {%- endcomment -%}
+<script id="graph-library" type="application/json">[
+  {%- assign graph_first = true -%}
+  {%- for paper in site.data.library.papers -%}
+    {%- if paper.post and paper.post != '' -%}
+      {%- unless graph_first -%},{%- endunless -%}
+      {%- assign graph_first = false -%}
+      [{{ paper.post | jsonify }},{{ paper.task[0] | jsonify }},{{ paper.family[0] | jsonify }}]
+    {%- endif -%}
+  {%- endfor -%}
+]</script>
 <script src="{{ '/assets/js/graph.js' | relative_url }}"></script>
