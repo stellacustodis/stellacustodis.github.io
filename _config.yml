@@ -14,18 +14,18 @@ timezone: Asia/Seoul
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: stellacustodis # the main title
+title: 어쩌다 인공지능 # the main title
 
 # 홈의 <title>·og:title 에만 쓰는 검색용 제목 (_includes/head.html)
-home_seo_title: "stellacustodis | AI 논문 리뷰와 구현 노트"
+home_seo_title: "어쩌다 인공지능 | AI 논문 리뷰와 구현 노트"
 
 # 글이 이 수보다 적은 태그 페이지는 noindex 로 두고 사이트맵에서 뺀다 (_plugins/seo-hook.rb)
 min_posts_for_tag_index: 3
 
-tagline: 어쩌다 인공지능 # it will display as the subtitle
+tagline: stellacustodis의 AI 논문 리뷰와 구현 노트 # it will display as the subtitle
 
 description: >-
-  인공지능 논문 리뷰와 생성 모델, Transformer, Spring AI, Docker를 공부하며
+  어쩌다 인공지능은 인공지능 논문 리뷰와 생성 모델, Transformer, Spring AI, Docker를 공부하며
   핵심 개념·수식·구현 과정을 정리하는 기술 블로그.
 
 # Fill in the protocol & hostname for your site.
