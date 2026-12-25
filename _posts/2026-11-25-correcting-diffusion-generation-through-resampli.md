@@ -75,7 +75,6 @@ for t = T-1, ..., 0:
 Restart 샘플러에서는 ODE를 따라 $t+N$에서 $t$까지 디노이징한 뒤, 노이즈를 다시 추가하기 직전에 구간 양 끝의 보정값 비 $\phi_t/\phi_{t+N}$로 재표본화한다. 선택된 입자에 노이즈를 더해 수준 $t+N$으로 되돌린 뒤 같은 구간을 다시 디노이징한다. 그 뒤 노이즈 추가를 반복하거나 다음 구간의 도착점 $t-N'$까지 디노이징한다.
 
 ![일반 입자 필터링과 Restart 샘플러의 재표본화 위치](/assets/img/posts/correcting-diffusion-generation-through-resampli/figure2.png){: w="700" }
-
 _그림 2. (a)는 한 단계의 제안과 재표본화, (b)는 Restart 구간에 결합한 절차다._
 
 ## 판별기의 이미지 밀도비와 검출기의 객체 언급 비율
@@ -105,7 +104,6 @@ $\kappa_{it}$는 범주 $i$와 시점 $t$에서의 사전 출현율이고, $\pi_
 식 (12)의 사전 출현율을 구하기 위해 주어진 캡션 집합으로 입자 필터링 없이 이미지 집합을 한 차례 생성한다. 범주 $i$를 언급한 캡션 수가 분모이고, 그 캡션에 대응하는 $f(\boldsymbol{X}_t)$에서 검출기 출력이 $0.5$를 초과한 쌍의 수가 분자다. 이 임곗값은 사전 출현율을 집계할 때 적용한다. 재표본화 가중치의 언급 확률 비에는 검출기의 확률 출력을 사용한다. 미언급 객체의 출현과 색상·위치의 불일치는 하이브리드 가중치가 사용하지 않는 분해 항에 해당한다.
 
 ![조건부 판별기 방식과 하이브리드 방식의 보정값 계산 흐름](/assets/img/posts/correcting-diffusion-generation-through-resampli/figure3.png){: w="700" }
-
 _그림 3. 조건부 판별기는 조건부 밀도비를 추정한다. 하이브리드 방식은 비조건부 밀도비에 검출기로 계산한 객체 언급 확률 비를 곱한다._
 
 ## 텍스트 조건 이미지 생성의 객체 출현율과 FID
@@ -115,13 +113,11 @@ _그림 3. 조건부 판별기는 조건부 밀도비를 추정한다. 하이브
 비교에는 기본 Stable Diffusion(SD), D-GUIDANCE, 어텐션을 제어하는 SPATIAL-TEMPORAL과 ATTEND-EXCITE, 완성 이미지를 고르는 OBJECTSELECT·TIFASELECT·REWARDSELECT가 포함된다. 텍스트 실험의 D-GUIDANCE는 하이브리드 방식으로 조건부 밀도비를 추정하고, 그 밀도비 로그의 이미지 상태에 대한 기울기를 스코어에 더한다. 기본 모델은 SD v2.1-base이며 SPATIAL-TEMPORAL은 v1.5를 사용한다. 두 어텐션 방법은 각자의 기존 샘플러를 쓰고 다른 방법들은 Restart를 사용한다. 저자 비교에서 Restart는 [EDM](/posts/edm/)의 SDE 샘플러보다 대체로 객체 출현율과 이미지 품질이 좋았다. 후보를 선택하는 방법끼리는 이미지당 디노이징 네트워크 평가 횟수(number of function evaluations, NFE)를 고정한다. 각 캡션에서 후보 수 $K=5,10,15$에 대해 각 방법의 기준으로 선택한 이미지를 평가한다.
 
 ![GPT-Synthetic과 MS-COCO의 객체 출현율 및 MS-COCO FID 비교](/assets/img/posts/correcting-diffusion-generation-through-resampli/figure4.png){: w="700" }
-
 _그림 4. 왼쪽 패널의 객체 출현율은 GPT-Synthetic, 오른쪽 패널은 MS-COCO 기준이다. 두 패널의 FID는 모두 MS-COCO 기준이며, 후보를 선택하는 방법에서 큰 점은 더 많은 후보를 뜻한다._
 
 그림 4에서 OBJECTSELECT는 높은 객체 출현율을 얻었고, FID는 같은 후보 수의 PF-HYBRID보다 높았다. PF-DISCRIMINATOR는 PF-HYBRID보다 FID와 객체 출현율이 모두 낮았다. 두 방법 사이에서 PF-HYBRID는 높은 출현율을 유지하면서 FID를 낮췄다. 저자들은 초록에서 MS-COCO의 기존 비교법 대비 객체 출현율 5% 개선과 FID 1.0 감소를 보고한다. 저자들의 범주별 분석에서는 세부 묘사가 필요한 작은 객체에서 개선이 두드러졌다.
 
 ![기본 SD, OBJECTSELECT, PF-HYBRID가 같은 캡션에서 생성한 이미지 비교](/assets/img/posts/correcting-diffusion-generation-through-resampli/figure5.jpg){: w="800" }
-
 _그림 5. 기본 SD가 캡션의 객체를 빠뜨린 사례와 OBJECTSELECT에서 나이프와 포크의 형태가 부자연스럽게 나타난 사례가 포함돼 있다._
 
 논문은 그림 5의 비교 예시와 함께 제안법 자체의 실패 사례도 부록 F에서 보고한다.

@@ -19,18 +19,17 @@ paper:
 
 SEED는 이미지 한 장을 32개의 이산 시각 코드(discrete visual code)로 표현하는 토크나이저(tokenizer)다. 이미지 특징을 읽는 쿼리(query)에 1차원 인과 순서를 두고, 양자화한 코드에서 검색과 이미지 생성에 필요한 표현을 복원한다. 대규모 언어 모델(large language model, LLM)은 이 코드를 입력받아 캡션을 쓰거나, 텍스트 설명에 이어 시각 코드를 예측해 Stable Diffusion의 이미지 생성에 필요한 조건을 제공한다.
 
-BLIP-2는 사전학습된 이미지 인코더의 표현을 LLM 입력에 맞춰 텍스트를 생성한다. 이미지 생성 쪽에서는 GILL이 LLM의 출력 표현을 사전학습된 생성 모델에 연결하고, CogView는 픽셀 복원으로 학습한 이산 시각 토큰을 텍스트 토큰과 함께 예측한다. SEED는 이미지 이해와 생성을 한 LLM에서 다룰 때 두 작업에 공통으로 쓰일 시각 토큰의 학습에 초점을 둔다.
+BLIP-2는 사전학습된 이미지 인코더의 표현을 LLM 입력에 맞춰 텍스트를 생성한다. 이미지 생성 쪽에서는 GILL이 LLM의 출력 표현을 사전학습된 생성 모델에 연결하고, [CogView](/posts/cogview-mastering-text-to-image-generation-via-t/)는 픽셀 복원으로 학습한 이산 시각 토큰을 텍스트 토큰과 함께 예측한다. SEED는 이미지 이해와 생성을 한 LLM에서 다룰 때 두 작업에 공통으로 쓰일 시각 토큰의 학습에 초점을 둔다.
 
-저자들은 픽셀 복원으로 학습한 벡터 양자화 변분 오토인코더(vector-quantized variational autoencoder, VQ-VAE)와 교사 모델의 특징을 복원하는 Beit v2를 CC3M에서 각각 OPT2.7B에 정렬했다. 토크나이저 전체를 바꾼 이 예비 실험에서 COCO 제로샷(zero-shot) 이미지 캡션의 CIDEr는 VQ-VAE가 34.0, Beit v2가 42.0이었다. 저자들은 이 결과를 캡션에 필요한 고수준 의미를 시각 코드의 학습 목표에 넣을 근거로 삼았다.
+저자들은 픽셀 복원으로 학습한 벡터 양자화 변분 오토인코더(vector-quantized variational autoencoder, [VQ-VAE](/posts/neural-discrete-representation-learning/))와 교사 모델의 특징을 복원하는 Beit v2를 CC3M에서 각각 OPT2.7B에 정렬했다. 토크나이저 전체를 바꾼 이 예비 실험에서 COCO 제로샷(zero-shot) 이미지 캡션의 CIDEr는 VQ-VAE가 34.0, Beit v2가 42.0이었다. 저자들은 이 결과를 캡션에 필요한 고수준 의미를 시각 코드의 학습 목표에 넣을 근거로 삼았다.
 
-Beit v2는 비전 트랜스포머(vision transformer, ViT)의 2차원 특징에서 코드를 얻는다. SEED는 이와 같은 2차원 특징을 학습 가능한 쿼리로 읽고, 쿼리 시퀀스의 위치를 코드 순서로 사용한다. 이 순서는 앞선 토큰을 바탕으로 다음 토큰을 예측하는 LLM의 자기회귀 방식과 맞물린다.
+Beit v2는 비전 트랜스포머(vision transformer, [ViT](/posts/image-is-worth-16x16-words-transformers-for-imag/))의 2차원 특징에서 코드를 얻는다. SEED는 이와 같은 2차원 특징을 학습 가능한 쿼리로 읽고, 쿼리 시퀀스의 위치를 코드 순서로 사용한다. 이 순서는 앞선 토큰을 바탕으로 다음 토큰을 예측하는 LLM의 자기회귀 방식과 맞물린다.
 
 ## 16×16 ViT 특징을 32개 인과 코드로 변환하는 과정
 
 SEED는 BLIP-2에서 가져온 고정 ViT의 $16\times16$개 위치 특징을 Causal Q-Former로 읽고, 그 출력 32개를 벡터 양자화(vector quantization, VQ) 코드북에 매핑한다. 양자화 이후에는 코드에서 검색용 임베딩을 복원하는 경로와 Stable Diffusion의 생성 조건을 만드는 경로를 학습한다.
 
 ![ViT, Causal Q-Former, 코드북, Reverse Q-Former로 이어지는 SEED 토크나이저 구조](/assets/img/posts/planting-a-seed-of-vision-in-large-language-mode/figure2.jpg){: w="700" }
-
 _그림 2. 이미지 특징을 32개 코드로 바꾸는 경로와 코드에서 생성 조건을 복원하는 경로._
 
 첫 단계에서는 Causal Q-Former를 사전학습된 BLIP-2 Q-Former로 초기화하고, 32개의 학습 가능한 쿼리에서 연속 임베딩 $H=(h_1,\ldots,h_{32})$를 얻는다. 셀프 어텐션(self-attention)의 인과 마스크(causal mask)는 각 쿼리가 뒤쪽 쿼리의 정보를 읽지 못하게 한다. 교차 어텐션(cross-attention)에서는 각 쿼리가 고정 ViT의 이미지 특징을 읽으므로 앞쪽 쿼리도 이미지 전역의 정보를 담을 수 있다.
@@ -68,7 +67,7 @@ Reverse Q-Former의 학습 가능한 쿼리 77개는 셀프 어텐션으로 서�
 
 연속 임베딩은 두 테스트 세트에서 BLIP-2보다 R@mean이 높았고, 텍스트로 이미지를 찾을 때는 R@1이 낮았다. 양자화와 복원을 거치면 두 세트 모두 연속 임베딩보다 R@mean이 낮아졌다. 이미지로 텍스트를 찾는 R@1에서는 코드에서 복원한 표현도 두 세트에서 BLIP-2를 앞섰다.
 
-표 2는 생성 결과의 의미 일관성을 평가한 CLIP 유사도(CLIP similarity)다. SEED는 입력 이미지를 32개 코드로 인코딩한 뒤 SD-UNet으로 재구성했다. 비교 대상인 GILL과 Stable Diffusion은 입력 이미지에 대응하는 캡션을 받아 이미지를 생성했다.
+표 2는 생성 결과의 의미 일관성을 평가한 [CLIP](/posts/transferable-visual-models-from-natural-language/) 유사도(CLIP similarity)다. SEED는 입력 이미지를 32개 코드로 인코딩한 뒤 SD-UNet으로 재구성했다. 비교 대상인 GILL과 Stable Diffusion은 입력 이미지에 대응하는 캡션을 받아 이미지를 생성했다.
 
 | 모델 | COCO | Flickr30K |
 |---|---:|---:|
@@ -79,7 +78,6 @@ Reverse Q-Former의 학습 가능한 쿼리 77개는 셀프 어텐션으로 서�
 두 데이터셋에서 SEED의 재구성 점수는 캡션을 입력받은 Stable Diffusion에 가까웠고, GILL보다 높았다. 그림 3에서는 눈 덮인 집이라는 소재가 유지되고, 지붕 모양과 카메라 구도가 달라진다.
 
 ![SEED 코드로 재구성한 이미지와 원래 입력 이미지의 쌍](/assets/img/posts/planting-a-seed-of-vision-in-large-language-mode/figure3.jpg){: w="700" }
-
 _그림 3. 원본 이미지를 코드로 바꾼 뒤 Reverse Q-Former와 SD-UNet으로 재구성한 예시._
 
 ## OPT가 다음 텍스트 토큰과 다음 시각 토큰을 예측하는 순서
@@ -92,7 +90,6 @@ SEED-OPT2.7B는 사전학습된 SEED 토크나이저에 OPT2.7B를 연결한다.
 | 텍스트 → 이미지 | `Generate an image`와 캡션을 텍스트 문맥으로 준다. | 사전학습된 SEED가 해당 이미지에서 추출한 시각 코드에 대응하는 토큰 |
 
 ![이미지와 캡션 한 쌍으로 두 방향의 다음 토큰 예측을 학습하는 흐름](/assets/img/posts/planting-a-seed-of-vision-in-large-language-mode/figure4.png){: w="800" }
-
 _그림 4. 이미지·캡션 한 쌍을 두 방향의 자기회귀 학습에 사용하는 예시._
 
 그림 4에서 시각 코드 `5, 2, 3, 1, 7`은 `IMG N+5 N+2 N+3 N+1 N+7 /IMG`로 표시된다. 이 이미지 구간은 이미지 → 텍스트에서는 입력에, 텍스트 → 이미지에서는 예측 목표에 놓인다. 이미지 → 텍스트에서는 `/IMG` 뒤의 `SOS`에서 텍스트가 시작해 예측한 캡션 뒤의 `EOS`에서 끝난다. 텍스트 → 이미지에서는 `SOS`와 `EOS`가 프롬프트와 캡션을 포함한 텍스트 입력의 경계를 표시한다.
@@ -124,13 +121,11 @@ image = generate_with_sd_unet(generation_embeddings)
 원 논문 표 3에서 BLIP-2는 캡션과 VQA의 모든 보고 지표에서 앞섰다. 이 점수 차이는 토크나이저, 학습 절차, 데이터 규모가 다른 두 설정의 비교 결과다.
 
 ![SEED-OPT2.7B의 이미지 캡션과 자유 형식 시각 질의응답 예시](/assets/img/posts/planting-a-seed-of-vision-in-large-language-mode/figure5.jpg){: w="700" }
-
 _그림 5. 위쪽은 생성 캡션, 아래쪽은 사진 속 물체나 시계의 위치 등을 묻는 질문과 모델의 응답._
 
 텍스트 → 이미지 경로의 평가는 그림 6의 정성 예시로 제시된다. 여기서는 OPT가 텍스트에서 코드를 예측하고, 표 2의 재구성 평가에서는 SEED 토크나이저가 입력 이미지에서 코드를 얻는다.
 
 ![SEED-OPT2.7B가 텍스트 설명에서 시각 코드를 예측해 생성한 이미지 예시](/assets/img/posts/planting-a-seed-of-vision-in-large-language-mode/figure6.jpg){: w="700" }
-
 _그림 6. 텍스트 설명에서 예측한 코드를 생성 임베딩으로 바꿔 만든 이미지._
 
 저자들은 레이아웃이나 마스크도 유사한 방식으로 토큰화해 생성 이미지의 공간 구조를 제어하는 방향을 제시한다. 더 강한 LLM을 활용한 대규모 멀티모달 사전학습과 지시 튜닝(instruction tuning)도 후속 과제로 남겼다.

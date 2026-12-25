@@ -17,7 +17,7 @@ paper:
 
 ## 분류기의 매칭을 이미지 합성 이후로 옮기기
 
-데이터셋 증류(dataset distillation)는 원본 데이터의 정보를 훨씬 적은 수의 합성 이미지에 담아, 그 이미지로 학습한 분류기가 원본 테스트 데이터에서도 성능을 내도록 하는 문제다. D⁴M은 원본 이미지의 잠재 표현을 범주별 원형(prototype)으로 집약하고, 잠재 확산 모델(latent diffusion model, LDM)로 원형에서 이미지를 생성한다. [D⁴M 프로젝트 페이지](https://junjie31.github.io/D4M/)
+데이터셋 증류(dataset distillation)는 원본 데이터의 정보를 훨씬 적은 수의 합성 이미지에 담아, 그 이미지로 학습한 분류기가 원본 테스트 데이터에서도 성능을 내도록 하는 문제다. D⁴M은 원본 이미지의 잠재 표현을 범주별 원형(prototype)으로 집약하고, 잠재 확산 모델(latent diffusion model, [LDM](/posts/ldm/))로 원형에서 이미지를 생성한다. [D⁴M 프로젝트 페이지](https://junjie31.github.io/D4M/)
 
 합성 시점 매칭(synthesis-time matching, STM)은 합성 이미지가 원본 데이터의 학습 신호를 재현하도록 이미지를 최적화한다. 대표적인 이중 수준 최적화(bi-level optimization)에서는 내부 루프가 네트워크를 갱신하고, 외부 루프가 기울기(gradient), 특징 분포, 학습 궤적 등을 맞추도록 합성 이미지를 갱신한다. 저자들은 고정된 분류기의 학습 신호에 맞춰 이미지를 갱신하면 합성 이미지의 표현 공간이 그 분류기에 편향되어, 다른 아키텍처에서의 일반화가 어려워질 수 있다고 본다. MTT는 학습 궤적을 비교하고 TESLA는 궤적 매칭의 기울기 계산에 드는 메모리 부담을 줄인다. GlaD는 생성 모델을 사용하면서도 내부 루프에서 합성 이미지를 매칭한다.
 
@@ -28,7 +28,7 @@ _그림 1. 합성 시점 매칭은 이미지 생성 중에, 학습 시점 매칭
 
 ## 범주별 잠재 원형으로 확산 초기화하기
 
-잡음 제거 확산 확률 모델(denoising diffusion probabilistic model, DDPM)은 고정된 정방향 마르코프 연쇄(Markov chain)의 역과정을 학습한다. LDM은 이 계산을 픽셀 공간에서 인코더와 디코더가 구성하는 압축된 잠재 공간으로 옮긴다. D⁴M은 이 잠재 공간을 원본 데이터를 집약하는 데도 사용한다. 사전 학습된 인코더 $\mathcal E$로 원본 이미지를 변환하고, 같은 범주에 속하는 잠재 표현끼리 미니배치 k-평균(Mini-Batch k-Means)으로 군집화한다. 미니배치 처리는 대규모 군집화에서 한 번에 다루는 샘플 수를 줄인다.
+잡음 제거 확산 확률 모델(denoising diffusion probabilistic model, [DDPM](/posts/ddpm/))은 고정된 정방향 마르코프 연쇄(Markov chain)의 역과정을 학습한다. LDM은 이 계산을 픽셀 공간에서 인코더와 디코더가 구성하는 압축된 잠재 공간으로 옮긴다. D⁴M은 이 잠재 공간을 원본 데이터를 집약하는 데도 사용한다. 사전 학습된 인코더 $\mathcal E$로 원본 이미지를 변환하고, 같은 범주에 속하는 잠재 표현끼리 미니배치 k-평균(Mini-Batch k-Means)으로 군집화한다. 미니배치 처리는 대규모 군집화에서 한 번에 다루는 샘플 수를 줄인다.
 
 한 범주에서 $z$는 인코더가 만든 샘플의 잠재 표현이고, $z^c$는 같은 공간에 있는 $c$번째 군집 중심이다. 범주당 중심은 $C$개다. 식 (4)의 할당 조건을 선택된 중심 인덱스 $c_\ast$로 쓰면 다음과 같다.
 
@@ -129,12 +129,12 @@ Table 3은 D⁴M이 생성한 이미지에 ResNet-18의 배치 정규화(batch n
 
 ## IPC와 교사·학생 아키텍처에 따른 정확도
 
-그림 6의 ImageNet-1K 실험에서는 IPC가 커질수록 ResNet 학생의 Top-1 정확도가 전반적으로 높아졌다. ResNet-101 교사 패널에서 IPC 100과 200을 잇는 세 학생의 선분은 수평으로 그려져 있다. 저자들은 IPC가 10이나 50일 때 더 큰 교사를 사용한 일부 조합에서 정확도가 낮아지는 현상을 과적합 가능성과 연결한다.
+그림 6의 ImageNet-1K 실험에서는 IPC가 커질수록 [ResNet](/posts/deep-residual-learning/) 학생의 Top-1 정확도가 전반적으로 높아졌다. ResNet-101 교사 패널에서 IPC 100과 200을 잇는 세 학생의 선분은 수평으로 그려져 있다. 저자들은 IPC가 10이나 50일 때 더 큰 교사를 사용한 일부 조합에서 정확도가 낮아지는 현상을 과적합 가능성과 연결한다.
 
 ![ImageNet-1K에서 IPC에 따른 ResNet 교사와 학생 조합별 정확도](/assets/img/posts/d-4-dataset-distillation-via-disentangled-diffus/figure6.png){: w="800" }
 _그림 6. 각 패널에서 교사를 고정하고 ResNet-18·50·101 학생의 정확도를 IPC별로 비교한다._
 
-Table 5는 ImageNet-1K의 IPC-50에서 CNN과 비전 트랜스포머(vision transformer, ViT) 계열을 조합한 결과다. 같은 합성 이미지로 여러 계열의 학생을 학습할 수 있고, Top-1 정확도(%)는 조합에 따라 달라진다.
+Table 5는 ImageNet-1K의 IPC-50에서 CNN과 비전 트랜스포머(vision transformer, [ViT](/posts/image-is-worth-16x16-words-transformers-for-imag/)) 계열을 조합한 결과다. 같은 합성 이미지로 여러 계열의 학생을 학습할 수 있고, Top-1 정확도(%)는 조합에 따라 달라진다.
 
 | 교사 | ResNet-18 학생 | MobileNet-V2 학생 | EfficientNet-B0 학생 | Swin-T 학생 | ViT-B 학생 |
 |---|---:|---:|---:|---:|---:|

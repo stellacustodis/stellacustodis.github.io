@@ -19,7 +19,7 @@ paper:
 
 ## 세 단계 분해, adaLN-single, 고밀도 캡션
 
-PIXART-α는 텍스트-이미지 생성 학습을 픽셀 의존성, 텍스트-이미지 정렬, 미적 품질의 세 단계로 분해한다. 여기에 Cross-attention을 추가한 DiT와 블록 간 파라미터를 공유하는 adaLN-single, LLaVA로 만든 고밀도 캡션을 결합한다. 그 결과 25M장의 학습 이미지와 환산 기준 753 A100 GPU days를 사용해 MSCOCO zero-shot FID-30K 7.32를 기록했다.
+PIXART-α는 텍스트-이미지 생성 학습을 픽셀 의존성, 텍스트-이미지 정렬, 미적 품질의 세 단계로 분해한다. 여기에 Cross-attention을 추가한 [DiT](/posts/dit/)와 블록 간 파라미터를 공유하는 adaLN-single, LLaVA로 만든 고밀도 캡션을 결합한다. 그 결과 25M장의 학습 이미지와 환산 기준 753 A100 GPU days를 사용해 MSCOCO zero-shot FID-30K 7.32를 기록했다.
 
 ## 한꺼번에 풀리던 세 가지 학습 문제
 
@@ -58,11 +58,11 @@ _그림 2. PIXART-α가 줄이려는 것은 파라미터 수 하나가 아니라
 
 ## 모델 구조: DiT를 텍스트 조건 모델로 바꾸기
 
-PIXART-α의 베이스 네트워크는 patch size 2와 28개의 Transformer block을 사용하는 DiT-XL/2다. 이미지와 텍스트가 모델에 들어오는 경로는 서로 다르며, 각 Transformer block의 Cross-attention에서 합쳐진다.
+PIXART-α의 베이스 네트워크는 patch size 2와 28개의 [Transformer](/posts/attention-is-all-you-need/) block을 사용하는 DiT-XL/2다. 이미지와 텍스트가 모델에 들어오는 경로는 서로 다르며, 각 Transformer block의 Cross-attention에서 합쳐진다.
 
 ### 이미지 경로
 
-입력 이미지는 동일한 크기로 resize한 뒤 center-crop한다. 이후 사전 학습된 LDM의 VAE로 잠재 특징을 추출한다. VAE 가중치는 고정되어 있으므로 PIXART-α의 학습 비용은 새로운 이미지 압축기를 함께 학습하는 비용이 아니라 잠재 공간 위의 생성 모델을 학습하는 비용이다.
+입력 이미지는 동일한 크기로 resize한 뒤 center-crop한다. 이후 사전 학습된 [LDM](/posts/ldm/)의 [VAE](/posts/auto-encoding-variational-bayes/)로 잠재 특징을 추출한다. VAE 가중치는 고정되어 있으므로 PIXART-α의 학습 비용은 새로운 이미지 압축기를 함께 학습하는 비용이 아니라 잠재 공간 위의 생성 모델을 학습하는 비용이다.
 
 잠재 특징을 $z\in\mathbb{R}^{B\times C_z\times H_z\times W_z}$라고 두자. Patch size가 2이므로 공간축을 패치로 나눈 뒤 Transformer에 들어가는 토큰 수는 개념적으로 다음과 같다.
 
@@ -313,7 +313,7 @@ for i, block in enumerate(transformer_blocks):
 
 ### Multi-scale training
 
-Multi-scale training은 High aesthetics 단계에서만 사용된다. 이미지의 가로세로 비율 0.25부터 4까지를 40개 버킷으로 나누고, 하나의 배치는 같은 버킷 크기의 이미지로 구성한다. 해상도나 비율이 달라질 때는 DiffFit positional encoding을 사용한다.
+Multi-scale training은 High aesthetics 단계에서만 사용된다. 이미지의 가로세로 비율 0.25부터 4까지를 40개 버킷으로 나누고, 하나의 배치는 같은 버킷 크기의 이미지로 구성한다. 해상도나 비율이 달라질 때는 [DiffFit](/posts/difffit-unlocking-transferability-of-large-diffu/) positional encoding을 사용한다.
 
 ```python
 # High aesthetics 단계에서만 수행하는 의사코드
@@ -333,7 +333,7 @@ for bucket in aspect_ratio_buckets:
 
 ### 샘플링 루프
 
-논문은 iDDPM, DPM-Solver, SA-Solver를 비교하고 연산 효율성을 고려해 20단계 DPM-Solver를 선택했다. 학습 단계 수와 샘플링 단계 수는 같은 종류의 숫자가 아니다. 수십만 학습 step을 수행한 뒤, 추론 시에는 한 이미지를 생성하기 위해 20단계 solver를 사용한다.
+논문은 iDDPM, [DPM-Solver](/posts/dpm-solver/), SA-Solver를 비교하고 연산 효율성을 고려해 20단계 DPM-Solver를 선택했다. 학습 단계 수와 샘플링 단계 수는 같은 종류의 숫자가 아니다. 수십만 학습 step을 수행한 뒤, 추론 시에는 한 이미지를 생성하기 위해 20단계 solver를 사용한다.
 
 ```python
 # 의사코드: solver 갱신식과 초기 상태 분포는 별도 함수로 추상화
@@ -403,7 +403,7 @@ MSCOCO zero-shot FID-30K 비교는 다음과 같다. FID는 낮을수록 좋다.
 | RAPHAEL | Diff | 3.0B | 5000M+ | 6.61 | 60,000 A100 |
 | PIXART-α | Diff | 0.6B | 25M | 7.32 | 753 A100 |
 
-PIXART-α의 FID 7.32는 이 표에서 RAPHAEL의 6.61과 Imagen의 7.27보다는 높고, 나머지 모델보다는 낮다. 따라서 FID 하나에서 최고라고 표현하기보다는, 25M장의 이미지와 0.6B 모델로 대규모 모델에 가까운 결과를 냈다고 읽는 편이 정확하다.
+PIXART-α의 FID 7.32는 이 표에서 RAPHAEL의 6.61과 [Imagen](/posts/photorealistic-text-to-image-diffusion-models-wi/)의 7.27보다는 높고, 나머지 모델보다는 낮다. 따라서 FID 하나에서 최고라고 표현하기보다는, 25M장의 이미지와 0.6B 모델로 대규모 모델에 가까운 결과를 냈다고 읽는 편이 정확하다.
 
 데이터 규모 차이는 특히 크다. SDv1.5는 2000M, GigaGAN은 2700M, RAPHAEL은 5000M+ 이미지를 사용한 것으로 표에 적혀 있다. PIXART-α는 25M이다. GPU days도 PIXART-α의 환산값 753 A100에 비해 DALL·E 2는 41,667, SDv1.5는 6,250, GigaGAN은 4,783, Imagen은 7,132, RAPHAEL은 60,000 A100이다. DALL·E, GLIDE, LDM의 GPU days는 표에 보고되지 않았다.
 
@@ -425,7 +425,7 @@ T2I-CompBench 결과는 속성 결합, 객체 관계, 복합 프롬프트를 나
 | SDXL | 0.5879 | 0.4687 | 0.5299 | 0.2133 | 0.3119 | 0.3237 |
 | PIXART-α | 0.6690 | 0.4927 | 0.6477 | 0.2064 | 0.3197 | 0.3433 |
 
-PIXART-α는 Color 0.6690, Shape 0.4927, Texture 0.6477, Non-Spatial 0.3197, Complex 0.3433으로 각 열에서 가장 높은 값을 기록한다. Spatial은 0.2064로 SDXL의 0.2133보다 낮지만 나머지 모델보다는 높다.
+PIXART-α는 Color 0.6690, Shape 0.4927, Texture 0.6477, Non-Spatial 0.3197, Complex 0.3433으로 각 열에서 가장 높은 값을 기록한다. Spatial은 0.2064로 [SDXL](/posts/sdxl-improving-latent-diffusion-models-for-high/)의 0.2133보다 낮지만 나머지 모델보다는 높다.
 
 이 결과는 논문의 효율성이 FID만 유지한 것이 아니라 텍스트 정렬에도 연결됐다는 근거다. 특히 Color, Shape, Texture는 상세 캡션이 제공하는 속성 정보와 직접 맞닿아 있다. 다만 Table 3만으로 LLaVA 캡션의 효과와 Transformer 구조의 효과를 분리할 수는 없다.
 

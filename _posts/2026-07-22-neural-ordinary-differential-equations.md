@@ -10,7 +10,7 @@ categories:
 tags: [paper-review, neural-ode, continuous-depth, normalizing-flow, differential-equation, generative-model]
 description: "Neural ODE에서 은닉 상태의 변화율을 학습하고 ODE solver로 최종 상태를 구하는 과정을 설명한다. Adjoint method로 기울기를 계산하는 방식과 Continuous Normalizing Flow와의 연결도 다룬다."
 math: true
-related: [self-flow, dl-foundational-roadmap]
+related: [Self-Flow, dl-foundational-roadmap]
 paper:
   authors: "Ricky T. Q. Chen, Yulia Rubanova, Jesse Bettencourt, David Duvenaud"
   venue: "NeurIPS 2018"

@@ -15,7 +15,7 @@ paper:
   url: "https://openreview.net/forum?id=BysvGP5ee"
 ---
 
-Variational Lossy Autoencoder(VLAE)는 변분 오토인코더(Variational Autoencoder, VAE)에 강력한 자기회귀(autoregressive) 디코더를 붙이되, 디코더의 수용 영역(receptive field)을 제한해 국소 통계만 처리하게 한다. 그 결과 디코더가 혼자 복원하기 어려운 전역 구조는 잠재 코드(latent code)를 통해 전달되고, 국소적인 세부 정보는 손실될 수 있는 표현이 만들어진다. 여기에 자기회귀 흐름(Autoregressive Flow, AF) 사전분포를 결합해 근사 사후분포와 실제 사후분포의 차이에서 생기는 비효율도 줄인다.
+Variational Lossy Autoencoder(VLAE)는 변분 오토인코더(Variational Autoencoder, [VAE](/posts/auto-encoding-variational-bayes/))에 강력한 자기회귀(autoregressive) 디코더를 붙이되, 디코더의 수용 영역(receptive field)을 제한해 국소 통계만 처리하게 한다. 그 결과 디코더가 혼자 복원하기 어려운 전역 구조는 잠재 코드(latent code)를 통해 전달되고, 국소적인 세부 정보는 손실될 수 있는 표현이 만들어진다. 여기에 자기회귀 흐름(Autoregressive Flow, AF) 사전분포를 결합해 근사 사후분포와 실제 사후분포의 차이에서 생기는 비효율도 줄인다.
 
 ## 강한 디코더 앞에서 잠재 코드가 사라지는 문제
 
@@ -23,7 +23,7 @@ Variational Lossy Autoencoder(VLAE)는 변분 오토인코더(Variational Autoen
 
 VAE는 이 문제를 잠재 변수 모델과 변분 추론(variational inference)으로 다룬다. 인코더 $q(z|x)$가 관측값을 잠재 코드로 옮기고, 디코더 $p(x|z)$가 이를 다시 관측 공간으로 복원한다. 그러나 이 구성만으로는 잠재 코드가 사람이 기대하는 전역 구조나 의미 정보를 담는다고 보장할 수 없다. 어떤 정보가 $z$로 이동할지는 디코더의 표현력과 구조적 편향에 크게 좌우된다.
 
-반대편에는 PixelRNN이나 PixelCNN과 같은 자기회귀 모델이 있다. 이들은 관측 변수를 순서대로 조건화해 복잡한 데이터 분포를 직접 모델링할 수 있다. 강력한 생성 모델이지만, 기본 형태에는 확률적 잠재 변수의 계층 구조가 없으므로 표현 학습에 바로 사용하기는 어렵다.
+반대편에는 [PixelRNN](/posts/pixel-recurrent-neural-networks/)이나 PixelCNN과 같은 자기회귀 모델이 있다. 이들은 관측 변수를 순서대로 조건화해 복잡한 데이터 분포를 직접 모델링할 수 있다. 강력한 생성 모델이지만, 기본 형태에는 확률적 잠재 변수의 계층 구조가 없으므로 표현 학습에 바로 사용하기는 어렵다.
 
 두 모델을 단순히 결합한다고 문제가 해결되는 것도 아니다. 표현력이 충분히 높은 자기회귀 디코더는 잠재 코드 없이도 데이터의 구조를 모델링할 수 있다. 이때 변분 목적함수는 $q(z|x)$를 사전분포 $p(z)$와 같게 만들어 KL 발산을 0에 가깝게 줄이는 방향으로 갈 수 있다. 디코더가 모든 일을 맡고 인코더가 전달하는 정보가 사라지는 것이다.
 
@@ -408,7 +408,7 @@ def sample(num_samples, domain):
 
 이진 이미지 모델의 연속 잠재 변수는 64차원이다. 디코더는 필터 12개를 사용하는 $3\times3$ masked convolution 6계층 PixelCNN 변형이며, 수용 영역을 국소 패치로 제한한다. 활성화 함수는 ELU다.
 
-인코더와 디코더의 기본 뼈대는 ResNet이다. 이진 이미지용 디코더는 기존의 $28\times28\times1$ 출력 대신 $28\times28\times4$를 출력하고, 이를 원본 이미지와 결합해 $28\times28\times5$ 형태를 사용한다. 채널 우선 구현으로 옮긴다면 내부 텐서 배치는 달라질 수 있지만, 원본 1채널과 조건 특징 4채널을 결합한다는 의미는 유지해야 한다.
+인코더와 디코더의 기본 뼈대는 [ResNet](/posts/deep-residual-learning/)이다. 이진 이미지용 디코더는 기존의 $28\times28\times1$ 출력 대신 $28\times28\times4$를 출력하고, 이를 원본 이미지와 결합해 $28\times28\times5$ 형태를 사용한다. 채널 우선 구현으로 옮긴다면 내부 텐서 배치는 달라질 수 있지만, 원본 1채널과 조건 특징 4채널을 결합한다는 의미는 유지해야 한다.
 
 masked convolution 사이에는 $1\times1$ convolution ResNet block 4개가 추가된다. masked convolution의 가중치는 공유했다. 다만 다른 데이터셋에서는 이 공유를 해제했을 때 성능이 높아졌다고 보고되어 있으므로, 가중치 공유를 모델의 본질적인 제약으로 일반화해서는 안 된다.
 
@@ -463,7 +463,7 @@ _그림 2. CIFAR10에서 디코더의 공간적 수용 영역과 색상 입력 �
 
 ## 이진 이미지 네 종과 CIFAR10 평가
 
-평가는 Statically Binarized MNIST, Dynamically Binarized MNIST, OMNIGLOT, Caltech-101 Silhouettes, CIFAR10에서 수행했다. 비교 대상에는 Normalizing flows, DRAW, Discrete VAE, PixelRNN, IAF VAE, Deep GMMs, Real NVP, PixelCNN++ 등이 포함된다.
+평가는 Statically Binarized MNIST, Dynamically Binarized MNIST, OMNIGLOT, Caltech-101 Silhouettes, CIFAR10에서 수행했다. 비교 대상에는 Normalizing flows, DRAW, Discrete VAE, PixelRNN, IAF VAE, Deep GMMs, Real NVP, [PixelCNN++](/posts/pixelcnn-improving-the-pixelcnn-with-discretized/) 등이 포함된다.
 
 이진 이미지 데이터셋은 테스트 Negative Log-Likelihood(NLL)를 사용했고, 주변 NLL은 4,096개의 importance sample로 추정했다. CIFAR10은 bits/dim으로 평가했으며, VLAE의 likelihood는 512개의 importance sample로 근사했다. 두 평가에서 importance sample 수가 다르므로, 추정 방식과 표의 수치를 재현할 때 이 설정을 함께 기록해야 한다.
 

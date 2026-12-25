@@ -14,7 +14,7 @@ paper:
   venue: "ICML (PMLR 80), 2018"
 ---
 
-Image Transformer는 문장 모델링에 쓰이던 Transformer를 픽셀 단위 자기회귀(autoregressive) 이미지 생성에 적용한 모델이다. 이미지의 결합 분포를 픽셀 채널별 조건부 분포의 곱으로 분해해 로그 가능도(log-likelihood)를 직접 최대화한다. 셀프 어텐션(self-attention)이 참조하는 위치는 국소 블록으로 제한해, 전체 어텐션을 적용하기 어려운 32×32 이미지의 3072개 위치를 처리한다.
+Image Transformer는 문장 모델링에 쓰이던 [Transformer](/posts/attention-is-all-you-need/)를 픽셀 단위 자기회귀(autoregressive) 이미지 생성에 적용한 모델이다. 이미지의 결합 분포를 픽셀 채널별 조건부 분포의 곱으로 분해해 로그 가능도(log-likelihood)를 직접 최대화한다. 셀프 어텐션(self-attention)이 참조하는 위치는 국소 블록으로 제한해, 전체 어텐션을 적용하기 어려운 32×32 이미지의 3072개 위치를 처리한다.
 
 이 구성으로 ImageNet의 음의 로그 가능도(NLL)를 그때까지 발표된 최고 기록 3.83에서 3.77 bits/dim으로 낮췄다. 같은 구조를 인코더-디코더로 구성해 8×8 → 32×32 초해상도(super-resolution)에도 적용하고 사람 판별 실험으로 평가했다.
 
@@ -22,11 +22,11 @@ Image Transformer는 문장 모델링에 쓰이던 Transformer를 픽셀 단위 
 
 결합 분포를 조건부 분포의 곱으로 쓰면 가능도를 정확히 계산할 수 있다. 논문은 이 성질 덕분에 로그 가능도를 직접 최대화하는 비교적 단순하고 안정적인 학습이 가능하고, 이미지 압축이나 확률적 계획·탐색 같은 응용에도 모델을 바로 쓸 수 있다고 설명한다. 분해한 뒤에 남는 문제는 이전에 생성된 모든 픽셀이 주어졌을 때 다음 픽셀을 어떤 네트워크로 예측하느냐다.
 
-PixelRNN은 순환 신경망으로 이 조건부 분포를 모델링한다. 수용 영역(receptive field)에는 사실상 제한이 없지만 계산이 순차적이어서, 작은 이미지라도 픽셀을 하나씩 예측하도록 학습하는 비용이 크다. PixelCNN은 합성곱으로 병렬 학습이 가능하고 품질에서도 PixelRNN을 앞섰지만 수용 영역이 좁다. 논문은 좁은 수용 영역이 대칭이나 가림(occlusion)처럼 이미지에 흔한 장거리 현상을 모델링하는 능력을 해칠 수 있고, 층 수가 적을 때 특히 그렇다고 지적한다. PixelCNN++(Salimans et al.)는 수용 영역을 키우면 품질이 크게 오른다는 것을 보였다. 다만 파라미터 수와 계산량이 함께 늘고 학습도 어려워진다.
+[PixelRNN](/posts/pixel-recurrent-neural-networks/)은 순환 신경망으로 이 조건부 분포를 모델링한다. 수용 영역(receptive field)에는 사실상 제한이 없지만 계산이 순차적이어서, 작은 이미지라도 픽셀을 하나씩 예측하도록 학습하는 비용이 크다. PixelCNN은 합성곱으로 병렬 학습이 가능하고 품질에서도 PixelRNN을 앞섰지만 수용 영역이 좁다. 논문은 좁은 수용 영역이 대칭이나 가림(occlusion)처럼 이미지에 흔한 장거리 현상을 모델링하는 능력을 해칠 수 있고, 층 수가 적을 때 특히 그렇다고 지적한다. [PixelCNN++](/posts/pixelcnn-improving-the-pixelcnn-with-discretized/)(Salimans et al.)는 수용 영역을 키우면 품질이 크게 오른다는 것을 보였다. 다만 파라미터 수와 계산량이 함께 늘고 학습도 어려워진다.
 
 Image Transformer는 이 트레이드오프에서 출발한다. 국소적으로 제한한 멀티헤드 셀프 어텐션은 수용 영역의 크기를 파라미터 수와 분리하므로 PixelCNN보다 넓은 수용 영역을 쓸 수 있다는 것이 논문의 설명이다. 저자들은 실효 수용 영역(effective receptive field)을 256픽셀까지 키우는 동안 성능이 유의하게 개선되었다고 보고한다. 5×5 필터를 쓴 PixelCNN(van den Oord et al., 2016b)의 수용 영역은 25픽셀이었다. 저자들은 이 국소 어텐션을 희소하게 파라미터화된 게이트 합성곱(gated convolution)의 한 형태로도 해석한다.
 
-2절은 가능도 기반 모델을 적대적 생성망(GAN)과도 비교한다. 논문은 GAN이 가능도 기반 모델보다 선명하고 고주파 디테일이 사실적인 이미지를 만든다는 점을 인정한다. 단점으로는 학습 불안정성, 생성 이미지가 학습 데이터의 다양성을 반영하지 못하는 모드 붕괴(mode collapse), 닫힌 형태의 밀도가 없다는 점을 든다. 밀도가 없으면 모델이 다양성을 얼마나 포착하는지 측정하기 어렵고, 하이퍼파라미터 선택을 객관적으로 비교하기도 어렵다.
+2절은 가능도 기반 모델을 적대적 생성망([GAN](/posts/generative-adversarial-nets/))과도 비교한다. 논문은 GAN이 가능도 기반 모델보다 선명하고 고주파 디테일이 사실적인 이미지를 만든다는 점을 인정한다. 단점으로는 학습 불안정성, 생성 이미지가 학습 데이터의 다양성을 반영하지 못하는 모드 붕괴(mode collapse), 닫힌 형태의 밀도가 없다는 점을 든다. 밀도가 없으면 모델이 다양성을 얼마나 포착하는지 측정하기 어렵고, 하이퍼파라미터 선택을 객관적으로 비교하기도 어렵다.
 
 2절은 당시 CIFAR-10 최고 성능 모델로 PixelCNN++를 든다. PixelCNN++는 출력 픽셀 분포를 이산화 로지스틱 혼합(discretized mixture of logistics, DMOL) 가능도로 모델링하고, 색 채널 대신 픽셀 전체를 조건으로 삼았으며, 아키텍처도 바꿨다. 저자들은 2절에서 이 수정들을 Image Transformer에도 바로 적용할 수 있고 향후 평가하겠다고 적는다. 3.4절과 5절에서는 그중 DMOL 출력 분포를 범주형 분포와 함께 실험한다.
 
@@ -180,7 +180,7 @@ _논문 Table 4. CIFAR-10 test와 ImageNet validation의 NLL(bits/dim). bsize는
 
 수용 영역의 효과를 보여 주는 부분은 "8l, cat" 표기의 네 행이다. bsize가 8일 때 4.06이던 CIFAR-10 test bits/dim이 16에서 3.47, 64에서 3.13, 256에서 2.99로 내려간다. 저자들은 이를 수용 영역을 키운 효과로 읽는다. 국소 셀프 어텐션의 파라미터 수가 수용 영역 크기와 무관하다는 점을 합성곱 대비 핵심 이점으로 들고, $d$가 수용 영역 크기보다 큰 동안에는 셀프 어텐션의 부동소수점 연산량도 더 적다고 덧붙인다.
 
-최종 모델의 CIFAR-10 test 결과는 범주형과 DMOL 모두 2.90이다. 캡션은 이 결과를 Pixel CNN++(2.92)와 "matches"로 표현하고, 5.1절 본문은 PixelRNN(표의 Row Pixel RNN, 3.00)과 PixelCNN++보다 상당히 개선되었다고 쓴다. Image Transformer 이후에 발표된 셀프 어텐션 기반 PixelSNAIL은 CIFAR-10에서 2.85로 더 낮다. ImageNet 검증 세트에서는 3.77로 Row Pixel RNN 3.86, Gated Pixel CNN 3.83, PixelSNAIL 3.80보다 낮으며, 이 값은 체크포인트 평균(checkpoint averaging)을 적용한 결과다. ImageNet은 CIFAR-10보다 데이터가 크고 범주가 많아 생성 모델에 더 많은 파라미터가 필요하다는 것이 저자들의 설명이다. ImageNet에서는 무조건부 모델만 학습했는데, 사용한 데이터셋(van den Oord et al., 2016a 제공)에 클래스 레이블이 없었기 때문이다.
+최종 모델의 CIFAR-10 test 결과는 범주형과 DMOL 모두 2.90이다. 캡션은 이 결과를 Pixel CNN++(2.92)와 "matches"로 표현하고, 5.1절 본문은 PixelRNN(표의 Row Pixel RNN, 3.00)과 PixelCNN++보다 상당히 개선되었다고 쓴다. Image Transformer 이후에 발표된 셀프 어텐션 기반 [PixelSNAIL](/posts/pixelsnail-an-improved-autoregressive-generative/)은 CIFAR-10에서 2.85로 더 낮다. ImageNet 검증 세트에서는 3.77로 Row Pixel RNN 3.86, Gated Pixel CNN 3.83, PixelSNAIL 3.80보다 낮으며, 이 값은 체크포인트 평균(checkpoint averaging)을 적용한 결과다. ImageNet은 CIFAR-10보다 데이터가 크고 범주가 많아 생성 모델에 더 많은 파라미터가 필요하다는 것이 저자들의 설명이다. ImageNet에서는 무조건부 모델만 학습했는데, 사용한 데이터셋(van den Oord et al., 2016a 제공)에 클래스 레이블이 없었기 때문이다.
 
 bsize 표기는 재현할 때 맞춰 봐야 한다. 캡션은 bsize를 메모리 블록 크기라고 하지만, 5.1절은 같은 계열 모델을 $l_q = 256$, 총 메모리 크기 512로 기술한다. bsize 256이 쿼리 블록 길이, 덧붙인 이전 위치 수, 총 메모리 크기 중 무엇인지는 앞서 본 $l_m$의 두 가지 쓰임과 함께 확인해야 한다.
 

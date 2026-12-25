@@ -15,9 +15,9 @@ paper:
   code: "timothybrooks.com/instruct-pix2pix"
 ---
 
-InstructPix2Pix는 입력 이미지와 자연어 편집 지시문을 받아 편집 결과를 생성하는 조건부 확산 모델이다. 핵심은 사람의 편집 지시문-이미지 쌍을 대규모로 수집하기 어려운 문제를 GPT-3, Stable Diffusion, Prompt-to-Prompt를 결합한 합성 데이터 생성으로 우회한 데 있다.
+InstructPix2Pix는 입력 이미지와 자연어 편집 지시문을 받아 편집 결과를 생성하는 조건부 확산 모델이다. 핵심은 사람의 편집 지시문-이미지 쌍을 대규모로 수집하기 어려운 문제를 [GPT-3](/posts/language-models-are-few-shot-learners/), Stable Diffusion, [Prompt-to-Prompt](/posts/prompt-to-prompt-image-editing-with-cross-attent/)를 결합한 합성 데이터 생성으로 우회한 데 있다.
 
-모델은 입력 이미지 조건과 텍스트 지시문 조건을 분리한 Classifier-Free Guidance(CFG)를 사용한다. 따라서 입력 이미지의 공간 구조를 얼마나 유지할지와 지시문에 따른 변경을 얼마나 강하게 적용할지를 별도의 가이던스 스케일로 조절할 수 있다.
+모델은 입력 이미지 조건과 텍스트 지시문 조건을 분리한 [Classifier-Free Guidance](/posts/cfg/)(CFG)를 사용한다. 따라서 입력 이미지의 공간 구조를 얼마나 유지할지와 지시문에 따른 변경을 얼마나 강하게 적용할지를 별도의 가이던스 스케일로 조절할 수 있다.
 
 추론 시에는 이미지별 인버전이나 파인튜닝 없이 이미지와 지시문을 입력해 수 초 내에 편집한다. 대신 그 빠른 사용 경험은 대규모 합성 데이터 생성, 필터링, 확산 모델 학습이라는 오프라인 비용 위에 놓여 있다.
 
@@ -39,7 +39,7 @@ InstructPix2Pix는 입력 이미지와 자연어 편집 지시문을 받아 편�
 InstructPix2Pix의 설계는 세 단계로 정리할 수 있다.
 
 1. GPT-3로 입력 캡션, 편집 지시문, 편집 후 캡션의 텍스트 삼중쌍을 대량 생성한다.
-2. Stable Diffusion과 Prompt-to-Prompt로 캡션 쌍을 대응하는 이미지 쌍으로 변환하고, CLIP 기반 지표로 필터링한다.
+2. Stable Diffusion과 Prompt-to-Prompt로 캡션 쌍을 대응하는 이미지 쌍으로 변환하고, [CLIP](/posts/transferable-visual-models-from-natural-language/) 기반 지표로 필터링한다.
 3. 이렇게 만든 이미지-지시문-편집 이미지 쌍으로 최종 편집 모델을 학습한다.
 
 사람이 직접 만든 데이터는 700개의 텍스트 삼중쌍이다. 이를 바탕으로 GPT-3 Davinci를 한 에포크 파인튜닝한 뒤, LAION-Aesthetics의 실제 캡션을 입력으로 사용해 454,445개의 텍스트 삼중쌍을 생성한다. 이후 이미지 생성과 필터링을 거쳐 45만 개 이상의 이미지 편집 학습 예시를 구성한다.
@@ -47,7 +47,6 @@ InstructPix2Pix의 설계는 세 단계로 정리할 수 있다.
 따라서 이 방법은 GPT-3나 Prompt-to-Prompt를 매 편집 요청마다 직접 실행하는 방식이 아니다. 이 모델들은 합성 학습 데이터를 만드는 역할을 하고, 최종 사용자 단계에서는 InstructPix2Pix가 입력 이미지와 편집 지시문만으로 결과를 생성한다.
 
 ![GPT-3로 텍스트 편집 삼중쌍을 만들고, Stable Diffusion과 Prompt-to-Prompt로 이미지 쌍을 생성한 뒤, InstructPix2Pix를 학습하는 전체 파이프라인](/assets/img/posts/instructpix2pix/figure2.jpg){: w="700" }
-
 _그림 1. 사전학습 모델의 조합은 최종 편집 단계가 아니라 대규모 지도 데이터 생성 단계에서 사용된다._
 
 ## 방법 — 텍스트 삼중쌍 생성
@@ -114,7 +113,7 @@ CVPR 부록 C.2(arXiv v2 A.2)는 image-image CLIP 0.75, image-caption CLIP 0.2, 
 
 ### 목표 이미지와 입력 이미지의 역할 분리
 
-InstructPix2Pix는 Stable Diffusion 기반의 Latent Diffusion Model이다. VAE 인코더 $\mathcal{E}$가 이미지를 잠재 공간으로 옮기고, VAE 디코더 $\mathcal{D}$가 최종 잠재 표현을 다시 이미지로 복원한다.
+InstructPix2Pix는 Stable Diffusion 기반의 Latent Diffusion Model이다. [VAE](/posts/auto-encoding-variational-bayes/) 인코더 $\mathcal{E}$가 이미지를 잠재 공간으로 옮기고, VAE 디코더 $\mathcal{D}$가 최종 잠재 표현을 다시 이미지로 복원한다.
 
 여기서 용어를 분명히 구분해야 한다.
 
@@ -223,7 +222,6 @@ $$
 $s_T$를 높이면 편집이 더 강해지고, $s_I$를 높이면 입력 이미지의 공간 구조와 더 유사한 결과가 만들어진다. 실제 결과에서는 편집 강도와 일관성의 균형을 위해 예시별로 값을 조절한다.
 
 ![이미지 가이던스와 텍스트 가이던스의 변화가 편집 결과에 미치는 영향](/assets/img/posts/instructpix2pix/figure4.jpg){: w="700" }
-
 _그림 2. $s_T$와 $s_I$는 모두 조건의 강도처럼 보이지만, 각각 지시문 반영과 입력 구조 보존이라는 다른 축을 조절한다._
 
 ### CFG를 위한 상호 배타적 조건 드롭아웃
@@ -416,7 +414,6 @@ CVPR 부록 C.3(arXiv v2 A.3)에 따르면 모델은 8개의 40GB A100에서 배
 InstructPix2Pix는 같은 CLIP Image Similarity 수준에서 SDEdit과 Prompt-to-Prompt보다 높은 CLIP Text-Image Direction Similarity를 보인다. 이 그림에서 읽어야 할 것은 단일 점수 하나가 아니라 곡선의 위치다. 원본과의 일치도를 비슷하게 유지하면서도 편집 방향을 더 잘 맞추는 트레이드오프를 보였다는 뜻이다.
 
 ![입력 이미지 보존도와 편집 방향 일치도의 정량적 트레이드오프 비교](/assets/img/posts/instructpix2pix/figure8.jpg){: w="700" }
-
 _그림 3. 가로축은 텍스트 변화와 이미지 변화의 방향 일치도이고, 세로축은 입력 이미지와 편집 이미지의 유사도다. 편집을 하지 않아 유사도만 높이는 결과와, 지나치게 바꾸어 방향성만 높이는 결과를 함께 경계하는 평가다._
 
 ### 다양한 편집 유형
@@ -443,7 +440,6 @@ Abbey Road 앨범 커버에는 도시, 시간대, 상황, 예술 매체를 바�
 그 밖에도 `Swap sunflowers with roses`, `Replace the fruits with cake`, `Add fireworks to the sky`, `Make his jacket out of leather`처럼 객체, 배경, 날씨, 재질을 바꾸는 예시가 제시된다.
 
 ![객체 교체, 스타일 변환, 배경과 날씨 변경 등 대표적인 편집 결과](/assets/img/posts/instructpix2pix/figure1.jpg){: w="700" }
-
 _그림 4. 목표 사용 방식은 결과 이미지 전체를 캡션으로 다시 쓰는 것이 아니라, 바꿀 내용을 짧은 지시문으로 전달하는 것이다._
 
 ### 데이터 규모와 필터링의 역할
@@ -453,7 +449,6 @@ _그림 4. 목표 사용 방식은 결과 이미지 전체를 캡션으로 다�
 CLIP directional similarity 필터를 제거한 모델은 같은 편집 강도에서 입력 이미지와의 일치도가 전반적으로 낮아진다. 이는 필터가 단순히 실패한 이미지를 지우는 역할을 넘어, 텍스트 변화와 이미지 변화가 대응되는 학습 신호를 만들고 있음을 시사한다.
 
 ![학습 데이터 규모 축소와 CLIP 필터 제거에 대한 ablation 결과](/assets/img/posts/instructpix2pix/figure10.png){: w="700" }
-
 _그림 5. 데이터가 부족하면 모델은 원본과 비슷한 이미지를 만드는 쪽으로 기울 수 있고, 필터링이 없으면 입력 이미지 보존도도 낮아진다._
 
 ### 다중 결과와 순환 편집

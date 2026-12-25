@@ -21,13 +21,13 @@ paper:
 ![개인화 잔차만 사용한 위쪽 세 사례와 LAG 샘플링을 함께 사용한 아래쪽 세 사례](/assets/img/posts/personalized-residuals-for-concept-driven-text-t/figure1.jpg){: w="800" }
 _그림 1. 위쪽은 개인화 잔차를 사용한 생성 예시다. 아래쪽은 피사체로 추정한 영역에 잔차를 적용하고 나머지 영역의 출력 투영에는 원래 가중치를 사용하는 LAG 샘플링의 예시다._
 
-Textual Inversion은 확산 모델을 고정하고 개념을 나타내는 식별 토큰의 임베딩만 학습한다. DreamBooth는 확산 모델의 가중치를 미세조정하고, 사전학습한 생성 능력을 보존하기 위해 같은 범주의 정규화 이미지(regularization image)를 함께 사용한다. Custom Diffusion은 식별 토큰 임베딩과 교차 어텐션의 키·값 가중치를 갱신한다. ViCo는 참조 이미지의 시각 정보를 받아들이는 교차 어텐션 층을 추가하고 식별 토큰 임베딩과 함께 학습한다.
+[Textual Inversion](/posts/image-is-worth-one-word-personalizing-text-to-im/)은 확산 모델을 고정하고 개념을 나타내는 식별 토큰의 임베딩만 학습한다. [DreamBooth](/posts/dreambooth/)는 확산 모델의 가중치를 미세조정하고, 사전학습한 생성 능력을 보존하기 위해 같은 범주의 정규화 이미지(regularization image)를 함께 사용한다. [Custom Diffusion](/posts/multi-concept-customization-of-text-to-image-dif/)은 식별 토큰 임베딩과 교차 어텐션의 키·값 가중치를 갱신한다. ViCo는 참조 이미지의 시각 정보를 받아들이는 교차 어텐션 층을 추가하고 식별 토큰 임베딩과 함께 학습한다.
 
 도메인 전용 인코더를 쓰는 접근에서는 해당 도메인의 새 피사체마다 재학습하는 비용을 줄일 수 있다. 개인화 잔차는 피사체마다 참조 이미지로 학습하는 방식을 택한다. 참조 이미지가 몇 장뿐이면 반복해서 등장하는 배경도 피사체와 함께 학습될 수 있다. 출력 투영의 변경분을 별도 잔차로 저장하면 샘플링 중 같은 블록 안에서도 공간 위치에 따라 그 변경분을 더할 수 있다.
 
 ## 트랜스포머 블록 끝의 출력 투영에 더하는 저랭크 잔차
 
-Stable Diffusion의 잠재 확산 모델(latent diffusion model, LDM)은 이미지 $x$를 인코더 $\mathcal E$로 잠재 표현 $z$에 옮긴 뒤, 잡음이 추가된 잠재 표현 $z_t$에서 잡음 $\epsilon$을 예측하도록 학습한다. $\tau(y)$는 프롬프트 $y$의 텍스트 임베딩이고, $\epsilon_\theta$는 $z_t$와 시점 $t$, 텍스트 임베딩을 입력으로 받는 U-Net이다. 식 (1)의 제곱 오차는 실제로 더한 잡음과 모델이 예측한 잡음의 차이를 측정한다.
+Stable Diffusion의 잠재 확산 모델(latent diffusion model, [LDM](/posts/ldm/))은 이미지 $x$를 인코더 $\mathcal E$로 잠재 표현 $z$에 옮긴 뒤, 잡음이 추가된 잠재 표현 $z_t$에서 잡음 $\epsilon$을 예측하도록 학습한다. $\tau(y)$는 프롬프트 $y$의 텍스트 임베딩이고, $\epsilon_\theta$는 $z_t$와 시점 $t$, 텍스트 임베딩을 입력으로 받는 U-Net이다. 식 (1)의 제곱 오차는 실제로 더한 잡음과 모델이 예측한 잡음의 차이를 측정한다.
 
 $$
 \mathcal{L}_{\mathrm{LDM}}
@@ -78,9 +78,9 @@ _그림 2. 왼쪽은 잔차를 학습하는 출력 투영의 위치를 보여준
 
 ## CustomConcept101에서 갈라진 특징 유사도와 사람 선호
 
-CustomConcept101은 16개 상위 범주에 걸친 101개 개념으로 구성된다. 논문은 개념마다 데이터셋이 제공하는 프롬프트 20개를 사용하고, 프롬프트마다 이미지 50장을 생성했다. 모든 방법에 DDIM 샘플링 50스텝, $\eta=0.0$, 가이던스 스케일 6.0을 적용했으며, 초기 잡음의 영향을 통제하기 위해 방법 간 샘플링 시드를 맞췄다. DreamBooth 비교에는 Stable Diffusion 기반 구현을 사용했다.
+CustomConcept101은 16개 상위 범주에 걸친 101개 개념으로 구성된다. 논문은 개념마다 데이터셋이 제공하는 프롬프트 20개를 사용하고, 프롬프트마다 이미지 50장을 생성했다. 모든 방법에 [DDIM](/posts/ddim/) 샘플링 50스텝, $\eta=0.0$, 가이던스 스케일 6.0을 적용했으며, 초기 잡음의 영향을 통제하기 위해 방법 간 샘플링 시드를 맞췄다. DreamBooth 비교에는 Stable Diffusion 기반 구현을 사용했다.
 
-텍스트 정렬은 프롬프트의 CLIP 텍스트 특징과 생성 이미지의 CLIP 이미지 특징 사이의 유사도다. 이미지 정렬은 참조 이미지와 생성 이미지 사이의 CLIP 또는 DINO 특징 유사도다. 세 점수 모두 높을수록 해당 특징 공간에서 더 유사하다.
+텍스트 정렬은 프롬프트의 [CLIP](/posts/transferable-visual-models-from-natural-language/) 텍스트 특징과 생성 이미지의 CLIP 이미지 특징 사이의 유사도다. 이미지 정렬은 참조 이미지와 생성 이미지 사이의 CLIP 또는 DINO 특징 유사도다. 세 점수 모두 높을수록 해당 특징 공간에서 더 유사하다.
 
 _표 1. CustomConcept101의 특징 유사도. 파라미터 수는 각 개인화 방법의 학습 대상 규모를 나타낸다. 개인화 학습을 하지 않은 기본 Stable Diffusion 행에는 모델 전체 규모를 표시했다._
 

@@ -22,7 +22,7 @@ Point Transformer는 3D 점군(point cloud)을 3D 좌표가 붙은 특징 벡터
 
 - **투영 기반 방법**: 점군을 여러 이미지 평면에 투영한 뒤 2D CNN으로 특징을 뽑는다. 투영 단계에서 점군 내부의 기하 정보가 평면으로 뭉개지고, 투영 평면 선택과 3D 가림(occlusion)이 정확도를 좌우할 수 있다.
 - **복셀 기반 방법**: 3D 복셀화 뒤 3D 합성곱을 적용한다. 해상도에 따라 복셀 수가 세제곱으로 늘어나는 비용은 점유된 복셀에서만 커널을 계산하는 희소 합성곱(sparse convolution)으로 줄였지만, 복셀 격자로 양자화하면서 기하 세부를 잃을 수 있다.
-- **점 기반 방법**: 점을 직접 입력으로 받는다. PointNet은 점별 MLP와 풀링으로 집합 특징을 모으고, PointNet++는 이를 계층적 공간 구조 안에서 적용한다. DGCNN 같은 그래프 계열은 kNN 그래프 위에서 메시지를 전달한다. KPConv·PointConv 같은 연속 합성곱(continuous convolution) 계열은 입력 좌표로부터 합성곱 가중치를 만든다.
+- **점 기반 방법**: 점을 직접 입력으로 받는다. [PointNet](/posts/pointnet-deep-learning-on-point-sets-for-3d-clas/)은 점별 MLP와 풀링으로 집합 특징을 모으고, [PointNet++](/posts/pointnet-deep-hierarchical-feature-learning-on-p/)는 이를 계층적 공간 구조 안에서 적용한다. [DGCNN](/posts/dynamic-graph-cnn-for-learning-on-point-clouds/) 같은 그래프 계열은 kNN 그래프 위에서 메시지를 전달한다. [KPConv](/posts/kpconv-flexible-and-deformable-convolution-for-p/)·PointConv 같은 연속 합성곱(continuous convolution) 계열은 입력 좌표로부터 합성곱 가중치를 만든다.
 
 자기 어텐션에 주목한 이유로 논문은 두 가지를 든다. 하나는 트랜스포머와 자기 어텐션 네트워크가 시퀀스와 2D 이미지에서 합성곱 네트워크에 맞먹거나 앞서는 결과를 냈다는 점이다. 다른 하나는 연산자의 형태다. 자기 어텐션은 원소들의 집합 위에서 정의되는 집합 연산자이고, 위치 정보는 각 원소의 속성으로 주어진다. 점군은 위치 속성을 가진 점의 집합이므로 이 구조와 그대로 맞물린다. 점군에 어텐션을 적용한 선행 연구도 있었다. 논문은 그 한계를 세 축으로 정리하고 각 축에 대응하는 설계를 내놓는다.
 
@@ -185,7 +185,7 @@ S3DIS는 세 건물, 여섯 구역(area)에 걸친 방 271개의 스캔이다. �
 | KPConv | – | 72.8 | 67.1 |
 | Point Transformer | 90.8 | 76.5 | 70.4 |
 
-Area 5에서 Point Transformer의 mIoU는 KPConv의 67.1%에서 70.4%로 3.3%p 높다. 논문은 이 모델이 70% mIoU를 처음 넘겼다고 적는다. Table 1의 비교 대상은 여러 계열을 포함한다. MLP 기반(PointNet), 복셀 기반(SegCloud), 그래프 기반(SPGraph), 어텐션 기반(PAT), 희소 합성곱(MinkowskiNet), 연속 합성곱(KPConv)이 모두 들어 있다.
+Area 5에서 Point Transformer의 mIoU는 KPConv의 67.1%에서 70.4%로 3.3%p 높다. 논문은 이 모델이 70% mIoU를 처음 넘겼다고 적는다. Table 1의 비교 대상은 여러 계열을 포함한다. MLP 기반(PointNet), 복셀 기반(SegCloud), 그래프 기반(SPGraph), 어텐션 기반(PAT), 희소 합성곱([MinkowskiNet](/posts/4d-spatio-temporal-convnets-minkowski-convolutio/)), 연속 합성곱(KPConv)이 모두 들어 있다.
 
 OA·mAcc·mIoU 세 지표에서는 값을 보고한 모든 비교 방법보다 높다. 클래스별 IoU로 내려가면 ceiling, wall, door, table, bookcase, board, clutter의 7개 클래스에서는 표의 모든 방법보다 높지만, 나머지 6개 클래스에서는 더 높은 값을 보고한 방법이 있다.
 

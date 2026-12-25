@@ -27,12 +27,12 @@ _그림 2. 빨간색은 기본 Stable Diffusion, 파란색은 SeedSelect다. 오
 
 ## CLIP 의미 중심과 VAE 잠재 평균이 정하는 시드 손실
 
-목표 개념을 지정하는 프롬프트를 $y$, 해당 개념의 참조 이미지 $k$장을 $I^1,\ldots,I^k$로 둔다. 논문은 방법을 설명하며 일반적인 참조 수로 3~5장을 제시한다. $z_T^G$는 생성의 시작점인 초기 노이즈 텐서이고, $z_0^G$는 $y$를 조건으로 디노이징을 마친 공간 잠재 코드다. 변분 오토인코더(VAE)의 디코더 $\mathcal{D}$가 $z_0^G$를 이미지 $I^G=\mathcal{D}(z_0^G)$로 변환한다. SeedSelect는 모델 가중치를 고정한 채 $z_T^G$만 갱신한다.
+목표 개념을 지정하는 프롬프트를 $y$, 해당 개념의 참조 이미지 $k$장을 $I^1,\ldots,I^k$로 둔다. 논문은 방법을 설명하며 일반적인 참조 수로 3~5장을 제시한다. $z_T^G$는 생성의 시작점인 초기 노이즈 텐서이고, $z_0^G$는 $y$를 조건으로 디노이징을 마친 공간 잠재 코드다. 변분 오토인코더([VAE](/posts/auto-encoding-variational-bayes/))의 디코더 $\mathcal{D}$가 $z_0^G$를 이미지 $I^G=\mathcal{D}(z_0^G)$로 변환한다. SeedSelect는 모델 가중치를 고정한 채 $z_T^G$만 갱신한다.
 
 ![생성 이미지와 잠재 표현을 참조 이미지와 비교하는 SeedSelect](/assets/img/posts/generating-images-of-rare-concepts-using-pre-tra/figure3.png){: w="700" }
 _그림 3. 공중전화 생성 예시에서 CLIP 특징은 의미 손실에, VAE 잠재 코드는 외관 손실에 쓰인다._
 
-CLIP 이미지 인코더로 참조 이미지의 특징 벡터 $v^1,\ldots,v^k$와 생성 이미지의 특징 벡터 $v^G$를 얻는다. 참조 벡터의 산술평균을 $\mu_v$로 두면, 식 (1)의 의미 손실은 생성 벡터와 참조 집합의 중심 사이의 유클리드 거리 $\operatorname{dist}_v$다.
+[CLIP](/posts/transferable-visual-models-from-natural-language/) 이미지 인코더로 참조 이미지의 특징 벡터 $v^1,\ldots,v^k$와 생성 이미지의 특징 벡터 $v^G$를 얻는다. 참조 벡터의 산술평균을 $\mu_v$로 두면, 식 (1)의 의미 손실은 생성 벡터와 참조 집합의 중심 사이의 유클리드 거리 $\operatorname{dist}_v$다.
 
 $$
 \mathcal{L}_{\mathrm{Semantic}}
@@ -100,7 +100,7 @@ $$
 \mathcal{L}_{\mathrm{Semantic}} = \sum_{i=0}^{t}\mathcal{L}_{\mathrm{Semantic}}^{i}
 $$
 
-새로운 무작위 노이즈에서 시드를 최적화하는 데는 NVIDIA A100에서 보통 1~4분이 걸렸다. 여러 장을 생성할 때는 전체 참조 집합으로 먼저 반복 횟수를 줄여 공통 시드를 구한다. 이후 부트스트랩(bootstrap)으로 참조 부분집합을 뽑고, 각각의 탐색을 같은 공통 시드에서 시작한다. CLIP 중심과 VAE 외관 손실의 기준은 부분집합에 맞춰 달라진다. 저자들의 A100 시간 비교에서 부트스트랩을 적용한 SeedSelect는 개념 적응에 1~5분, 이후 이미지 한 장을 추가하는 데 1~2초가 걸렸다. 개인화 방법인 Textual Inversion과 DreamBooth의 30~60분은 단일 개념을 학습하는 데 걸린 시간이다.
+새로운 무작위 노이즈에서 시드를 최적화하는 데는 NVIDIA A100에서 보통 1~4분이 걸렸다. 여러 장을 생성할 때는 전체 참조 집합으로 먼저 반복 횟수를 줄여 공통 시드를 구한다. 이후 부트스트랩(bootstrap)으로 참조 부분집합을 뽑고, 각각의 탐색을 같은 공통 시드에서 시작한다. CLIP 중심과 VAE 외관 손실의 기준은 부분집합에 맞춰 달라진다. 저자들의 A100 시간 비교에서 부트스트랩을 적용한 SeedSelect는 개념 적응에 1~5분, 이후 이미지 한 장을 추가하는 데 1~2초가 걸렸다. 개인화 방법인 [Textual Inversion](/posts/image-is-worth-one-word-personalizing-text-to-im/)과 [DreamBooth](/posts/dreambooth/)의 30~60분은 단일 개념을 학습하는 데 걸린 시간이다.
 
 ## ImageNet·CUB·iNaturalist에서 측정한 클래스 일치도
 

@@ -16,7 +16,7 @@ paper:
   code: "https://github.com/zhaoyue-zephyrus/bsq-vit"
 ---
 
-이 논문은 이미지와 비디오를 하나의 Transformer 구조로 처리하는 시각 토크나이저와 이진 구면 양자화(Binary Spherical Quantization, BSQ)를 제안한다.
+이 논문은 이미지와 비디오를 하나의 [Transformer](/posts/attention-is-all-you-need/) 구조로 처리하는 시각 토크나이저와 이진 구면 양자화(Binary Spherical Quantization, BSQ)를 제안한다.
 
 BSQ는 잠재 벡터를 단위 초구면(unit hypersphere)에 투영한 뒤 각 좌표의 부호만 남겨, 학습되는 코드북 없이 $2^L$개의 이산 토큰을 표현하고 양자화 오차를 유한하게 제한한다.
 
@@ -26,7 +26,7 @@ BSQ는 잠재 벡터를 단위 초구면(unit hypersphere)에 투영한 뒤 각 
 
 이미지 생성 모델에서 토크나이저는 픽셀 공간과 생성 모델이 다룰 이산 토큰 공간을 연결한다. 이미지 $X$를 인코더로 압축하고 양자화한 뒤 디코더가 복원하도록 학습하면, 이후의 생성 모델은 픽셀을 직접 생성하는 대신 압축된 토큰을 예측할 수 있다.
 
-문제는 이 구조를 비디오로 확장할 때 나타난다. CNN 기반 VQ-VAE 계열은 이미지의 공간 합성곱을 비디오의 시공간 합성곱으로 바꾸기 위해 구조를 상당히 수정해야 하고 계산 비용도 증가한다. 반대로 비디오를 서로 독립적인 이미지의 나열로 처리하면 움직임을 양자화에 반영하지 못한다. 프레임 사이에 반복되는 시각 정보도 매번 다시 압축하므로 시간 방향의 중복을 활용하기 어렵다.
+문제는 이 구조를 비디오로 확장할 때 나타난다. CNN 기반 [VQ-VAE](/posts/neural-discrete-representation-learning/) 계열은 이미지의 공간 합성곱을 비디오의 시공간 합성곱으로 바꾸기 위해 구조를 상당히 수정해야 하고 계산 비용도 증가한다. 반대로 비디오를 서로 독립적인 이미지의 나열로 처리하면 움직임을 양자화에 반영하지 못한다. 프레임 사이에 반복되는 시각 정보도 매번 다시 압축하므로 시간 방향의 중복을 활용하기 어렵다.
 
 코드북 기반 벡터 양자화(vector quantization, VQ)에는 별도의 확장성 문제도 있다. 코드북 크기를 $K$라고 하면 최근접 코드를 찾는 비용이 $K$에 선형으로 증가한다. 작은 데이터셋에서는 큰 코드북이 쉽게 과적합할 수 있고, 더 큰 어휘가 필요한 비디오에서는 이 문제가 특히 부담스럽다.
 
@@ -624,7 +624,7 @@ video_or_image = tokenizer_decoder(bsq_codes)
 - BSQ 확률과 엔트로피는 $2^L$ 코드 전체를 열거하지 않고 $L$개 차원으로 계산해야 한다.
 - 추론의 `sign(0)` 규칙과 토큰 ID의 부등식, 비트 순서를 구현 전체에서 일관되게 유지해야 한다.
 - 비디오 adversarial loss는 각 프레임을 2D StyleGAN에 개별 입력한 뒤 합산한다.
-- 평가 시 기본 공간 다운샘플 비율은 $p=8$이며 MaskGIT만 $p=16$이다.
+- 평가 시 기본 공간 다운샘플 비율은 $p=8$이며 [MaskGIT](/posts/maskgit-masked-generative-image-transformer/)만 $p=16$이다.
 - 이미지 resize 보간법에 따라 Table 1과 Table 8의 수치가 달라진다. 전처리를 기록하지 않으면 같은 모델을 평가하고도 다른 결과가 나온다.
 - Table 1의 표준편차는 반복 학습 간 편차가 아니라 샘플 간 편차다.
 
@@ -677,14 +677,14 @@ _표 2. 왼쪽 네 지표는 UCF-101 split-1 train, 오른쪽은 validation 결�
 
 비디오 미세조정 뒤에는 차이가 훨씬 커진다. VQ 기반 non-BC ViT는 train/validation rFVD 9.16/12.79, BC ViT는 10.76/14.17이다. BSQ 18비트는 non-BC에서 7.34/10.57, BC에서 8.08/11.62다. 인과 제약이 없는 모델보다 BC 모델의 재구성 지표가 조금 낮지만, BC 구조는 가변 길이 추론과 시간 순서에 맞는 복원이라는 기능적 제약을 지불하고 얻는다.
 
-36비트 BC BSQ는 train에서 PSNR 33.80, SSIM 0.9606, LPIPS 0.0159, rFVD 4.10이며 validation에서는 33.55, 0.9588, 0.0167, 6.21이다. 표의 비교군인 MaskGIT은 train rFVD 216, TATS는 162, MAGVIT-L은 25, MAGVIT-v2 두 설정은 16.12와 8.62다. 일부 지표가 보고되지 않은 행이 있으므로 공통으로 제시된 rFVD 중심으로 읽는 편이 안전하다.
+36비트 BC BSQ는 train에서 PSNR 33.80, SSIM 0.9606, LPIPS 0.0159, rFVD 4.10이며 validation에서는 33.55, 0.9588, 0.0167, 6.21이다. 표의 비교군인 MaskGIT은 train rFVD 216, TATS는 162, MAGVIT-L은 25, [MAGVIT-v2](/posts/language-model-beats-diffusion-tokenizer-is-key/) 두 설정은 16.12와 8.62다. 일부 지표가 보고되지 않은 행이 있으므로 공통으로 제시된 rFVD 중심으로 읽는 편이 안전하다.
 
 ## ImageNet 생성과 Masked LM 디코딩 단계
 
 ![ImageNet-1K 이미지 생성 성능](/assets/img/posts/binary-spherical-quantization/table3.png){: w="760" }
 _표 3. 생성 단계 수와 FID뿐 아니라 precision과 recall의 균형을 함께 봐야 한다._
 
-BigGAN은 1 step에서 FID 6.02, IS 145.8, precision 0.86, recall 0.35다. ADM은 1,000 step에서 FID 5.91, IS 93.3, precision 0.70, recall 0.65다. 12-step Masked LM에서 VQ는 FID 9.4, FSQ는 8.5, BSQ는 5.69를 기록한다.
+[BigGAN](/posts/large-scale-gan-training-for-high-fidelity-natur/)은 1 step에서 FID 6.02, IS 145.8, precision 0.86, recall 0.35다. ADM은 1,000 step에서 FID 5.91, IS 93.3, precision 0.70, recall 0.65다. 12-step Masked LM에서 VQ는 FID 9.4, FSQ는 8.5, BSQ는 5.69를 기록한다.
 
 BSQ의 디코딩을 32 step으로 늘리면 FID는 5.44, IS는 139.6이 된다. 12 step의 IS 48.5보다 크게 높아지고 recall도 0.42에서 0.50으로 늘지만, precision은 0.85에서 0.80으로 내려간다. 생성 단계를 늘리면 품질과 분포 포괄성이 개선되는 대신 추론 비용이 증가하고 precision-recall의 균형도 달라진다.
 
@@ -697,7 +697,7 @@ Kodak 이미지 압축에서 JPEG2000은 0.2986 BPP, PSNR 29.192, MS-SSIM 11.574
 
 BSQ는 0.2812 BPP에서 PSNR 27.785, MS-SSIM 12.852, LPIPS 0.0823이다. AC를 적용하면 복원 지표는 그대로 유지하면서 BPP가 0.2073으로 내려간다. 같은 토큰을 더 짧은 비트스트림으로 표현한 것이므로 손실 양자화 성능과 무손실 엔트로피 부호화 이득을 분리해 읽어야 한다.
 
-MCL-JCV 비디오에서 MAGVIT은 0.0391 BPP, PSNR 23.70, MS-SSIM 0.846, LPIPS 0.144이고 MAGVIT-v2는 0.0508 BPP, 27.83, 0.92, 0.104다. H.264는 0.1373 BPP에서 35.415, 0.9796, 0.0949, H.265는 35.670, 0.9807, 0.0908이다.
+MCL-JCV 비디오에서 [MAGVIT](/posts/magvit-masked-generative-video-transformer/)은 0.0391 BPP, PSNR 23.70, MS-SSIM 0.846, LPIPS 0.144이고 MAGVIT-v2는 0.0508 BPP, 27.83, 0.92, 0.104다. H.264는 0.1373 BPP에서 35.415, 0.9796, 0.0949, H.265는 35.670, 0.9807, 0.0908이다.
 
 BSQ는 AC 없이 0.2333 BPP에서 PSNR 33.698, MS-SSIM 0.9818, LPIPS 0.0501이다. AC를 적용하면 0.1373 BPP로 줄면서 세 복원 지표는 유지된다. 같은 BPP의 H.264와 H.265보다 PSNR은 낮지만 LPIPS는 더 낮고 MS-SSIM은 더 높다. 어떤 지표를 우선하는지에 따라 결론이 달라지는 지점이다.
 

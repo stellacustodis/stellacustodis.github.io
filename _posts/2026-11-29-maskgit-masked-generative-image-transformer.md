@@ -16,16 +16,16 @@ paper:
 
 ## VQ 토크나이저와 양방향 마스크 학습
 
-MaskGIT는 이미지의 잠재 토큰을 여러 위치에서 동시에 예측하고, 신뢰도가 낮은 예측을 다시 가려 다음 순전파에서 채운다. ImageNet 클래스 조건부 합성에서 같은 토크나이저와 학습 설정을 쓰는 VQGAN보다 적은 순전파로 더 낮은 FID(Fréchet Inception Distance)를 기록했다. 편집에서는 처음에 가리는 위치로 재생성할 영역을 지정한다. [MaskGIT 프로젝트 페이지](https://masked-generative-image-transformer.github.io/)
+MaskGIT는 이미지의 잠재 토큰을 여러 위치에서 동시에 예측하고, 신뢰도가 낮은 예측을 다시 가려 다음 순전파에서 채운다. ImageNet 클래스 조건부 합성에서 같은 토크나이저와 학습 설정을 쓰는 [VQGAN](/posts/vqgan/)보다 적은 순전파로 더 낮은 FID(Fréchet Inception Distance)를 기록했다. 편집에서는 처음에 가리는 위치로 재생성할 영역을 지정한다. [MaskGIT 프로젝트 페이지](https://masked-generative-image-transformer.github.io/)
 
-VQ-VAE 계열의 이미지 생성은 픽셀을 이산 토큰으로 압축하는 단계와 토큰을 생성하는 단계로 나뉜다. VQGAN은 적대적 손실과 지각 손실로 첫 단계의 복원 품질을 개선했다. 두 번째 단계에서는 잠재 격자를 행 우선 순서(raster scan order)로 펼쳐 토큰을 하나씩 생성한다. 이 순서에서는 앞서 생성한 토큰만 문맥으로 쓸 수 있고, 필요한 순전파 횟수가 토큰 수에 따라 늘어난다. MaskGIT는 VQGAN의 토크나이저 설정을 유지하고 두 번째 단계를 양방향 트랜스포머로 바꾼다.
+[VQ-VAE](/posts/neural-discrete-representation-learning/) 계열의 이미지 생성은 픽셀을 이산 토큰으로 압축하는 단계와 토큰을 생성하는 단계로 나뉜다. VQGAN은 적대적 손실과 지각 손실로 첫 단계의 복원 품질을 개선했다. 두 번째 단계에서는 잠재 격자를 행 우선 순서(raster scan order)로 펼쳐 토큰을 하나씩 생성한다. 이 순서에서는 앞서 생성한 토큰만 문맥으로 쓸 수 있고, 필요한 순전파 횟수가 토큰 수에 따라 늘어난다. MaskGIT는 VQGAN의 토크나이저 설정을 유지하고 두 번째 단계를 양방향 트랜스포머로 바꾼다.
 
 토크나이저의 인코더는 이미지를 잠재 격자로 바꾼다. 벡터 양자화(vector quantization)는 격자의 각 위치에서 잠재 벡터와 가장 가까운 코드북 항목을 찾아 그 인덱스를 토큰으로 사용한다. 실험에서는 높이와 너비를 각각 16분의 1로 줄인다. $H\times W$ 이미지에서 격자의 크기는 $h\times w$이고, $h=H/16$, $w=W/16$이므로 토큰 수는 $N=hw$다. $256\times256$ 이미지는 256개, $512\times512$ 이미지는 1024개의 토큰으로 표현된다. 코드북 크기 $K=1024$는 각 위치에서 선택할 수 있는 항목의 수다. 생성이 끝나면 토크나이저의 디코더가 완성된 격자를 픽셀 이미지로 복원한다.
 
 ![벡터 양자화 토크나이저와 양방향 트랜스포머로 구성된 MaskGIT 파이프라인](/assets/img/posts/maskgit-masked-generative-image-transformer/figure3.png){: w="700" }
 _그림 3. 위쪽은 이미지의 토큰화와 복원 과정이고, 아래쪽은 가려진 토큰을 예측하는 양방향 트랜스포머다._
 
-시각 토큰 마스크 예측(Masked Visual Token Modeling, MVTM)은 BERT의 마스크 예측을 이미지 토큰에 적용한다. 학습할 때 $r$을 $[0,1)$에서 무작위로 뽑고 $\lceil\gamma(r)N\rceil$개의 위치를 균등하게 선택해 원래 토큰을 `[MASK]`로 바꾼다. BERT의 고정 마스크 비율은 15%다. MVTM은 스케줄 함수 $\gamma(r)$로 마스크 비율을 바꿔 일부만 가려진 입력부터 대부분이 가려진 입력까지 학습에 사용한다.
+시각 토큰 마스크 예측(Masked Visual Token Modeling, MVTM)은 [BERT](/posts/bert-pre-training-of-deep-bidirectional-transfor/)의 마스크 예측을 이미지 토큰에 적용한다. 학습할 때 $r$을 $[0,1)$에서 무작위로 뽑고 $\lceil\gamma(r)N\rceil$개의 위치를 균등하게 선택해 원래 토큰을 `[MASK]`로 바꾼다. BERT의 고정 마스크 비율은 15%다. MVTM은 스케줄 함수 $\gamma(r)$로 마스크 비율을 바꿔 일부만 가려진 입력부터 대부분이 가려진 입력까지 학습에 사용한다.
 
 원래 격자의 토큰을 $y_i$, 위치 $i$의 마스크를 $m_i$라 하자. $m_i=1$이면 해당 위치를 가리고, $Y_{\overline{\mathbf M}}$은 마스크를 적용한 입력이다. 논문의 식 (1)은 가려진 토큰의 음의 로그우도를 최소화하는 학습 목적을 나타낸다.
 
@@ -113,7 +113,7 @@ ImageNet 비교는 $256\times256$과 $512\times512$ 클래스 조건부 합성�
 ![단일 GPU에서 VQGAN과 MaskGIT의 트랜스포머 디코딩 시간 비교](/assets/img/posts/maskgit-masked-generative-image-transformer/figure4.png){: w="700" }
 _그림 4. 잠재 토큰 수가 늘어날수록 단일 GPU에서 측정한 두 트랜스포머의 디코딩 시간 차이가 커졌다._
 
-분류기 기반 기각 샘플링(rejection sampling)은 생성 후보를 사전 학습된 ResNet의 예측 확률로 채점해 5%를 채택한다. $256\times256$에서 이 조건을 적용한 MaskGIT의 FID와 IS는 4.02와 355.6이었고, 같은 채택률의 공개 VQGAN은 5.88과 304.8이었다. $512\times512$에서 선별을 적용하자 MaskGIT의 FID는 7.32에서 4.46으로 낮아졌고, 재현율도 0.50에서 0.44로 내려갔다. 이 선별에는 후보 생성과 분류기 채점이 추가로 필요하다.
+분류기 기반 기각 샘플링(rejection sampling)은 생성 후보를 사전 학습된 [ResNet](/posts/deep-residual-learning/)의 예측 확률로 채점해 5%를 채택한다. $256\times256$에서 이 조건을 적용한 MaskGIT의 FID와 IS는 4.02와 355.6이었고, 같은 채택률의 공개 VQGAN은 5.88과 304.8이었다. $512\times512$에서 선별을 적용하자 MaskGIT의 FID는 7.32에서 4.46으로 낮아졌고, 재현율도 0.50에서 0.44로 내려갔다. 이 선별에는 후보 생성과 분류기 채점이 추가로 필요하다.
 
 ## 초기 마스크를 이용한 객체 교체·인페인팅·아웃페인팅
 

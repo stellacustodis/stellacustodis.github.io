@@ -17,9 +17,9 @@ paper:
 
 ## 점군의 윤곽이 잡히는 시점과 표면이 다듬어지는 시점
 
-TIGER는 3D 점군(point cloud)의 역확산 시점에 따라 어텐션(attention)과 합성곱에 다른 가중치를 준다. 저자들의 비교에서 어텐션 기반 모델은 잡음 제거 초기에 물체의 윤곽을 더 빨리 형성했고, 합성곱 기반 모델은 최종 출력에서 국소 표면의 세부를 더 잘 나타냈다. TIGER는 트랜스포머(Transformer)로 잠재점 사이의 전역 관계를 집계하고, 얕은 합성곱 신경망(convolutional neural network, CNN)으로 국소 특성을 추출한다. 시점별 가중치를 학습해 두 특성을 합친다.
+TIGER는 3D 점군(point cloud)의 역확산 시점에 따라 어텐션(attention)과 합성곱에 다른 가중치를 준다. 저자들의 비교에서 어텐션 기반 모델은 잡음 제거 초기에 물체의 윤곽을 더 빨리 형성했고, 합성곱 기반 모델은 최종 출력에서 국소 표면의 세부를 더 잘 나타냈다. TIGER는 트랜스포머([Transformer](/posts/attention-is-all-you-need/))로 잠재점 사이의 전역 관계를 집계하고, 얕은 합성곱 신경망(convolutional neural network, CNN)으로 국소 특성을 추출한다. 시점별 가중치를 학습해 두 특성을 합친다.
 
-PointFlow는 연속 정규화 흐름(continuous normalizing flow)으로 점군의 점 분포를 모델링했다. PVD와 LION은 점과 복셀(voxel)을 함께 사용하는 표현에 확산을 적용했고, LION은 점군을 잠재 공간에 인코딩했다. 두 확산 모델은 잡음 제거기에 점-복셀 합성곱 신경망(Point-Voxel CNN, PVCNN)을 사용한다.
+[PointFlow](/posts/pointflow-3d-point-cloud-generation-with-continu/)는 연속 정규화 흐름(continuous normalizing flow)으로 점군의 점 분포를 모델링했다. PVD와 LION은 점과 복셀(voxel)을 함께 사용하는 표현에 확산을 적용했고, LION은 점군을 잠재 공간에 인코딩했다. 두 확산 모델은 잡음 제거기에 점-복셀 합성곱 신경망(Point-Voxel CNN, [PVCNN](/posts/point-voxel-cnn-for-efficient-3d-deep-learning/))을 사용한다.
 
 ## 희소 잠재점에서 전역 관계를 계산하고 입력 점마다 잡음을 예측한다
 
@@ -163,7 +163,7 @@ _그림 9. 세 패널의 가로축은 왼쪽 1,000에서 오른쪽 0으로 진�
 
 ## 위치 인코딩과 위치 인식 자기 어텐션의 조합을 비교한다
 
-표 4의 PE는 위치 인코딩, AP는 자기 어텐션 전략을 비교할 때 사용한 추가 위치 정보를 가리킨다. Point Transformer와 TIGER에서 두 열이 모두 ‘학습형’으로 표시된 행을 비교하면 TIGER의 두 점수가 더 낮다. 이 비교가 맞추는 조건은 표에 표시된 위치 정보의 유형이다. PCT나 Point Transformer를 TIGER의 PSPE·BλPE 구성과 비교할 때는 백본과 위치 정보 유형이 함께 달라진다.
+표 4의 PE는 위치 인코딩, AP는 자기 어텐션 전략을 비교할 때 사용한 추가 위치 정보를 가리킨다. [Point Transformer](/posts/point-transformer/)와 TIGER에서 두 열이 모두 ‘학습형’으로 표시된 행을 비교하면 TIGER의 두 점수가 더 낮다. 이 비교가 맞추는 조건은 표에 표시된 위치 정보의 유형이다. PCT나 Point Transformer를 TIGER의 PSPE·BλPE 구성과 비교할 때는 백본과 위치 정보 유형이 함께 달라진다.
 
 | 트랜스포머 백본 | PE | AP | Mean CD | Mean EMD |
 |---|---|---|---:|---:|

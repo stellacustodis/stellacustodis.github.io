@@ -24,7 +24,7 @@ PointGrow는 점군(point cloud)의 결합확률을 점 단위 조건부확률�
 
 출발점은 형상을 이루는 점들이 서로 상관되어 있다는 관찰이다. 인공물은 대개 대칭이다(테이블의 네 다리). 점들은 부품 단위로 함께 분포한다(비행기를 만들려면 일부 점은 날개를, 다른 점은 동체를 이뤄야 한다). 논문은 이 상관을 명시적으로 쓰기 위해 한 형상의 모든 점에 대한 결합분포를 모델링한다. 그럴듯한 형상에는 높은 결합확률이, 그럴듯하지 않은 형상에는 낮은 결합확률이 대응하도록 학습한다. 그러면 생성은 이 분포에서 샘플링하는 문제가 된다.
 
-결합분포를 조건부 분포의 곱으로 바꾸는 자기회귀 네트워크는 이미지 모델과 오디오 모델에서 쓰였다. 이미지 쪽은 Pixel Recurrent Neural Networks, PixelCNN 디코더, PixelCNN++이고 오디오 쪽은 WaveNet이다. 각 조건부 분포는 신경망이 맡는다. 이 신경망은 앞서 생성된 값을 입력받아 현재 값의 분포를 출력한다. 논문은 점군의 불규칙성 때문에 이 틀을 점군에 옮기는 일이 자명하지 않다고 본다. 특히 멀리 떨어진 점에 담긴 정보를 모으기 어렵다는 점을 별도의 자기 어텐션 모듈을 두는 이유로 제시한다.
+결합분포를 조건부 분포의 곱으로 바꾸는 자기회귀 네트워크는 이미지 모델과 오디오 모델에서 쓰였다. 이미지 쪽은 Pixel Recurrent Neural Networks, PixelCNN 디코더, [PixelCNN++](/posts/pixelcnn-improving-the-pixelcnn-with-discretized/)이고 오디오 쪽은 WaveNet이다. 각 조건부 분포는 신경망이 맡는다. 이 신경망은 앞서 생성된 값을 입력받아 현재 값의 분포를 출력한다. 논문은 점군의 불규칙성 때문에 이 틀을 점군에 옮기는 일이 자명하지 않다고 본다. 특히 멀리 떨어진 점에 담긴 정보를 모으기 어렵다는 점을 별도의 자기 어텐션 모듈을 두는 이유로 제시한다.
 
 ## 1,024개 점의 결합확률을 z→y→x 조건부 곱으로 쓰기
 
@@ -54,7 +54,7 @@ $$
 
 ## 앞선 점들을 평균하는 CA와 가중치를 학습하는 SACA-A·SACA-B
 
-i번째 점의 분포를 추정하려면 $\mathbf{s}_{\le i-1}$의 정보를 고정 크기 벡터로 모아야 한다. PointNet과 Dynamic Graph CNN은 특징 차원마다 max pooling을 적용해 전역 특징을 얻는다. 이 전역 특징은 분할 문제의 문맥 정보로 쓰인다. PointGrow도 생성 과정의 각 시점마다 그때까지 생성된 점들의 문맥 특징을 만든다. 논문은 이를 문맥 인지(Context Awareness, CA) 연산이라 부른다. 결과 행렬의 각 행은 이전에 생성된 점들의 특징을 가져와 평균한 값이다. CA는 플러그인 모듈로 구현되며 실험에서는 평균 풀링을 쓴다.
+i번째 점의 분포를 추정하려면 $\mathbf{s}_{\le i-1}$의 정보를 고정 크기 벡터로 모아야 한다. [PointNet](/posts/pointnet-deep-learning-on-point-sets-for-3d-clas/)과 Dynamic Graph CNN은 특징 차원마다 max pooling을 적용해 전역 특징을 얻는다. 이 전역 특징은 분할 문제의 문맥 정보로 쓰인다. PointGrow도 생성 과정의 각 시점마다 그때까지 생성된 점들의 문맥 특징을 만든다. 논문은 이를 문맥 인지(Context Awareness, CA) 연산이라 부른다. 결과 행렬의 각 행은 이전에 생성된 점들의 특징을 가져와 평균한 값이다. CA는 플러그인 모듈로 구현되며 실험에서는 평균 풀링을 쓴다.
 
 CA는 풀링이라는 고정된 방식으로 특징을 누적하므로, 평균 풀링이면 모든 점이 같은 비중으로 섞인다. 논문은 이를 개선하려고 집계 가중치를 학습하는 두 연산을 제안한다. 이름은 Self-Attention Context Awareness(SACA)다. 점 특징 행렬 $\mathbf{F}$는 $n\times f$ 크기이고, i번째 행 $\mathbf{f}_i$가 i번째 점의 특징 벡터다. SACA-A는 i번째 자기 어텐션 가중치 벡터 $\mathbf{w}_i$와 문맥 특징 $\mathbf{c}_i$를 다음처럼 계산한다.
 
@@ -160,7 +160,7 @@ _그림 3. 원-핫 범주 레이블로 조건을 준 생성 결과(원논문 Fig
 
 ## 음의 로그우도가 더 낮은 CA-Max가 날개를 잃는 문제와 PointNet 기반 평가
 
-실험의 기본 데이터는 ShapeNet CAD 모델 중 7개 범주 17,687개로 이루어진 부분집합이다. 범주는 airplane, car, table, chair, bench, cabinet, lamp다. 각 메시에서 점 10,000개를 균일하게 뽑은 뒤 최원점 샘플링(farthest point sampling)으로 1,024개를 고른다. 범주마다 0.9/0.1 비율로 학습·테스트를 나눈다. ModelNet40과 PASCAL3D+는 추가 분석과 시연에 쓴다.
+실험의 기본 데이터는 [ShapeNet](/posts/shapenet-an-information-rich-3d-model-repository/) CAD 모델 중 7개 범주 17,687개로 이루어진 부분집합이다. 범주는 airplane, car, table, chair, bench, cabinet, lamp다. 각 메시에서 점 10,000개를 균일하게 뽑은 뒤 최원점 샘플링(farthest point sampling)으로 1,024개를 고른다. 범주마다 0.9/0.1 비율로 학습·테스트를 나눈다. ModelNet40과 PASCAL3D+는 추가 분석과 시연에 쓴다.
 
 무조건 생성 결과에서는 비행기의 제트 엔진, 테이블·의자 다리 같은 세부 구조가 보인다. 그림 4 아래쪽은 쿼리 점(빨간 점)을 생성할 때의 어텐션 필드를 보여 준다. 어텐션 필드는 쿼리 점의 문맥 특징과 이전 점들의 SACA 이전 특징 사이의 유클리드 거리로 그린다. 학습된 가중치 $\mathbf{w}$를 직접 그린 그림은 아니다. 날개 점을 생성할 때 모델은 이미 생성된 날개 점들에서 구조 정보를 모은다. 테이블 다리 근처 점을 생성할 때는 앞서 생성된 다리 점들이 가장 크게 기여한다. 램프 갓을 생성할 때는 갓과 받침 영역이 모두 반영된다. 날개 점 중에는 공간적으로 멀지만 의미적으로 가까운 점도 포함된다. 논문은 이를 모듈이 공간적 상관뿐 아니라 의미적 상관도 포착한다는 근거로 든다.
 
@@ -172,7 +172,7 @@ _그림 4. 두 열씩 묶인 형상 쌍의 왼쪽은 SACA-A, 오른쪽은 SACA-B
 ![CA-Max와 CA-Mean의 음의 로그우도와 대표 생성 결과](/assets/img/posts/pointgrow-autoregressively-learned-point-cloud-g/figure5.png){: w="700" }
 _그림 5. ShapeNet airplane·car 테스트셋에서 CA-Max와 CA-Mean의 대표 결과(원논문 Figure 5). 괄호 안 수치가 좌표당 비트 단위의 음의 로그우도이며, 이 값이 더 낮은 CA-Max가 시각적으로 덜 그럴듯한 형상을 만든다._
 
-그래서 논문은 분류 기반으로 품질을 잰다. 생성 형상이 실제 형상과 같은 의미적 특징을 가진다고 가정한다. 그렇다면 실제 형상으로 학습한 분류기가 생성 형상을 잘 맞혀야 하고, 그 반대도 성립해야 한다. 생성 형상은 범주마다 300개, 7개 범주 합계 2,100개를 만들고, 분류기로는 PointNet을 쓴다. SG는 ShapeNet 학습셋으로 학습하고 생성 형상으로 테스트한 정확도다. GS는 생성 형상으로 학습하고 ShapeNet 테스트셋으로 테스트한 정확도다. GAN 기반 비교 방법 두 개는 저자들이 직접 구현했다.
+그래서 논문은 분류 기반으로 품질을 잰다. 생성 형상이 실제 형상과 같은 의미적 특징을 가진다고 가정한다. 그렇다면 실제 형상으로 학습한 분류기가 생성 형상을 잘 맞혀야 하고, 그 반대도 성립해야 한다. 생성 형상은 범주마다 300개, 7개 범주 합계 2,100개를 만들고, 분류기로는 PointNet을 쓴다. SG는 ShapeNet 학습셋으로 학습하고 생성 형상으로 테스트한 정확도다. GS는 생성 형상으로 학습하고 ShapeNet 테스트셋으로 테스트한 정확도다. [GAN](/posts/generative-adversarial-nets/) 기반 비교 방법 두 개는 저자들이 직접 구현했다.
 
 | Methods | SG | GS | # parameters |
 |---|---|---|---|
@@ -248,7 +248,7 @@ _표 4. ShapeNet 13개 범주에 대한 범주별 IoU(원논문 Table 4). 높을
 
 _표 5. 단일 이미지 형상 추론의 13개 범주 평균 오차(원논문 Table 5의 Avg. 열). 예측→정답(pred→GT), 정답→예측(GT→pred) 방향 오차 모두 100배 스케일이며, 오차이므로 낮을수록 가깝다._
 
-두 방향 평균 오차 모두 PointGrow가 가장 낮다. pred→GT는 1.401로 MRTNet의 1.559보다, GT→pred는 1.413으로 MRTNet의 1.529보다 낮다. 범주별로는 우열이 갈린다. pred→GT에서는 bench, chair, monitor, lamp, firearm, table에서 MRTNet이 가장 낮다. 이 가운데 chair의 PointGrow 오차는 1.775로, MRTNet(1.650)에만 뒤진다. table은 1.974로 MRTNet(1.570), Lin et al.(1.689), PointSetGen(1.874)보다 높다. GT→pred에서 가장 낮은 방법은 범주에 따라 다르다. cabinet, monitor, speaker는 Lin et al.이고, bench, chair, firearm, table은 MRTNet이다. 두 표를 함께 보면 airplane, car, watercraft는 IoU와 두 방향 거리 모두에서 PointGrow가 가장 좋다. 반대로 chair와 table은 IoU와 pred→GT 거리 모두에서 선두 방법에 못 미친다. 그래도 두 범주 모두 두 지표에서 1개 뷰 3D-R2N2보다는 낫다.
+두 방향 평균 오차 모두 PointGrow가 가장 낮다. pred→GT는 1.401로 [MRTNet](/posts/multiresolution-tree-networks-for-3d-point-cloud/)의 1.559보다, GT→pred는 1.413으로 MRTNet의 1.529보다 낮다. 범주별로는 우열이 갈린다. pred→GT에서는 bench, chair, monitor, lamp, firearm, table에서 MRTNet이 가장 낮다. 이 가운데 chair의 PointGrow 오차는 1.775로, MRTNet(1.650)에만 뒤진다. table은 1.974로 MRTNet(1.570), Lin et al.(1.689), PointSetGen(1.874)보다 높다. GT→pred에서 가장 낮은 방법은 범주에 따라 다르다. cabinet, monitor, speaker는 Lin et al.이고, bench, chair, firearm, table은 MRTNet이다. 두 표를 함께 보면 airplane, car, watercraft는 IoU와 두 방향 거리 모두에서 PointGrow가 가장 좋다. 반대로 chair와 table은 IoU와 pred→GT 거리 모두에서 선두 방법에 못 미친다. 그래도 두 범주 모두 두 지표에서 1개 뷰 3D-R2N2보다는 낫다.
 
 조건 임베딩 공간은 생성을 조작하는 수단으로도 쓰인다. 이미지 쌍의 조건 벡터를 선형 보간하면 중간 형상이 생성된다. 그림 6 아래쪽은 양 끝 이미지의 조건 벡터를 끝점으로 한 자동차와 비행기 보간 예다. 조건 벡터에 산술 연산을 적용하면 여러 형상의 특징을 조합한 형상도 만들 수 있다. 그림 6 오른쪽 위 예시는 세 의자 이미지의 조건 벡터를 0.2, 0.6, 0.2의 가중치로 더한 벡터를 조건으로 쓴다.
 

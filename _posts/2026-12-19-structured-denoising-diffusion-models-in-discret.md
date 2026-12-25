@@ -15,7 +15,7 @@ paper:
   code: "https://github.com/google-research/google-research/tree/master/d3pm"
 ---
 
-Structured Denoising Diffusion Models in Discrete State-Spaces는 이산 데이터용 확산 모델인 D3PM(Discrete Denoising Diffusion Probabilistic Models)을 제안한다. 연속 공간의 가우시안 노이즈 대신, 범주형 변수에 전이 행렬(transition matrix) $Q_t$를 반복해서 곱해 데이터를 손상시킨다. 이 행렬에 [MASK] 흡수 상태, 순서형 값을 위한 이산화 가우시안, 토큰 임베딩 최근접 이웃 같은 구조를 넣어 기존 multinomial diffusion의 균일 전이를 일반화한다. 논문은 변분 하한에 $x_0$ 교차 엔트로피를 더한 손실도 함께 제안하고, text8·LM1B·CIFAR-10 실험으로 전이 행렬의 선택이 이미지와 텍스트 영역에서 성능 향상으로 이어지는 중요한 설계 결정임을 보인다. 흡수 상태 확산을 매개로 BERT, 자기회귀 모델, 마스크 언어 모델과의 관계도 정리한다.
+Structured Denoising Diffusion Models in Discrete State-Spaces는 이산 데이터용 확산 모델인 D3PM(Discrete Denoising Diffusion Probabilistic Models)을 제안한다. 연속 공간의 가우시안 노이즈 대신, 범주형 변수에 전이 행렬(transition matrix) $Q_t$를 반복해서 곱해 데이터를 손상시킨다. 이 행렬에 [MASK] 흡수 상태, 순서형 값을 위한 이산화 가우시안, 토큰 임베딩 최근접 이웃 같은 구조를 넣어 기존 multinomial diffusion의 균일 전이를 일반화한다. 논문은 변분 하한에 $x_0$ 교차 엔트로피를 더한 손실도 함께 제안하고, text8·LM1B·CIFAR-10 실험으로 전이 행렬의 선택이 이미지와 텍스트 영역에서 성능 향상으로 이어지는 중요한 설계 결정임을 보인다. 흡수 상태 확산을 매개로 [BERT](/posts/bert-pre-training-of-deep-bidirectional-transfor/), 자기회귀 모델, 마스크 언어 모델과의 관계도 정리한다.
 
 ## 원-핫 행벡터와 전이 행렬로 다시 쓴 순방향 과정
 
@@ -218,7 +218,7 @@ text8은 영어 위키백과에서 추출한 문자 단위 데이터셋으로, �
 
 '-'는 원 표에 값이 없는 칸이다. 원 표에서 ≤는 Multinomial Diffusion과 D3PM 행의 NLL에만 붙어 있고, 흐름 모델과 트랜스포머 행에는 없다. 확산 모델의 NLL을 식 (1)의 변분 상한으로 구했다는 표시로 읽을 수 있다. 세 D3PM 중 absorbing이 모든 스텝 수에서 NLL이 가장 낮고, 20스텝에서도 ≤ 1.56 ± 0.04를 유지한다. 저자들은 하이퍼파라미터 조정으로 Hoogeboom et al.의 기준 결과를 개선했으며, uniform과 NN 결과가 20스텝까지 모든 추론 스텝 수에서 Hoogeboom et al.의 결과보다 좋았다고 쓴다. Table 1에서 비교할 수 있는 Hoogeboom et al.의 값은 1000스텝의 ≤ 1.72 하나이며, D3PM uniform과 NN은 1000·256스텝에서 이보다 낮고 20스텝(≤ 1.79, ≤ 1.75)에서는 높다. 비자기회귀 기준선 중에서는 Discrete Flow(1.23)만 D3PM absorbing보다 NLL이 낮고, 논문은 이 모델에 공개 구현이 없다고 덧붙인다.
 
-논문이 말하는 속도 우위는 20스텝 모델의 것이다. 20스텝 D3PM의 샘플 시간 0.0771~0.1110초는 IAF/SCF의 0.04초를 제외한 표의 모든 방법보다 짧고, 저자가 학습한 같은 크기 Transformer decoder의 0.3570초보다도 짧다. 256스텝과 1000스텝 D3PM은 원 표에서 0.5801초 이상이 걸려 이 우위가 없다. 이 시간은 모두 장치당 배치 크기 1에서 잰 값이다. 저자들은 배치가 커지면 자기회귀 캐싱 덕분에 트랜스포머의 추론이 상대적으로 빨라진다고 적고, 추가 벤치마크와 반복 횟수별 추론 시간을 부록 B.2.1에 둔다.
+논문이 말하는 속도 우위는 20스텝 모델의 것이다. 20스텝 D3PM의 샘플 시간 0.0771~0.1110초는 IAF/SCF의 0.04초를 제외한 표의 모든 방법보다 짧고, 저자가 학습한 같은 크기 [Transformer](/posts/attention-is-all-you-need/) decoder의 0.3570초보다도 짧다. 256스텝과 1000스텝 D3PM은 원 표에서 0.5801초 이상이 걸려 이 우위가 없다. 이 시간은 모두 장치당 배치 크기 1에서 잰 값이다. 저자들은 배치가 커지면 자기회귀 캐싱 덕분에 트랜스포머의 추론이 상대적으로 빨라진다고 적고, 추가 벤치마크와 반복 횟수별 추론 시간을 부록 B.2.1에 둔다.
 
 NN은 1000스텝에서 ≤ 1.59 ± 0.03으로, uniform의 ≤ 1.61 ± 0.02를 근소하게 앞서는 데 그쳤다. 저자들은 이를 예상과 다른 부정적 결과로 보고, 모든 종류의 구조가 의미 있는 것은 아니라고 해석한다.
 
@@ -239,7 +239,7 @@ _그림 2. 왼쪽 곡선은 LM1B에서 추론 스텝 수를 줄였을 때 unifor
 
 ## CIFAR-10에서 이산화 가우시안 전이와 L_λ가 낮춘 FID
 
-이미지 실험은 CIFAR-10의 무조건부 생성이다. Ho et al.을 따라 모든 모델에서 $T=1000$을 썼다. 그리고 모든 모델의 순방향 과정이 $T$ 스텝 안에 정상분포로 수렴해, $L_T$가 많아야 약 $10^{-5}$ bits per dimension임을 확인했다. 비교한 전이 행렬은 세 가지다. uniform은 선형 $\beta_t$와 코사인 스케줄을 시험했고 코사인이 더 좋았다. absorbing은 R, G, B 값 128을 흡수 상태로 하고 $\beta_t=(T-t+1)^{-1}$ 스케줄을 썼다. 이산화 가우시안(D3PM Gauss)은 Ho et al.과 같은 선형 스케줄을 썼다. 실험 설정의 세부는 부록 B.1에 있다. 아래 표는 Table 3에서 D3PM 행 전부와 DDPM 계열 비교 행을 옮긴 것이다. NLL은 테스트셋의 bits per dimension이고, D3PM 값은 시드가 다른 다섯 모델의 평균과 표준편차다. ≤는 text8 표와 마찬가지로 확산 모델 행의 NLL에 붙어 있으며, DDPM++ cont의 NLL에는 원 표에도 ≤가 없다.
+이미지 실험은 CIFAR-10의 무조건부 생성이다. Ho et al.을 따라 모든 모델에서 $T=1000$을 썼다. 그리고 모든 모델의 순방향 과정이 $T$ 스텝 안에 정상분포로 수렴해, $L_T$가 많아야 약 $10^{-5}$ bits per dimension임을 확인했다. 비교한 전이 행렬은 세 가지다. uniform은 선형 $\beta_t$와 코사인 스케줄을 시험했고 코사인이 더 좋았다. absorbing은 R, G, B 값 128을 흡수 상태로 하고 $\beta_t=(T-t+1)^{-1}$ 스케줄을 썼다. 이산화 가우시안(D3PM Gauss)은 Ho et al.과 같은 선형 스케줄을 썼다. 실험 설정의 세부는 부록 B.1에 있다. 아래 표는 Table 3에서 D3PM 행 전부와 [DDPM](/posts/ddpm/) 계열 비교 행을 옮긴 것이다. NLL은 테스트셋의 bits per dimension이고, D3PM 값은 시드가 다른 다섯 모델의 평균과 표준편차다. ≤는 text8 표와 마찬가지로 확산 모델 행의 NLL에 붙어 있으며, DDPM++ cont의 NLL에는 원 표에도 ≤가 없다.
 
 | 모델 | IS (↑) | FID (↓) | NLL (↓) |
 |---|---|---|---|
@@ -259,7 +259,7 @@ _그림 2. 왼쪽 곡선은 LM1B에서 추론 스텝 수를 줄였을 때 unifor
 
 $L_\lambda$의 효과는 지표별로 다르다. absorbing에서는 FID가 41.28에서 30.97로, NLL이 4.83에서 4.40으로 함께 낮아졌다. Gauss에서는 FID가 15.30에서 8.34로, IS가 7.75에서 8.54로 개선되었지만, NLL은 3.966 ± 0.005에서 3.975 ± 0.006으로 오히려 조금 높다. 논문은 $L_\lambda$로 학습한 모델이 $L_{\mathrm{vb}}$ 대응 모델보다 크게 좋다고 쓰는데, Gauss의 NLL은 이 서술의 예외다. 가장 좋은 결과는 Gauss와 $L_\lambda$에 절단 로지스틱 매개변수화를 더한 조합으로, FID 7.34 ± 0.19, NLL ≤ 3.435 ± 0.007이다.
 
-연속 확산과의 비교는 대상과 NLL 값의 성격에 따라 달라진다. ≤가 붙은 상한끼리 비교하면 D3PM Gauss + logistic의 ≤ 3.435는 Ho et al.의 DDPM($L_{\mathrm{vb}}$ ≤ 3.70, $L_{\mathrm{simple}}$ ≤ 3.75)보다 낮다. 초록의 "연속 DDPM의 로그우도를 넘는다"는 서술은 이 비교에 해당한다. 같은 상한 기준에서 Improved DDPM($L_{\mathrm{vb}}$ ≤ 2.94, $L_{\mathrm{simple}}$ ≤ 3.37)은 더 낮고, ≤ 없이 보고된 DDPM++ cont의 2.99도 더 낮다. 샘플 품질에서는 FID 7.34가 DDPM $L_{\mathrm{simple}}$의 3.17보다 높다.
+연속 확산과의 비교는 대상과 NLL 값의 성격에 따라 달라진다. ≤가 붙은 상한끼리 비교하면 D3PM Gauss + logistic의 ≤ 3.435는 Ho et al.의 DDPM($L_{\mathrm{vb}}$ ≤ 3.70, $L_{\mathrm{simple}}$ ≤ 3.75)보다 낮다. 초록의 "연속 DDPM의 로그우도를 넘는다"는 서술은 이 비교에 해당한다. 같은 상한 기준에서 [Improved DDPM](/posts/improved-ddpm/)($L_{\mathrm{vb}}$ ≤ 2.94, $L_{\mathrm{simple}}$ ≤ 3.37)은 더 낮고, ≤ 없이 보고된 DDPM++ cont의 2.99도 더 낮다. 샘플 품질에서는 FID 7.34가 DDPM $L_{\mathrm{simple}}$의 3.17보다 높다.
 
 ![CIFAR-10에서 D3PM absorbing과 D3PM Gauss + logistic의 t = 1000부터 0까지의 점진적 샘플링, 그리고 D3PM Gauss + logistic의 비선별 샘플](/assets/img/posts/structured-denoising-diffusion-models-in-discret/figure3.jpg){: w="800" }
 _그림 3. 왼쪽은 t = 1000, 900, …, 0에서 D3PM absorbing(위 네 줄)과 D3PM Gauss + logistic(아래 네 줄)의 역방향 샘플링 과정으로, 원 캡션에 선별(cherry-picked)된 샘플이라고 명시되어 있다. 오른쪽은 선별하지 않은 D3PM Gauss + logistic 샘플이다._

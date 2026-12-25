@@ -17,7 +17,7 @@ paper:
 
 ## Flickr 원본에서 다시 구성한 CommonCatalog
 
-텍스트-이미지 생성(text-to-image, T2I) 모델을 크리에이티브 커먼즈(Creative Commons, CC) 이미지로 학습하려면 두 가지 문제가 생긴다. 출처와 이용 조건을 확인할 수 있는 고해상도 이미지가 상대적으로 적고, 수집한 이미지에도 장면을 묘사하는 캡션이 드물다. CommonCanvas 연구는 약 6,700만 장 규모의 CommonCatalog에 BLIP-2로 합성한 캡션을 붙이고, 이 데이터로 학습한 잠재 확산 모델(latent diffusion model, LDM)을 Stable Diffusion 2(SD2)와 비교한다.
+텍스트-이미지 생성(text-to-image, T2I) 모델을 크리에이티브 커먼즈(Creative Commons, CC) 이미지로 학습하려면 두 가지 문제가 생긴다. 출처와 이용 조건을 확인할 수 있는 고해상도 이미지가 상대적으로 적고, 수집한 이미지에도 장면을 묘사하는 캡션이 드물다. CommonCanvas 연구는 약 6,700만 장 규모의 CommonCatalog에 BLIP-2로 합성한 캡션을 붙이고, 이 데이터로 학습한 잠재 확산 모델(latent diffusion model, [LDM](/posts/ldm/))을 Stable Diffusion 2(SD2)와 비교한다.
 
 논문에서 다룬 LAION 데이터셋은 이미지 URL과 대체 텍스트(alt text)를 묶어 제공하는 형태다. 데이터셋의 배포 라이선스와 URL이 가리키는 개별 이미지의 이용 조건은 각각 확인해야 한다. 같은 데이터셋을 다시 구성할 때도 링크 소실(link rot)로 원래 샘플을 받지 못할 수 있다. CommonCatalog는 출처와 이용 조건을 확인한 이미지 자체를 보관하고 배포하는 방식으로 이 문제에 접근한다.
 
@@ -47,9 +47,9 @@ _그림 3. BLIP-2가 생성한 캡션을 원래 이미지와 짝지어 학습에
 
 ## 잠재 표현 사전 계산과 샤딩으로 줄인 SD2 학습 비용
 
-저자들은 데이터 규모를 바꿔 SD2를 여러 번 학습하기 위해 먼저 학습 파이프라인을 최적화했다. 변분 오토인코더(variational autoencoder, VAE)가 만든 이미지 잠재 표현과 텍스트 인코더 출력을 전체 학습 데이터셋에 대해 미리 계산해 인코더 실행 비용을 학습 전 단계로 옮겼다. 논문에서는 사전 계산의 이득이 저해상도에서 가장 컸다. 학습 중에 계산할 출력을 저장값으로 대체하려면 사전 계산에도 같은 인코더와 입력 전처리 조건을 적용해야 한다.
+저자들은 데이터 규모를 바꿔 SD2를 여러 번 학습하기 위해 먼저 학습 파이프라인을 최적화했다. 변분 오토인코더(variational autoencoder, [VAE](/posts/auto-encoding-variational-bayes/))가 만든 이미지 잠재 표현과 텍스트 인코더 출력을 전체 학습 데이터셋에 대해 미리 계산해 인코더 실행 비용을 학습 전 단계로 옮겼다. 논문에서는 사전 계산의 이득이 저해상도에서 가장 컸다. 학습 중에 계산할 출력을 저장값으로 대체하려면 사전 계산에도 같은 인코더와 입력 전처리 조건을 적용해야 한다.
 
-플래시 어텐션(FlashAttention)은 xFormers로 적용했고, 그룹 정규화(GroupNorm)와 층 정규화(LayerNorm)는 `float16`으로 계산했다. 메모리 사용량을 줄여 더 큰 마이크로배치(microbatch)를 사용할 수 있었고, 그림 6의 누적 비교에는 마이크로배치 크기를 4에서 8로, 이후 16으로 늘린 단계가 포함된다. 완전 샤딩 데이터 병렬화(fully sharded data parallelism, FSDP)는 특히 규모가 큰 실행에서 이득을 보였다. §5.1에 기술된 학습에서는 가중치의 지수이동평균(exponential moving average, EMA)을 마지막 3.5% 구간에만 유지했다. 저자들은 자체 SD2 기준 구현 대비 A100 사용 시간 기준으로 2.71배의 속도 향상을 보고한다.
+플래시 어텐션([FlashAttention](/posts/flashattention-fast-and-memory-efficient-exact-a/))은 xFormers로 적용했고, 그룹 정규화(GroupNorm)와 층 정규화(LayerNorm)는 `float16`으로 계산했다. 메모리 사용량을 줄여 더 큰 마이크로배치(microbatch)를 사용할 수 있었고, 그림 6의 누적 비교에는 마이크로배치 크기를 4에서 8로, 이후 16으로 늘린 단계가 포함된다. 완전 샤딩 데이터 병렬화(fully sharded data parallelism, FSDP)는 특히 규모가 큰 실행에서 이득을 보였다. §5.1에 기술된 학습에서는 가중치의 지수이동평균(exponential moving average, EMA)을 마지막 3.5% 구간에만 유지했다. 저자들은 자체 SD2 기준 구현 대비 A100 사용 시간 기준으로 2.71배의 속도 향상을 보고한다.
 
 ![A100 128개에서 측정한 SD2 파이프라인의 최적화 단계별 처리량](/assets/img/posts/commoncanvas-open-diffusion-models-trained-on-cr/figure6.png){: w="700" }
 _그림 6. A100 128개에서 측정한 누적 처리량 비교. 마지막 `+no EMA` 조건과 기준 막대 사이의 증가 폭은 2.71배로 표시된다._
@@ -67,14 +67,14 @@ _그림 7. 원래 캡션을 사용한 1천만·9천만 장 조건과 BLIP-2로 �
 
 그림 8에는 원래 캡션을 사용한 LAION 9천만 장 조건과 BLIP-2로 재캡션한 LAION 9천만 장 조건이 포함된다. 사람이 작성한 MS COCO 캡션으로 평가했을 때는 재캡션 조건의 CLIP-FID가 원래 캡션 조건과 비슷했다. 웹에서 수집한 Conceptual Captions로 평가했을 때는 재캡션 조건의 CLIP-FID가 높아졌다.
 
-같은 그림에서 소형 모델인 CommonCanvas-S-C와 CommonCanvas-S-NC는 MS COCO에서 낮은 CLIP-FID를 보였고, Conceptual Captions의 사진·회화·인물·얼굴 범주에서는 원래 LAION 캡션으로 학습한 SD2 모델보다 CLIP-FID가 높았다. 저자들은 CLIP이 LAION과 비슷한 문체의 텍스트로 학습돼 이 지표가 SD2 계열에 유리할 가능성을 제기한다.
+같은 그림에서 소형 모델인 CommonCanvas-S-C와 CommonCanvas-S-NC는 MS COCO에서 낮은 CLIP-FID를 보였고, Conceptual Captions의 사진·회화·인물·얼굴 범주에서는 원래 LAION 캡션으로 학습한 SD2 모델보다 CLIP-FID가 높았다. 저자들은 [CLIP](/posts/transferable-visual-models-from-natural-language/)이 LAION과 비슷한 문체의 텍스트로 학습돼 이 지표가 SD2 계열에 유리할 가능성을 제기한다.
 
 ![MS COCO와 Conceptual Captions의 범주별 CLIP-FID 비교](/assets/img/posts/commoncanvas-open-diffusion-models-trained-on-cr/figure8.png){: w="700" }
 _그림 8. 256 해상도에서 평가 데이터셋과 범주별로 측정한 CLIP-FID. 범례에서 소형 CommonCanvas 모델의 학습 규모는 C가 30M, NC가 70M으로 반올림되어 있다._
 
 ## SDXL의 U-Net을 쓴 CommonCanvas-L-NC의 사람 평가
 
-저자들은 LAION 부분집합과 재캡션 실험을 바탕으로 CommonCatalog에서도 SD2에 견줄 만한 모델을 학습할 수 있는지 살폈다. 소형 모델인 S-C와 S-NC는 각각 CommonCatalog-C와 NC로 학습했다. L-NC는 NC를 사용하면서 SD2의 U-Net을 더 큰 SDXL U-Net 구조로 교체했다.
+저자들은 LAION 부분집합과 재캡션 실험을 바탕으로 CommonCatalog에서도 SD2에 견줄 만한 모델을 학습할 수 있는지 살폈다. 소형 모델인 S-C와 S-NC는 각각 CommonCatalog-C와 NC로 학습했다. L-NC는 NC를 사용하면서 SD2의 U-Net을 더 큰 [SDXL](/posts/sdxl-improving-latent-diffusion-models-for-high/) U-Net 구조로 교체했다.
 
 자동 지표가 사람의 선호를 얼마나 대변하는지에는 한계가 있어, 저자들은 쌍대 비교로 선호도를 직접 측정했다. 평가자에게 PartiPrompts에서 무작위로 뽑은 프롬프트와 기준 SD2 및 CommonCanvas 한 변형이 생성한 512×512 이미지 한 장씩을 보여 줬다. 두 이미지의 제시 순서도 무작위로 정했다.
 

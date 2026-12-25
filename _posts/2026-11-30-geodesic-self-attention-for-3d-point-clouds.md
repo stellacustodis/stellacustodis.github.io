@@ -21,7 +21,7 @@ paper:
 ![직선거리가 비슷한 두 점 쌍의 표면 경로 비교](/assets/img/posts/geodesic-self-attention-for-3d-point-clouds/figure1.png){: w="700" }
 _그림 1. 왼쪽의 확대 영역은 두 점 쌍의 표면 경로를, 오른쪽은 FPS로 뽑은 중심점과 두 쌍의 직선거리를 보여 준다._
 
-PointNet++는 이웃점의 기하 정보를 계층적으로 집계하고, DGCNN은 동적 그래프의 간선 특징을 학습한다. PCT는 간선 특징에 자기 어텐션을 결합한다. 이 논문의 저자들은 표준 자기 어텐션에서 투영된 패치 특징의 내적만으로는 암묵적 표면을 따라 형성되는 장거리 관계를 충분히 포착하기 어려울 수 있다고 보았다. 이를 검토하기 위해 Point Geodesic Transformer(Point-GT)는 패치 임베딩을 거친 특징 쌍에 측지 거리 점수를 정의하고, 이 점수로 전역 정보 집계의 가중치를 정한다.
+[PointNet++](/posts/pointnet-deep-hierarchical-feature-learning-on-p/)는 이웃점의 기하 정보를 계층적으로 집계하고, [DGCNN](/posts/dynamic-graph-cnn-for-learning-on-point-clouds/)은 동적 그래프의 간선 특징을 학습한다. PCT는 간선 특징에 자기 어텐션을 결합한다. 이 논문의 저자들은 표준 자기 어텐션에서 투영된 패치 특징의 내적만으로는 암묵적 표면을 따라 형성되는 장거리 관계를 충분히 포착하기 어려울 수 있다고 보았다. 이를 검토하기 위해 Point Geodesic Transformer(Point-GT)는 패치 임베딩을 거친 특징 쌍에 측지 거리 점수를 정의하고, 이 점수로 전역 정보 집계의 가중치를 정한다.
 
 ## FPS로 뽑은 중심과 주변점이 패치 토큰을 만든다
 
@@ -146,9 +146,9 @@ ModelNet40 실험은 CAD 모델 9,843개를 학습에, 2,468개를 검증에 사
 | Point-MAE | 8,192 | 94.0 |
 | Point-GT-MAE | 8,192 | 94.1 |
 
-표 1에서 Point-GT-DM과 Transformer의 정확도 차이는 1.9%p였고, PCT-GSA-DM과 PCT의 차이는 0.1%p였다. MAE 사전학습 모델끼리 비교하면 입력점 1,024개에서는 Point-MAE가 앞섰고, 8,192개에서는 Point-GT-MAE가 앞섰다. 별도로 처음부터 학습한 그래프형 Point-GT는 투표 없이 92.6%를 기록했다.
+표 1에서 Point-GT-DM과 [Transformer](/posts/attention-is-all-you-need/)의 정확도 차이는 1.9%p였고, PCT-GSA-DM과 PCT의 차이는 0.1%p였다. MAE 사전학습 모델끼리 비교하면 입력점 1,024개에서는 Point-MAE가 앞섰고, 8,192개에서는 Point-GT-MAE가 앞섰다. 별도로 처음부터 학습한 그래프형 Point-GT는 투표 없이 92.6%를 기록했다.
 
-저자들은 BERT 방식의 사전학습에서도 실험했으며, Point-GT와 다른 포인트 클라우드 Transformer에서 비슷한 손실 수렴 문제를 관찰했다고 보고했다.
+저자들은 [BERT](/posts/bert-pre-training-of-deep-bidirectional-transfor/) 방식의 사전학습에서도 실험했으며, Point-GT와 다른 포인트 클라우드 Transformer에서 비슷한 손실 수렴 문제를 관찰했다고 보고했다.
 
 ## 실제 스캔과 소수샷 분류에서 두 거리 방식의 순위가 엇갈린다
 

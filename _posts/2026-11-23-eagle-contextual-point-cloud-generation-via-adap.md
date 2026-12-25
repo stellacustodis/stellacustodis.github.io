@@ -17,9 +17,9 @@ paper:
 
 ## 점별 특징에서 형상 전체의 문맥으로
 
-점군은 순서가 없는 3차원 좌표 집합이다. 점 수를 모델 입력 크기에 고정하면 점이 적은 형상에는 업샘플링이 필요하고, 점이 많은 형상에서는 다운샘플링으로 세부 구조가 사라질 수 있다. PointFlow는 형상의 분포와 형상별 점 위치 분포를 두 개의 연속 정규화 플로(continuous normalizing flow, CNF)로 학습한다. 이 구조에서는 하나의 형상 잠재벡터를 조건으로 점을 원하는 개수만큼 샘플링할 수 있다. DPM도 형상 잠재변수를 사용하며 점군 데이터에 확산 과정을 적용한다.
+점군은 순서가 없는 3차원 좌표 집합이다. 점 수를 모델 입력 크기에 고정하면 점이 적은 형상에는 업샘플링이 필요하고, 점이 많은 형상에서는 다운샘플링으로 세부 구조가 사라질 수 있다. [PointFlow](/posts/pointflow-3d-point-cloud-generation-with-continu/)는 형상의 분포와 형상별 점 위치 분포를 두 개의 연속 정규화 플로(continuous normalizing flow, CNF)로 학습한다. 이 구조에서는 하나의 형상 잠재벡터를 조건으로 점을 원하는 개수만큼 샘플링할 수 있다. DPM도 형상 잠재변수를 사용하며 점군 데이터에 확산 과정을 적용한다.
 
-EAGLE은 PointFlow의 두 단계 확률 모형을 이어받아 인코더와 조건부 디코더를 수정한다. PointNet 계열 인코더의 대칭 풀링은 점 순서와 무관하게 전역 특징을 모은다. 풀링 전까지 각 점을 독립적으로 변환하면 두 점의 관계가 특징 계산에 직접 들어가는 경로가 없다. PointGrow는 자기회귀 생성에서 자기 어텐션(self-attention)으로 점 쌍을 연결했고, EAGLE은 이 연산을 인코더에 배치한다. 점 쌍의 관계를 반영한 특징에서 형상 잠재벡터를 얻고, 디코더에서는 이 잠재벡터와 적분 시각으로 계산하는 편향을 조절한다.
+EAGLE은 PointFlow의 두 단계 확률 모형을 이어받아 인코더와 조건부 디코더를 수정한다. [PointNet](/posts/pointnet-deep-learning-on-point-sets-for-3d-clas/) 계열 인코더의 대칭 풀링은 점 순서와 무관하게 전역 특징을 모은다. 풀링 전까지 각 점을 독립적으로 변환하면 두 점의 관계가 특징 계산에 직접 들어가는 경로가 없다. [PointGrow](/posts/pointgrow-autoregressively-learned-point-cloud-g/)는 자기회귀 생성에서 자기 어텐션(self-attention)으로 점 쌍을 연결했고, EAGLE은 이 연산을 인코더에 배치한다. 점 쌍의 관계를 반영한 특징에서 형상 잠재벡터를 얻고, 디코더에서는 이 잠재벡터와 적분 시각으로 계산하는 편향을 조절한다.
 
 ## 형상 사전분포와 점 위치에 각각 흐르는 ODE
 
@@ -84,7 +84,7 @@ $\mu$와 $\sigma^2$는 현재 문맥 벡터의 좌표 평균과 분산이다. $\
 
 ## 역적분으로 가능도를 평가하고 순방향으로 점을 생성한다
 
-변분 오토인코더(variational autoencoder, VAE)의 인코더 $Q_\varphi(z\mid X)$는 입력 점군에 대한 근사 사후분포다. 학습에서는 재매개변수화(reparameterization)로 $z$를 뽑아, 샘플을 사용하는 목적함수에서 인코더의 분포 파라미터로 기울기가 전달되게 한다. 식 (7)의 증거 하한(evidence lower bound, ELBO)에서 음의 KL 발산을 전개하면 최대화할 식 (25)의 세 항이 나온다.
+변분 오토인코더(variational autoencoder, [VAE](/posts/auto-encoding-variational-bayes/))의 인코더 $Q_\varphi(z\mid X)$는 입력 점군에 대한 근사 사후분포다. 학습에서는 재매개변수화(reparameterization)로 $z$를 뽑아, 샘플을 사용하는 목적함수에서 인코더의 분포 파라미터로 기울기가 전달되게 한다. 식 (7)의 증거 하한(evidence lower bound, ELBO)에서 음의 KL 발산을 전개하면 최대화할 식 (25)의 세 항이 나온다.
 
 $$
 \begin{aligned}
@@ -119,7 +119,7 @@ _그림 4. 두 히스토그램은 ODE 종료 상태 $y(T)$의 분포를 보여 �
 
 ## ShapeNet에서 높아진 커버리지와 엇갈린 1-NNA 순위
 
-생성 실험은 ShapeNet의 의자, 비행기, 자동차를 대상으로 하며 학습과 평가에 형상당 2,048점을 사용한다. 점군 사이의 거리는 챔퍼 거리(Chamfer Distance, CD)와 지구 이동 거리(Earth Mover’s Distance, EMD)로 계산한다. 커버리지(Coverage, COV)는 생성 샘플이 참조 형상을 얼마나 넓게 덮는지 측정한다. 최소 매칭 거리(Minimum Matching Distance, MMD)는 가까운 형상끼리 얼마나 잘 맞는지 평가하는 지표로, 생성 집합에 섞인 품질이 낮은 샘플에는 둔감하다. 옌센–섀넌 발산(Jensen–Shannon Divergence, JSD)은 각 집합의 점을 복셀 격자에 합쳐 주변분포를 비교하므로 개별 형상의 기하 구조를 평가하는 데 제약이 있다.
+생성 실험은 [ShapeNet](/posts/shapenet-an-information-rich-3d-model-repository/)의 의자, 비행기, 자동차를 대상으로 하며 학습과 평가에 형상당 2,048점을 사용한다. 점군 사이의 거리는 챔퍼 거리(Chamfer Distance, CD)와 지구 이동 거리(Earth Mover’s Distance, EMD)로 계산한다. 커버리지(Coverage, COV)는 생성 샘플이 참조 형상을 얼마나 넓게 덮는지 측정한다. 최소 매칭 거리(Minimum Matching Distance, MMD)는 가까운 형상끼리 얼마나 잘 맞는지 평가하는 지표로, 생성 집합에 섞인 품질이 낮은 샘플에는 둔감하다. 옌센–섀넌 발산(Jensen–Shannon Divergence, JSD)은 각 집합의 점을 복셀 격자에 합쳐 주변분포를 비교하므로 개별 형상의 기하 구조를 평가하는 데 제약이 있다.
 
 아래는 원문 표 1의 PointFlow와 EAGLE 행이다. 원표의 표시값은 MMD-CD에 $10^3$, MMD-EMD와 JSD에 각각 $10^2$를 곱한 값이다. COV의 단위는 %다.
 

@@ -229,7 +229,7 @@ def coupling_inverse(y, pi, mu, log_s, a, b, lo, hi, n_iter):
 
 ## 3×3 합성곱과 4-헤드 셀프 어텐션을 쌓은 커플링 조건부 네트워크
 
-원소별 변환의 표현력을 높이는 것만으로는 충분하지 않았다. 저자들은 $\mathbf{x}_1$을 조건으로 받아 $\boldsymbol{\pi}, \boldsymbol{\mu}, \mathbf{s}, \mathbf{a}, \mathbf{b}$를 만드는 신경망의 표현력을 높이는 것도 결정적이었다고 쓴다. 가장 좋은 결과는 합성곱과 멀티헤드 셀프 어텐션을 게이트 잔차 네트워크(gated residual network)로 쌓은 구조에서 나왔다(Mishra et al., 2018; Chen et al., 2017). 이 구조는 Transformer와 비슷하지만, 위치별 피드포워드 층 대신 3×3 합성곱 층을 쓴다.
+원소별 변환의 표현력을 높이는 것만으로는 충분하지 않았다. 저자들은 $\mathbf{x}_1$을 조건으로 받아 $\boldsymbol{\pi}, \boldsymbol{\mu}, \mathbf{s}, \mathbf{a}, \mathbf{b}$를 만드는 신경망의 표현력을 높이는 것도 결정적이었다고 쓴다. 가장 좋은 결과는 합성곱과 멀티헤드 셀프 어텐션을 게이트 잔차 네트워크(gated residual network)로 쌓은 구조에서 나왔다(Mishra et al., 2018; Chen et al., 2017). 이 구조는 [Transformer](/posts/attention-is-all-you-need/)와 비슷하지만, 위치별 피드포워드 층 대신 3×3 합성곱 층을 쓴다.
 
 네트워크는 블록을 쌓아 만든다. 각 블록은 두 층을 잔차 방식으로 연결하고, 잔차 연결마다 그 뒤에 층 정규화(layer normalization)를 둔다. 아래 표기에서 블록 안의 두 층 순서는 논문이 나열한 순서를 따랐다.
 
@@ -243,7 +243,7 @@ Gate = 채널 수를 두 배로 늘리는 Conv1x1 → gated linear unit
 네트워크:  블록 × N → 최종 합성곱 (변환 파라미터에 필요한 채널 수로 확장)
 ```
 
-합성곱 층은 PixelCNN++(Salimans et al., 2017)의 것과 같고, 멀티헤드 셀프 어텐션은 Transformer(Vaswani et al., 2017)의 것과 같다. 게이트에는 Dauphin et al. (2016)의 게이트 선형 유닛(gated linear unit)을 쓴다. 헤드 수는 모든 실험에서 4로 고정했고, 저자들은 그 이유를 실험 초기에 효과가 있었기 때문이라고 밝힌다. 헤드 수는 ablation 대상이 아니다. 마지막 합성곱은 채널 수를 변환 파라미터, 즉 앞 절에서 본 $\mathbf{x}_2$ 성분당 $3K+2$개 값을 표현하는 데 필요한 만큼 늘린다.
+합성곱 층은 [PixelCNN++](/posts/pixelcnn-improving-the-pixelcnn-with-discretized/)(Salimans et al., 2017)의 것과 같고, 멀티헤드 셀프 어텐션은 Transformer(Vaswani et al., 2017)의 것과 같다. 게이트에는 Dauphin et al. (2016)의 게이트 선형 유닛(gated linear unit)을 쓴다. 헤드 수는 모든 실험에서 4로 고정했고, 저자들은 그 이유를 실험 초기에 효과가 있었기 때문이라고 밝힌다. 헤드 수는 ablation 대상이 아니다. 마지막 합성곱은 채널 수를 변환 파라미터, 즉 앞 절에서 본 $\mathbf{x}_2$ 성분당 $3K+2$개 값을 표현하는 데 필요한 만큼 늘린다.
 
 CIFAR10 모델의 커플링 구성은 다음과 같다.
 
@@ -280,7 +280,7 @@ CIFAR10 모델의 커플링 구성은 다음과 같다.
 | 자기회귀 | Image Transformer (Parmar et al., 2018) | 2.90 | 3.77 | – |
 | 자기회귀 | PixelSNAIL (Chen et al., 2017) | 2.85 | 3.80 | 3.52 |
 
-비자기회귀 모델 가운데 Flow++는 세 열 모두에서 가장 낮은 값을 기록한다. CIFAR10에서 그다음으로 낮은 IAF-VAE는 3.11이고, Flow++는 3.08이다. 자기회귀 모델에 대해 저자들은 두 가지를 주장한다. Flow++가 1세대 PixelCNN 계열(van den Oord et al., 2016b)과 대등하고, Multiscale PixelCNN(Reed et al., 2017)보다 낫다는 것이다. 2016b의 두 행과 비교하면, CIFAR10의 3.08은 PixelCNN 3.14와 PixelRNN 3.00 사이에 있다. ImageNet 32x32에서는 PixelRNN과 같은 3.86이다. 반면 ImageNet 64x64에서는 PixelRNN이 3.63으로 Flow++의 3.69보다 낮다. Multiscale PixelCNN은 ImageNet 32x32에서 3.95, 64x64에서 3.70이다. 열마다 가장 낮은 자기회귀 모델은 모두 Flow++보다 낮다. CIFAR10과 ImageNet 64x64에서는 PixelSNAIL(2.85, 3.52)이, ImageNet 32x32에서는 Image Transformer(3.77)가 가장 낮다.
+비자기회귀 모델 가운데 Flow++는 세 열 모두에서 가장 낮은 값을 기록한다. CIFAR10에서 그다음으로 낮은 IAF-VAE는 3.11이고, Flow++는 3.08이다. 자기회귀 모델에 대해 저자들은 두 가지를 주장한다. Flow++가 1세대 PixelCNN 계열(van den Oord et al., 2016b)과 대등하고, Multiscale PixelCNN(Reed et al., 2017)보다 낫다는 것이다. 2016b의 두 행과 비교하면, CIFAR10의 3.08은 PixelCNN 3.14와 [PixelRNN](/posts/pixel-recurrent-neural-networks/) 3.00 사이에 있다. ImageNet 32x32에서는 PixelRNN과 같은 3.86이다. 반면 ImageNet 64x64에서는 PixelRNN이 3.63으로 Flow++의 3.69보다 낮다. Multiscale PixelCNN은 ImageNet 32x32에서 3.95, 64x64에서 3.70이다. 열마다 가장 낮은 자기회귀 모델은 모두 Flow++보다 낮다. CIFAR10과 ImageNet 64x64에서는 [PixelSNAIL](/posts/pixelsnail-an-improved-autoregressive-generative/)(2.85, 3.52)이, ImageNet 32x32에서는 Image Transformer(3.77)가 가장 낮다.
 
 평가 조건은 데이터셋마다 다르다. CIFAR10은 중요도 샘플(importance sample) 16384개로, ImageNet은 샘플 1개로 평가했다(Burda et al., 2015). 같은 CIFAR10 모델을 샘플 1개로 평가하면 3.12 bits/dim이 나오고, 이 값은 표의 IAF-VAE 3.11보다 높다. 따라서 CIFAR10에서 비자기회귀 모델 1위라는 순위는 16384개 샘플로 평가했을 때의 결과다.
 

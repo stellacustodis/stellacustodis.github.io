@@ -77,7 +77,6 @@ $$
 $$
 
 ![정답 HR과 자체 추정 HR을 혼합해 두 번째 잡음 예측의 입력을 만드는 과정](/assets/img/posts/dream-diffusion-rectification-and-estimation-ada/figure2.jpg){: w="800" }
-
 _그림 2. 첫 순전파의 HR 추정치를 정답 HR과 섞고, 이 혼합 결과로 두 번째 순전파의 학습 입력을 만든다._
 
 논문은 보정 강도를 $\lambda_t=n_t^p$로 정한다. $p=0$이면 모든 스텝에서 $\lambda_t=1$이므로 자체 추정치만 쓰는 확산 보정 모델(DRM)이 된다. 양의 $p$에서는 잡음 비중이 낮은 스텝에 정답 HR의 가중치가 커진다. 같은 스텝에서 $p$를 키우면 보정이 약해지며, $0<n_t<1$이므로 고정된 스텝에서 $p\to\infty$일 때 $\lambda_t\to0$으로 수렴해 표준 학습에 가까워진다.

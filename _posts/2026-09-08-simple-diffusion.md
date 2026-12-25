@@ -292,7 +292,7 @@ $512\times512$ U-Net에서는 다운샘플링으로 생략한 고해상도 resid
 
 ## U-Net에서 U-ViT로
 
-U-Net 설정은 기본 채널 128, 임베딩 채널 1024, 어텐션 해상도 `[8, 16]`, 헤드 수 4를 사용한다. U-ViT는 U-Net의 중간 $16\times16$ 해상도에 있는 합성곱 레이어를 self-attention과 MLP 블록으로 대체한다. 트랜스포머 내부에는 U-Net식 스킵 연결을 추가하지 않고 잔차 연결만 사용한다.
+U-Net 설정은 기본 채널 128, 임베딩 채널 1024, 어텐션 해상도 `[8, 16]`, 헤드 수 4를 사용한다. [U-ViT](/posts/u-vit/)는 U-Net의 중간 $16\times16$ 해상도에 있는 합성곱 레이어를 self-attention과 MLP 블록으로 대체한다. 트랜스포머 내부에는 U-Net식 스킵 연결을 추가하지 않고 잔차 연결만 사용한다.
 
 ![U-Net과 U-ViT의 구조적 차이](/assets/img/posts/simple-diffusion/figure7.png){: w="700" }
 _그림 4. U-ViT는 U-Net의 해상도 계층을 유지하면서 계산이 집중되는 중간 해상도의 합성곱 블록을 트랜스포머 블록으로 바꾼다._
@@ -470,17 +470,17 @@ ImageNet 256에서는 차이가 더 크다. 원본 256 스케줄이 $7.65/6.87$�
 
 가이던스나 별도 샘플링 수정 없이 비교한 ImageNet 128 결과에서 ADM의 train FID는 5.91이다. CDM은 train/eval FID $3.52/3.76$, IS $128.8\pm2.51$이고, RIN은 train FID 2.75, IS 144.1이다. simple diffusion U-Net은 $2.26/2.88$, IS $137.3\pm2.03$이며 U-ViT 2B는 $1.94/3.23$, IS $171.9\pm3.24$다. U-ViT는 train FID와 IS가 좋아졌지만 eval FID는 U-Net의 2.88보다 나쁜 3.23이다.
 
-ImageNet 256에서 BigGAN-deep은 train FID 6.9와 IS $171.4\pm2$, MaskGIT은 6.18과 182.1, DPC는 4.45와 244.8이다. 확산 모델 중 ADM은 train FID 10.94, CDM은 $4.88/4.63$과 IS $158.71\pm2.26$, LDM-4는 10.56과 103.49, RIN은 4.51과 161.0, DiT-XL/2는 9.62와 121.5다. simple diffusion U-Net은 $3.76/3.71$과 $171.6\pm3.07$, U-ViT 2B는 $2.77/3.75$와 $211.8\pm2.93$이다. 다시 U-ViT가 train FID와 IS를 개선하지만 eval FID는 U-Net과 거의 같고 조금 더 높다.
+ImageNet 256에서 BigGAN-deep은 train FID 6.9와 IS $171.4\pm2$, [MaskGIT](/posts/maskgit-masked-generative-image-transformer/)은 6.18과 182.1, DPC는 4.45와 244.8이다. 확산 모델 중 ADM은 train FID 10.94, CDM은 $4.88/4.63$과 IS $158.71\pm2.26$, LDM-4는 10.56과 103.49, RIN은 4.51과 161.0, DiT-XL/2는 9.62와 121.5다. simple diffusion U-Net은 $3.76/3.71$과 $171.6\pm3.07$, U-ViT 2B는 $2.77/3.75$와 $211.8\pm2.93$이다. 다시 U-ViT가 train FID와 IS를 개선하지만 eval FID는 U-Net과 거의 같고 조금 더 높다.
 
 ImageNet 512에서 MaskGIT은 train FID 7.32와 IS 156.0, DPC는 3.62와 249.4다. ADM은 train FID 23.24, DiT-XL/2는 12.03과 IS 105.3이다. simple diffusion U-Net은 train/eval FID $4.30/4.28$, IS $171.0\pm3.00$이고 U-ViT 2B는 $3.54/4.53$, IS $205.3\pm2.65$다. 세 해상도 모두에서 대형 U-ViT의 train 지표와 IS 향상이 eval FID 향상으로 그대로 이어지지 않는다. 논문이 추가 정규화의 필요성을 언급하는 근거다.
 
 ### 텍스트-투-이미지 결과
 
-zero-shot MSCOCO validation 30K 캡션의 $256\times256$ FID@30K는 GLIDE 12.24, Dalle-2 10.39, Imagen 7.27, Muse 7.88, Parti 7.23, eDiff-I 6.95다. simple diffusion U-ViT 2B는 8.30이다. $512\times512$ 모델의 FID@30K는 9.57이다.
+zero-shot MSCOCO validation 30K 캡션의 $256\times256$ FID@30K는 GLIDE 12.24, Dalle-2 10.39, [Imagen](/posts/photorealistic-text-to-image-diffusion-models-wi/) 7.27, Muse 7.88, Parti 7.23, eDiff-I 6.95다. simple diffusion U-ViT 2B는 8.30이다. $512\times512$ 모델의 FID@30K는 9.57이다.
 
 이 결과는 단일 end-to-end 모델이 Dalle-2의 10.39보다 낮은 FID를 얻었음을 보여주지만, Imagen의 7.27과 eDiff-I의 6.95에는 미치지 못한다. 구조적 단순화가 곧 최고 절대 품질을 뜻하지는 않는다.
 
-추가 실험은 가이던스 스케일 1.00, 1.25, 1.40, 1.50, 2.0, 3.0, 4.0에서 zero-shot MSCOCO의 CLIP score와 FID30K 사이 트레이드오프도 비교한다.
+추가 실험은 가이던스 스케일 1.00, 1.25, 1.40, 1.50, 2.0, 3.0, 4.0에서 zero-shot MSCOCO의 [CLIP](/posts/transferable-visual-models-from-natural-language/) score와 FID30K 사이 트레이드오프도 비교한다.
 
 ### 가이던스 민감도
 

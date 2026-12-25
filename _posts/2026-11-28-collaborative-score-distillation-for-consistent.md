@@ -25,7 +25,7 @@ _그림 1. 편집 대상에 따라 파노라마 패치, 비디오 프레임, 3D 
 
 ## SDS가 노이즈 예측을 생성기 갱신으로 바꾸는 법
 
-DreamFusion의 스코어 증류 샘플링(Score Distillation Sampling, SDS)은 사전학습된 이미지 확산 모델을 이용해 미분 가능한 생성기 $g$를 최적화한다. $x=g(\theta)$는 파라미터 $\theta$로 생성한 이미지다. 확산 시점 $t$의 순방향 분포 $q(x_t\mid x)$는 평균 $\alpha_t x$, 공분산 $\sigma_t^2 I$인 가우시안이므로, 표준 가우시안 노이즈 $\epsilon$을 뽑아 $x_t=\alpha_t x+\sigma_t\epsilon$으로 표현할 수 있다. 논문 식 (1)에는 노이즈 계수에도 $\alpha_t$가 인쇄되어 있다. 위 샘플링 표현의 $\sigma_t$는 §2.1의 공분산에서 나온다.
+[DreamFusion](/posts/dreamfusion-text-to-3d-using-2d-diffusion/)의 스코어 증류 샘플링(Score Distillation Sampling, SDS)은 사전학습된 이미지 확산 모델을 이용해 미분 가능한 생성기 $g$를 최적화한다. $x=g(\theta)$는 파라미터 $\theta$로 생성한 이미지다. 확산 시점 $t$의 순방향 분포 $q(x_t\mid x)$는 평균 $\alpha_t x$, 공분산 $\sigma_t^2 I$인 가우시안이므로, 표준 가우시안 노이즈 $\epsilon$을 뽑아 $x_t=\alpha_t x+\sigma_t\epsilon$으로 표현할 수 있다. 논문 식 (1)에는 노이즈 계수에도 $\alpha_t$가 인쇄되어 있다. 위 샘플링 표현의 $\sigma_t$는 §2.1의 공분산에서 나온다.
 
 $p_\phi^\omega(x_t;y,t)$는 텍스트 $y$에 대해 분류기 없는 가이던스(classifier-free guidance, CFG)를 적용한 목표 분포다. 식 (2)의 가이던스는 무조건부 노이즈 예측에 텍스트 조건을 추가했을 때의 예측 차이를 $\omega_y$배해 더한다. 식 (4)의 목적함수는 $q(x_t\mid x)$와 $p_\phi^\omega(x_t;y,t)$ 사이의 쿨백–라이블러(Kullback–Leibler, KL) 발산을 $\alpha_t/\sigma_t$로 가중해 평균한다. 생성기 최적화는 이 목적함수를 줄여, 현재 이미지에 노이즈를 더했을 때의 분포를 텍스트 조건부 확산 모델이 부여하는 분포에 가깝게 옮긴다.
 
@@ -43,7 +43,7 @@ $$
 
 매 갱신에서 $t\sim\mathcal U(t_{\min},t_{\max})$와 $\epsilon$을 뽑는다. 예측값에서 실제 주입한 $\epsilon$을 빼는 것은 기울기 추정의 분산을 줄이기 위한 것이다. $w(t)$는 시점별 기여를 조정하고, $J_g^\top$은 $D$차원 오차를 생성기 파라미터 공간으로 전달한다. 구현에서는 계산 비용이 큰 확산 U-Net의 야코비안을 생략하고 이 신호를 생성기 쪽으로 역전파한다.
 
-DreamFusion에서는 여러 렌더링 뷰가 신경 복사장(Neural Radiance Field, NeRF)의 파라미터를 공유한다. CSD는 이미지 공간에도 결합을 추가해, 한 이미지의 증류 갱신 신호를 구성할 때 같은 배치에 있는 다른 이미지의 노이즈 예측을 참조한다.
+DreamFusion에서는 여러 렌더링 뷰가 신경 복사장(Neural Radiance Field, [NeRF](/posts/nerf-representing-scenes-as-neural-radiance-fiel/))의 파라미터를 공유한다. CSD는 이미지 공간에도 결합을 추가해, 한 이미지의 증류 갱신 신호를 구성할 때 같은 배치에 있는 다른 이미지의 노이즈 예측을 참조한다.
 
 ## 노이즈가 섞인 입자 사이에서 증류 오차를 공유하는 커널
 
@@ -91,7 +91,7 @@ e_{\mathrm{edit}}(z)
 \end{aligned}
 $$
 
-$\omega_s$는 원본 이미지 조건의 영향을 조절한다. $\omega_y$는 원본 조건을 유지한 상태에서 지시문을 추가했을 때의 예측 차이에 곱한다. 식 (9)는 편집 대상의 노이즈 표현 $x_t^{(i)}$에서 얻은 $e_{\mathrm{edit}}$에서, 대응 원본의 노이즈 표현 $\tilde x_t^{(i)}$에서 얻은 기준선 $B_{\omega_s}$를 뺀다. 원본 이미지가 기준 조건을 제공하므로 CSD-Edit에서 사용자가 넣는 텍스트는 편집 지시 하나다. 델타 디노이징 스코어(Delta Denoising Score, DDS)는 기준선도 텍스트로 지정하므로 원본과 대상의 프롬프트를 각각 사용한다.
+$\omega_s$는 원본 이미지 조건의 영향을 조절한다. $\omega_y$는 원본 조건을 유지한 상태에서 지시문을 추가했을 때의 예측 차이에 곱한다. 식 (9)는 편집 대상의 노이즈 표현 $x_t^{(i)}$에서 얻은 $e_{\mathrm{edit}}$에서, 대응 원본의 노이즈 표현 $\tilde x_t^{(i)}$에서 얻은 기준선 $B_{\omega_s}$를 뺀다. 원본 이미지가 기준 조건을 제공하므로 CSD-Edit에서 사용자가 넣는 텍스트는 편집 지시 하나다. 델타 디노이징 스코어([Delta Denoising Score](/posts/delta-denoising-score/), DDS)는 기준선도 텍스트로 지정하므로 원본과 대상의 프롬프트를 각각 사용한다.
 
 식 (3)과 식 (9)의 차분을 전개하면 다음 두 성분이 남는다.
 
@@ -116,7 +116,7 @@ $$
 
 선택한 패치들의 갱신 신호를 파노라마 좌표에 모을 때는 겹치는 위치의 기울기를 더하고, 해당 위치를 덮은 패치 수로 나눈다. 이렇게 하면 여러 패치에 포함된 위치가 그 횟수만큼 큰 갱신을 받는 일을 줄일 수 있다. 부록 B.1의 영역별 편집에서는 각 지시 영역과 패치가 겹치는 면적을 해당 텍스트 조건부 예측의 가중치로 사용한다. 패치마다 이 가중치의 합을 1로 맞춰, 영역 경계에 걸친 패치에는 여러 지시의 신호가 함께 들어가도록 한다.
 
-저자들은 화면 비율이 3을 넘는 파노라마 32장에 다섯 가지 화풍 지시를 적용했다. 이미지 가이던스는 1.5로 두었으며, 그림 5는 텍스트 가이던스 $\omega_y\in\{3.0,5.0,7.5,10.0\}$에서의 결과를 비교한다. CLIP 이미지 유사도는 원본과 편집 결과의 유사성을, CLIP 방향 유사도는 이미지의 변화가 텍스트의 변화 방향과 얼마나 맞는지를 측정한다. 그림 5에서 방향 유사도가 비슷한 구간을 비교하면, CSD-Edit가 축소 후 Instruct-Pix2Pix를 적용한 방법과 Instruct-Pix2Pix에 MultiDiffusion을 결합한 방법보다 원본과의 이미지 유사도가 높았다.
+저자들은 화면 비율이 3을 넘는 파노라마 32장에 다섯 가지 화풍 지시를 적용했다. 이미지 가이던스는 1.5로 두었으며, 그림 5는 텍스트 가이던스 $\omega_y\in\{3.0,5.0,7.5,10.0\}$에서의 결과를 비교한다. [CLIP](/posts/transferable-visual-models-from-natural-language/) 이미지 유사도는 원본과 편집 결과의 유사성을, CLIP 방향 유사도는 이미지의 변화가 텍스트의 변화 방향과 얼마나 맞는지를 측정한다. 그림 5에서 방향 유사도가 비슷한 구간을 비교하면, CSD-Edit가 축소 후 Instruct-Pix2Pix를 적용한 방법과 Instruct-Pix2Pix에 [MultiDiffusion](/posts/multidiffusion/)을 결합한 방법보다 원본과의 이미지 유사도가 높았다.
 
 ![패치별 편집, MultiDiffusion, CSD-Edit의 파노라마 화풍 변환 비교](/assets/img/posts/collaborative-score-distillation-for-consistent/figure2.jpg){: w="700" }
 _그림 2. 반 고흐 화풍 편집의 정성 비교. 독립 편집에서는 강물에 패치 경계가 보인다. $\omega_y=7.5$와 $15$에서 MultiDiffusion과 CSD-Edit의 화풍 반영 정도를 비교한다._

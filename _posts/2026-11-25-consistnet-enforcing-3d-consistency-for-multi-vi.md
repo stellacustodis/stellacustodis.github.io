@@ -17,13 +17,13 @@ paper:
 
 ## 독립 시점 생성에서 생기는 표면 불일치
 
-Zero123-XL은 참조 이미지의 CLIP 임베딩과 목표 시점의 상대 카메라 자세를 조건으로 받아 새 시점의 이미지(novel view)를 합성한다. 각 생성 경로가 같은 참조 이미지를 사용하면 물체의 종류와 외관을 유지하는 데 도움이 된다. 각 경로가 독립적으로 동작하면 한 시점에서 형성된 표면 특징이 다른 시점의 디노이징에 전달되지 않아, 같은 물체를 그린 이미지들에서도 표면 구조가 어긋날 수 있다.
+Zero123-XL은 참조 이미지의 [CLIP](/posts/transferable-visual-models-from-natural-language/) 임베딩과 목표 시점의 상대 카메라 자세를 조건으로 받아 새 시점의 이미지(novel view)를 합성한다. 각 생성 경로가 같은 참조 이미지를 사용하면 물체의 종류와 외관을 유지하는 데 도움이 된다. 각 경로가 독립적으로 동작하면 한 시점에서 형성된 표면 특징이 다른 시점의 디노이징에 전달되지 않아, 같은 물체를 그린 이미지들에서도 표면 구조가 어긋날 수 있다.
 
 다중 시점 확산 모델들은 서로 다른 방식으로 시점 간 정보를 공유한다. MVDream은 고정된 시점 집합에서 시점 축 어텐션(attention)을 적용한다. MVDiffusion은 알려진 장면 기하를 바탕으로 카메라 투영을 이용한다. SyncDreamer는 여러 시점의 잠재 이미지를 U-Net 외부에서 3D 볼륨으로 모아 디노이징에 사용한다. ConsistNet은 동결된 Zero123-XL의 디코더에서 중간 특징을 공통 월드 복셀에 정렬해 정보를 교환하고, 그 결과를 각 카메라의 광선을 따라 2D 특징으로 돌려보낸다. 이 과정은 카메라 파라미터를 사용하며, 명시적인 픽셀 대응이나 표면 깊이 예측 없이 동작한다.
 
 ## 시점마다 노이즈를 더하고 디코더에서 특징을 교환한다
 
-잠재 확산 모델(latent diffusion model, LDM)은 변분 오토인코더(variational autoencoder, VAE)로 이미지를 잠재 공간 $\mathcal Z$에 압축한다. $\mathbf{x}_0\in\mathcal Z$를 깨끗한 잠재, $\mathbf{x}_t$를 확산 스텝 $t$에서 노이즈가 섞인 잠재라 하자. 논문의 식 (1)은 정방향 과정의 사후분포 $q(\mathbf{x}_{t-1}\mid\mathbf{x}_0,\mathbf{x}_t)$에서 학습된 역전이 $p_\theta(\mathbf{x}_{t-1}\mid\mathbf{x}_t)$로의 KL 발산에 각 스텝마다 $q$에 대한 기댓값 $\mathbb E_q$를 취한 뒤, $t=2$부터 마지막 스텝 $T$까지 더한다. 사후분포는 깨끗한 잠재를 알고 있을 때 한 스텝을 되돌리는 기준을 제공하고, 학습된 역전이는 현재 잠재로 이를 근사한다.
+잠재 확산 모델(latent diffusion model, [LDM](/posts/ldm/))은 변분 오토인코더(variational autoencoder, [VAE](/posts/auto-encoding-variational-bayes/))로 이미지를 잠재 공간 $\mathcal Z$에 압축한다. $\mathbf{x}_0\in\mathcal Z$를 깨끗한 잠재, $\mathbf{x}_t$를 확산 스텝 $t$에서 노이즈가 섞인 잠재라 하자. 논문의 식 (1)은 정방향 과정의 사후분포 $q(\mathbf{x}_{t-1}\mid\mathbf{x}_0,\mathbf{x}_t)$에서 학습된 역전이 $p_\theta(\mathbf{x}_{t-1}\mid\mathbf{x}_t)$로의 KL 발산에 각 스텝마다 $q$에 대한 기댓값 $\mathbb E_q$를 취한 뒤, $t=2$부터 마지막 스텝 $T$까지 더한다. 사후분포는 깨끗한 잠재를 알고 있을 때 한 스텝을 되돌리는 기준을 제공하고, 학습된 역전이는 현재 잠재로 이를 근사한다.
 
 논문은 이 최적화를 스텝별 노이즈 예측으로 구현한다. 식 (2)는 정방향 과정에서 더한 노이즈 $\epsilon$과 U-Net의 예측 $\epsilon_\theta(\mathbf{x}_t,t)$ 사이의 제곱 오차를 최소화한다.
 
@@ -86,7 +86,7 @@ $$
 
 저자들은 Objaverse로 학습과 검증을 진행했다. 장면의 바운딩 박스 수를 기준으로 여러 물체가 담긴 샘플을 걸러내고, 물체마다 주변에 균일하게 배치된 시점에서 $256\times256$ 이미지 16장을 렌더링했다. 각 물체의 모든 뷰에는 최대 30° 범위에서 무작위로 고른 하나의 양의 고도각을 적용했다. 동결된 Zero123-XL에 블록을 붙여 AdamW와 학습률 $3\times10^{-5}$로 85,000회 학습했으며, A100 40GB 8장에서 46시간이 걸렸다.
 
-평가에서는 추가 미세조정 없이 Google Scanned Objects 전체에 같은 체크포인트를 적용했다. 물체별로 렌더링 이미지 한 장을 참조로 사용해 주변의 16개 시점을 생성하고, 고도 0°, 15°, 30°에서 비교했다. ConsistNet의 추론은 A100 40GB 한 장에서 DDIM 50스텝으로 수행했다. 비교군은 독립적으로 시점을 생성하는 Zero123-XL, Zero123-XL의 유도 신호로 점수 증류 샘플링(Score Distillation Sampling, SDS) 손실을 적용해 신경 방사장(NeRF)을 최적화하는 DreamFusion, 그리고 공식 추론 코드와 체크포인트를 사용한 SyncDreamer다.
+평가에서는 추가 미세조정 없이 Google Scanned Objects 전체에 같은 체크포인트를 적용했다. 물체별로 렌더링 이미지 한 장을 참조로 사용해 주변의 16개 시점을 생성하고, 고도 0°, 15°, 30°에서 비교했다. ConsistNet의 추론은 A100 40GB 한 장에서 [DDIM](/posts/ddim/) 50스텝으로 수행했다. 비교군은 독립적으로 시점을 생성하는 Zero123-XL, Zero123-XL의 유도 신호로 점수 증류 샘플링(Score Distillation Sampling, SDS) 손실을 적용해 신경 방사장([NeRF](/posts/nerf-representing-scenes-as-neural-radiance-fiel/))을 최적화하는 [DreamFusion](/posts/dreamfusion-text-to-3d-using-2d-diffusion/), 그리고 공식 추론 코드와 체크포인트를 사용한 SyncDreamer다.
 
 표 1의 LPIPS_Alex와 LPIPS_VGG는 각각 AlexNet과 VGG의 특징을 사용해 생성 이미지와 정답 렌더 사이의 지각적 거리를 잰다. SSIM과 MS-SSIM은 구조적 유사도를, PSNR은 최대 신호 대 잡음비를 나타낸다.
 

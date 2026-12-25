@@ -14,7 +14,7 @@ paper:
   venue: "ICML (PMLR 119), 2020"
 ---
 
-Generative Pretraining from Pixels는 언어 모델에서 자리 잡은 생성적 사전학습(generative pre-training)이 이미지에서도 쓸 만한 표현을 만드는지 다시 묻는다. 저해상도로 줄인 ImageNet 이미지를 1차원 토큰열로 펴서 GPT-2 형식의 트랜스포머(Transformer)에 넣고, 레이블 없이 사전학습한다. 시퀀스 트랜스포머 자체에는 2D 입력 구조에 대한 지식을 넣지 않는다. 목적은 둘 중 하나를 고른다. 하나는 다음 픽셀 예측(자기회귀, auto-regressive)이고, 다른 하나는 가려진 픽셀 예측(BERT 목적)이다. 가장 큰 모델 iGPT-L은 CIFAR-10에서 선형 프로브(linear probe) 96.3%, 전체 파인튜닝(fine-tuning) 99.0%를 기록한다. ImageNet 선형 프로브에서는 픽셀 대신 합성곱 VQ-VAE의 코드를 입력으로 썼을 때 top-1 69.0%에 이르러, 자기지도 방법들과 경쟁하는 수준이 된다.
+Generative Pretraining from Pixels는 언어 모델에서 자리 잡은 생성적 사전학습(generative pre-training)이 이미지에서도 쓸 만한 표현을 만드는지 다시 묻는다. 저해상도로 줄인 ImageNet 이미지를 1차원 토큰열로 펴서 GPT-2 형식의 트랜스포머([Transformer](/posts/attention-is-all-you-need/))에 넣고, 레이블 없이 사전학습한다. 시퀀스 트랜스포머 자체에는 2D 입력 구조에 대한 지식을 넣지 않는다. 목적은 둘 중 하나를 고른다. 하나는 다음 픽셀 예측(자기회귀, auto-regressive)이고, 다른 하나는 가려진 픽셀 예측([BERT](/posts/bert-pre-training-of-deep-bidirectional-transfor/) 목적)이다. 가장 큰 모델 iGPT-L은 CIFAR-10에서 선형 프로브(linear probe) 96.3%, 전체 파인튜닝(fine-tuning) 99.0%를 기록한다. ImageNet 선형 프로브에서는 픽셀 대신 합성곱 [VQ-VAE](/posts/neural-discrete-representation-learning/)의 코드를 입력으로 썼을 때 top-1 69.0%에 이르러, 자기지도 방법들과 경쟁하는 수준이 된다.
 
 ![저해상도 이미지를 1차원 시퀀스로 바꾸고 두 사전학습 목적 중 하나로 학습한 뒤 선형 프로브와 파인튜닝으로 평가하는 흐름](/assets/img/posts/generative-pretraining-from-pixels/figure1.png){: w="800" }
 _그림 1. (1) 저해상도로 줄인 이미지를 1차원 시퀀스로 펴고, (2) 자기회귀 또는 마스크 픽셀 예측으로 사전학습한 뒤, (3) 선형 프로브 또는 파인튜닝으로 평가하는 전체 구성._
@@ -25,7 +25,7 @@ _그림 1. (1) 저해상도로 줄인 이미지를 1차원 시퀀스로 펴고, 
 
 이미지는 텍스트보다 차원이 높고 잡음과 중복이 많아 생성 모델링이 어렵다고 여겨졌다. 이 영역에서는 더 전역적인 구조를 모델링하도록 설계된 자기지도(self-supervised) 방법들이 성과를 냈다. 이 방법들은 새 목적함수, 최근 구조, 늘어난 모델 용량을 결합해 적은 데이터 설정에서 최고 성능을 냈고, 전이 학습 설정에서는 때로 지도 표현을 넘기도 했다. 논문은 이미지 생성적 사전학습의 첫 물결 이후 10년이 지났고 이 계열이 NLP에 큰 영향을 미쳤다는 점을 들어, 이를 현대적으로 다시 검토하고 최근 자기지도 방법과 비교할 때라고 본다. 재검토에는 유연한 구조인 트랜스포머, 다루기 쉽고 효율적인 우도(likelihood) 기반 목적함수, 1024개 TPU 코어 규모의 계산 자원을 함께 쓴다. 사용한 밀집 연결 구조는 이미지의 2D 공간 구조를 인코딩하지 않는다. 논문의 핵심 주장은 그런데도 공간 구조를 인코딩하는 방법들과 같거나 더 나은 결과를 낸다는 것이다. 이 주장이 어느 입력 경로에 해당하는지는 마지막 절에서 나눠 본다.
 
-관련 연구에서 GAN과 VAE는 표현 학습 능력이 많이 연구된 생성 모델이다. 그러나 이미지 영역에서 생성 모델 기반 접근은 대부분 지도·자기지도 방법과 경쟁하지 못했다. 논문은 BigBiGAN을 예외로 든다. 충분히 정밀한 생성 모델이 다른 자기지도 방법과 경쟁할 만한 표현을 학습한다는 것을 처음 보인 연구라는 것이다. 대조 학습(contrastive learning) 방법 가운데서는 CPC(Contrastive Predictive Coding)가 이 논문과 가장 가깝다. CPC도 자기회귀 예측을 하지만, 그 예측은 학습된 잠재 공간에서 이루어진다. 우도를 다루기 쉽게 최적화하는 표현력 있는 자기회귀 모델은 Uria et al. (2013)이 처음 이미지에 적용했고, Oord et al. (2016)이 널리 알렸다. Image Transformer와 Sparse Transformer는 이 계열을 트랜스포머 기반 이미지 생성으로 옮겼다. 이 논문은 같은 계열의 모델을 생성이 아니라 표현 학습의 관점에서 평가한다.
+관련 연구에서 [GAN](/posts/generative-adversarial-nets/)과 [VAE](/posts/auto-encoding-variational-bayes/)는 표현 학습 능력이 많이 연구된 생성 모델이다. 그러나 이미지 영역에서 생성 모델 기반 접근은 대부분 지도·자기지도 방법과 경쟁하지 못했다. 논문은 BigBiGAN을 예외로 든다. 충분히 정밀한 생성 모델이 다른 자기지도 방법과 경쟁할 만한 표현을 학습한다는 것을 처음 보인 연구라는 것이다. 대조 학습(contrastive learning) 방법 가운데서는 CPC(Contrastive Predictive Coding)가 이 논문과 가장 가깝다. CPC도 자기회귀 예측을 하지만, 그 예측은 학습된 잠재 공간에서 이루어진다. 우도를 다루기 쉽게 최적화하는 표현력 있는 자기회귀 모델은 Uria et al. (2013)이 처음 이미지에 적용했고, Oord et al. (2016)이 널리 알렸다. Image Transformer와 Sparse Transformer는 이 계열을 트랜스포머 기반 이미지 생성으로 옮겼다. 이 논문은 같은 계열의 모델을 생성이 아니라 표현 학습의 관점에서 평가한다.
 
 ## 래스터 순서의 다음 픽셀 예측과 15% 마스크 예측
 

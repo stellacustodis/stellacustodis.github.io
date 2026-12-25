@@ -32,10 +32,9 @@ h_0 \leftarrow \phi_h(x,y,z_0), \qquad
 \tag{2}
 $$
 
-조건부 변분 오토인코더(variational autoencoder, VAE)의 인코더는 각 점의 파트 정보를 활용해 잠재점을 만들고, 디코더는 그 잠재점과 파트 정보를 받아 점의 좌표를 복원한다. 두 모듈은 4층 Point-Voxel CNN(PVCNN)을 기반으로 한다. 전역 조건 $z_0$는 점-복셀 합성곱 블록의 적응형 그룹 정규화(adaptive group normalization)에 들어가며, 분할 인코딩 $y$는 각 층의 중간 특징과 이어 붙인다.
+조건부 변분 오토인코더(variational autoencoder, [VAE](/posts/auto-encoding-variational-bayes/))의 인코더는 각 점의 파트 정보를 활용해 잠재점을 만들고, 디코더는 그 잠재점과 파트 정보를 받아 점의 좌표를 복원한다. 두 모듈은 4층 Point-Voxel CNN([PVCNN](/posts/point-voxel-cnn-for-efficient-3d-deep-learning/))을 기반으로 한다. 전역 조건 $z_0$는 점-복셀 합성곱 블록의 적응형 그룹 정규화(adaptive group normalization)에 들어가며, 분할 인코딩 $y$는 각 층의 중간 특징과 이어 붙인다.
 
 ![조건부 좌표 재구성 학습과 전역·점 단위 역확산 추론의 흐름](/assets/img/posts/sealion-semantic-part-aware-latent-point-diffusi/figure2.jpg){: w="800" }
-
 _그림 2. (a) 정답 파트 인코딩을 사용하는 학습 경로. (b) 예측한 파트 인코딩을 사용하는 추론 경로._
 
 논문이 학습 첫 단계에서 최대화하는 가중 변분 하한(evidence lower bound, ELBO)은 식 (6)이다. $q_{\phi_z}$와 $q_{\phi_h}$는 각각 $z_0$와 $h_0$를 샘플링하는 사후분포이고, $p_{\xi_h}(x\mid h_0,y,z_0)$는 디코더가 입력 좌표에 부여하는 조건부 우도다.
@@ -56,7 +55,7 @@ $$
 
 ## 공유 하향 경로에서 잡음과 분할 예측이 갈라진다
 
-잡음 제거 확산 확률 모델(denoising diffusion probabilistic model, DDPM)은 학습 시 $t\sim\operatorname{Uniform}\{1,\ldots,T\}$를 뽑고 깨끗한 표본 $x_0$에 가우시안 잡음 $\epsilon\sim\mathcal N(0,I)$을 섞어 $x_t$를 만든다. 모델은 실제로 섞은 잡음을 예측하도록 학습한다. 조건 정보가 $a$일 때 일반 목적함수는 다음과 같다. 이 식에서 $x_0$와 $x_t$는 확산을 적용하는 공간의 표본이다.
+잡음 제거 확산 확률 모델(denoising diffusion probabilistic model, [DDPM](/posts/ddpm/))은 학습 시 $t\sim\operatorname{Uniform}\{1,\ldots,T\}$를 뽑고 깨끗한 표본 $x_0$에 가우시안 잡음 $\epsilon\sim\mathcal N(0,I)$을 섞어 $x_t$를 만든다. 모델은 실제로 섞은 잡음을 예측하도록 학습한다. 조건 정보가 $a$일 때 일반 목적함수는 다음과 같다. 이 식에서 $x_0$와 $x_t$는 확산을 적용하는 공간의 표본이다.
 
 $$
 \mathcal{L}(\epsilon_\theta)
@@ -98,7 +97,6 @@ $$
 분할 분기도 각 해상도의 공통 특징을 받아 자체 상향 경로에서 $r_y^i$를 계산한다. 마지막 층의 $r_\epsilon^0$과 $r_y^0$가 각각 식 (3)의 두 출력이다.
 
 ![한 하향 경로에서 잡음과 분할을 위한 두 상향 경로로 이어지는 구조](/assets/img/posts/sealion-semantic-part-aware-latent-point-diffusi/figure3.png){: w="700" }
-
 _그림 3. 공통 특징은 노란색, 잡음 분기의 특징은 녹색, 분할 분기의 특징은 빨간색이다._
 
 전역 확산 모듈 $\epsilon_z$는 잡음이 섞인 전역 잠재 벡터 $z_t$에서 잡음만 예측한다. 점 단위 모듈은 같은 잡음 회귀에 분할 교차 엔트로피(cross-entropy) $H$를 더한다. 두 식의 $\epsilon$은 각 잠재 공간에 실제로 섞은 잡음이고, $y$는 점 단위 모듈을 학습할 때 쓰는 정답 분할 인코딩이다.
@@ -139,10 +137,9 @@ x̂ ← ξh(h₀, ŷ, z₀)
 
 Lion에 사전 학습된 분할 모델을 붙이는 비교 방식은 좌표 생성이 끝난 뒤 라벨을 부여한다. SeaLion은 점 단위 역확산 중에 분할을 예측한다. 그림 2(b)처럼 추론에서는 학습 때 정답 인코딩 $y$가 들어가던 디코더에 최종 예측 $\hat y$를 넣는다. 저자들은 이 조건부 디코딩이 생성 좌표와 파트 라벨의 정합성을 높인다고 설명한다.
 
-ShapeNet 비행기 범주의 시점별 분할 성능을 평균 교집합 대 합집합 비율(mean intersection over union, mIoU)로 측정하자, $t$가 $T$에서 0으로 감소하는 동안 mIoU는 전반적으로 높아졌다. 이 범주에서는 잡음이 적은 시점의 잠재점이 분할에 더 유용했다.
+[ShapeNet](/posts/shapenet-an-information-rich-3d-model-repository/) 비행기 범주의 시점별 분할 성능을 평균 교집합 대 합집합 비율(mean intersection over union, mIoU)로 측정하자, $t$가 $T$에서 0으로 감소하는 동안 mIoU는 전반적으로 높아졌다. 이 범주에서는 잡음이 적은 시점의 잠재점이 분할에 더 유용했다.
 
 ![ShapeNet 비행기 범주의 확산 시점별 분할 mIoU와 EMA 적용 전후 곡선](/assets/img/posts/sealion-semantic-part-aware-latent-point-diffusi/figure5.png){: w="700" }
-
 _그림 5. ShapeNet 비행기 범주의 시점별 분할 mIoU. 연한 선은 EMA 적용 전, 진한 선은 적용 후다._
 
 ## 같은 파트끼리 비교하고 형상 단위로 거리를 합산한다
@@ -152,7 +149,6 @@ mIoU로 점별 라벨 정확도를 측정하려면 비교할 정답 분할이 �
 DiffFacto의 1-NNA-P는 식 (9)처럼 각 파트의 실제·생성 표본을 합친 뒤, CD로 자기 자신을 제외한 최근접 이웃을 고른다. 같은 출처에서 온 이웃의 비율을 파트마다 구해 평균한다. 접합 지표(SNAP)는 맞닿는 파트가 얼마나 긴밀하게 연결되어 있는지 측정한다. 실제 데이터의 서로 다른 형상에서 파트를 골라 조립하고 접합부를 맞추면, 전체 조합이 부자연스러워도 두 지표에서 좋은 평가를 받을 수 있다.
 
 ![실제 파트를 교차 조립해 파트별 점수와 접합 점수의 한계를 보여 주는 사례](/assets/img/posts/sealion-semantic-part-aware-latent-point-diffusi/figure4.png){: w="700" }
-
 _그림 4. 개별 파트의 형상과 접합부의 밀착도를 유지한 조립도 전체적으로는 부자연스러울 수 있다._
 
 p-CD는 두 형상에 동일한 파트 집합 $P$가 있을 때, 같은 라벨의 점 부분집합 $x_p^1$과 $x_p^2$를 비교한다. $q_1,q_2\in\mathbb{R}^3$는 각 부분집합에 속한 점의 좌표이고, $|x_p^j|$는 형상 $j$의 파트 $p$에 포함된 점의 수다.
@@ -188,7 +184,7 @@ COV(coverage)는 생성 집합이 실제 형상의 다양성을 얼마나 포괄
 
 ShapeNet 실험은 공식 분할을 사용하고 비행기, 자동차, 의자, 기타(Guitar), 램프, 테이블의 여섯 범주를 각각 학습·평가한다. IntrA는 MRI에서 재구성한 두개내 동맥류 점군으로, 전문가가 주석한 116개 구간을 학습 93개와 테스트 23개로 무작위 분할했다. 각 구간은 정상 혈관과 동맥류 두 파트로 구성된다. SeaLion은 VAE를 8,000에폭, 확산 모듈을 24,000에폭 학습했다. 두 단계 모두 Adam과 학습률 $10^{-3}$을 사용했다. VAE와 확산 모듈의 파라미터 수는 각각 22.3M과 98.1M이며, 실험 장비는 VRAM 24GB의 NVIDIA RTX 3090이다.
 
-ShapeNet에서 DiffFacto는 공개 가중치로 점군을 생성했다. Lion 비교군은 공개된 생성 점군에 사전 학습된 PointNet++ 또는 SPoTr로 분할 라벨을 붙였다. 표 1의 대시는 각 방법의 공개 가중치나 생성 샘플이 제공된 범주를 벗어난 칸이다.
+ShapeNet에서 DiffFacto는 공개 가중치로 점군을 생성했다. Lion 비교군은 공개된 생성 점군에 사전 학습된 [PointNet++](/posts/pointnet-deep-hierarchical-feature-learning-on-p/) 또는 SPoTr로 분할 라벨을 붙였다. 표 1의 대시는 각 방법의 공개 가중치나 생성 샘플이 제공된 범주를 벗어난 칸이다.
 
 _표 1. ShapeNet에서 p-CD를 사용한 형상 단위 평가._
 
@@ -235,7 +231,6 @@ _표 3. IntrA에서 두 모델을 학습해 p-CD 기반 지표로 비교한 결�
 IntrA에서 SeaLion의 1-NNA(p-CD)는 DiffFacto보다 6.52%p 낮았다. COV는 더 높았고 MMD는 더 낮았다.
 
 ![ShapeNet 여섯 범주와 IntrA의 혈관·동맥류 생성 예시](/assets/img/posts/sealion-semantic-part-aware-latent-point-diffusi/figure6.jpg){: w="700" }
-
 _그림 6. 위에는 ShapeNet 범주별 생성 점군, 아래에는 혈관을 빨간색으로, 동맥류를 파란색으로 표시한 IntrA 생성 점군이 있다._
 
 ## 라벨 없는 자동차 점군을 활용한 준지도 학습
@@ -275,5 +270,4 @@ _표 5. 학습 집합에 따른 SPoTr의 범주별 mIoU._
 논문은 자동차의 후드와 비행기의 동체를 각각 고정 대상으로 삼았다. 그림 7의 위아래에서 같은 번호를 비교하면 회색 파트의 형태를 유지하면서 차체나 날개 등 녹색 영역에 변형을 준 사례를 볼 수 있다.
 
 ![자동차 후드와 비행기 동체를 고정한 파트 단위 편집 전후 비교](/assets/img/posts/sealion-semantic-part-aware-latent-point-diffusi/figure7.jpg){: w="700" }
-
 _그림 7. 위는 원본 점군, 아래는 편집 결과다. 회색은 두 패널에서 고정한 파트이며, 아래 패널의 녹색은 부분 역확산으로 변형한 파트다._

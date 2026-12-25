@@ -18,7 +18,7 @@ paper:
 
 ## 희소한 복셀 격자와 전역 위상 토큰
 
-TopoDiT-3D는 3D 점군(point cloud)을 생성할 때 복셀 패치의 국소 기하와 루프·공동을 요약한 전역 위상 정보를 함께 사용한다. 학습용 지속성 이미지(persistence image, PI)는 원본 점군에서 뽑은 점의 부분집합으로 계산하고, 추론용 PI는 사전 학습한 변분 오토인코더(variational autoencoder, VAE)로 생성한다. 두 종류의 특징을 토큰으로 만든 뒤 고정된 수의 쿼리로 압축하면 확산 트랜스포머(diffusion transformer, DiT)는 짧은 시퀀스를 처리하고, 출력단은 복셀 격자에 필요한 토큰 수를 복원한다.
+TopoDiT-3D는 3D 점군(point cloud)을 생성할 때 복셀 패치의 국소 기하와 루프·공동을 요약한 전역 위상 정보를 함께 사용한다. 학습용 지속성 이미지(persistence image, PI)는 원본 점군에서 뽑은 점의 부분집합으로 계산하고, 추론용 PI는 사전 학습한 변분 오토인코더(variational autoencoder, [VAE](/posts/auto-encoding-variational-bayes/))로 생성한다. 두 종류의 특징을 토큰으로 만든 뒤 고정된 수의 쿼리로 압축하면 확산 트랜스포머(diffusion transformer, [DiT](/posts/dit/))는 짧은 시퀀스를 처리하고, 출력단은 복셀 격자에 필요한 토큰 수를 복원한다.
 
 DiT-3D는 순서가 없는 점군을 복셀 격자로 옮기고, 격자를 일정 크기의 패치로 나눈다. TopoDiT-3D도 이 입력 방식을 따른다. 샘플 $i$의 점군 $P_i\in\mathbb R^{N\times3}$에서 $N$은 점의 수이고 세 열은 $x,y,z$ 좌표다. 복셀화한 입력은 $v_i\in\mathbb R^{V\times V\times V\times3}$이다. 한 변이 $V$인 격자를 한 변이 $p$인 패치로 나누면 패치 토큰 $s_i\in\mathbb R^{L\times d}$를 얻는다. $d$는 토큰의 특징 차원이고 $L=(V/p)^3$은 격자의 패치 수다.
 
@@ -97,7 +97,7 @@ $$
 
 ## ShapeNet에서 DiT-3D와 가장 큰 격차가 난 비행기
 
-주 비교는 ShapeNet의 의자, 비행기, 자동차를 대상으로 한다. PointFlow의 데이터 분할과 전체 데이터 기준 정규화를 따르고, 학습과 평가에서 점군마다 2,048개 점을 무작위로 뽑는다. 기본 백본은 XL/4이고, 확산 스텝은 $T=1000$이다. 논문의 기본 학습 조건은 Adam, 학습률 $10^{-4}$, 배치 크기 512, 10,000에폭이다. PI를 생성하는 VAE는 별도로 Adam, 학습률 $5\times10^{-3}$, 배치 크기 64로 1,000에폭 학습한다.
+주 비교는 [ShapeNet](/posts/shapenet-an-information-rich-3d-model-repository/)의 의자, 비행기, 자동차를 대상으로 한다. [PointFlow](/posts/pointflow-3d-point-cloud-generation-with-continu/)의 데이터 분할과 전체 데이터 기준 정규화를 따르고, 학습과 평가에서 점군마다 2,048개 점을 무작위로 뽑는다. 기본 백본은 XL/4이고, 확산 스텝은 $T=1000$이다. 논문의 기본 학습 조건은 Adam, 학습률 $10^{-4}$, 배치 크기 512, 10,000에폭이다. PI를 생성하는 VAE는 별도로 Adam, 학습률 $5\times10^{-3}$, 배치 크기 64로 1,000에폭 학습한다.
 
 논문은 Chamfer Distance(CD)와 Earth Mover’s Distance(EMD)를 각각 거리 기준으로 삼아 두 지표를 계산한다. 1-NNA는 생성 점군과 기준 점군을 대상으로 한 leave-one-out 최근접 이웃 분류 정확도이며, 논문은 낮은 값을 개선으로 비교한다. Coverage(COV)는 하나 이상의 생성 점군에 매칭된 기준 점군을 세어 생성 결과가 기준 집합을 얼마나 폭넓게 덮는지 평가한다. 아래는 원문 표 1의 DiT-3D와 TopoDiT-3D 결과다.
 

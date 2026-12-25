@@ -19,7 +19,7 @@ FastDiT-3D는 대부분이 비어 있는 3D 복셀(voxel) 격자에서 일부 �
 
 DiT-3D는 순서가 없는 점군을 밀집 복셀 격자로 바꿔 트랜스포머에서 처리한다. 격자의 한 변에 있는 복셀 수를 $V$, 정육면체 패치의 한 변에 있는 복셀 수를 $p$라고 하면 패치 수는 $L=(V/p)^3$이다. $p$를 고정한 채 세 축의 해상도를 함께 높이면 패치 수는 $V^3$에 비례해 늘어난다. 기존 DiT-3D는 윈도 어텐션을 사용하면서도 패치 $L$개를 모두 처리한다. 전체 패치에 전역 어텐션(global attention)을 적용하는 경우에는 토큰 쌍의 수가 $L^2$로 늘어난다.
 
-가리지 않은 패치만 인코더에 보내는 방식은 마스킹 오토인코더(masked autoencoder)에서 착안했다. 2D 이미지용 MaskDiT는 사전 학습한 변이형 오토인코더에서 얻은 잠재 표현에 50% 무작위 마스킹을 적용한다. FastDiT-3D는 잡음이 섞인 점군을 복셀화한 뒤 전경과 배경의 점유 여부를 이용해 패치를 선택한다.
+가리지 않은 패치만 인코더에 보내는 방식은 마스킹 오토인코더(masked autoencoder)에서 착안했다. 2D 이미지용 [MaskDiT](/posts/fast-training-of-diffusion-models-with-masked-tr/)는 사전 학습한 변이형 오토인코더에서 얻은 잠재 표현에 50% 무작위 마스킹을 적용한다. FastDiT-3D는 잡음이 섞인 점군을 복셀화한 뒤 전경과 배경의 점유 여부를 이용해 패치를 선택한다.
 
 논문은 $128\times128\times128$ 복셀 해상도에서 DiT-3D의 학습 비용을 1,668 A100 GPU 시간으로 제시한다. 같은 해상도에서 FastDiT-3D는 기존 학습 비용의 6.5%를 사용하면서 1-최근접 이웃 정확도(1-NNA)와 커버리지(COV)를 개선했다고 보고한다.
 
@@ -28,7 +28,7 @@ _그림 1. 복셀 해상도별 학습 비용과 샴퍼 거리 기준 1-NNA 및 C
 
 ## 잡음이 섞인 점군의 전경·배경 패치 선택
 
-클래스 조건부 DDPM에서 $\mathbf x_0\in\mathbb R^{N\times3}$는 점 $N$개의 $x,y,z$ 좌표를 담은 원본 점군이다. 학습에서는 순방향 확산을 재매개변수화(reparameterization)해 선택한 시간 단계 $t$의 $\mathbf x_t$를 한 번에 만든다.
+클래스 조건부 [DDPM](/posts/ddpm/)에서 $\mathbf x_0\in\mathbb R^{N\times3}$는 점 $N$개의 $x,y,z$ 좌표를 담은 원본 점군이다. 학습에서는 순방향 확산을 재매개변수화(reparameterization)해 선택한 시간 단계 $t$의 $\mathbf x_t$를 한 번에 만든다.
 
 $$
 \mathbf x_t
@@ -118,7 +118,7 @@ output = sum(scores[i] * experts[i](encoder_input) for i in selected)
 
 ## ShapeNet에서 세 클래스의 COV와 의자의 1-NNA 비교
 
-비교에는 ShapeNet의 의자, 비행기, 자동차를 사용했다. 형상마다 제공되는 점 5,000개 중 2,048개를 뽑아 학습과 평가에 사용했고, PointFlow와 같은 데이터셋 전체 정규화를 적용했다. 기본 모델은 소형(S) 백본이며, 입력 복셀 텐서는 $32\times32\times32\times3$, 패치 한 변은 $p=4$다. PyTorch에서 Adam을 사용해 학습률 $10^{-4}$, 배치 크기 128로 10,000 에폭 학습했다. 확산 시간 단계는 $T=1000$이다. 전역 어텐션은 모든 인코더 블록에, 3D 윈도 어텐션은 디코더의 1번과 3번 블록에 적용했다.
+비교에는 [ShapeNet](/posts/shapenet-an-information-rich-3d-model-repository/)의 의자, 비행기, 자동차를 사용했다. 형상마다 제공되는 점 5,000개 중 2,048개를 뽑아 학습과 평가에 사용했고, [PointFlow](/posts/pointflow-3d-point-cloud-generation-with-continu/)와 같은 데이터셋 전체 정규화를 적용했다. 기본 모델은 소형(S) 백본이며, 입력 복셀 텐서는 $32\times32\times32\times3$, 패치 한 변은 $p=4$다. PyTorch에서 Adam을 사용해 학습률 $10^{-4}$, 배치 크기 128로 10,000 에폭 학습했다. 확산 시간 단계는 $T=1000$이다. 전역 어텐션은 모든 인코더 블록에, 3D 윈도 어텐션은 디코더의 1번과 3번 블록에 적용했다.
 
 평가에는 샴퍼 거리(Chamfer distance, CD)와 지구 이동 거리(Earth mover’s distance, EMD)를 각각 사용한다. 1-최근접 이웃 정확도(1-nearest neighbor accuracy, 1-NNA)는 참조 점군과 생성 점군을 합친 집합에서 평가 대상 하나를 제외한 뒤, 가장 가까운 점군의 출처로 평가 대상의 출처를 맞히는 분류 정확도다. 아래 표의 화살표는 논문의 비교 방향을 따른다. 커버리지(coverage, COV)는 생성 형상이 참조 점군을 얼마나 폭넓게 포괄하는지 측정한다. COV는 다양성을 중심으로 측정하므로 생성 형상의 품질을 살피려면 1-NNA도 함께 봐야 한다.
 

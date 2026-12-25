@@ -26,7 +26,7 @@ _그림 1. 서로 다른 위치에 놓인 벡터를 비교할 때 다양체를 �
 
 ## CLIP과 PointNet의 특징을 정제하는 두 AFR
 
-기본 구성은 사전 학습된 CLIP 텍스트 인코더와 PointNet으로 각 모달리티에서 특징을 뽑는다. 이어서 모달리티마다 적응형 특징 정제기(Adaptive Feature Refiner, AFR)를 적용한다. AFR의 출력은 텍스트의 경우 $\mathbf T\in\mathbb R^{s_T\times h_T}$, 점군의 경우 $\mathbf P\in\mathbb R^{s_P\times h_P}$이다. $s_T,s_P$는 각 시퀀스의 토큰 수이고 $h_T,h_P$는 토큰 하나의 특징 차원이다. GPS는 각 시퀀스를 토큰 축으로 평균 풀링하고, 두 요약 벡터의 정규화 내적인 코사인 유사도를 계산한다.
+기본 구성은 사전 학습된 [CLIP](/posts/transferable-visual-models-from-natural-language/) 텍스트 인코더와 [PointNet](/posts/pointnet-deep-learning-on-point-sets-for-3d-clas/)으로 각 모달리티에서 특징을 뽑는다. 이어서 모달리티마다 적응형 특징 정제기(Adaptive Feature Refiner, AFR)를 적용한다. AFR의 출력은 텍스트의 경우 $\mathbf T\in\mathbb R^{s_T\times h_T}$, 점군의 경우 $\mathbf P\in\mathbb R^{s_P\times h_P}$이다. $s_T,s_P$는 각 시퀀스의 토큰 수이고 $h_T,h_P$는 토큰 하나의 특징 차원이다. GPS는 각 시퀀스를 토큰 축으로 평균 풀링하고, 두 요약 벡터의 정규화 내적인 코사인 유사도를 계산한다.
 
 방법 절의 두 AFR은 각각 여섯 개의 자기 어텐션(self-attention) 인코더 층으로 구성된다. 한 모달리티에서 입력 토큰을 행으로 쌓은 배열을 $\mathbf X\in\mathbb R^{n\times d}$라고 하면, 식 (1)의 쿼리·키·값 투영 $\mathbf W_Q,\mathbf W_K,\mathbf W_V$는 각각 $d\times d_e$이다.
 
@@ -135,7 +135,7 @@ _그림 3. 도자기와 조각상 등 개별 물체의 점군과 형태·표면 
 | Base Model | BERT | PointNet++ | 25 | 58 | 62 | 145 | 256 | 100 | 64 | 32 | 6 |
 | Base Model | BERT | PointNet++ | 31 | 61 | 69 | 161 | 256 | 100 | 64 | 32 | 8 |
 
-Fast Model의 두 CLIP–PointNet 행은 표에 기재된 설정이 같고 Rsum은 각각 5와 16이다. Base Model의 첫 두 CLIP–PointNet 행은 표에 기재된 설정 중 배치 크기만 다르다. 배치 크기 64인 행은 32인 행보다 Rsum이 89에서 99로 높았고, R@1은 21에서 13으로 낮았다. BERT–PointNet++의 두 행에서는 기재된 설정 중 자기 어텐션 층 수만 다르며, 8층 구성에서 표 전체의 최고 Rsum인 161을 기록했다. CLIP–PointNet과 BERT–PointNet++ 사이의 비교에는 두 특징 추출기와 인코더 설정의 변화가 함께 들어 있다.
+Fast Model의 두 CLIP–PointNet 행은 표에 기재된 설정이 같고 Rsum은 각각 5와 16이다. Base Model의 첫 두 CLIP–PointNet 행은 표에 기재된 설정 중 배치 크기만 다르다. 배치 크기 64인 행은 32인 행보다 Rsum이 89에서 99로 높았고, R@1은 21에서 13으로 낮았다. [BERT](/posts/bert-pre-training-of-deep-bidirectional-transfor/)–[PointNet++](/posts/pointnet-deep-hierarchical-feature-learning-on-p/)의 두 행에서는 기재된 설정 중 자기 어텐션 층 수만 다르며, 8층 구성에서 표 전체의 최고 Rsum인 161을 기록했다. CLIP–PointNet과 BERT–PointNet++ 사이의 비교에는 두 특징 추출기와 인코더 설정의 변화가 함께 들어 있다.
 
 ## 전역 분기를 제거했을 때 가장 크게 하락한 Rsum
 

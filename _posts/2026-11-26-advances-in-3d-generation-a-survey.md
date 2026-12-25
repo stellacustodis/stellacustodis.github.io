@@ -27,7 +27,7 @@ _그림 3. 장면 표현을 직접 감독하는 경로와 렌더링 결과를 �
 
 ### NeRF의 가시성 가중치와 SDF의 표면
 
-암시적 표현(implicit representation)인 신경 방사장(neural radiance field, NeRF)은 공간 위치와 관측 방향을 질의해 밀도와 색을 얻는다. 카메라 원점을 $\mathbf{o}\in\mathbb R^3$, 단위 방향 벡터를 $\mathbf{d}\in\mathbb R^3$로 두면 픽셀의 광선은 $r(t)=\mathbf{o}+t\mathbf{d}$이고 $t$는 광선을 따라 잰 거리다. 광선 앞쪽부터 표본 위치 $r(t_i)$를 평가해 스칼라 밀도 $\sigma_i$와 색 벡터 $\mathbf{c}_i$를 얻는다. 서베이는 인접 구간의 길이를 현재 표본과 직전 표본의 차이인 $\delta_i=t_i-t_{i-1}$로 적는다. 밀도와 구간 길이의 곱 $\sigma_i\delta_i$는 식 (1)의 지수에 들어가는 무차원 값이다.
+암시적 표현(implicit representation)인 신경 방사장(neural radiance field, [NeRF](/posts/nerf-representing-scenes-as-neural-radiance-fiel/))은 공간 위치와 관측 방향을 질의해 밀도와 색을 얻는다. 카메라 원점을 $\mathbf{o}\in\mathbb R^3$, 단위 방향 벡터를 $\mathbf{d}\in\mathbb R^3$로 두면 픽셀의 광선은 $r(t)=\mathbf{o}+t\mathbf{d}$이고 $t$는 광선을 따라 잰 거리다. 광선 앞쪽부터 표본 위치 $r(t_i)$를 평가해 스칼라 밀도 $\sigma_i$와 색 벡터 $\mathbf{c}_i$를 얻는다. 서베이는 인접 구간의 길이를 현재 표본과 직전 표본의 차이인 $\delta_i=t_i-t_{i-1}$로 적는다. 밀도와 구간 길이의 곱 $\sigma_i\delta_i$는 식 (1)의 지수에 들어가는 무차원 값이다.
 
 $$
 C(r)=\sum_i T_i\alpha_i\mathbf{c}_i,
@@ -86,9 +86,9 @@ _표 1. 서베이의 방법 비교에서 발췌. 감독과 조건은 원표의 �
 
 Point-E는 텍스트를 조건으로 GLIDE에서 이미지를 합성하고, 그 이미지를 조건으로 확산 모델이 점군을 생성한다. SSDNeRF가 잡음을 제거하는 대상은 트라이플레인 특징이며, 이를 NeRF로 디코딩해 볼륨 렌더링한다. LION은 점군의 잠재 공간에서 잡음을 제거하고, 3D-LDM은 오토디코더의 잠재값을 생성한 뒤 SDF를 얻는다. 같은 확산 계열에서도 잡음을 제거하는 대상이 달라지면 모델 출력에서 표면이나 이미지까지 이어지는 계산이 달라진다.
 
-생성적 적대 신경망(generative adversarial network, GAN)에서는 판별기가 보는 데이터가 감독 경로를 결정한다. 초기 3D-GAN은 생성한 복셀을 실제 3D 데이터와 비교했다. 3D 인식 GAN(3D-aware GAN)인 EG3D는 내부의 3D 표현을 렌더링하고, 판별기는 생성 이미지와 실제 이미지를 비교한다.
+생성적 적대 신경망(generative adversarial network, [GAN](/posts/generative-adversarial-nets/))에서는 판별기가 보는 데이터가 감독 경로를 결정한다. 초기 3D-GAN은 생성한 복셀을 실제 3D 데이터와 비교했다. 3D 인식 GAN(3D-aware GAN)인 EG3D는 내부의 3D 표현을 렌더링하고, 판별기는 생성 이미지와 실제 이미지를 비교한다.
 
-변분 오토인코더(variational autoencoder, VAE)의 인코더는 입력을 잠재 분포의 모수로 매핑한다. 새 형상을 생성할 때는 잠재 사전분포에서 값을 샘플링해 디코더에 넣는다. SDM-NET은 변형 가능한 부품과 전체 물체를 각각 VAE로 모델링한다. 정규화 흐름(normalizing flow)을 쓰는 PointFlow는 가역 변환으로 형상의 분포와 주어진 형상에서의 점 분포를 학습한다. 이 두 분포를 차례로 사용하면 형상을 하나 뽑은 뒤 원하는 수의 점을 그 형상에서 샘플링할 수 있다.
+변분 오토인코더(variational autoencoder, [VAE](/posts/auto-encoding-variational-bayes/))의 인코더는 입력을 잠재 분포의 모수로 매핑한다. 새 형상을 생성할 때는 잠재 사전분포에서 값을 샘플링해 디코더에 넣는다. SDM-NET은 변형 가능한 부품과 전체 물체를 각각 VAE로 모델링한다. 정규화 흐름(normalizing flow)을 쓰는 [PointFlow](/posts/pointflow-3d-point-cloud-generation-with-continu/)는 가역 변환으로 형상의 분포와 주어진 형상에서의 점 분포를 학습한다. 이 두 분포를 차례로 사용하면 형상을 하나 뽑은 뒤 원하는 수의 점을 그 형상에서 샘플링할 수 있다.
 
 ### 정점에서 면으로 이어지는 자기회귀 분해
 
@@ -104,11 +104,11 @@ $p(x_0)$는 앞선 원소가 없는 첫 단계의 분포다. 이후에는 식 (5
 
 PolyGen은 이 의존성을 메시 구조에 맞춘다. 정점 트랜스포머가 정점 좌표를 차례로 생성하고 면 트랜스포머는 완성된 정점 목록을 조건으로 면을 생성한다. 따라서 정점 단계의 출력이 면 단계가 사용할 수 있는 기하를 정한다.
 
-AutoSDF는 절단 부호 거리 함수(truncated signed distance function, T-SDF)의 국소 영역을 벡터 양자화 변분 오토인코더(VQ-VAE)의 코드로 바꾼다. 트랜스포머는 임의 위치의 기존 토큰과 질의 위치를 받아 그 위치의 토큰을 예측한다. 표 1에 실린 AutoSDF의 설정은 무조건 생성이다. 서베이의 자기회귀 모델 절은 주어진 형상 일부로 나머지를 완성하는 기능과 이미지나 텍스트로 형상을 생성하는 기능도 소개한다.
+AutoSDF는 절단 부호 거리 함수(truncated signed distance function, T-SDF)의 국소 영역을 벡터 양자화 변분 오토인코더([VQ-VAE](/posts/neural-discrete-representation-learning/))의 코드로 바꾼다. 트랜스포머는 임의 위치의 기존 토큰과 질의 위치를 받아 그 위치의 토큰을 예측한다. 표 1에 실린 AutoSDF의 설정은 무조건 생성이다. 서베이의 자기회귀 모델 절은 주어진 형상 일부로 나머지를 완성하는 기능과 이미지나 텍스트로 형상을 생성하는 기능도 소개한다.
 
 ## CLIP과 점수 증류를 이용한 입력별 최적화
 
-Dream Fields는 렌더링 이미지와 텍스트의 정합도를 CLIP으로 평가해 3D 장면 표현을 최적화한다. TANGO는 주어진 표면을 고정한 채 미분 가능한 물리 기반 렌더링(physically based rendering, PBR)을 사용하고, CLIP의 정합도 신호로 텍스처를 최적화한다. DreamFusion은 사전학습한 2D 확산 모델의 신호를 점수 증류 샘플링(score distillation sampling, SDS)에 사용해 NeRF를 최적화한다.
+Dream Fields는 렌더링 이미지와 텍스트의 정합도를 [CLIP](/posts/transferable-visual-models-from-natural-language/)으로 평가해 3D 장면 표현을 최적화한다. TANGO는 주어진 표면을 고정한 채 미분 가능한 물리 기반 렌더링(physically based rendering, PBR)을 사용하고, CLIP의 정합도 신호로 텍스처를 최적화한다. [DreamFusion](/posts/dreamfusion-text-to-3d-using-2d-diffusion/)은 사전학습한 2D 확산 모델의 신호를 점수 증류 샘플링(score distillation sampling, SDS)에 사용해 NeRF를 최적화한다.
 
 ```text
 현재 3D 장면을 카메라 시점에서 렌더링한다.
@@ -124,7 +124,7 @@ _그림 6. DreamFusion이 텍스트 조건으로 최적화한 3D 장면의 렌�
 
 이미지 조건에서는 입력에 보이는 외관을 유지하면서 가려진 부분의 기하를 정해야 한다. RealFusion과 NeRDi는 텍스트 역변환(textual inversion)으로 입력 이미지에 대응하는 텍스트 임베딩을 얻고, 이를 확산 모델의 조건으로 사용해 볼륨을 최적화한다. Magic123은 Magic3D의 거친 기하 추정과 메시 정제로 이어지는 구조를 따른다. 두 최적화 단계에서 2D 확산 모델의 사전지식에 시점 조건부 모델 Zero-1-to-3의 사전지식을 더해 입력 이미지에 맞는 텍스처 메시를 만든다.
 
-DreamGaussian은 먼저 3D 가우시안 스플래팅(3D Gaussian Splatting, 3DGS) 표현을 SDS로 최적화한다. 그다음 국소 밀도를 질의해 메시를 추출하고, 메시 표면에 텍스처를 매핑하는 UV 공간에서 외관을 다듬는다. 두 단계 사이의 메시 추출이 렌더링에 사용한 장면 표현을 편집 도구에서 다룰 형식으로 바꾸는 지점이다.
+DreamGaussian은 먼저 3D 가우시안 스플래팅([3D Gaussian Splatting](/posts/3d-gaussian-splatting-for-real-time-radiance-fie/), 3DGS) 표현을 SDS로 최적화한다. 그다음 국소 밀도를 질의해 메시를 추출하고, 메시 표면에 텍스처를 매핑하는 UV 공간에서 외관을 다듬는다. 두 단계 사이의 메시 추출이 렌더링에 사용한 장면 표현을 편집 도구에서 다룰 형식으로 바꾸는 지점이다.
 
 ## 절차적 생성의 치환 규칙과 공간 패턴
 

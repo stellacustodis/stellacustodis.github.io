@@ -22,7 +22,7 @@ WonderWorld는 이미지 한 장으로 시작해 사용자가 카메라를 옮�
 ![입력 이미지와 카메라 경로에 따라 이어서 생성한 3D 장면](/assets/img/posts/wonderworld-interactive-3d-scene-generation-from/figure1.jpg){: w="700" }
 _그림 1. 사용자가 텍스트로 장면의 내용을 정하고, 파노라마형 경로나 산책 경로처럼 카메라를 움직여 장면을 배치한다._
 
-WonderJourney는 기존 장면과 새 장면 사이의 빈 곳을 메우려고 여러 시점의 이미지를 합성한다. LucidDreamer는 여러 시점을 생성하고 깊이를 정렬한 뒤 그 뷰에 맞춰 3D 표현을 최적화한다. WonderWorld는 단일 뷰의 각 레이어에서 가려진 부분을 채우고 픽셀에 정렬된 기하 추정값으로 3D 표현을 초기화해 이 비용을 줄인다.
+[WonderJourney](/posts/wonderjourney-going-from-anywhere-to-everywhere/)는 기존 장면과 새 장면 사이의 빈 곳을 메우려고 여러 시점의 이미지를 합성한다. LucidDreamer는 여러 시점을 생성하고 깊이를 정렬한 뒤 그 뷰에 맞춰 3D 표현을 최적화한다. WonderWorld는 단일 뷰의 각 레이어에서 가려진 부분을 채우고 픽셀에 정렬된 기하 추정값으로 3D 표현을 초기화해 이 비용을 줄인다.
 
 시스템은 입력 이미지 $I_0$에서 첫 장면을 만든다. 기존 장면을 확장할 때는 사용자가 정한 카메라 위치에서 기존 장면의 색과 깊이를 렌더링한다. 텍스트 조건 외부 채우기(outpainting) 모델은 렌더링에서 비어 있는 영역을 채워 새 장면 이미지 $I_{\mathrm{scene}}$를 만든다. 시스템은 이 이미지를 레이어로 나누고 3D 표현으로 바꾼다. 나중에 연결할 독립 장면도 생성할 수 있다. 저자들은 탐색 중인 장면을 실시간으로 렌더링하면서 새 장면을 생성하는 두 작업을 단일 GPU에서 함께 지원한다고 보고한다.
 
@@ -57,7 +57,7 @@ G(\mathbf x)
 =\mathbf Q\,\operatorname{diag}(s_x^2,s_y^2,\epsilon^2)\,\mathbf Q^\top.
 $$
 
-식 (1)에 식 (2)를 대입하고 $\mathbf a=\mathbf Q^\top(\mathbf x-\mathbf p)$로 쓰면 지수부는 $-\tfrac12[(a_x/s_x)^2+(a_y/s_y)^2+(a_z/\epsilon)^2]$가 된다. $s_x,s_y$는 표면을 따라 커널이 퍼지는 범위를 조절한다. $\epsilon\ll\min(s_x,s_y)$로 두면 법선 방향으로 이동할수록 커널이 빠르게 작아지면서도 두께가 조금 남는다. 렌더링에는 3D Gaussian Splatting(3DGS)과 같은 미분 가능한 3D→2D 투영과 알파 블렌딩을 쓴다.
+식 (1)에 식 (2)를 대입하고 $\mathbf a=\mathbf Q^\top(\mathbf x-\mathbf p)$로 쓰면 지수부는 $-\tfrac12[(a_x/s_x)^2+(a_y/s_y)^2+(a_z/\epsilon)^2]$가 된다. $s_x,s_y$는 표면을 따라 커널이 퍼지는 범위를 조절한다. $\epsilon\ll\min(s_x,s_y)$로 두면 법선 방향으로 이동할수록 커널이 빠르게 작아지면서도 두께가 조금 남는다. 렌더링에는 [3D Gaussian Splatting](/posts/3d-gaussian-splatting-for-real-time-radiance-fie/)(3DGS)과 같은 미분 가능한 3D→2D 투영과 알파 블렌딩을 쓴다.
 
 각 레이어의 유효 픽셀에 표면 요소를 하나씩 배치하고 해당 픽셀의 RGB로 색을 초기화한다. 픽셀 좌표를 $(u,v)$, 단안 추정 깊이를 $d$, 카메라 내부 행렬을 $\mathbf K$, 현재 카메라의 회전과 이동을 각각 $\mathbf R,\mathbf T$라 하면 식 (6)이 월드 좌표의 중심을 정한다.
 
@@ -98,7 +98,7 @@ _그림 3. 같은 픽셀 간격이라도 표면의 깊이와 기울기에 따라
 
 이미지를 자연스럽게 이어 채워도, 새 이미지에서 추정한 깊이가 기존 장면과 겹치는 영역에서 달라지면 렌더링에 이음새가 생긴다. 새 카메라에서 렌더링한 기존 기하의 깊이를 $D_{\mathrm{guide}}\in\mathbb R^{H\times W}$, 기존 기하가 보이는 픽셀을 표시한 마스크를 $M_{\mathrm{guide}}\in\{0,1\}^{H\times W}$라 하자. WonderWorld는 새 이미지 $I_{\mathrm{scene}}$과 이 부분 깊이를 함께 조건으로 삼아 $p(D_{\mathrm{scene}}\mid I_{\mathrm{scene}},D_{\mathrm{guide}},M_{\mathrm{guide}})$에서 깊이를 얻는 문제로 다룬다.
 
-기반 모델인 Marigold Depth는 무작위 잠재 깊이 $\mathbf d_T$에서 시작한다. 시간 단계 $t$마다 이미지 조건부 U-Net이 노이즈를 예측하고, 노이즈 제거를 반복한 뒤 VAE 디코더가 최종 잠재값 $\mathbf d_0$을 깊이 지도로 바꾼다. 깊이 안내는 재학습 없이 이 추론 과정에 기존 기하와의 오차를 반영한다.
+기반 모델인 Marigold Depth는 무작위 잠재 깊이 $\mathbf d_T$에서 시작한다. 시간 단계 $t$마다 이미지 조건부 U-Net이 노이즈를 예측하고, 노이즈 제거를 반복한 뒤 [VAE](/posts/auto-encoding-variational-bayes/) 디코더가 최종 잠재값 $\mathbf d_0$을 깊이 지도로 바꾼다. 깊이 안내는 재학습 없이 이 추론 과정에 기존 기하와의 오차를 반영한다.
 
 식 (11)에서 $D_{t-1}$은 해당 단계에서 미리 디코딩한 깊이 지도(pre-decoded depth map)이고, $\mathbf d_t$는 현재 잠재 깊이다. 오차는 픽셀 공간에서 계산하고, 그래디언트는 현재 잠재값에 대해 구한다.
 
@@ -142,7 +142,7 @@ _표 1. 단일 A6000 GPU에서 새 장면 하나를 생성하는 데 걸린 시�
 
 저자들은 FLAGS 단일 레이어의 최적화가 1초 미만이라고 보고한다. 장면 생성에서 가장 많은 시간을 차지하는 부분은 외부 채우기, 레이어 내부 채우기, 깊이·법선 추정에 쓰이는 확산 모델의 추론이다.
 
-새 시점 평가는 장면마다 격자 형태로 배치한 시점 9곳의 렌더링을 사용했다. CLIP 점수(CS)는 장면 프롬프트와 렌더링의 의미 정합도를, CLIP 일관성(CC)은 각 뷰와 중앙 뷰의 이미지 임베딩 간 코사인 유사도를 측정한다. CLIP-IQA+와 Q-Align은 이미지 품질, CLIP Aesthetic은 미적 품질 지표다.
+새 시점 평가는 장면마다 격자 형태로 배치한 시점 9곳의 렌더링을 사용했다. [CLIP](/posts/transferable-visual-models-from-natural-language/) 점수(CS)는 장면 프롬프트와 렌더링의 의미 정합도를, CLIP 일관성(CC)은 각 뷰와 중앙 뷰의 이미지 임베딩 간 코사인 유사도를 측정한다. CLIP-IQA+와 Q-Align은 이미지 품질, CLIP Aesthetic은 미적 품질 지표다.
 
 _표 2. 고정 파노라마 경로에서 생성한 장면의 새 시점 렌더링 평가._
 

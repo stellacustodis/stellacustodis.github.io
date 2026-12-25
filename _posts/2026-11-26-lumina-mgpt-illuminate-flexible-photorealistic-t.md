@@ -20,7 +20,7 @@ paper:
 
 Lumina-mGPT는 텍스트와 이미지가 섞인 시퀀스로 사전학습한 트랜스포머를 미세조정해 여러 종횡비의 이미지를 1K급까지 자기회귀(autoregressive) 방식으로 생성한다. 이미지의 크기와 행 경계를 토큰으로 기록하고, 해상도를 단계적으로 높여 더 긴 시퀀스를 학습한다. 이후 같은 모델을 이미지 편집과 밀집 예측에도 적용한다.
 
-초기 자기회귀 이미지 생성 모델인 DALL-E와 CogView는 이미지를 이산 코드로 바꾼 뒤 한 토큰씩 예측했다. 논문은 Parti와 LlamaGen을 별도 텍스트 인코더의 표현을 이미지 토큰 생성에 사용하는 인코더–디코더 계열로 분류한다. Lumina-mGPT는 멀티모달 생성 사전학습(multimodal generative pretraining, mGPT)을 거친 Chameleon의 공개 7B·30B 체크포인트에서 출발한다. 공개 Chameleon에서는 이미지 생성 기능을 사용할 수 없었으며, Lumina-mGPT는 이 가중치에서 고해상도 이미지 생성과 추가 시각 작업을 학습한다.
+초기 자기회귀 이미지 생성 모델인 DALL-E와 [CogView](/posts/cogview-mastering-text-to-image-generation-via-t/)는 이미지를 이산 코드로 바꾼 뒤 한 토큰씩 예측했다. 논문은 Parti와 [LlamaGen](/posts/autoregressive-model-beats-diffusion-llama-for-s/)을 별도 텍스트 인코더의 표현을 이미지 토큰 생성에 사용하는 인코더–디코더 계열로 분류한다. Lumina-mGPT는 멀티모달 생성 사전학습(multimodal generative pretraining, mGPT)을 거친 Chameleon의 공개 7B·30B 체크포인트에서 출발한다. 공개 Chameleon에서는 이미지 생성 기능을 사용할 수 없었으며, Lumina-mGPT는 이 가중치에서 고해상도 이미지 생성과 추가 시각 작업을 학습한다.
 
 논문의 표 1에서 Chameleon은 Lumina-mGPT와 디코더 전용 구조 및 멀티모달 사전학습을 공유한다. OFA와 Unified-IO 계열은 여러 작업을 시퀀스로 처리한 선례다. 표의 기능 표시는 논문 저자들이 비교 대상에 부여한 분류를 따른다.
 
@@ -36,7 +36,7 @@ Lumina-mGPT는 텍스트와 이미지가 섞인 시퀀스로 사전학습한 트
 | Chameleon | 디코더 전용 | ✓ | × | × |
 | Lumina-mGPT | 디코더 전용 | ✓ | ✓ | ✓ |
 
-Chameleon은 텍스트를 바이트 쌍 인코딩(byte pair encoding, BPE)으로 토큰화한다. 이미지는 벡터 양자화 변분 오토인코더(vector-quantized variational autoencoder, VQ-VAE)로 공간 크기를 줄이고, 격자의 각 위치를 고정 코드북의 항목으로 치환한다. 이미지 코드 격자를 펼쳐 텍스트 토큰과 이어 붙이면, 하나의 디코더 전용 트랜스포머가 두 종류의 토큰을 모두 예측할 수 있다.
+Chameleon은 텍스트를 바이트 쌍 인코딩(byte pair encoding, BPE)으로 토큰화한다. 이미지는 벡터 양자화 변분 오토인코더(vector-quantized variational autoencoder, [VQ-VAE](/posts/neural-discrete-representation-learning/))로 공간 크기를 줄이고, 격자의 각 위치를 고정 코드북의 항목으로 치환한다. 이미지 코드 격자를 펼쳐 텍스트 토큰과 이어 붙이면, 하나의 디코더 전용 트랜스포머가 두 종류의 토큰을 모두 예측할 수 있다.
 
 길이 $T$인 혼합 시퀀스 $x$에서 $x_t$는 위치 $t$의 이산 토큰이다. 모델은 앞선 토큰을 문맥으로 삼아 다음 토큰의 조건부 분포를 학습한다.
 
@@ -148,7 +148,7 @@ _그림 5. 인물과 꽃병을 각각 네 개의 시드로 생성한 결과다._
 
 VQ-VAE가 이미지를 압축하면 경계, 머리카락, 글자 같은 고주파 정보가 손실될 수 있다. 저자들은 Chameleon의 VQ-VAE에서 특히 글자와 얼굴을 복원할 때 이 병목이 드러난다고 보고했다.
 
-코드 정제 실험에서는 인코딩한 이미지와 `No edit. <|image|>` 지시를 Lumina-mGPT에 입력한다. 모델이 다시 생성한 이미지 코드를 Chameleon의 VQ 디코더로 복원한다. 직접 복원과 코드 정제 후 복원은 같은 디코더를 사용하므로 두 경로에서 달라지는 것은 디코더에 공급하는 코드 시퀀스다. 그림 9에서는 정제 후 세부 묘사와 글자 표현이 개선됐다. 저자들은 제시한 예시에서 SDXL VAE에 견줄 만한 복원 품질을 보였다고 평가했다.
+코드 정제 실험에서는 인코딩한 이미지와 `No edit. <|image|>` 지시를 Lumina-mGPT에 입력한다. 모델이 다시 생성한 이미지 코드를 Chameleon의 VQ 디코더로 복원한다. 직접 복원과 코드 정제 후 복원은 같은 디코더를 사용하므로 두 경로에서 달라지는 것은 디코더에 공급하는 코드 시퀀스다. 그림 9에서는 정제 후 세부 묘사와 글자 표현이 개선됐다. 저자들은 제시한 예시에서 [SDXL](/posts/sdxl-improving-latent-diffusion-models-for-high/) VAE에 견줄 만한 복원 품질을 보였다고 평가했다.
 
 ![원본과 Chameleon VQ-VAE 직접 복원, 코드 정제 후 복원, SDXL VAE 복원의 비교](/assets/img/posts/lumina-mgpt-illuminate-flexible-photorealistic-t/figure9.jpg){: w="700" }
 _그림 9. 위에서부터 원본, VQ-VAE 직접 복원, 코드 정제 후 복원, SDXL VAE 복원이다._

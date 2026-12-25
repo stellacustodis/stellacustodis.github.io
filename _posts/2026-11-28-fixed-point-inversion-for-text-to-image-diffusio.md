@@ -19,7 +19,7 @@ paper:
 
 이미지 반전(image inversion)은 입력 이미지와 이를 설명하는 프롬프트 $p$로부터, 같은 프롬프트로 디노이징했을 때 입력을 복원하는 노이즈 시드를 찾는 문제다. $z_0$을 입력 이미지의 잠재 표현, $z_T$를 찾으려는 시드로 두면, 디노이징은 $z_t$에서 $z_{t-1}$로 진행한다. 반전은 알려진 $z_{t-1}$을 만들어 낼 $z_t\in\mathbb R^D$를 찾는 계산을 $t=1$부터 $T$까지 수행한다.
 
-DDIM의 식 (2)에서 $\epsilon_\theta(z_t,t,p)$는 제거할 노이즈를 예측한다. 논문의 표기에서 $\alpha_t=1-\beta_t$이고, 스케줄 함수 $\psi(\alpha)=\sqrt{1/\alpha-1}$의 두 시점 간 차이는 $\Delta\psi(\alpha_t)=\psi(\alpha_t)-\psi(\alpha_{t-1})$다.
+[DDIM](/posts/ddim/)의 식 (2)에서 $\epsilon_\theta(z_t,t,p)$는 제거할 노이즈를 예측한다. 논문의 표기에서 $\alpha_t=1-\beta_t$이고, 스케줄 함수 $\psi(\alpha)=\sqrt{1/\alpha-1}$의 두 시점 간 차이는 $\Delta\psi(\alpha_t)=\psi(\alpha_t)-\psi(\alpha_{t-1})$다.
 
 $$
 z_{t-1}
@@ -143,7 +143,7 @@ COCO 이미지·캡션 5,000쌍을 사용한 그림 C1에서 SDXL-Turbo와 Flux.
 
 ## COCO 복원에서 네트워크 평가 횟수와 GPU 메모리
 
-주요 실험은 A100 한 장에서 SD2.1을 50스텝, SDXL-Turbo와 Flux.1-schnell을 각각 4스텝으로 설정했다. 복원 평가에서는 MS-COCO 2017 검증 이미지 5,000장의 첫 번째 캡션으로 시드를 찾고, 같은 캡션으로 디노이징한 이미지의 PSNR을 측정했다. 그림 4의 SDXL-Turbo와 Flux.1 비교에서 GNRI는 가장 높은 PSNR을 기록했고, 저자들이 VAE 복원 상한으로 제시한 기준선에 가까웠다. 두 모델 모두 GNRI의 반전·복원 시간은 ReNoise와 ExactDPM보다 짧았고, DDIM의 점은 GNRI보다 시간 축에서 왼쪽에 있다.
+주요 실험은 A100 한 장에서 SD2.1을 50스텝, SDXL-Turbo와 Flux.1-schnell을 각각 4스텝으로 설정했다. 복원 평가에서는 MS-COCO 2017 검증 이미지 5,000장의 첫 번째 캡션으로 시드를 찾고, 같은 캡션으로 디노이징한 이미지의 PSNR을 측정했다. 그림 4의 SDXL-Turbo와 Flux.1 비교에서 GNRI는 가장 높은 PSNR을 기록했고, 저자들이 [VAE](/posts/auto-encoding-variational-bayes/) 복원 상한으로 제시한 기준선에 가까웠다. 두 모델 모두 GNRI의 반전·복원 시간은 ReNoise와 ExactDPM보다 짧았고, DDIM의 점은 GNRI보다 시간 축에서 왼쪽에 있다.
 
 ![COCO 이미지 복원 예시와 모델별 PSNR 및 반전·복원 시간 비교](/assets/img/posts/fixed-point-inversion-for-text-to-image-diffusio/figure4.jpg){: w="800" }
 _그림 4. 왼쪽은 복원 예시, 오른쪽은 모델별 복원 PSNR과 반전·복원 시간이다. 점선은 VAE 복원 기준선이다._
@@ -157,7 +157,7 @@ _그림 4. 왼쪽은 복원 예시, 오른쪽은 모델별 복원 PSNR과 반전
 | TurboEdit | 22 | 8 |
 | GNRI | 23.9 | 6 |
 
-같은 모델과 검증 세트에서 확률적 DDPM 반전인 EditFriendly는 스텝마다 추가 노이즈를 저장한다. 표 H2에서는 EditFriendly가 더 높은 복원 PSNR을 얻고, GNRI는 더 짧은 시간에 반전을 마친다.
+같은 모델과 검증 세트에서 확률적 [DDPM](/posts/ddpm/) 반전인 EditFriendly는 스텝마다 추가 노이즈를 저장한다. 표 H2에서는 EditFriendly가 더 높은 복원 PSNR을 얻고, GNRI는 더 짧은 시간에 반전을 마친다.
 
 | 방법 | 복원 PSNR ↑ | 반전 (초) ↓ |
 | --- | ---: | ---: |
@@ -174,7 +174,7 @@ _그림 4. 왼쪽은 복원 예시, 오른쪽은 모델별 복원 PSNR과 반전
 
 ## PIE-Bench에서 배경을 보존하며 프롬프트 바꾸기
 
-논문은 반복 기반 반전법의 편집에 Prompt-to-Prompt를 사용했다. 그림 5의 MS-COCO 이미지 100장 평가에서는 구조 보존을 LPIPS로, 대상 프롬프트와의 일치도를 CLIP 점수로 측정했다. 정성 비교의 첫 사례에서 GNRI는 표지판의 글자를 유지하면서 고양이를 개로 바꿨다.
+논문은 반복 기반 반전법의 편집에 [Prompt-to-Prompt](/posts/prompt-to-prompt-image-editing-with-cross-attent/)를 사용했다. 그림 5의 MS-COCO 이미지 100장 평가에서는 구조 보존을 LPIPS로, 대상 프롬프트와의 일치도를 [CLIP](/posts/transferable-visual-models-from-natural-language/) 점수로 측정했다. 정성 비교의 첫 사례에서 GNRI는 표지판의 글자를 유지하면서 고양이를 개로 바꿨다.
 
 ![실제 이미지에서 프롬프트에 따른 편집 결과와 LPIPS 및 CLIP 점수 비교](/assets/img/posts/fixed-point-inversion-for-text-to-image-diffusio/figure5.jpg){: w="800" }
 _그림 5. 왼쪽은 실제 이미지의 편집 예시, 오른쪽은 원본 구조 보존과 대상 프롬프트 일치도 비교다._

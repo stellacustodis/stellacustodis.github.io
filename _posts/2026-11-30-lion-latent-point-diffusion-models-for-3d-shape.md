@@ -17,11 +17,11 @@ paper:
 
 ## 3D 점군의 형상 편집과 메시 출력
 
-3D 점군(point cloud)의 전체 윤곽을 유지하면서 날개나 다리 같은 세부 구조를 바꾸는 것은 형상 편집의 한 예다. LION은 계층형 변분 오토인코더(variational autoencoder, VAE)로 점군을 전역 형상 벡터와 점 구조를 유지한 잠재 표현으로 인코딩하고, 두 표현의 분포를 계층형 확산 모델로 학습한다. 디코더에서 점군을 얻은 뒤에는 표면 복원 모델을 연결해 메시(mesh)를 만들 수 있다.
+3D 점군(point cloud)의 전체 윤곽을 유지하면서 날개나 다리 같은 세부 구조를 바꾸는 것은 형상 편집의 한 예다. LION은 계층형 변분 오토인코더(variational autoencoder, [VAE](/posts/auto-encoding-variational-bayes/))로 점군을 전역 형상 벡터와 점 구조를 유지한 잠재 표현으로 인코딩하고, 두 표현의 분포를 계층형 확산 모델로 학습한다. 디코더에서 점군을 얻은 뒤에는 표면 복원 모델을 연결해 메시(mesh)를 만들 수 있다.
 
 ## 좌표와 특징을 함께 담는 계층형 점군 VAE
 
-Point-Voxel Diffusion(PVD)은 원래 점군에 직접 잡음을 더하고 제거한다. Diffusion Probabilistic Models for 3D Point Cloud Generation(DPM)은 전역 형상 잠재 변수의 분포를 정규화 흐름(normalizing flow)으로 모델링하고, 이 변수를 조건으로 원래 점군에서 점 단위 확산을 수행한다. LION은 이미지 잠재 확산의 접근을 3D에 적용해 전역 형상과 잠재 점의 확산을 모두 잠재 공간에서 수행한다. 잠재 표현에 점 구조를 유지하면 점군에 적용하던 확산과 잡음 제거를 잠재 공간에서도 수행할 수 있고, 기존 점군 처리 아키텍처를 활용할 수 있다.
+[Point-Voxel Diffusion](/posts/3d-shape-generation-and-completion-through-point/)(PVD)은 원래 점군에 직접 잡음을 더하고 제거한다. Diffusion Probabilistic Models for 3D Point Cloud Generation(DPM)은 전역 형상 잠재 변수의 분포를 정규화 흐름(normalizing flow)으로 모델링하고, 이 변수를 조건으로 원래 점군에서 점 단위 확산을 수행한다. LION은 이미지 잠재 확산의 접근을 3D에 적용해 전역 형상과 잠재 점의 확산을 모두 잠재 공간에서 수행한다. 잠재 표현에 점 구조를 유지하면 점군에 적용하던 확산과 잡음 제거를 잠재 공간에서도 수행할 수 있고, 기존 점군 처리 아키텍처를 활용할 수 있다.
 
 입력 $x\in\mathbb R^{3\times N}$의 열은 각각 $xyz$ 좌표를 가진 점이다. 첫 인코더는 형상 전체를 요약하는 벡터 $z_0\in\mathbb R^{D_z}$의 사후분포 $q_\phi(z_0\mid x)$를 예측한다. 여기서 뽑은 $z_0$과 입력 $x$를 받은 둘째 인코더는 $q_\phi(h_0\mid x,z_0)$를 예측한다. $h_0\in\mathbb R^{(3+D_h)\times N}$은 $N$개의 잠재 점으로 구성되며, 각 열에 좌표 세 개와 잠재 특징 $D_h$개가 들어간다. 두 사후분포는 인코더가 평균과 분산을 예측하는 성분별 독립 가우스 분포다.
 
@@ -68,7 +68,7 @@ $$
 
 식 (6)은 $z_t$에 섞인 잡음을 예측한다. 식 (7)은 $h_t$에 섞인 잡음을 예측하며, 조건으로 **잡음이 섞이기 전의 $z_0$**를 받는다. $h_0$도 이 $z_0$에 조건화된 사후분포에서 뽑으므로, 학습 중에는 동일한 전역 코드가 잠재 점의 인코딩과 잡음 예측에 모두 쓰인다.
 
-점군 인코더와 디코더, 잠재 점 DDM에는 PVD에서 사용한 Point-Voxel CNN(PVCNN)을 채택했다. 전역 코드 조건은 PVCNN 층의 적응형 그룹 정규화(adaptive Group Normalization)로 주입한다. 전역 벡터 DDM은 완전연결 층을 $1\times1$ 합성곱으로 구현한 ResNet이다. 두 DDM은 혼합 스코어 매개변수화(mixed score parametrization)를 사용한다. 해석적으로 구할 수 있는 표준 가우스 스코어를 기준으로 두고, 학습 모델이 잠재 분포의 스코어를 추정하는 데 필요한 잔차를 예측한다.
+점군 인코더와 디코더, 잠재 점 DDM에는 PVD에서 사용한 Point-Voxel CNN([PVCNN](/posts/point-voxel-cnn-for-efficient-3d-deep-learning/))을 채택했다. 전역 코드 조건은 PVCNN 층의 적응형 그룹 정규화(adaptive Group Normalization)로 주입한다. 전역 벡터 DDM은 완전연결 층을 $1\times1$ 합성곱으로 구현한 [ResNet](/posts/deep-residual-learning/)이다. 두 DDM은 혼합 스코어 매개변수화(mixed score parametrization)를 사용한다. 해석적으로 구할 수 있는 표준 가우스 스코어를 기준으로 두고, 학습 모델이 잠재 분포의 스코어를 추정하는 데 필요한 잔차를 예측한다.
 
 ## 전역 코드에 조건화된 잠재 점 샘플링
 
@@ -100,7 +100,7 @@ x ← decode(h_0, z_0)
 
 ## 세 가지 ShapeNet 전처리 조건에서의 1-NNA
 
-단일 클래스 실험에서는 ShapeNet의 비행기, 의자, 자동차에 대해 클래스별 모델을 학습했다. PointFlow 분할에서는 학습·테스트 데이터를 데이터셋 전체 기준으로 $[-1,1]$에 정규화한 설정과 형상별로 같은 구간에 정규화한 설정을 따로 평가했다. 전역 정규화 설정의 생성 예시는 형상당 2,048점을 사용한다. ShapeNet-vol도 형상별로 정규화하며, 별도 분할과 전처리를 사용한다. 이 데이터는 SAP의 체적 지도 학습에 필요한 부호 거리장(signed distance field, SDF)을 제공한다.
+단일 클래스 실험에서는 [ShapeNet](/posts/shapenet-an-information-rich-3d-model-repository/)의 비행기, 의자, 자동차에 대해 클래스별 모델을 학습했다. [PointFlow](/posts/pointflow-3d-point-cloud-generation-with-continu/) 분할에서는 학습·테스트 데이터를 데이터셋 전체 기준으로 $[-1,1]$에 정규화한 설정과 형상별로 같은 구간에 정규화한 설정을 따로 평가했다. 전역 정규화 설정의 생성 예시는 형상당 2,048점을 사용한다. ShapeNet-vol도 형상별로 정규화하며, 별도 분할과 전처리를 사용한다. 이 데이터는 SAP의 체적 지도 학습에 필요한 부호 거리장(signed distance field, SDF)을 제공한다.
 
 주 지표인 1-최근접 이웃 정확도(1-NNA)는 생성 집합과 검증 집합의 점군이 최근접 이웃 기준으로 얼마나 구분되는지 측정한다. CD(Chamfer distance)와 EMD(earth mover distance)는 이웃을 찾을 때 사용한 점군 간 거리다. 표의 각 값은 해당 거리로 계산한 점군의 1-NNA다. 원문 표 1~3에서 거리와 클래스별로 가장 낮은 비교 모델의 값과 LION의 값을 뽑았다.
 
@@ -120,7 +120,7 @@ x ← decode(h_0, z_0)
 
 ## 클래스 조건 없이 학습한 13개·55개 범주
 
-ShapeNet-vol의 13개 클래스를 합쳐 클래스 레이블 없이 단일 모델을 학습했을 때도 LION은 원문 표 4의 두 열에서 가장 낮은 1-NNA를 기록했다. 비교 모델 중 최저값은 CD 기준으로 ShapeGF, EMD 기준으로 PVD에 해당한다.
+ShapeNet-vol의 13개 클래스를 합쳐 클래스 레이블 없이 단일 모델을 학습했을 때도 LION은 원문 표 4의 두 열에서 가장 낮은 1-NNA를 기록했다. 비교 모델 중 최저값은 CD 기준으로 [ShapeGF](/posts/gradient-fields-for-shape-generation/), EMD 기준으로 PVD에 해당한다.
 
 | 모델 | CD 기준 1-NNA | EMD 기준 1-NNA |
 |---|---:|---:|
@@ -160,7 +160,7 @@ _그림 10. 왼쪽부터 머그, 병, 동물의 생성 사례다. 위는 생성 
 
 ## CLIP 조건부 형상 생성과 Text2Mesh 표면 스타일링
 
-렌더링 이미지의 CLIP 임베딩을 조건으로 잠재 DDM을 학습한 확장에서는 텍스트 프롬프트를 바탕으로 의자나 자동차의 형상을 생성하거나, 단일 RGB 이미지에 부합하는 3D 형상을 생성한다. Text2Mesh 실험에서는 이미 생성된 LION 메시를 입력으로 받아 렌더링 결과가 텍스트 프롬프트와 맞도록 텍스처를 만들고 메시를 다듬는다.
+렌더링 이미지의 [CLIP](/posts/transferable-visual-models-from-natural-language/) 임베딩을 조건으로 잠재 DDM을 학습한 확장에서는 텍스트 프롬프트를 바탕으로 의자나 자동차의 형상을 생성하거나, 단일 RGB 이미지에 부합하는 3D 형상을 생성한다. Text2Mesh 실험에서는 이미 생성된 LION 메시를 입력으로 받아 렌더링 결과가 텍스트 프롬프트와 맞도록 텍스처를 만들고 메시를 다듬는다.
 
 ![LION 메시를 텍스트 프롬프트에 따라 스타일링한 Text2Mesh 결과](/assets/img/posts/lion-latent-point-diffusion-models-for-3d-shape/figure14.png){: w="800" }
 _그림 14. 위는 스타일링한 메시를 렌더링한 결과이며, 아래는 각 입력 프롬프트다._

@@ -19,7 +19,7 @@ paper:
 
 포인트 클라우드(point cloud)에서는 중심점으로부터 비슷한 거리에 있는 이웃도 서로 다른 물체 부위에 속할 수 있다. 적응형 그래프 합성곱(Adaptive Graph Convolution, AdaptConv)은 중심점과 각 이웃의 특징을 바탕으로 간선마다 커널을 생성한다. 논문은 이 연산을 물체 분류, 물체 부위 분할, 실내 장면 분할에 적용한다.
 
-복셀화(voxelization)는 불규칙한 점들을 격자로 옮겨 기존 합성곱을 적용할 수 있게 하지만, 메모리 비용이 커지고 세밀한 형상 정보가 손실될 수 있다. PointNet은 점별 다층 퍼셉트론(multilayer perceptron, MLP)과 대칭 집계 함수로 점 집합을 직접 처리한다. PointNet++는 이 연산을 국소 영역에 계층적으로 적용한다. DGCNN은 특징 공간에서 가까운 점을 이웃으로 연결하고 EdgeConv로 간선 특징을 계산한다.
+복셀화(voxelization)는 불규칙한 점들을 격자로 옮겨 기존 합성곱을 적용할 수 있게 하지만, 메모리 비용이 커지고 세밀한 형상 정보가 손실될 수 있다. [PointNet](/posts/pointnet-deep-learning-on-point-sets-for-3d-clas/)은 점별 다층 퍼셉트론(multilayer perceptron, MLP)과 대칭 집계 함수로 점 집합을 직접 처리한다. [PointNet++](/posts/pointnet-deep-hierarchical-feature-learning-on-p/)는 이 연산을 국소 영역에 계층적으로 적용한다. [DGCNN](/posts/dynamic-graph-cnn-for-learning-on-point-clouds/)은 특징 공간에서 가까운 점을 이웃으로 연결하고 EdgeConv로 간선 특징을 계산한다.
 
 표준 그래프 합성곱은 여러 간선에 같은 가중치 함수를 적용한다. 이 논문에서 비교하는 어텐션(attention) 방식은 공유 커널로 얻은 응답에 이웃별 또는 채널별 가중치를 준다. AdaptConv에서는 중심점과 이웃점의 현재 특징이 좌표 내적에 들어갈 계수를 결정한다. 논문에서 소개한 좌표 기반 동적 커널은 공간 좌표로 가중치 함수를 구성하며, AdaptConv의 커널 생성에는 학습된 특징이 쓰인다.
 
@@ -112,7 +112,7 @@ ShapeNetPart의 물체는 16개 범주에 속하며 전체 부위 라벨은 50�
 | KPConv | 85.1 | 86.4 |
 | AdaptConv | 83.4 | 86.4 |
 
-AdaptConv와 KPConv의 인스턴스 평균은 같고, 범주별 평균에서는 KPConv가 1.7%p 높다. 이어폰의 IoU는 AdaptConv가 80.9%, KPConv가 77.8%이고, 로켓은 AdaptConv가 61.0%, KPConv가 69.0%다.
+AdaptConv와 [KPConv](/posts/kpconv-flexible-and-deformable-convolution-for-p/)의 인스턴스 평균은 같고, 범주별 평균에서는 KPConv가 1.7%p 높다. 이어폰의 IoU는 AdaptConv가 80.9%, KPConv가 77.8%이고, 로켓은 AdaptConv가 61.0%, KPConv가 69.0%다.
 
 논문은 분할 모델이 학습한 표현을 보기 위해 비행기의 서로 다른 부위에 속한 두 점을 기준으로 잡는다. 두 점은 좌표 공간에서 가깝지만, 중간층에서는 기준점이 속한 부위에 따라 특징이 가까운 영역이 달라진다. 그림 6의 둘째 행에서는 공간적으로 떨어진 날개 위의 점들이 특징 공간에서 가까워지는 사례도 볼 수 있다.
 

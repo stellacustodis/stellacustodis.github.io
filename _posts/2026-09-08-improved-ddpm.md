@@ -16,7 +16,7 @@ paper:
   code: "https://github.com/openai/improved-diffusion"
 ---
 
-이 논문은 기존 DDPM의 낮은 로그 가능도(log-likelihood), 비효율적인 노이즈 스케줄, 수백 번에 이르는 샘플링 순전파 문제를 함께 다룬다. 핵심은 역과정 분산을 안정적인 범위에서 학습하고, 코사인 노이즈 스케줄과 하이브리드 목적함수를 사용하며, 단축된 시간축에 맞춰 분산을 다시 계산하는 것이다. 그 결과 샘플 품질을 유지하면서 경쟁력 있는 NLL을 얻고, 샘플링을 약 50~100스텝 수준으로 줄일 수 있음을 보인다.
+이 논문은 기존 [DDPM](/posts/ddpm/)의 낮은 로그 가능도(log-likelihood), 비효율적인 노이즈 스케줄, 수백 번에 이르는 샘플링 순전파 문제를 함께 다룬다. 핵심은 역과정 분산을 안정적인 범위에서 학습하고, 코사인 노이즈 스케줄과 하이브리드 목적함수를 사용하며, 단축된 시간축에 맞춰 분산을 다시 계산하는 것이다. 그 결과 샘플 품질을 유지하면서 경쟁력 있는 NLL을 얻고, 샘플링을 약 50~100스텝 수준으로 줄일 수 있음을 보인다.
 
 ## 낮은 NLL과 수백 번의 순차 순전파
 
@@ -24,7 +24,7 @@ paper:
 
 Ho et al. (2020)의 DDPM은 CIFAR-10과 LSUN에서 높은 품질의 이미지를 생성했지만 세 가지 문제가 남아 있었다.
 
-첫째, 샘플 품질과 로그 가능도가 같은 방향으로 움직이지 않았다. 고품질 이미지를 생성할 수는 있었지만, 자기회귀 모델이나 VAE에 필적하는 로그 가능도를 달성하지 못했다. 생성된 일부 이미지가 좋아 보이는 것과 데이터 분포의 여러 모드를 폭넓게 포착하는 것은 다른 문제다. 이 간극 때문에 기존 DDPM이 분포 전체를 얼마나 잘 모델링하는지 판단하기 어려웠다.
+첫째, 샘플 품질과 로그 가능도가 같은 방향으로 움직이지 않았다. 고품질 이미지를 생성할 수는 있었지만, 자기회귀 모델이나 [VAE](/posts/auto-encoding-variational-bayes/)에 필적하는 로그 가능도를 달성하지 못했다. 생성된 일부 이미지가 좋아 보이는 것과 데이터 분포의 여러 모드를 폭넓게 포착하는 것은 다른 문제다. 이 간극 때문에 기존 DDPM이 분포 전체를 얼마나 잘 모델링하는지 판단하기 어려웠다.
 
 둘째, 다양성이 높은 ImageNet 같은 데이터셋으로 잘 확장되는지 충분히 검증되지 않았다. CIFAR-10과 같은 작은 이미지에서 성공한 설계가 더 복잡한 분포에서도 그대로 통한다는 보장은 없다. 이 논문은 무조건부 및 클래스 조건부 ImageNet $64\times64$ 실험을 통해 이 부분을 확인한다.
 
@@ -606,7 +606,7 @@ CIFAR-10에서도 $T=1000$에서 4000으로 늘리면 선형 $L_{\text{simple}}$
 | DDPM (cont flow) | - | 3.10 |
 | Improved DDPM | 3.53 | 2.94 |
 
-Improved DDPM은 기존 DDPM의 ImageNet NLL 3.77을 3.53으로, CIFAR NLL 3.70을 2.94로 개선한다. CIFAR-10에서는 NVAE 2.91, Very Deep VAE 2.87, PixelSNAIL 2.85, Sparse Transformer 2.80보다는 높지만 Flow++ 3.08, PixelCNN 3.14, 기존 DDPM 및 연속 흐름 DDPM 3.10보다 낮다.
+Improved DDPM은 기존 DDPM의 ImageNet NLL 3.77을 3.53으로, CIFAR NLL 3.70을 2.94로 개선한다. CIFAR-10에서는 NVAE 2.91, Very Deep VAE 2.87, [PixelSNAIL](/posts/pixelsnail-an-improved-autoregressive-generative/) 2.85, Sparse Transformer 2.80보다는 높지만 [Flow++](/posts/flow-improving-flow-based-generative-models-with/) 3.08, PixelCNN 3.14, 기존 DDPM 및 연속 흐름 DDPM 3.10보다 낮다.
 
 ImageNet에서는 Glow 3.81과 Flow++ 3.69보다 낮고 PixelCNN 3.57과도 경쟁할 수 있는 3.53을 기록한다. SPN, Very Deep VAE, PixelSNAIL도 3.52로 비슷한 범위다. 그러나 Image Transformer 3.48, Sparse Transformer 3.44, Routing Transformer 3.43에는 미치지 못한다. 따라서 “모든 가능도 모델보다 우수하다”가 아니라, 합성곱 기반의 강한 모델들과 경쟁 가능한 수준으로 DDPM의 가능도를 끌어올렸다는 해석이 맞다.
 
@@ -633,7 +633,7 @@ small 모델은 FID 6.92와 precision 0.77로 BigGAN-deep보다 불리하지만 
 ![샘플링 스텝 수에 따른 모델별 FID](/assets/img/posts/improved-ddpm/figure8.png){: w="700" }
 _그림 3. 학습된 분산을 사용하는 하이브리드 모델은 시간축을 크게 줄여도 품질 저하가 완만하지만, 고정 분산 모델은 스텝 감소에 더 민감하다._
 
-다만 50스텝 미만의 매우 짧은 구간에서는 DDIM이 $L_{\text{hybrid}}$ 모델보다 더 나은 샘플 품질을 보인다. 따라서 학습된 분산이 모든 스텝 예산에서 최선이라는 결론은 지원되지 않는다. 이 논문의 강점은 약 50~100스텝 구간까지 기존 확산 샘플링을 크게 단축했다는 데 있다.
+다만 50스텝 미만의 매우 짧은 구간에서는 [DDIM](/posts/ddim/)이 $L_{\text{hybrid}}$ 모델보다 더 나은 샘플 품질을 보인다. 따라서 학습된 분산이 모든 스텝 예산에서 최선이라는 결론은 지원되지 않는다. 이 논문의 강점은 약 50~100스텝 구간까지 기존 확산 샘플링을 크게 단축했다는 데 있다.
 
 ## 계산량에 따른 스케일링
 

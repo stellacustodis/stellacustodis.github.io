@@ -341,7 +341,6 @@ Figure 2는 타임스텝 $t=45,35,25$에서 Encoder Block 1, Encoder Block 3, Bo
 보틀넥의 MSE는 0.03, LPIPS는 0.10으로 세 레이어 중 가장 낮다. Encoder Block 1의 MSE는 0.38, LPIPS는 1.88이고, Encoder Block 3은 각각 0.19와 0.83이다. 한 타임스텝의 특징을 이후 과정에 재사용하려면 시간에 따라 비교적 안정적인 정보를 담아야 한다. 저수준 특징은 시간별 역할 차이 때문에 대체 시 재구성 오차가 커지지만, 보틀넥은 높은 수준의 구조를 유지하면서 반복 사용될 수 있다.
 
 ![U-Net 레이어별 특징 대체에 따른 재구성 오차 비교](/assets/img/posts/drag-your-noise/figure3.png){: w="800" }
-
 _그림 1. 타임스텝 35의 특징을 이후 디노이징 과정에 대체했을 때의 재구성 오차다. 보틀넥 특징이 두 Encoder 특징보다 MSE와 LPIPS 모두 낮다._
 
 ### 최적화 효율
@@ -370,7 +369,6 @@ GAN 기반 방법과의 비교에서는 1차원 잠재 공간이 전역 내용 �
 Figure 5는 얼굴, 비행체, 로봇의 드래그 사례를 나란히 비교한다. DragNoise는 각 사례에서 드래그 지시에 맞는 국소 편집을 수행하면서, 비교 방법에서 보이는 전역적 왜곡이나 흐림을 줄이는 결과를 제시한다.
 
 ![여러 드래그 사례에서의 포인트 기반 편집 방법 비교](/assets/img/posts/drag-your-noise/figure5.jpg){: w="800" }
-
 _그림 2. 얼굴·비행체·로봇 이미지의 드래그 결과를 Input, DragNoise, DragGAN, FreeDrag, DragDiffusion 순으로 비교한다._
 
 DragDiffusion과 비교하면 확산 기반 공간 편집의 차이가 더 직접적으로 나타난다. DragDiffusion은 2차원 잠재 맵을 사용하기 때문에 GAN 기반 방법보다 국소 편집은 개선되지만, 의미 정보가 충분히 분리되어 있지 않아 주변 의미가 바뀌는 문제가 발생할 수 있다. 긴 역전파 경로에 따른 그래디언트 소실은 앵커가 충분히 이동하지 못하는 언더드래깅과도 연결된다.
@@ -378,7 +376,6 @@ DragDiffusion과 비교하면 확산 기반 공간 편집의 차이가 더 직�
 Figure 6은 동물, 음식, 인물, 가구, 장난감 등 다양한 입력에서 DragNoise와 DragDiffusion을 비교한다. 논문은 DragNoise가 앵커 주변의 구조를 이동시키면서 다른 의미 콘텐츠를 유지하는 결과를 제시한다.
 
 ![다양한 이미지에서 DragNoise와 DragDiffusion의 포인트 편집 비교](/assets/img/posts/drag-your-noise/figure6.jpg){: w="700" }
-
 _그림 3. 각 행의 입력 이미지와 포인트 지시에 대해 DragNoise 및 DragDiffusion의 결과를 비교한다._
 
 ### 다중 포인트 편집

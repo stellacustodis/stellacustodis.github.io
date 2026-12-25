@@ -19,7 +19,7 @@ paper:
 
 MS-Diffusion은 여러 참조 이미지의 피사체를 한 장면에 배치하는 제로샷 이미지 개인화(zero-shot image personalization) 방법이다. 프롬프트와 함께 피사체마다 참조 이미지, 개체명, 생성 이미지에서의 목표 바운딩 박스(bounding box)를 입력으로 받는다. 추가한 이미지 조건 모듈을 학습할 때는 기본 확산 모델의 가중치를 고정한다. 추론에서는 새 피사체마다 별도의 미세조정 없이 참조 이미지로 외형을 지정한다.
 
-DreamBooth와 Textual Inversion은 개별 피사체의 시각 개념을 텍스트 식별자와 연결하기 위해 피사체별 최적화를 수행한다. IP-Adapter는 참조 이미지를 별도의 어텐션 조건으로 투영해 추론 시 새 피사체를 지정할 수 있게 했다. 논문의 표 1에서 λ-ECLIPSE와 SSR-Encoder는 여러 피사체를 함께 참조하며, MS-Diffusion은 여기에 피사체별 목표 영역을 입력받는 기능을 더한다.
+[DreamBooth](/posts/dreambooth/)와 [Textual Inversion](/posts/image-is-worth-one-word-personalizing-text-to-im/)은 개별 피사체의 시각 개념을 텍스트 식별자와 연결하기 위해 피사체별 최적화를 수행한다. IP-Adapter는 참조 이미지를 별도의 어텐션 조건으로 투영해 추론 시 새 피사체를 지정할 수 있게 했다. 논문의 표 1에서 λ-ECLIPSE와 SSR-Encoder는 여러 피사체를 함께 참조하며, MS-Diffusion은 여기에 피사체별 목표 영역을 입력받는 기능을 더한다.
 
 그림 2의 개와 고양이 예시에서 저자들은 세 가지 실패를 구분한다. 피사체 누락(subject neglect)은 요청한 피사체가 빠지는 경우다. 피사체 과잉 제어(subject overcontrol)는 참조 이미지 조건이 배경처럼 피사체 밖의 영역에까지 영향을 주어 프롬프트를 따르기 어려워지는 경우다. 피사체 간 충돌(subject-subject conflict)은 여러 참조의 특징이 섞여 각 피사체의 외형이 흐려지는 경우다. 텍스트 교차 어텐션(cross-attention)을 조정하면 장면 배치를 통해 이미지 조건에 간접적으로 영향을 줄 수 있다. MS-Diffusion은 이미지 교차 어텐션에 상자 마스크를 적용해 각 참조가 작용하는 영역을 직접 제한한다.
 
@@ -37,7 +37,7 @@ _그림 7. 참조 프레임에서 분리한 모자, 셔츠, 청바지를 목표 
 
 ## SDXL의 노이즈 예측에 이미지 조건을 더한다
 
-목표 이미지를 변분 오토인코더(variational autoencoder, VAE)로 부호화한 잠재 표현을 $z$, 시점 $t$에서 노이즈가 섞인 표현을 $z_t$로 둔다. $c_t$는 프롬프트의 텍스트 조건이고 $c_i$는 참조 이미지에서 만든 시각 조건이다. 식 (1)의 $c$는 기대값에 포함되는 조건을 가리킨다. $t$는 정해진 범위에서 균일하게 뽑고, 주입하는 노이즈는 $\epsilon\sim\mathcal N(0,I)$를 따른다. 논문은 이 목적함수를 SDXL에 적용하며, 식에서는 SDXL의 추가 조건을 생략한다.
+목표 이미지를 변분 오토인코더(variational autoencoder, [VAE](/posts/auto-encoding-variational-bayes/))로 부호화한 잠재 표현을 $z$, 시점 $t$에서 노이즈가 섞인 표현을 $z_t$로 둔다. $c_t$는 프롬프트의 텍스트 조건이고 $c_i$는 참조 이미지에서 만든 시각 조건이다. 식 (1)의 $c$는 기대값에 포함되는 조건을 가리킨다. $t$는 정해진 범위에서 균일하게 뽑고, 주입하는 노이즈는 $\epsilon\sim\mathcal N(0,I)$를 따른다. 논문은 이 목적함수를 [SDXL](/posts/sdxl-improving-latent-diffusion-models-for-high/)에 적용하며, 식에서는 SDXL의 추가 조건을 생략한다.
 
 $$
 \mathcal L_{\mathrm{IP}}
@@ -126,7 +126,7 @@ $$
 
 단일 피사체 평가는 30개 피사체와 25개 프롬프트를 포함하는 DreamBench에서 진행했고, 입력 상자는 `[0.25, 0.25, 0.75, 0.75]`로 고정했다. 다중 피사체 평가용 MS-Bench는 40개 피사체에서 만든 1,148개 조합과 4,488개 평가 샘플을 포함한다. 두세 피사체의 병렬 배치, 착용, 배경 결합 등을 13개 유형으로 구성하고 유형별 프롬프트와 상자를 정했다. 예를 들어 생물과 몸통에 입는 옷을 결합하는 유형은 두 피사체에 같은 상자를 쓰며, 생물과 배경 장면을 결합하는 유형은 장면 상자에 화면 전체를 지정한다.
 
-CLIP-I와 DINO는 생성 결과와 참조 이미지의 코사인 유사도를 각각 CLIP과 DINO 표현 공간에서 측정한다. CLIP-T는 생성 결과와 프롬프트의 CLIP 코사인 유사도다. MS-Bench에서는 평균 이미지 유사도가 개별 피사체의 누락을 가릴 수 있어, 피사체별 DINO 유사도를 곱한 M-DINO도 보고한다.
+CLIP-I와 DINO는 생성 결과와 참조 이미지의 코사인 유사도를 각각 [CLIP](/posts/transferable-visual-models-from-natural-language/)과 DINO 표현 공간에서 측정한다. CLIP-T는 생성 결과와 프롬프트의 CLIP 코사인 유사도다. MS-Bench에서는 평균 이미지 유사도가 개별 피사체의 누락을 가릴 수 있어, 피사체별 DINO 유사도를 곱한 M-DINO도 보고한다.
 
 | 모델 | DreamBench CLIP-I | DreamBench DINO | DreamBench CLIP-T | MS-Bench CLIP-I | MS-Bench DINO | MS-Bench M-DINO | MS-Bench CLIP-T |
 |---|---:|---:|---:|---:|---:|---:|---:|

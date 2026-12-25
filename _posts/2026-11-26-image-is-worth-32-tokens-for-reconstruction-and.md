@@ -20,7 +20,7 @@ paper:
 
 TiTok(Transformer-based 1-Dimensional Tokenizer)은 이미지 패치에서 정해진 수의 잠재 벡터를 추출하고, 벡터 양자화(vector quantization, VQ)로 이를 이산 토큰으로 바꾼다. ImageNet-1K의 $256\times256$ 실험에서 TiTok-L-32는 이미지당 32개 토큰으로 256개를 쓰는 MaskGIT-VQGAN과 비슷한 복원 FID(reconstruction FID, rFID)를 얻었다.
 
-VQ-VAE 계열은 인코더로 이미지를 압축하고, 잠재 벡터를 코드북(codebook)의 항목으로 치환한 뒤, 디코더로 이미지를 복원한다. VQGAN은 여기에 적대적 학습을 도입했고, ViT-VQGAN은 오토인코더에 트랜스포머를 적용했다. 두 접근 모두 잠재 표현에 2차원 격자를 유지한다. 다운샘플링 배율이 $f=16$이면 $256\times256$ 이미지는 $16\times16$개의 잠재 위치를 갖는다. 이 구조에서는 인접 영역의 내용이 비슷해도 각 격자 위치에 토큰을 배정한다.
+[VQ-VAE](/posts/neural-discrete-representation-learning/) 계열은 인코더로 이미지를 압축하고, 잠재 벡터를 코드북(codebook)의 항목으로 치환한 뒤, 디코더로 이미지를 복원한다. [VQGAN](/posts/vqgan/)은 여기에 적대적 학습을 도입했고, ViT-VQGAN은 오토인코더에 트랜스포머를 적용했다. 두 접근 모두 잠재 표현에 2차원 격자를 유지한다. 다운샘플링 배율이 $f=16$이면 $256\times256$ 이미지는 $16\times16$개의 잠재 위치를 갖는다. 이 구조에서는 인접 영역의 내용이 비슷해도 각 격자 위치에 토큰을 배정한다.
 
 TiTok의 잠재 슬롯은 객체 검출의 객체 쿼리(object query)와 퍼시버 리샘플러(Perceiver Resampler)처럼 정해진 수의 슬롯에 이미지 정보를 모은다. 이미지 복원에 쓰이는 슬롯은 물체의 종류처럼 추상적인 정보와 함께 픽셀 배치와 세부 묘사에 필요한 정보도 담아야 한다.
 
@@ -39,7 +39,7 @@ $$
 \tag{2}
 $$
 
-TiTok은 패치 임베딩을 시퀀스 $\mathbf{P}\in\mathbb R^{G\times D}$로 펼치고, $K$개의 잠재 슬롯 $\mathbf{L}\in\mathbb R^{K\times D}$를 이어 붙인다. 비전 트랜스포머(Vision Transformer, ViT) 인코더는 결합된 시퀀스를 처리하고, 출력에서 잠재 슬롯에 해당하는 $K$개 벡터만 남긴다. 식 (3)의 $\oplus$는 토큰 축 연결을 뜻하며, $\operatorname{Enc}$ 표기는 이 출력 선택까지 포함한다.
+TiTok은 패치 임베딩을 시퀀스 $\mathbf{P}\in\mathbb R^{G\times D}$로 펼치고, $K$개의 잠재 슬롯 $\mathbf{L}\in\mathbb R^{K\times D}$를 이어 붙인다. 비전 트랜스포머([Vision Transformer](/posts/image-is-worth-16x16-words-transformers-for-imag/), ViT) 인코더는 결합된 시퀀스를 처리하고, 출력에서 잠재 슬롯에 해당하는 $K$개 벡터만 남긴다. 식 (3)의 $\oplus$는 토큰 축 연결을 뜻하며, $\operatorname{Enc}$ 표기는 이 출력 선택까지 포함한다.
 
 $$
 \mathbf{Z}_{1D}=\operatorname{Enc}(\mathbf{P}\oplus\mathbf{L}).
@@ -86,7 +86,7 @@ _그림 3. TiTok 디코더는 양자화된 잠재 슬롯과 출력 격자 크기
 
 ## MaskGIT가 채우는 $K$개의 잠재 위치
 
-MaskGIT의 양방향 트랜스포머(bidirectional transformer)는 한 스텝에서 여러 마스크 위치의 코드 ID를 예측한다.
+[MaskGIT](/posts/maskgit-masked-generative-image-transformer/)의 양방향 트랜스포머(bidirectional transformer)는 한 스텝에서 여러 마스크 위치의 코드 ID를 예측한다.
 
 ```text
 학습
@@ -133,7 +133,7 @@ _그림 7. 각 예시에서 가로로는 잠재 토큰 수를, 세로로는 모�
 
 ## ImageNet의 해상도별 생성 품질과 샘플링 처리량
 
-rFID는 ImageNet 검증 세트의 복원 결과를 평가한다. gFID는 클래스 조건부 생성 샘플 5만 장을 ADM 평가 프로토콜로 평가한다. 두 지표 모두 낮을수록 좋다. 아래 표의 처리량은 디코딩을 포함하며, A100에서 float32로 측정한 초당 샘플 수다. 분류기 없는 가이던스(classifier-free guidance, CFG) 적용 결과가 있는 구성의 처리량은 해당 설정에서 측정했다. ‡ 표시가 붙은 VAE 토크나이저의 학습 데이터는 OpenImages, LAION-Aesthetics, LAION-Humans다.
+rFID는 ImageNet 검증 세트의 복원 결과를 평가한다. gFID는 클래스 조건부 생성 샘플 5만 장을 ADM 평가 프로토콜로 평가한다. 두 지표 모두 낮을수록 좋다. 아래 표의 처리량은 디코딩을 포함하며, A100에서 float32로 측정한 초당 샘플 수다. 분류기 없는 가이던스(classifier-free guidance, CFG) 적용 결과가 있는 구성의 처리량은 해당 설정에서 측정했다. ‡ 표시가 붙은 [VAE](/posts/auto-encoding-variational-bayes/) 토크나이저의 학습 데이터는 OpenImages, LAION-Aesthetics, LAION-Humans다.
 
 ### $256\times256$ 생성 비교 (논문 표 1, 부록 표 5)
 
@@ -149,7 +149,7 @@ rFID는 ImageNet 검증 세트의 복원 결과를 평가한다. gFID는 클래�
 
 32토큰 TiTok-L-32의 rFID는 2.21로, 256토큰 MaskGIT-VQGAN의 2.28에 가까웠다. 같은 177M MaskGIT-ViT 구조와 8스텝에서 CFG를 적용하지 않았을 때 gFID는 MaskGIT-VQGAN 구성의 6.18, TiTok-L-32 구성의 3.15였다. 두 토크나이저의 코드북 크기는 각각 1,024개와 4,096개이며, 잠재 구조와 길이, 토크나이저 학습법도 다르다. arccos 마스킹은 TiTok의 본 실험 설정이다.
 
-이 해상도에서 TiTok 구성 중 가장 낮은 gFID 1.97은 128토큰, MaskGIT-UViT-L 생성기, CFG 적용 64스텝을 사용한 설정에서 나왔다. 같은 스텝과 CFG 조건에서 MAGVIT-v2의 gFID는 1.78이었다. 샘플링 처리량은 TiTok-S-128 구성이 초당 7.8개, MAGVIT-v2 구성이 초당 1.1개였다.
+이 해상도에서 TiTok 구성 중 가장 낮은 gFID 1.97은 128토큰, MaskGIT-UViT-L 생성기, CFG 적용 64스텝을 사용한 설정에서 나왔다. 같은 스텝과 CFG 조건에서 [MAGVIT-v2](/posts/language-model-beats-diffusion-tokenizer-is-key/)의 gFID는 1.78이었다. 샘플링 처리량은 TiTok-S-128 구성이 초당 7.8개, MAGVIT-v2 구성이 초당 1.1개였다.
 
 ### $512\times512$ 생성 비교 (논문 표 2, 부록 표 6)
 

@@ -19,7 +19,7 @@ paper:
 
 저해상도 영상의 한 픽셀은 고해상도 영상의 여러 픽셀에서 만들어질 수 있다. 초해상도(super-resolution, SR)에서 확산 모델은 관측으로 결정하기 어려운 세부를 생성할 수 있다. 그 세부가 원본에 있었는지를 판단하려면 생성 결과의 자연스러움과 원본에 대한 충실도를 구분해야 한다. 이 서베이는 이미지 복원(image restoration, IR)에서 관측을 확산 과정에 반영하는 방법을 분류하고, 합성 열화와 실촬영 영상에서 복원 품질과 추론 비용을 비교한다.
 
-신호 처리 기반 복원은 공간이나 주파수 영역에서 설계한 규칙으로 열화를 줄인다. CNN과 Transformer를 사용한 복원 모델은 PSNR과 SSIM을 개선했지만, 픽셀 단위의 MSE나 L1 손실로 최적화하면 복원 질감이 흐릿해질 수 있다. SRGAN과 DeblurGAN은 적대적 학습을 통해 자연스러운 질감 생성을 유도한다. 서베이는 GAN 계열에 남은 문제로 학습 불안정성과 원본 내용에 어긋나는 질감을 든다. 확산 기반 복원은 여러 역방향 단계에서 관측 정보를 사용할 수 있어, 생성 중 어느 시점에 어떤 관측 제약을 적용할지 설계할 수 있다.
+신호 처리 기반 복원은 공간이나 주파수 영역에서 설계한 규칙으로 열화를 줄인다. CNN과 [Transformer](/posts/attention-is-all-you-need/)를 사용한 복원 모델은 PSNR과 SSIM을 개선했지만, 픽셀 단위의 MSE나 L1 손실로 최적화하면 복원 질감이 흐릿해질 수 있다. SRGAN과 DeblurGAN은 적대적 학습을 통해 자연스러운 질감 생성을 유도한다. 서베이는 [GAN](/posts/generative-adversarial-nets/) 계열에 남은 문제로 학습 불안정성과 원본 내용에 어긋나는 질감을 든다. 확산 기반 복원은 여러 역방향 단계에서 관측 정보를 사용할 수 있어, 생성 중 어느 시점에 어떤 관측 제약을 적용할지 설계할 수 있다.
 
 지도학습 계열은 열화 영상과 깨끗한 영상의 쌍으로 조건부 복원 과정을 학습한다. 제로샷(zero-shot) 계열은 사전 학습된 생성 모델을 재사용하고, 복원 조건을 샘플링 과정에서 적용한다. 이때 마스크나 다운샘플링처럼 관측이 만들어진 방식을 알아야 하는 경우가 많다. 실세계 복원에서는 짝 데이터 확보와 열화 방식 식별이 모두 어려울 수 있다.
 
@@ -28,7 +28,7 @@ _그림 2. 지도학습과 제로샷 복원의 세부 방법을 분류하고, �
 
 ## DDPM의 잡음 예측과 연속시간 SDE의 점수 함수
 
-잡음 제거 확산 확률 모델(denoising diffusion probabilistic model, DDPM)에서 $x_0$는 깨끗한 학습 영상이고, $x_t$는 같은 공간에서 $t$번째 전이까지 거친 상태다. $t=1,\ldots,T$에서 $\beta_t\in(0,1)$는 각 단계의 잡음 크기를 정하는 계수이며, $I$는 영상 상태 공간의 항등행렬이다. 식 (1)의 순방향 전이는 다음과 같다.
+잡음 제거 확산 확률 모델(denoising diffusion probabilistic model, [DDPM](/posts/ddpm/))에서 $x_0$는 깨끗한 학습 영상이고, $x_t$는 같은 공간에서 $t$번째 전이까지 거친 상태다. $t=1,\ldots,T$에서 $\beta_t\in(0,1)$는 각 단계의 잡음 크기를 정하는 계수이며, $I$는 영상 상태 공간의 항등행렬이다. 식 (1)의 순방향 전이는 다음과 같다.
 
 $$
 q(x_t\mid x_{t-1})
@@ -54,7 +54,7 @@ $$
 
 학습에서는 깨끗한 영상이 주어졌을 때의 사후분포 $q(x_{t-1}\mid x_t,x_0)$를 기준으로 역방향 전이 $p_\theta(x_{t-1}\mid x_t)$를 학습한다. $\hat{\alpha}_T$가 충분히 작아지도록 스케줄을 잡으면 생성은 표준 가우시안에 가까운 종점에서 시작할 수 있다. 생성 중에는 $x_t$에서 추정한 잡음을 이용해 역방향 전이의 평균을 구성한다.
 
-점수 기반 생성 모델(score-based generative model)은 확률밀도의 로그 기울기를 추정한다. 잡음 조건부 점수 네트워크(noise-conditioned score network, NCSN)는 여러 잡음 수준에서 점수를 학습하고, 큰 잡음 수준에서 작은 잡음 수준으로 내려가며 랑주뱅 샘플링을 진행한다. 서베이는 DDPM과 NCSN을 각각 분산 보존(variance-preserving, VP)과 분산 폭발(variance-exploding, VE) 확률미분방정식(stochastic differential equation, SDE)의 이산화로 설명한다. 연속시간 상태 $x$에서 $f(x,t)$는 드리프트, $g(t)$는 잡음의 크기를 정하는 확산 계수, $w$는 표준 위너 과정이다. 순방향 식 (5)와 역방향 식 (6)은 각각 다음과 같다.
+점수 기반 생성 모델(score-based generative model)은 확률밀도의 로그 기울기를 추정한다. 잡음 조건부 점수 네트워크(noise-conditioned score network, [NCSN](/posts/ncsn/))는 여러 잡음 수준에서 점수를 학습하고, 큰 잡음 수준에서 작은 잡음 수준으로 내려가며 랑주뱅 샘플링을 진행한다. 서베이는 DDPM과 NCSN을 각각 분산 보존(variance-preserving, VP)과 분산 폭발(variance-exploding, VE) 확률미분방정식(stochastic differential equation, SDE)의 이산화로 설명한다. 연속시간 상태 $x$에서 $f(x,t)$는 드리프트, $g(t)$는 잡음의 크기를 정하는 확산 계수, $w$는 표준 위너 과정이다. 순방향 식 (5)와 역방향 식 (6)은 각각 다음과 같다.
 
 $$
 \begin{aligned}
@@ -232,7 +232,7 @@ DiffLL은 LOL의 PSNR과 DICM의 두 무참조 지표에서 표 1의 최고 성�
 
 CoPaint는 샘플링 중 앞서 거친 시점을 다시 방문하는 갱신을 수행하며, 서베이는 이 반복을 실행 시간이 늘어나는 요인으로 설명한다. 같은 인페인팅 비교에서 DDRM은 이미지당 8.8초가 걸렸다.
 
-가우시안 디블러링(deblurring)의 부록 표 12에서는 ImageNet 1K에서 DDNM이, CelebA-HQ에서 Dirac-DO가 가장 높은 PSNR을 기록했다. CelebA-HQ의 FID는 DiffPIR가 가장 낮다. DiracDiffusion은 점진적 재구성과 조기 종료를 사용해 왜곡을 우선하는 DO와 지각 품질을 우선하는 PO의 두 설정을 제시한다. DiffPIR는 플러그앤플레이 복원에 DDIM 샘플링을 결합한다.
+가우시안 디블러링(deblurring)의 부록 표 12에서는 ImageNet 1K에서 DDNM이, CelebA-HQ에서 Dirac-DO가 가장 높은 PSNR을 기록했다. CelebA-HQ의 FID는 DiffPIR가 가장 낮다. DiracDiffusion은 점진적 재구성과 조기 종료를 사용해 왜곡을 우선하는 DO와 지각 품질을 우선하는 PO의 두 설정을 제시한다. DiffPIR는 플러그앤플레이 복원에 [DDIM](/posts/ddim/) 샘플링을 결합한다.
 
 | 모델 | ImageNet 1K PSNR ↑ (dB) | ImageNet 1K FID ↓ | CelebA-HQ PSNR ↑ (dB) | CelebA-HQ FID ↓ | 시간 (초/장) |
 |---|---:|---:|---:|---:|---:|

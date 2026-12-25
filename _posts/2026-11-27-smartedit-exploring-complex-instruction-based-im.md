@@ -20,7 +20,6 @@ paper:
 “거울 속 개를 호랑이로 바꿔라”는 지시를 따르려면 원본 장면에서 거울에 비친 개를 골라야 한다. SmartEdit은 위치, 색, 상대적 크기, 거울 안팎 같은 속성으로 여러 후보 중 대상을 고르는 경우를 **복합 이해(complex understanding)**로 분류한다. “시간을 알려 주는 물건을 지워라”처럼 사물의 용도나 상식으로 대상을 식별해야 하는 경우는 **복합 추론(complex reasoning)**에 해당한다.
 
 ![위치, 상대적 크기, 색, 거울 안팎, 사물의 용도로 편집 대상을 지정하는 예시](/assets/img/posts/smartedit-exploring-complex-instruction-based-im/figure1.jpg){: w="800" }
-
 _그림 1. 가운데 사과를 오렌지로 바꾸는 위치 지시와 벽시계를 지우는 용도 지시._
 
 [InstructPix2Pix](/posts/instructpix2pix/)는 사전학습된 텍스트-이미지 확산 모델(text-to-image diffusion model)을 편집에 활용한다. 원본 이미지는 잠재표현(latent representation)으로 UNet에 들어가고, CLIP 텍스트 인코더는 지시문을 처리한다. SmartEdit은 원본 잠재표현 경로를 유지하면서, 멀티모달 대형 언어 모델(multimodal large language model, MLLM)인 LLaVA로 원본 이미지와 지시문을 함께 처리한다. 이렇게 얻은 지시 특징은 다시 원본 이미지 특징과 상호작용한 뒤 UNet에 전달된다.
@@ -94,7 +93,6 @@ $$
 식 (4)에는 합성곱(Conv) 연산이 생략되어 있다. 그림 3에서는 $z_t$와 $\mathcal{E}(x)$를 이어 붙인 특징에 합성곱을 적용하고, 그 출력에 $v'$를 더한 뒤 UNet으로 보낸다. 편집 시에는 원본 $x$와 지시 $c$로 조건을 구성하고, 확산 모델이 생성한 잠재표현을 이미지로 디코딩한다.
 
 ![LLaVA에서 QFormer와 BIM을 거쳐 두 편집 조건을 확산 모델에 전달하는 구조](/assets/img/posts/smartedit-exploring-complex-instruction-based-im/figure3.png){: w="800" }
-
 _그림 3. 원본 이미지에서 출발하는 LLaVA 특징 경로와 확산 모델의 잠재표현 경로._
 
 ## Reason-Edit에서 갈라지는 배경 보존과 지시 이행
@@ -128,7 +126,6 @@ Reason-Edit은 복합 이해와 복합 추론으로 나눈 이미지–텍스트
 두 지시 유형 모두 13B의 Ins-align이 더 높았고, 7B의 전경 CLIP Score가 더 높았다. 그림 5의 첫 번째 추론 예시에서 두 SmartEdit 모델 모두 과일을 자르는 칼을 지웠다. 세 번째 예시에서 13B는 숟가락을 제거하고 도시락 뚜껑을 보존했다. 7B 결과에서는 뚜껑도 사라졌다.
 
 ![Reason-Edit에서 복합 추론과 복합 이해 지시를 다섯 모델에 적용한 결과](/assets/img/posts/smartedit-exploring-complex-instruction-based-im/figure5.jpg){: w="800" }
-
 _그림 5. Reason-Edit의 지시별 입력 이미지와 다섯 모델의 편집 결과._
 
 ## 단방향 SimpleCA에서 일부만 지워진 물체
@@ -146,7 +143,6 @@ SmartEdit-7B의 구성 요소 제거 실험(ablation study)에서 Plain은 QForm
 그림 6의 Plain 결과에는 개 옆의 밥그릇과 케이크 옆의 포크가 보인다. SimpleCA 열의 붉은 원은 밥그릇 자리에 남은 흔적을 가리키며, 둘째 줄에는 포크 일부가 보인다. BIM 열에서는 두 물체가 모두 제거됐다. SimpleCA에서는 정보 흐름의 방향과 함께 자기 어텐션과 MLP의 유무도 달라지므로, 표 2는 각 구성 전체의 효과를 비교한 결과다.
 
 ![Plain, SimpleCA, BIM에서 개 밥그릇과 포크를 제거한 결과 비교](/assets/img/posts/smartedit-exploring-complex-instruction-based-im/figure6.jpg){: w="700" }
-
 _그림 6. 개 밥그릇과 포크에 같은 제거 지시를 적용한 결과._
 
 ## 분할과 합성 편집 데이터를 함께 넣었을 때
@@ -167,5 +163,4 @@ _그림 6. 개 밥그릇과 포크에 같은 제거 지시를 적용한 결과._
 그림 7의 `Edit+Reason-Edit` 열은 §5.4에서 설명하는 일반 편집과 합성 편집의 조합에 해당한다. 이 조건에서는 지시가 가리킨 대상을 찾았지만, 생성한 여우에 눈에 띄는 아티팩트(artifact)가 생겼고 호박은 두 개가 생성됐다. 분할 데이터까지 함께 사용한 `Total` 조건에서는 여우의 형태가 개선됐고 흰 호박 하나가 생성됐다. 두 장면은 대상 식별이 맞아도 생성 결과의 형태와 개수에서 오류가 생길 수 있음을 보여 준다.
 
 ![일반 편집 데이터에 분할과 합성 편집을 추가했을 때의 여우 및 호박 편집 결과](/assets/img/posts/smartedit-exploring-complex-instruction-based-im/figure7.jpg){: w="700" }
-
 _그림 7. 잔디에 누운 동물을 여우로, 빨간 딸기를 흰 호박으로 바꾸는 지시에 대한 학습 구성별 결과._

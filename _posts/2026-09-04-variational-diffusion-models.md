@@ -19,7 +19,7 @@ Variational Diffusion Models(VDM)은 확산 모델(diffusion model)의 변분 �
 
 이 성질을 이용해 노이즈 스케줄을 VLB 추정기의 분산이 작아지는 방향으로 학습하고, 원본 해상도의 미세한 값을 포착하기 위한 푸리에 특성(Fourier features)을 디노이저에 추가한다.
 
-그 결과 CIFAR-10과 다운샘플링된 ImageNet의 밀도 추정에서 기존 자기회귀(autoregressive), 흐름(flow), VAE, 확산 모델보다 낮은 BPD를 기록하지만, 큰 평가 스텝과 bits-back 압축에는 여전히 많은 신경망 순전파가 필요하다.
+그 결과 CIFAR-10과 다운샘플링된 ImageNet의 밀도 추정에서 기존 자기회귀(autoregressive), 흐름(flow), [VAE](/posts/auto-encoding-variational-bayes/), 확산 모델보다 낮은 BPD를 기록하지만, 큰 평가 스텝과 bits-back 압축에는 여전히 많은 신경망 순전파가 필요하다.
 
 ## 밀도 추정에서 뒤처진 확산 모델과 고정 스케줄
 
@@ -419,7 +419,7 @@ $$
 
 서로 가까운 픽셀 값은 원래 좌표에서는 작은 차이로만 보이지만, 여러 주파수의 사인·코사인 표현에서는 서로 다른 위상 패턴을 만든다. 따라서 디노이저가 원본 해상도에 존재하는 미세한 값 차이를 표현할 수 있는 입력 기반이 늘어난다.
 
-그러나 실험에서는 푸리에 특성의 효과가 독립적으로 나타나지 않았다. 푸리에 특성을 추가하면 테스트 BPD가 뚜렷하게 개선되지만, 효과를 극대화하려면 SNR 스케줄도 함께 학습해야 했다. 반대로 PixelCNN++에서는 같은 특성이 이득을 주지 않았다. 따라서 “고주파 특성을 붙이면 모든 밀도 모델이 좋아진다”는 결론보다는, 확산 과정의 노이즈 수준과 원본 해상도 디노이징의 결합에서 효과가 나타난다고 읽는 편이 근거에 맞다.
+그러나 실험에서는 푸리에 특성의 효과가 독립적으로 나타나지 않았다. 푸리에 특성을 추가하면 테스트 BPD가 뚜렷하게 개선되지만, 효과를 극대화하려면 SNR 스케줄도 함께 학습해야 했다. 반대로 [PixelCNN++](/posts/pixelcnn-improving-the-pixelcnn-with-discretized/)에서는 같은 특성이 이득을 주지 않았다. 따라서 “고주파 특성을 붙이면 모든 밀도 모델이 좋아진다”는 결론보다는, 확산 과정의 노이즈 수준과 원본 해상도 디노이징의 결합에서 효과가 나타난다고 읽는 편이 근거에 맞다.
 
 ![Fourier features와 SNR 스케줄 학습 조합에 따른 테스트 우도 궤적](/assets/img/posts/variational-diffusion-models/figure5.png){: w="700" }
 _그림 2. 푸리에 특성과 학습 가능한 SNR 스케줄을 함께 사용할 때 likelihood 개선 효과가 가장 크게 나타난다._
@@ -573,7 +573,7 @@ def sample_vdm(batch_shape, denoiser, gamma, T_eval):
 
 평가 지표는 밀도 추정을 위한 bits per dimension(BPD), 지각적 품질을 위한 FID, bits-back 압축을 위한 Net BPD다. BPD는 낮을수록 더 짧은 부호 길이에 해당하므로 낮은 값이 좋다.
 
-비교 대상에는 VAE 계열의 ResNet VAE with IAF, Very Deep VAE, NVAE, CR-NVAE, 흐름 계열의 Glow와 Flow++, 자기회귀 계열의 PixelCNN, PixelCNN++, Image Transformer, SPN, Sparse Transformer, Routing Transformer, Sparse Transformer + DistAug, 확산 계열의 DDPM, EBM-DRL, Score SDE, Improved DDPM, LSGM, ScoreFlow가 포함된다.
+비교 대상에는 VAE 계열의 ResNet VAE with IAF, Very Deep VAE, NVAE, CR-NVAE, 흐름 계열의 Glow와 [Flow++](/posts/flow-improving-flow-based-generative-models-with/), 자기회귀 계열의 PixelCNN, PixelCNN++, Image Transformer, SPN, Sparse Transformer, Routing Transformer, Sparse Transformer + DistAug, 확산 계열의 [DDPM](/posts/ddpm/), EBM-DRL, [Score SDE](/posts/score-sde/), [Improved DDPM](/posts/improved-ddpm/), LSGM, ScoreFlow가 포함된다.
 
 원문 Appendix B.1은 모든 모델을 TPUv3에서 학습했다고 명시하며, B.2는 데이터셋별 칩 수와 일부 학습 시간을 제시한다. 다만 Sparse Transformer와 동급 하드웨어에서 CIFAR-10 2.80 BPD에 도달하는 wall-clock time이 10배 빠르다고 보고한다. 이 수치는 최종 BPD뿐 아니라 특정 품질 수준까지 도달하는 최적화 효율을 비교한다는 점에서 의미가 있다.
 

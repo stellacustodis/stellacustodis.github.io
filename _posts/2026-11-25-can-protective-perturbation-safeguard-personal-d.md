@@ -23,7 +23,7 @@ paper:
 
 ## 텍스트 인코더 학습 여부와 미세조정 범위
 
-Stable Diffusion은 이미지를 잠재공간(latent space)으로 옮기고, U-Net의 교차 어텐션(cross-attention)으로 텍스트 조건을 반영한다. 소량의 이미지로 특정 인물이나 화풍을 학습할 때 갱신하는 파라미터는 미세조정 방식마다 다르다. Textual Inversion은 텍스트 임베딩을 학습한다. 이 실험에서 LoRA는 U-Net의 교차 어텐션에 가중치 증분을 학습하고, Custom Diffusion은 교차 어텐션의 키·값 행렬을 수정한다. 직접 Text-to-Image 미세조정과 DreamBooth는 U-Net 전체를 학습하며, DreamBooth는 과적합을 줄이기 위해 사전 보존 손실(prior preservation loss)을 사용한다. 논문의 표 2에서 Text-to-Image, LoRA, DreamBooth는 각각 텍스트 인코더를 학습하는 설정과 고정하는 설정으로 나뉜다. VAE는 모든 설정에서 고정했다.
+Stable Diffusion은 이미지를 잠재공간(latent space)으로 옮기고, U-Net의 교차 어텐션(cross-attention)으로 텍스트 조건을 반영한다. 소량의 이미지로 특정 인물이나 화풍을 학습할 때 갱신하는 파라미터는 미세조정 방식마다 다르다. [Textual Inversion](/posts/image-is-worth-one-word-personalizing-text-to-im/)은 텍스트 임베딩을 학습한다. 이 실험에서 LoRA는 U-Net의 교차 어텐션에 가중치 증분을 학습하고, [Custom Diffusion](/posts/multi-concept-customization-of-text-to-image-dif/)은 교차 어텐션의 키·값 행렬을 수정한다. 직접 Text-to-Image 미세조정과 [DreamBooth](/posts/dreambooth/)는 U-Net 전체를 학습하며, DreamBooth는 과적합을 줄이기 위해 사전 보존 손실(prior preservation loss)을 사용한다. 논문의 표 2에서 Text-to-Image, LoRA, DreamBooth는 각각 텍스트 인코더를 학습하는 설정과 고정하는 설정으로 나뉜다. [VAE](/posts/auto-encoding-variational-bayes/)는 모든 설정에서 고정했다.
 
 보호법은 섭동의 최적화 목표와 미세조정 과정의 반영 여부에서 차이가 난다. Glaze는 특징 공간에서 이미지의 표현을 목표 이미지 쪽으로 이동시켜 다른 화풍이 학습되도록 유도한다. AdvDM은 노이즈 예측의 평균제곱오차를 키우는 섭동을 찾는다. Anti-DreamBooth는 DreamBooth 미세조정 과정을 포함하는 이중 수준 최적화를 사용한다.
 
@@ -117,7 +117,7 @@ t
 \tag{3}
 $$
 
-이 적응형 설정에서는 정화를 포함한 AdvDM 손실의 기울기를 계산한다. 저자는 역과정 샘플링을 빠르게 하려고 DDIM을 사용했다. 이 설정에서 만든 섭동은 기본 AdvDM보다 보호 효과가 약했고, DiffPure 정화 이후에도 충분한 보호를 제공하지 못했다.
+이 적응형 설정에서는 정화를 포함한 AdvDM 손실의 기울기를 계산한다. 저자는 역과정 샘플링을 빠르게 하려고 [DDIM](/posts/ddim/)을 사용했다. 이 설정에서 만든 섭동은 기본 AdvDM보다 보호 효과가 약했고, DiffPure 정화 이후에도 충분한 보호를 제공하지 못했다.
 
 작은 확산 시점에서는 보호 섭동이 남을 수 있고, 큰 시점에서는 그림의 작은 점이나 선처럼 생성 모델이 학습해야 할 구조도 바뀔 수 있다. 정화 모델의 입력 해상도도 제약이다. 논문이 예로 든 ImageNet 학습 확산 모델은 $256\times256$ 이미지를 처리하며, Stable Diffusion의 미세조정에는 $512\times512$ 이상의 해상도가 쓰일 수 있다.
 

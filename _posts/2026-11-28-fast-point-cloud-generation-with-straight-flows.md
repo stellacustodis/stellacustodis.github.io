@@ -16,9 +16,9 @@ paper:
 
 ## PVD의 반복 샘플링과 PSF의 한 스텝 갱신
 
-Point Straight Flow(PSF)는 가우시안 잡음으로부터 3차원 점군(point cloud)을 한 번의 속도장 평가로 생성한다. 비교 대상인 PVD는 확률미분방정식(stochastic differential equation, SDE)에 기반해 매 스텝에 확률적 항을 더한다. DDIM으로 샘플링 경로를 상미분방정식(ordinary differential equation, ODE)으로 다뤄도 경로를 따라 속도가 달라질 수 있다. 이 경로를 소수의 스텝으로 증류하려면 여러 갱신에 걸쳐 누적된 변위를 한꺼번에 맞춰야 한다.
+Point Straight Flow(PSF)는 가우시안 잡음으로부터 3차원 점군(point cloud)을 한 번의 속도장 평가로 생성한다. 비교 대상인 PVD는 확률미분방정식(stochastic differential equation, SDE)에 기반해 매 스텝에 확률적 항을 더한다. [DDIM](/posts/ddim/)으로 샘플링 경로를 상미분방정식(ordinary differential equation, ODE)으로 다뤄도 경로를 따라 속도가 달라질 수 있다. 이 경로를 소수의 스텝으로 증류하려면 여러 갱신에 걸쳐 누적된 변위를 한꺼번에 맞춰야 한다.
 
-PSF는 Flow Matching과 Rectified Flow의 아이디어를 적용해 생성 경로의 속도가 일정해지도록 학습한다. 속도가 일정하면 시작점에서 한 번 평가한 속도로 전체 변위를 계산할 수 있다. PSF는 리플로로 경로를 곧게 만든 뒤, 한 스텝으로 생성한 점군을 다단계 생성 결과에 맞춰 증류한다.
+PSF는 [Flow Matching](/posts/flow-matching/)과 [Rectified Flow](/posts/rectified-flow/)의 아이디어를 적용해 생성 경로의 속도가 일정해지도록 학습한다. 속도가 일정하면 시작점에서 한 번 평가한 속도로 전체 변위를 계산할 수 있다. PSF는 리플로로 경로를 곧게 만든 뒤, 한 스텝으로 생성한 점군을 다단계 생성 결과에 맞춰 증류한다.
 
 ![확산 경로와 PSF의 초기 속도장, 리플로, 한 스텝 증류 경로를 비교한 개념도](/assets/img/posts/fast-point-cloud-generation-with-straight-flows/figure1.png){: w="800" }
 _그림 1. PVD의 확률적 궤적과 PSF의 세 학습 단계에서 나타나는 궤적._
@@ -111,11 +111,11 @@ $$
 
 첫 항만 계산하면 $X_i$의 모든 점이 $X_j$의 일부 영역에 모여 있어도 합이 작을 수 있다. 두 번째 항은 $X_j$의 각 점에서 $X_i$까지의 최근접 거리를 재므로, $X_i$가 덮지 못한 영역의 오차도 반영한다.
 
-실험에서는 PVD의 PVCNN 스타일 U-Net을 속도장으로 사용했다. 초기 모델은 배치 크기 256, 학습률 $2\times10^{-4}$로 20만 스텝 학습했고 지수 이동 평균(exponential moving average, EMA) 계수는 0.9999였다. 이 모델로 미리 만든 5만 쌍을 리플로와 증류에 사용해 각각 1만 스텝씩 미세조정했다. 두 단계의 학습률은 $2\times10^{-5}$였다. 다단계 갱신의 비용은 학습 쌍을 준비할 때 들며, 학습을 마친 PSF는 새 잡음에 식 (6)을 한 번 적용한다.
+실험에서는 PVD의 [PVCNN](/posts/point-voxel-cnn-for-efficient-3d-deep-learning/) 스타일 U-Net을 속도장으로 사용했다. 초기 모델은 배치 크기 256, 학습률 $2\times10^{-4}$로 20만 스텝 학습했고 지수 이동 평균(exponential moving average, EMA) 계수는 0.9999였다. 이 모델로 미리 만든 5만 쌍을 리플로와 증류에 사용해 각각 1만 스텝씩 미세조정했다. 두 단계의 학습률은 $2\times10^{-5}$였다. 다단계 갱신의 비용은 학습 쌍을 준비할 때 들며, 학습을 마친 PSF는 새 잡음에 식 (6)을 한 번 적용한다.
 
 ## RTX 3090에서 측정한 단일 점군의 품질과 지연
 
-무조건부 생성 실험은 PointFlow와 PVD의 학습·평가 분할을 따랐다. 품질 지표는 1-최근접 이웃 정확도(1-nearest neighbor accuracy, 1-NNA)이며, 이웃을 정하는 거리에 CD와 EMD(Earth Mover’s Distance)를 각각 사용했다. 표 1에서는 낮은 1-NNA를 더 좋은 결과로 읽는다. 샘플링 시간은 NVIDIA RTX 3090에서 배치 크기 1로 무작위 시행 50회를 평균한 값이다. 저자들은 PVD 대비 1-NNA 성능 저하가 10%를 넘지 않는다는 기준으로 스텝 수를 탐색해, 시험한 PVD-DDIM 설정 중 해당 기준을 만족한 최소값인 100스텝을 보고했다.
+무조건부 생성 실험은 [PointFlow](/posts/pointflow-3d-point-cloud-generation-with-continu/)와 PVD의 학습·평가 분할을 따랐다. 품질 지표는 1-최근접 이웃 정확도(1-nearest neighbor accuracy, 1-NNA)이며, 이웃을 정하는 거리에 CD와 EMD(Earth Mover’s Distance)를 각각 사용했다. 표 1에서는 낮은 1-NNA를 더 좋은 결과로 읽는다. 샘플링 시간은 NVIDIA RTX 3090에서 배치 크기 1로 무작위 시행 50회를 평균한 값이다. 저자들은 PVD 대비 1-NNA 성능 저하가 10%를 넘지 않는다는 기준으로 스텝 수를 탐색해, 시험한 PVD-DDIM 설정 중 해당 기준을 만족한 최소값인 100스텝을 보고했다.
 
 _표 1. 단일 범주 무조건부 생성의 샘플링 시간과 1-NNA(↓)._
 
@@ -132,7 +132,7 @@ _표 1. 단일 범주 무조건부 생성의 샘플링 시간과 1-NNA(↓)._
 | PVD-DDIM, 100스텝 | 3.15 | 76.21 | 69.84 | 61.54 | 57.73 | 60.95 | 59.35 |
 | PSF, 1스텝 | 0.04 | 71.11 | 61.09 | 58.92 | 54.45 | 57.19 | 56.07 |
 
-1,000스텝 PVD와 비교했을 때 PSF의 두 1-NNA 값은 비행기에서 낮았고 의자와 자동차에서 높았다. 100스텝 PVD-DDIM과 비교하면 세 범주의 두 값이 모두 낮았다. PSF의 샘플링 시간은 0.04초로 1-GAN과 SetVAE의 0.03초에 가까웠다. 이 측정 조건에서 저자들은 PSF가 1,000스텝 PVD보다 약 700배, 100스텝 PVD-DDIM보다 75배 넘게 빠르다고 보고했다.
+1,000스텝 PVD와 비교했을 때 PSF의 두 1-NNA 값은 비행기에서 낮았고 의자와 자동차에서 높았다. 100스텝 PVD-DDIM과 비교하면 세 범주의 두 값이 모두 낮았다. PSF의 샘플링 시간은 0.04초로 1-GAN과 [SetVAE](/posts/setvae/)의 0.03초에 가까웠다. 이 측정 조건에서 저자들은 PSF가 1,000스텝 PVD보다 약 700배, 100스텝 PVD-DDIM보다 75배 넘게 빠르다고 보고했다.
 
 ![비행기·의자·자동차 단일 범주 모델과 55개 범주 모델의 무조건부 생성 예시](/assets/img/posts/fast-point-cloud-generation-with-straight-flows/figure3.jpg){: w="800" }
 _그림 3. 무조건부 생성 결과. 저자들은 PSF의 생성 형상이 1,000스텝 PVD와 시각적으로 유사하며, 100스텝 PVD-DDIM과 500스텝 PVD의 예시보다 형태와 경계가 뚜렷하다고 보고했다._
@@ -155,7 +155,7 @@ _그림 5. 보간된 초기 잡음을 입력했을 때 PVD와 PSF가 생성한 �
 
 ## CLIP 손실로 초기 잡음을 최적화한 텍스트 유도 생성
 
-텍스트 유도 생성에서는 55개 범주로 사전 학습한 PSF를 고정하고, 초기 잡음 $X_0$를 최적화한다. 식 (9)의 $\mathrm{generator}(X_0)$는 현재 잡음에서 생성한 점군이다. 서로 다른 각도에 대해 미리 정한 $\mathrm{Proj}_i$로 점군을 2차원에 투영하고, 사전 학습한 CLIP으로 각 투영 결과와 텍스트 사이의 손실 $S_{\mathrm{clip}}$을 평가한다.
+텍스트 유도 생성에서는 55개 범주로 사전 학습한 PSF를 고정하고, 초기 잡음 $X_0$를 최적화한다. 식 (9)의 $\mathrm{generator}(X_0)$는 현재 잡음에서 생성한 점군이다. 서로 다른 각도에 대해 미리 정한 $\mathrm{Proj}_i$로 점군을 2차원에 투영하고, 사전 학습한 [CLIP](/posts/transferable-visual-models-from-natural-language/)으로 각 투영 결과와 텍스트 사이의 손실 $S_{\mathrm{clip}}$을 평가한다.
 
 $$
 \min_{X_0}\;

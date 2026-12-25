@@ -8,7 +8,7 @@ categories:
   - Paper Review
 tags: [paper-review, few-shot-learning, meta-learning, embedding-learning, survey]
 description: "퓨샷 학습(FSL) 서베이를 오차 분해 관점에서 정리한다. 작은 훈련 집합에서 경험 위험 최소화자를 믿을 수 없다는 핵심 문제와, 사전 지식을 데이터·모델·알고리즘 중 어디에 쓰는지에 따른 방법 분류를 다룬다."
-related: [auto-encoding-variational-bayes, generative-adversarial-nets, conditional-image-generation-with-pixelcnn-decoders]
+related: [auto-encoding-variational-bayes, generative-adversarial-nets, conditional-image-generation-with-pixelcnn-decod]
 paper:
   authors: "Yaqing Wang, Quanming Yao, James T. Kwok, Lionel M. Ni"
   venue: "ACM Computing Surveys, 2020"
@@ -223,7 +223,7 @@ $$
 p(z \mid x;\theta,\gamma) = \frac{p(x, z;\theta,\gamma)}{p(x;\gamma)} = \frac{p(x \mid z;\theta)\,p(z;\gamma)}{\int p(x \mid z;\theta)\,p(z;\gamma)\,dz} \tag{2}
 $$
 
-논문은 분모의 적분 때문에 식 (2)를 푸는 것이 다루기 어렵다(intractable)고 설명한다. 그래서 데이터에서 학습하는 변분 분포 $q(z;\delta)$로 $p(z \mid x;\theta,\gamma)$를 근사하고, 최근에는 추론 네트워크를 이용한 amortized variational inference로 $q(z;\delta)$를 근사한다. 이 경우 $z$는 의미를 잃는 대신 깊은 모델의 강력한 표현이 성능을 높일 수 있다. 한 번 학습한 추론 네트워크는 새 과제에 바로 적용할 수 있어 효율적이고 사람의 지식이 덜 필요하다. 다만 파라미터가 많아 보조 대규모 데이터셋으로 학습하는 것이 보통이다. FSL에 맞게 조정된 추론 네트워크로는 변분 오토인코더([VAE](/posts/auto-encoding-variational-bayes/)), 자기회귀 모델(PixelCNN 디코더), GAN, 그리고 VAE와 GAN의 결합이 소개된다.
+논문은 분모의 적분 때문에 식 (2)를 푸는 것이 다루기 어렵다(intractable)고 설명한다. 그래서 데이터에서 학습하는 변분 분포 $q(z;\delta)$로 $p(z \mid x;\theta,\gamma)$를 근사하고, 최근에는 추론 네트워크를 이용한 amortized variational inference로 $q(z;\delta)$를 근사한다. 이 경우 $z$는 의미를 잃는 대신 깊은 모델의 강력한 표현이 성능을 높일 수 있다. 한 번 학습한 추론 네트워크는 새 과제에 바로 적용할 수 있어 효율적이고 사람의 지식이 덜 필요하다. 다만 파라미터가 많아 보조 대규모 데이터셋으로 학습하는 것이 보통이다. FSL에 맞게 조정된 추론 네트워크로는 변분 오토인코더([VAE](/posts/auto-encoding-variational-bayes/)), 자기회귀 모델([PixelCNN 디코더](/posts/conditional-image-generation-with-pixelcnn-decod/)), GAN, 그리고 VAE와 GAN의 결합이 소개된다.
 
 4.5절은 생성 모델링의 쓰임새와 비용을 함께 정리한다. FSL과 더불어 생성·복원 같은 과제까지 수행하려 할 때 생성 모델을 쓸 수 있고, 학습한 생성 모델로 증강용 샘플을 만들 수도 있다. 반면 결정적 모델보다 추론 비용이 높고 유도하기도 어렵다.
 
