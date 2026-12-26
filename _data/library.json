@@ -86,6 +86,32 @@
  },
  "papers": [
   {
+   "id": "blog:heat-kernel-textures-the-geodesic-gaussians-that",
+   "title": "Heat Kernel Textures: the Geodesic Gaussians That Do Not Splat",
+   "year": "2026",
+   "author": "Simone Foti",
+   "family": [],
+   "task": [
+    "3d"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2609.07557",
+   "post": "/posts/heat-kernel-textures-the-geodesic-gaussians-that/"
+  },
+  {
+   "id": "blog:lsrm-high-fidelity-object-centric-reconstruction",
+   "title": "LSRM: High-Fidelity Object-Centric Reconstruction via Scaled Context Windows",
+   "year": "2026",
+   "author": "Zhengqin Li",
+   "family": [],
+   "task": [
+    "3d"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2604.05182",
+   "post": "/posts/lsrm-high-fidelity-object-centric-reconstruction/"
+  },
+  {
    "id": "HHWJRR6H",
    "title": "FSC: Few-point Shape Completion",
    "year": "2024",
@@ -2886,6 +2912,32 @@
    "post": "/posts/geometry-aware-similarity-metrics/"
   },
   {
+   "id": "blog:characterizing-the-expressivity-of-local-attenti",
+   "title": "Characterizing the Expressivity of Local Attention in Transformers",
+   "year": "2026",
+   "author": "Jiaoda Li",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2605.00768",
+   "post": "/posts/characterizing-the-expressivity-of-local-attenti/"
+  },
+  {
+   "id": "blog:flashsac-fast-and-stable-off-policy-reinforcemen",
+   "title": "FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control",
+   "year": "2026",
+   "author": "Donghu Kim",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://holiday-robot.github.io/FlashSAC",
+   "post": "/posts/flashsac-fast-and-stable-off-policy-reinforcemen/"
+  },
+  {
    "id": "blog:prediction-under-imperfect-compression-a-theory",
    "title": "Prediction Under Imperfect Compression: A Theory of Approximate MDL",
    "year": "2026",
@@ -2897,6 +2949,19 @@
    "kind": "theory",
    "url": "https://arxiv.org/abs/2606.04834",
    "post": "/posts/prediction-under-imperfect-compression-a-theory/"
+  },
+  {
+   "id": "blog:supermimic-scaling-humanoid-whole-body-control-w",
+   "title": "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model",
+   "year": "2026",
+   "author": "Qiayuan Liao",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://supermimic.github.io",
+   "post": "/posts/supermimic-scaling-humanoid-whole-body-control-w/"
   },
   {
    "id": "blog:to-grok-grokking-provable-grokking-in-ridge-regr",
@@ -2923,6 +2988,19 @@
    "kind": "theory",
    "url": "https://arxiv.org/abs/2510.19315",
    "post": "/posts/transformers-are-inherently-succinct/"
+  },
+  {
+   "id": "blog:uniform-in-time-weak-propagation-of-chaos-in-sha",
+   "title": "Uniform-in-Time Weak Propagation-of-Chaos in Shallow Neural Networks",
+   "year": "2026",
+   "author": "Margalit Glasgow",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2605.22010",
+   "post": "/posts/uniform-in-time-weak-propagation-of-chaos-in-sha/"
   },
   {
    "id": "Q7NV38VA",
@@ -4159,6 +4237,21 @@
    "kind": "theory",
    "url": "https://arxiv.org/abs/2608.24949",
    "post": "/posts/demystifying-reinforcement-learning-post-trainin/"
+  },
+  {
+   "id": "blog:imperfective-paradox-in-large-language-models",
+   "title": "The Imperfective Paradox in Large Language Models",
+   "year": "2026",
+   "author": "Bolei Ma",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://arxiv.org/abs/2601.09373",
+   "post": "/posts/imperfective-paradox-in-large-language-models/"
   },
   {
    "id": "blog:obfuscation-atlas-mapping-where-honesty-emerges",
@@ -6225,6 +6318,21 @@
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Distilling_Diffusion_Models_to_Efficient_3D_LiDAR_Scene_Completion_ICCV_2025_paper.html",
    "post": "/posts/distilling-diffusion-models-to-efficient-3d-lida/"
+  },
+  {
+   "id": "blog:chordedit-one-step-low-energy-transport-for-imag",
+   "title": "ChordEdit: One-Step Low-Energy Transport for Image Editing",
+   "year": "2026",
+   "author": "Liangsi Lu",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "editing"
+   ],
+   "kind": "method",
+   "url": "https://chordedit.github.io",
+   "post": "/posts/chordedit-one-step-low-energy-transport-for-imag/"
   },
   {
    "id": "BGIDF7QX",
@@ -9631,6 +9739,22 @@
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Xiang_Structured_3D_Latents_for_Scalable_and_Versatile_3D_Generation_CVPR_2025_paper.html",
    "post": "/posts/structured-3d-latents-for-scalable-and-versatile/"
+  },
+  {
+   "id": "blog:sam-3d-3dfy-anything-in-images",
+   "title": "SAM 3D: 3Dfy Anything in Images",
+   "year": "2025",
+   "author": "SAM 3D Team",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "3d",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://ai.meta.com/sam3d",
+   "post": "/posts/sam-3d-3dfy-anything-in-images/"
   },
   {
    "id": "UGLAPETY",
