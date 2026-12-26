@@ -2872,6 +2872,19 @@
    "post": "/posts/geometry-aware-similarity-metrics/"
   },
   {
+   "id": "blog:transformers-are-inherently-succinct",
+   "title": "Transformers Are Inherently Succinct",
+   "year": "2026",
+   "author": "Pascal Bergsträßer",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2510.19315",
+   "post": "/posts/transformers-are-inherently-succinct/"
+  },
+  {
    "id": "Q7NV38VA",
    "title": "Riemannian Metric Learning: Closer to You than You Imagine",
    "year": "2025",
@@ -4226,6 +4239,36 @@
    "kind": "method",
    "url": "https://arxiv.org/abs/2512.13607",
    "post": "/posts/nemotron-cascade/"
+  },
+  {
+   "id": "blog:how-much-do-language-models-memorize",
+   "title": "How much do language models memorize?",
+   "year": "2025",
+   "author": "John X. Morris",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2505.24832",
+   "post": "/posts/how-much-do-language-models-memorize/"
+  },
+  {
+   "id": "blog:llms-get-lost-in-multi-turn-conversation",
+   "title": "LLMs Get Lost In Multi-Turn Conversation",
+   "year": "2025",
+   "author": "Philippe Laban",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2505.06120",
+   "post": "/posts/llms-get-lost-in-multi-turn-conversation/"
   },
   {
    "id": "HAGEWS6I",
@@ -6953,6 +6996,51 @@
    "kind": "method",
    "url": "https://arxiv.org/abs/2602.15922",
    "post": ""
+  },
+  {
+   "id": "blog:high-accuracy-sampling-for-diffusion-models-and",
+   "title": "High-accuracy sampling for diffusion models and log-concave distributions",
+   "year": "2026",
+   "author": "Fan Chen",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2602.01338",
+   "post": "/posts/high-accuracy-sampling-for-diffusion-models-and/"
+  },
+  {
+   "id": "blog:motion-attribution-for-video-generation",
+   "title": "Motion Attribution for Video Generation",
+   "year": "2026",
+   "author": "Xindi Wu",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://research.nvidia.com/labs/sil/projects/MOTIVE/",
+   "post": "/posts/motion-attribution-for-video-generation/"
+  },
+  {
+   "id": "blog:random-matrix-theory-perspective-on-the-consiste",
+   "title": "A Random Matrix Theory Perspective on the Consistency of Diffusion Models",
+   "year": "2026",
+   "author": "Binxu Wang",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2602.02908",
+   "post": "/posts/random-matrix-theory-perspective-on-the-consiste/"
   },
   {
    "id": "H3F6AP3V",
