@@ -473,6 +473,20 @@
    "post": "/posts/point-cloud-based-scene-segmentation-a-survey/"
   },
   {
+   "id": "blog:efficiently-reconstructing-dynamic-scenes-one-d4",
+   "title": "Efficiently Reconstructing Dynamic Scenes One D4RT at a Time",
+   "year": "2025",
+   "author": "Chuhan Zhang",
+   "family": [],
+   "task": [
+    "3d",
+    "recognition"
+   ],
+   "kind": "method",
+   "url": "https://d4rt-paper.github.io/",
+   "post": "/posts/efficiently-reconstructing-dynamic-scenes-one-d4/"
+  },
+  {
    "id": "9PS36IB7",
    "title": "Sunshine to Rainstorm: Cross-Weather Knowledge Distillation for Robust 3D Object Detection",
    "year": "2024",
@@ -2872,6 +2886,32 @@
    "post": "/posts/geometry-aware-similarity-metrics/"
   },
   {
+   "id": "blog:prediction-under-imperfect-compression-a-theory",
+   "title": "Prediction Under Imperfect Compression: A Theory of Approximate MDL",
+   "year": "2026",
+   "author": "Qian Li",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2606.04834",
+   "post": "/posts/prediction-under-imperfect-compression-a-theory/"
+  },
+  {
+   "id": "blog:to-grok-grokking-provable-grokking-in-ridge-regr",
+   "title": "To Grok Grokking: Provable Grokking in Ridge Regression",
+   "year": "2026",
+   "author": "Mingyue Xu",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2601.19791",
+   "post": "/posts/to-grok-grokking-provable-grokking-in-ridge-regr/"
+  },
+  {
    "id": "blog:transformers-are-inherently-succinct",
    "title": "Transformers Are Inherently Succinct",
    "year": "2026",
@@ -4119,6 +4159,21 @@
    "kind": "theory",
    "url": "https://arxiv.org/abs/2608.24949",
    "post": "/posts/demystifying-reinforcement-learning-post-trainin/"
+  },
+  {
+   "id": "blog:obfuscation-atlas-mapping-where-honesty-emerges",
+   "title": "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
+   "year": "2026",
+   "author": "Mohammad Taufeeque",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2602.15515",
+   "post": "/posts/obfuscation-atlas-mapping-where-honesty-emerges/"
   },
   {
    "id": "BLNWL8V2",
@@ -9745,6 +9800,36 @@
    "kind": "method",
    "url": "https://arxiv.org/abs/2609.10405",
    "post": ""
+  },
+  {
+   "id": "blog:nitrogen-an-open-foundation-model-for-generalist",
+   "title": "NitroGen: An Open Foundation Model for Generalist Gaming Agents",
+   "year": "2026",
+   "author": "Loïc Magne",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://nitrogen.minedojo.org",
+   "post": "/posts/nitrogen-an-open-foundation-model-for-generalist/"
+  },
+  {
+   "id": "blog:robottt-context-scaling-for-robot-policies",
+   "title": "RoboTTT: Context Scaling for Robot Policies",
+   "year": "2026",
+   "author": "Yunfan Jiang",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://research.nvidia.com/labs/gear/robottt",
+   "post": "/posts/robottt-context-scaling-for-robot-policies/"
   },
   {
    "id": "4KVYTKJS",
