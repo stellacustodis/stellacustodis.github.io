@@ -45,7 +45,7 @@ $\lambda, \gamma$는 학습되는 스칼라이고 $\sigma$는 비선형 활성�
 
 원소 간 상호작용을 직접 다룬 선행 구조도 있다. Santoro et al. (2017)의 relational network는 모든 원소 쌍의 상호작용을 합으로 풀링하지만 고차 상호작용은 다루지 않는다. Ma et al. (2018)은 비디오 속 객체 간 상호작용을 Transformer로 모델링한 뒤, 평균 풀링한 특징을 LSTM에 넣는다.
 
-이 절에 쓰인 식의 유도는 등변성과 구면조화에서 다룬다.
+이 절에 쓰인 식의 유도는 [등변성과 구면조화](/posts/math-equivariance/)에서 다룬다.
 
 ## 위치 인코딩을 뺀 Transformer 블록으로 만든 MAB와 SAB
 

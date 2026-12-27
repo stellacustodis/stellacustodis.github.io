@@ -11,7 +11,7 @@ description: "TripleMixer가 3차원 이웃과 세 평면의 웨이블릿 특징
 related: [weather-influence-and-classification-with-automo, lidar-snowfall-simulation-for-robust-3d-object-d, enhancing-robustness-of-lidar-based-perception-i, survey-on-lidar-perception-in-adverse-weather-co]
 paper:
   authors: "Xiongwei Zhao, Congcong Wen, Yang Wang, Haojie Bai and Wenhao Dou"
-  venue: "arXiv 2024"
+  venue: "IEEE TIP 2025"
   institutions: ["Harbin Institute of Technology, Shenzhen", "New York University Abu Dhabi"]
   arxiv: "https://arxiv.org/abs/2408.13802v1"
   code: "https://github.com/Grandzxw/TripleMixer"

@@ -100,6 +100,8 @@ $$
 
 $\mathtt{sum}()$은 모든 원소의 합, $\log()$는 원소별 로그, $\mathtt{diag}()$는 야코비안의 대각 성분을 뜻한다. Glow의 세 구성요소는 각각 이 형태를 따르거나, 행렬식 계산을 작은 블록 하나로 줄인다.
 
+이 절에 쓰인 식의 유도는 [야코비안과 변수변환, Hutchinson 대각합 추정](/posts/math-change-of-variables/)에서 다룬다.
+
 ## actnorm → 가역 1×1 합성곱 → affine coupling으로 이루어진 흐름 한 스텝
 
 Glow의 흐름 한 스텝(step of flow)은 actnorm, 가역 1×1 합성곱, affine coupling 층을 차례로 통과한다. 이 스텝을 $K$번 쌓은 블록이 RealNVP의 multi-scale 구조 안에 들어간다. 그림 1(b)에서 각 레벨은 squeeze, $K$개의 스텝, split으로 이루어진다. 이 레벨은 $L-1$번 반복되고, 레벨마다 잠재 변수 $\mathbf{z}_i$가 나온다. 마지막 레벨은 squeeze와 $K$개의 스텝을 거쳐 $\mathbf{z}_L$을 낸다. 구조를 정하는 하이퍼파라미터는 흐름 깊이 $K$와 레벨 수 $L$이다. 논문은 multi-scale 구조의 세부를 RealNVP 논문에 맡긴다.

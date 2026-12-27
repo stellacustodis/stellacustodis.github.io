@@ -209,6 +209,8 @@ $$
 
 를 데이터분포에 대해 합하면 주변 flux $p_t(x)u_t(x)$가 된다. 정칙성 조건이 깨지면 미분을 적분 내부로 옮기는 단계가 정당화되지 않으므로, 이 결론도 자동으로 성립하지 않는다.
 
+이 절에 쓰인 식의 유도는 [연속방정식과 Fokker-Planck 방정식](/posts/math-fokker-planck/)에서 다룬다.
+
 ### Theorem 2: CFM과 FM의 기울기 동치
 
 Theorem 2는 $p_t(x)>0$일 때 $\mathcal{L}_{\mathrm{CFM}}$과 $\mathcal{L}_{\mathrm{FM}}$이 $\theta$와 무관한 상수만큼만 다르다고 보인다.
@@ -707,6 +709,8 @@ $$
 ![2D 체커보드 데이터에서 모델별 샘플링 궤적과 속도 효율 비교](/assets/img/posts/flow-matching/figure4.jpg){: w="700" }
 _그림 3. 조건부 경로의 단순한 기하가 학습할 속도장과 solver가 적분할 궤적의 난이도에 어떻게 연결되는지를 보여준다._
 
+이 절에 쓰인 식의 유도는 [플로우 매칭과 조건부 기댓값](/posts/math-flow-matching/)에서 다룬다.
+
 ## OT 학습 루프와 dopri5 샘플링 루프
 
 ### OT 학습 루프
@@ -1172,6 +1176,8 @@ $$
 이 관계는 diffusion과 FM이 완전히 분리된 방법이 아님을 보여준다. diffusion path에서는 score를 학습해 Eq. 40의 벡터장을 구성할 수도 있고, FM으로 대응하는 조건부 벡터장을 직접 회귀할 수도 있다. 반면 조건부 OT path는 먼저 SDE의 drift와 diffusion coefficient를 정하지 않고 Eq. 21의 벡터장을 직접 학습한다.
 
 기존의 [DDPM](/posts/ddpm/)이 고정된 이산 diffusion path의 noise prediction을 학습하고 [Score-Based Generative Modeling through SDEs](/posts/score-sde/)이 이를 연속시간 SDE와 probability flow ODE로 확장했다면, FM은 확률 경로 자체를 교체 가능한 설계 변수로 끌어올린다.
+
+이 절에 쓰인 식의 유도는 [역시간 SDE와 확률 흐름 ODE](/posts/math-reverse-sde/)에서 다룬다.
 
 ## CIFAR-10·ImageNet 해상도별 학습 구성
 

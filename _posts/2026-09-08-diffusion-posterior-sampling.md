@@ -115,6 +115,8 @@ x_t → score network → x̂_0 → measurement operator A → residual with y
 ![투영 기반 MCG와 DPS의 업데이트 궤적 비교](/assets/img/posts/diffusion-posterior-sampling/figure3.png){: w="800" }
 _그림 1. 투영 기반 방식은 노이즈가 섞인 측정 집합으로 표본을 강제로 이동시키면서 매니폴드를 벗어날 수 있다. DPS는 투영을 제거하고 우도 잔차의 그래디언트를 역확산 단계마다 점진적으로 더한다._
 
+이 절에 쓰인 식의 유도는 [스코어 함수와 Tweedie 공식, 디노이징 스코어 매칭](/posts/math-score-matching/)에서 다룬다.
+
 ## VP-SDE 사전에서 가우시안·포아송 사후 스코어로
 
 ### 순방향 확산과 비조건부 역확산
@@ -841,6 +843,8 @@ e^{-1/(2\sigma^2)}
 $$
 
 등방성 공분산 가정은 모든 방향을 하나의 $\sigma^2$와 이 상수로 묶기 위해 필요하다. 일반 공분산이라면 방향별 스케일을 반영하는 다른 상한이 필요하다.
+
+이 절에 쓰인 식의 유도는 [립시츠 상수와 스펙트럼 노름](/posts/math-lipschitz/)에서 다룬다.
 
 ### Theorem 1: 우도 근사 오차의 상한
 

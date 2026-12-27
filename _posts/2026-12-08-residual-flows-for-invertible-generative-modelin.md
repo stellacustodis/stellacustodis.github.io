@@ -54,6 +54,8 @@ $$
 ![CIFAR-10 학습 중 i-ResNet의 편향된 학습 추정치와 실제 테스트 bits/dim, Residual Flow의 비편향 학습 추정치와 실제 테스트 bits/dim 곡선](/assets/img/posts/residual-flows-for-invertible-generative-modelin/figure2.png){: w="550" }
 _그림 1. (원문 Figure 2) CIFAR-10 학습 중 bits/dim의 학습 추정치와 실제 테스트 값이다. i-ResNet은 편향된 학습 추정치가 계속 내려가는 동안 실제 테스트 값이 크게 오르내리고, Residual Flow는 비편향 학습 추정치와 실제 테스트 값이 함께 내려간다._
 
+이 절에 쓰인 식의 유도는 [립시츠 상수와 스펙트럼 노름](/posts/math-lipschitz/)에서 다룬다.
+
 ## 러시안 룰렛 추정량: 항 개수를 무작위로 뽑아 log det 급수를 비편향으로 자르기
 
 확률적 경사하강으로 최대우도를 수행하려면 기울기의 비편향 추정량이면 충분하고, 로그 밀도 $\log p_\theta(x)$의 비편향 추정량이 있으면 기울기의 비편향 추정량도 곧바로 따라온다. 따라서 필요한 것은 식 (3)의 무한 급수를 유한 시간에 계산하면서 기댓값은 정확히 유지하는 추정량이다.

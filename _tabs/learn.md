@@ -422,6 +422,60 @@ permalink: /learn/
 
 </section>
 
+<section class="learn-track" data-group="math" data-short="논문을 위한 수학" markdown="1">
+
+## 논문을 읽기 위한 수학
+{: #learn-math}
+
+### 읽는 순서
+
+- [논문 리뷰를 읽기 위한 수학 로드맵]({{ '/posts/math-roadmap/' | relative_url }})
+
+### 확률·정보
+
+- [가우시안의 합, 곱, 조건부 분포]({{ '/posts/math-gaussian/' | relative_url }})
+- [엔트로피와 KL 발산, 옌센 부등식]({{ '/posts/math-kl-divergence/' | relative_url }})
+- [소프트맥스와 온도, 교차 엔트로피의 기울기]({{ '/posts/math-softmax-temperature/' | relative_url }})
+- [몬테카를로 추정과 중요도 표집, 재매개변수화 기울기]({{ '/posts/math-monte-carlo-gradient/' | relative_url }})
+- [ELBO: 주변우도의 하한과 두 가지 유도]({{ '/posts/math-elbo/' | relative_url }})
+
+### 선형대수
+
+- [특잇값 분해와 저랭크 근사]({{ '/posts/math-svd-low-rank/' | relative_url }})
+- [야코비안과 변수변환, Hutchinson 대각합 추정]({{ '/posts/math-change-of-variables/' | relative_url }})
+- [립시츠 상수와 스펙트럼 노름]({{ '/posts/math-lipschitz/' | relative_url }})
+
+### 확률과정·생성 모델
+
+- [브라운 운동과 이토 공식]({{ '/posts/math-ito-calculus/' | relative_url }})
+- [연속방정식과 Fokker-Planck 방정식]({{ '/posts/math-fokker-planck/' | relative_url }})
+- [스코어 함수와 Tweedie 공식, 디노이징 스코어 매칭]({{ '/posts/math-score-matching/' | relative_url }})
+- [랑주뱅 동역학과 MCMC]({{ '/posts/math-langevin/' | relative_url }})
+- [역시간 SDE와 확률 흐름 ODE]({{ '/posts/math-reverse-sde/' | relative_url }})
+- [Euler, Heun, 지수 적분기로 푸는 샘플링 ODE]({{ '/posts/math-ode-solvers/' | relative_url }})
+- [플로우 매칭과 조건부 기댓값]({{ '/posts/math-flow-matching/' | relative_url }})
+- [이산 확산과 연속시간 마르코프 연쇄]({{ '/posts/math-discrete-diffusion/' | relative_url }})
+
+### 최적수송·최적화
+
+- [Wasserstein 거리와 Sinkhorn 알고리즘]({{ '/posts/math-optimal-transport/' | relative_url }})
+- [라그랑주 쌍대와 KKT 조건]({{ '/posts/math-convex-duality/' | relative_url }})
+- [SGD와 Adam의 모멘트, 수렴 분석]({{ '/posts/math-adam-convergence/' | relative_url }})
+- [헤시안과 자연경사, Muon의 직교화]({{ '/posts/math-second-order/' | relative_url }})
+
+### 기하·3D
+
+- [SO(3)와 SE(3), 쿼터니언]({{ '/posts/math-rotations/' | relative_url }})
+- [측지선과 지수사상, 리만 계량]({{ '/posts/math-riemannian/' | relative_url }})
+- [등변성과 구면조화]({{ '/posts/math-equivariance/' | relative_url }})
+- [핀홀 카메라와 볼륨 렌더링]({{ '/posts/math-volume-rendering/' | relative_url }})
+
+### 강화학습
+
+- [벨만 방정식에서 정책 경사, PPO, DPO까지]({{ '/posts/math-policy-gradient/' | relative_url }})
+
+</section>
+
 <section class="learn-track" data-group="cs" data-short="컴퓨터·OS·네트워크" markdown="1">
 
 ## 컴퓨터구조·운영체제·네트워크

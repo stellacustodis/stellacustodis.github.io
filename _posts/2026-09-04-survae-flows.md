@@ -131,6 +131,8 @@ KL divergence가 음수가 아니므로 ELBO는 $\log p(x)$의 하한이 된다.
 
 이 분해에서 버린 것은 데이터의 일부가 아니라 정확한 posterior 계산이다. ELBO는 마지막 KL 항을 직접 계산하지 않고 앞의 두 항을 최적화한다. 따라서 모델의 생성분포와 근사 사후분포가 함께 학습되더라도, 보고되는 bound가 실제 marginal likelihood와 얼마나 떨어져 있는지는 $q$의 품질에 달려 있다.
 
+이 절에 쓰인 식의 유도는 [ELBO: 주변우도의 하한과 두 가지 유도](/posts/math-elbo/)에서 다룬다.
+
 ### 통합식의 $V$와 $E$
 
 SurVAE Flows는 Eq. 1과 Eq. 2를 다음 형태로 묶는다.

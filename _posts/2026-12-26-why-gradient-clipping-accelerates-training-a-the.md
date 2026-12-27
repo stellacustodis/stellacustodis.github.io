@@ -38,6 +38,8 @@ $$
 ![AWD-LSTM 학습 궤적의 기울기 노름과 국소 기울기 립시츠 상수의 로그 스케일 산점도](/assets/img/posts/why-gradient-clipping-accelerates-training-a-the/figure1.png){: w="600" }
 _그림 1. PTB에서 학습한 AWD-LSTM의 기울기 노름과 국소 매끄러움. 두 값이 함께 커지는 경향이 새 가정의 근거다. 색은 반복 횟수를 나타낸다._
 
+이 절에 쓰인 식의 유도는 [립시츠 상수와 스펙트럼 노름](/posts/math-lipschitz/)에서 다룬다.
+
 ## 곡률이 기울기에 비례해 커지도록 허용하는 $(L_0, L_1)$ 조건
 
 논문의 정의 1은 헤시안 노름의 상한을 상수에서 기울기 노름의 일차식으로 바꾼다.

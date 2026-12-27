@@ -5,7 +5,7 @@
   const storageKey = 'stellacustodis-learn-progress:v1';
   const openKey = 'stellacustodis-learn-open:v1';
   const postPath = roadmap.dataset.postPath;
-  const groupLabels = { paper: '논문 읽기', cs: 'CS 기초', practice: '실습과 회고' };
+  const groupLabels = { paper: '논문 읽기', math: '수학', cs: 'CS 기초', practice: '실습과 회고' };
 
   const checks = new Map(); // path -> checkbox[]
   const items = []; // { path, li, link } in document order

@@ -40,6 +40,8 @@ SSFM이 목표로 하는 강한 수렴(strong convergence)은 경로 단위의 �
 ![강한 확률적 흐름 맵과 약한 확률적 흐름 맵의 비교](/assets/img/posts/strong-stochastic-flow-maps/figure1.png){: w="700" }
 _그림 1. (원문 Figure 1) 위는 하나의 브라운 경로에 대해 경로 단위로 일관된 강한 맵, 아래는 각 시각의 분포에서 독립적으로 샘플을 뽑는 약한 맵이다._
 
+이 절에 쓰인 식의 유도는 [브라운 운동과 이토 공식](/posts/math-ito-calculus/)에서 다룬다.
+
 ## 드리프트 적분과 확산 적분으로 나눈 Itô map
 
 대상은 다음 SDE다.

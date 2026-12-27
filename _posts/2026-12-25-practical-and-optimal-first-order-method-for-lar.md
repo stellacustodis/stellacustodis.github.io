@@ -185,6 +185,8 @@ $$
 
 Theorem 1과 합치면 rAPDHG의 수렴 속도는 최적해 집합에서 멀어질 때 KKT 잔차가 얼마나 가파르게 커지는지에 따라 정해진다. $\gamma_\xi$가 작은 문제, 즉 잔차는 작은데 최적해까지는 먼 문제에서 필요한 $K$가 커진다.
 
+이 절에 쓰인 식의 유도는 [라그랑주 쌍대와 KKT 조건](/posts/math-convex-duality/)에서 다룬다.
+
 ## 쌍선형 게임과 강볼록 이차식으로 만든 하한
 
 비교 대상은 span-respecting 알고리즘이다. $x^k$와 $y^k$가 초기점에 지금까지 계산한 $\nabla_x \mathcal{L}$, $\nabla_y \mathcal{L}$의 선형결합을 더한 공간 안에 있는 방법을 말하며, PDHG, extra-gradient, gradient descent-ascent가 여기에 속한다. Theorem 3은 두 개의 최악 사례를 따로 제시한다.

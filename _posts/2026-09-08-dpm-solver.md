@@ -171,6 +171,8 @@ $$
 
 가 된다.
 
+이 절에 쓰인 식의 유도는 [브라운 운동과 이토 공식](/posts/math-ito-calculus/)에서 다룬다.
+
 ### Probability flow ODE
 
 역방향 SDE와 각 시간의 한계 분포 $q_t(x_t)$가 같은 결정론적 과정은 다음 probability flow ODE다.
@@ -503,6 +505,8 @@ $$
 $$
 
 과 수학적으로 같다. $\sigma_t/\alpha_t=e^{-\lambda_t}$를 대입하면 Eq. (3.7)의 $e^{h_i}-1$ 계수가 나온다. 즉 DPM-Solver-1은 별개의 1차 공식을 추가한 것이 아니라, DDIM을 지수 적분기 관점에서 다시 해석한 결과다.
+
+이 절에 쓰인 식의 유도는 [Euler, Heun, 지수 적분기로 푸는 샘플링 ODE](/posts/math-ode-solvers/)에서 다룬다.
 
 ### DPM-Solver-2
 

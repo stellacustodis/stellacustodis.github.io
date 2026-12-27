@@ -71,6 +71,8 @@ $$
 
 DLGM과 추론망을 이으면 인코더-디코더 구조가 되고, Kingma & Welling(2014)은 이 조합을 [변분 오토인코더](/posts/auto-encoding-variational-bayes/)로 제시했다. 그 연구와 Rezende et al.(2014)의 추론망은 대각 또는 대각+저랭크 가우시안이었다. 저자들은 참 사후분포가 이 가정보다 복잡하며, 다봉(multi-modal)이거나 제약이 있는 사후분포 근사를 확장 가능한 방식으로 정의하는 일이 열린 문제로 남아 있다고 지적한다.
 
+이 절에 쓰인 식의 유도는 [몬테카를로 추정과 중요도 표집, 재매개변수화 기울기](/posts/math-monte-carlo-gradient/)에서 다룬다.
+
 ## 변수 변환 공식을 K번 합성한 근사 사후분포
 
 정규화 흐름은 가역 사상을 연달아 적용해 확률밀도를 변환한다. 매끄럽고 가역인 사상 $f:\mathbb{R}^d\to\mathbb{R}^d$와 그 역 $g = f^{-1}$을 생각하자. 분포 $q(\mathbf{z})$를 따르는 $\mathbf{z}$를 $\mathbf{z}' = f(\mathbf{z})$로 옮기면 $\mathbf{z}'$의 분포는 다음과 같다.
@@ -177,6 +179,8 @@ $\mathbf{z}-\mathbf{z}_0$에 수직인 $d-1$개 방향의 고유값은 $1+\beta 
 
 > 식 (7)과 (13)은 $k$번째 항을 $\partial f_k/\partial\mathbf{z}_k$, $\psi_k(\mathbf{z}_k)$로 적는다. 한편 3.1절은 $\mathbf{z}_k = f_k(\mathbf{z}_{k-1})$로 정의하고, 식 (12)의 $\psi(\mathbf{z})$는 변환 $f$에 들어가는 입력에서 계산된다. 식 (5)를 한 단계씩 적용한 결과와 일치시키려면 $k$번째 로그 행렬식은 $f_k$의 입력 $\mathbf{z}_{k-1}$에서 계산해야 한다. 구현에서는 $\mathbf{z}$를 갱신하기 전에 $\psi_k$를 먼저 구한다.
 {: .prompt-warning }
+
+이 절에 쓰인 식의 유도는 [야코비안과 변수변환, Hutchinson 대각합 추정](/posts/math-change-of-variables/)에서 다룬다.
 
 ## 로그 야코비안 합을 품은 자유 에너지와 Algorithm 1
 

@@ -77,6 +77,8 @@ $$
 
 식 (11)의 가운데 합은 $\psi_t$를 바꾸는 대가다. $\psi_t\equiv\psi$로 고정하면 이 항은 사라진다. 따라서 적응이 이득이 되려면 쌍대 노름 합을 줄인 만큼이 이 대가보다 커야 한다.
 
+이 절에 쓰인 식의 유도는 [라그랑주 쌍대와 KKT 조건](/posts/math-convex-duality/)에서 다룬다.
+
 ## 사후 최적 대각 행렬에서 나오는 제곱근
 
 $\psi(x)=\frac12\langle x,\operatorname{diag}(s)x\rangle$로 두면 $\|g\|_{\psi^*}^2=\langle g,\operatorname{diag}(s)^{-1}g\rangle$이다. $s$를 키우면 기울기 항은 줄지만 $\psi_T(x^*)$나 브레그만 항은 커진다. 그래서 $s$의 총량을 $c$로 묶고, 모든 기울기를 알고 있다고 가정했을 때 가장 좋은 배분을 묻는다.

@@ -103,6 +103,8 @@ $$
 > 원문 3절을 함께 읽을 때 주의할 표기가 두 곳 있다. $\zeta$를 설명하는 문장은 감쇠율을 $\beta_1$로 적지만 식 (1)의 가중치를 정하는 것은 $\beta_2$다. 또 희소 기울기에 "small value of β2"가 필요하다고 적혀 있으나, 5절과 6.4절은 1에 가까운 $\beta_2$가 필요하다고 쓰며 식 (1)과 맞는 것도 이쪽이다.
 {: .prompt-info }
 
+이 절에 쓰인 식의 유도는 [SGD와 Adam의 모멘트, 수렴 분석](/posts/math-adam-convergence/)에서 다룬다.
+
 ## AdaGrad로 이어지는 극한과 RMSProp에 없는 항
 
 편향 보정은 AdaGrad와의 관계도 결정한다. 식 (1)을 $1-\beta_2^t$로 나눈 뒤 $\beta_2 \to 1$로 보내면 $(1-\beta_2)/(1-\beta_2^t) \to 1/t$이므로 $\hat v_t \to t^{-1}\sum_{i=1}^{t} g_i^2$이 된다. 여기에 $\beta_1=0$과 $\alpha_t = \alpha t^{-1/2}$을 넣으면 $t$가 소거된다.

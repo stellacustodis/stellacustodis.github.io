@@ -55,6 +55,8 @@ $\partial f(z)/\partial z$는 $f$의 야코비안(Jacobian)이다. 둘째 항은
 
 변수변환 계열 가운데 자유 형태 야코비안 칸까지 채운 것은 FFJORD뿐이다. 반대로 VAE와 GAN은 구조 제약이 없는 대신 정확한 로그우도를 주지 못한다.
 
+이 절에 쓰인 식의 유도는 [야코비안과 변수변환, Hutchinson 대각합 추정](/posts/math-change-of-variables/)에서 다룬다.
+
 ## 로그 행렬식을 트레이스의 시간 적분으로 바꾼 연속 정규화 흐름
 
 CNF의 생성 과정은 다음과 같다. 기저분포에서 $z_0\sim p_{z_0}(z_0)$를 뽑고, 매개변수 $\theta$를 가진 동역학 $f(z(t),t;\theta)$로 초기값 문제(initial value problem) $z(t_0)=z_0$, $\partial z(t)/\partial t=f(z(t),t;\theta)$를 푼다. 그 해 $z(t_1)$이 데이터 $x\in\mathbb{R}^D$다. 이 과정에서 로그밀도는 순간 변수변환 공식(instantaneous change of variables)을 따른다.

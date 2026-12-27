@@ -109,6 +109,8 @@ $$
 ![결합층의 계산 그래프](/assets/img/posts/nice-non-linear-independent-components-estimatio/figure2.png){: w="500" }
 _그림 2 (원문 Figure 2). 결합층 하나의 계산 그래프. $x_{key}$는 그대로 $y_{key}$가 되고, $m(x_{key})$를 받은 $g$가 $x_{plain}$을 $y_{cipher}$로 바꾼다._
 
+이 절에 쓰인 식의 유도는 [야코비안과 변수변환, Hutchinson 대각합 추정](/posts/math-change-of-variables/)에서 다룬다.
+
 ## 홀짝 분할을 번갈아 쌓는 네 결합층
 
 결합층 하나는 $I_1$ 블록을 그대로 내보낸다. 그래서 층을 쌓을 때는 층마다 두 부분집합의 역할을 바꿔야 하고, 그래야 두 층을 합성했을 때 모든 차원이 수정된다. 논문은 야코비안을 살펴보면 모든 차원이 서로 영향을 주려면 결합층이 적어도 세 개 필요하다고 관찰하고, 실제로는 보통 네 개를 쓴다.

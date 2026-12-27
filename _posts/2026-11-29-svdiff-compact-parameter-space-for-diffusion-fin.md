@@ -51,6 +51,8 @@ $$
 
 Stable Diffusion에 적용한 예에서 저자들이 보고한 SVDiff 이동량 체크포인트는 1.7 MB이고, 전체 가중치 체크포인트는 3.66 GB다. 학습 파라미터 수는 바닐라 DreamBooth의 약 $1/2{,}200$이다. 저장한 이동량을 적용하려면 학습에 사용한 사전학습 가중치의 분해가 필요하다.
 
+이 절에 쓰인 식의 유도는 [특잇값 분해와 저랭크 근사](/posts/math-svd-low-rank/)에서 다룬다.
+
 ## 잠재 잡음 예측 손실과 사전 보존
 
 Stable Diffusion은 인코더 $\mathcal E$로 이미지 $\mathbf x$를 잠재 표현(latent representation) $\mathbf z=\mathcal E(\mathbf x)$로 변환한다. $\mathbf c$는 텍스트 임베딩, $t$는 $1$부터 $T$까지 균등하게 뽑는 확산 시점, $\boldsymbol{\epsilon}\sim\mathcal N(\mathbf 0,\mathbf I)$는 잡음이다. 식 (1)의 모델은 잡음이 더해진 잠재 표현 $\mathbf z_t$와 조건 $\mathbf c$, 시점 $t$를 받아 주입한 잡음을 예측한다.

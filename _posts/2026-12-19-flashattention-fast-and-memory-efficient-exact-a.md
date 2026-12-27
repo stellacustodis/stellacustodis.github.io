@@ -60,7 +60,7 @@ $$
 
 논문은 이런 집계 방식을 대수적 집계(algebraic aggregation)라 부른다. 스케일링으로 큰 softmax를 분해하는 기법에 대해서는 Reformer(Kitaev et al.), softmax 정규화 상수를 온라인으로 계산하는 Milakov & Gimelshein의 연구, $O(n^2)$ 메모리 없이 셀프 어텐션을 계산하는 Rabe & Staats의 연구를 인용한다. 논문 스스로도 타일링과 재계산을 잘 확립된(well-established) 기법으로 소개한다.
 
-이 절에 쓰인 식의 유도는 소프트맥스와 온도, 교차 엔트로피의 기울기에서 다룬다.
+이 절에 쓰인 식의 유도는 [소프트맥스와 온도, 교차 엔트로피의 기울기](/posts/math-softmax-temperature/)에서 다룬다.
 
 ## K·V 블록을 바깥 루프에 둔 Algorithm 1과 출력 재스케일
 

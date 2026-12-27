@@ -47,6 +47,8 @@ $$
 
 $\beta$를 고르는 데는 상충이 있다. 정규화가 강하면 OT 해와의 편향이 크고, 약하면 Sinkhorn이 느리게 수렴한다. 어닐링은 $\beta_t$를 키우면서 직전 상태로 웜스타트해 이 둘을 절충한다. 최근의 대규모 OT·Gromov-Wasserstein 솔버도 이 전략을 명시적으로 채택했다.
 
+이 절에 쓰인 식의 유도는 [Wasserstein 거리와 Sinkhorn 알고리즘](/posts/math-optimal-transport/)에서 다룬다.
+
 ## 역온도를 올릴 때 스케일링을 넘기는 SAS와 퍼텐셜을 넘기는 PAS
 
 $\beta$가 $\beta'>\beta$로 바뀌면 두 좌표 중 어느 쪽을 유지하느냐가 문제가 된다. 대응 $f=\beta^{-1}\log u$가 온도에 의존하므로, 같은 $u$라도 새 온도에서는 다른 퍼텐셜 $\beta'^{-1}\log u$를 뜻한다. 현재 상태를 $\pi=\mathrm{diag}(u)K_\beta\mathrm{diag}(v)$라 하자. 두 방식은 모두 먼저 $\beta$에서 행을 투영해 $\widehat u=p\oslash(K_\beta v)$와 그 퍼텐셜 $\widehat f=\beta^{-1}\log\widehat u$를 얻고, 이것을 새 온도로 넘기는 규칙에서만 다르다. 이후 새 커널로 열을 투영하는 $v^+=q\oslash(K_{\beta'}^\top u^+)$는 같다.

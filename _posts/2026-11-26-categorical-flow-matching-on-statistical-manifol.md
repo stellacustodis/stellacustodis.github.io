@@ -47,6 +47,8 @@ _그림 1. 같은 3범주 심플렉스에서 피셔 계량과 유클리드 계�
 
 가까운 두 분포의 KL 발산에서도 같은 계량이 나타난다. 양의 확률을 갖는 분포의 독립 좌표를 $\theta$, 목표를 $\theta_1$, 변위를 $\Delta\theta=\theta-\theta_1$이라 하자. 식 (10)에서 $D_{\mathrm{KL}}(\mu(\theta)\|\mu(\theta_1))$를 $\theta_1$ 주변에서 전개하면 상수항과 1차 항은 0이고, 헤시안은 피셔 행렬 $G(\theta_1)$이다. 이차항은 $\frac12\Delta\theta^\top G(\theta_1)\Delta\theta$이다. 같은 계량을 기준으로 목적함수 $L$이 가장 가파르게 감소하는 방향은 자연 그래디언트(natural gradient)의 음의 방향 $-G^{-1}\nabla L$이다. 피셔 측지선의 길이와 자연 그래디언트의 하강 방향은 이렇게 KL 발산의 국소 이차항을 통해 연결된다.
 
+이 절에 쓰인 식의 유도는 [헤시안과 자연경사, Muon의 직교화](/posts/math-second-order/)에서 다룬다.
+
 ## 대원 호의 순간 속도를 접공간에서 회귀한다
 
 구면의 점 $x$에서 접공간은 $x$에 수직인 벡터들로 이루어진다. $P_x(a)=a-\langle x,a\rangle x$는 벡터 $a$를 그 접공간에 사영한다. 식 (20)의 로그 사상(logarithm map) $\log_x(y)$는 서로 다른 두 점에 대해 $P_x(y-x)$를 단위 방향으로 만든 뒤 구면 각도 $\arccos\langle x,y\rangle$를 곱한다. 방향은 어느 쪽으로 출발할지를, 벡터의 길이는 목표까지 갈 각도를 정한다. 식 (19)의 지수 사상(exponential map)은 접벡터 $u$가 가리키는 방향으로 길이 $\|u\|_2$만큼 구면 위를 이동한다.
@@ -92,6 +94,8 @@ prediction = 전체 xt와 t를 모델에 넣은 뒤 행별로 접공간에 사�
 
 ![구면 좌표에서의 SFM 학습과 샘플링, 원-핫 근방에서의 가능도 계산](/assets/img/posts/categorical-flow-matching-on-statistical-manifol/figure2.png){: w="800" }
 _그림 2. (a) 끝점 쌍으로 만드는 학습 경로와 학습한 벡터장을 적분하는 생성 경로. (b) 원-핫 꼭짓점 근방의 내부점에서 시작하는 가능도 계산._
+
+이 절에 쓰인 식의 유도는 [측지선과 지수사상, 리만 계량](/posts/math-riemannian/)에서 다룬다.
 
 ## 내부점의 연속 밀도와 원-핫 관측의 확률
 

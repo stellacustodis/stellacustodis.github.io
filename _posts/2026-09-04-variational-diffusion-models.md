@@ -214,6 +214,8 @@ $$
 
 부등식에서는 실제 negative log-likelihood 대신 계산 가능한 상한인 negative VLB를 최소화한다. 따라서 최적화하는 값은 정확한 우도 자체가 아니라 변분 근사에서 생기는 갭을 포함한다. 논문이 보고한 VDM의 BPD도 variational bound이며, importance sampling이나 대응하는 continuous normalizing flow 평가를 사용하면 개선될 가능성이 있다고 밝힌다.
 
+이 절에 쓰인 식의 유도는 [ELBO: 주변우도의 하한과 두 가지 유도](/posts/math-elbo/)에서 다룬다.
+
 ### 전이별 KL에서 가중 MSE로
 
 유한한 $T$에서 diffusion loss는 각 구간의 KL 발산을 더한 형태다.

@@ -87,6 +87,8 @@ $X^{ij}$를 움직이면 밀도 합에서 $i$번째 커널만 직접 변한다. 
 ![바깥쪽으로 움직이는 점군 A와 원 둘레를 따라 움직이는 점군 B](/assets/img/posts/statistical-manifold-framework-for-point-cloud-d/figure3.png){: w="700" }
 _그림 3. A의 화살표는 원의 반지름 방향을, B의 화살표는 접선 방향을 가리킨다._
 
+이 절에 쓰인 식의 유도는 [헤시안과 자연경사, Muon의 직교화](/posts/math-second-order/)에서 다룬다.
+
 ## 디코더가 유도하는 계량과 형상 보간
 
 디코더 $f:\mathbb R^m\to\mathbb R^{n\times D}$는 잠재 좌표 $z$를 점군의 좌표 행렬로 변환한다. 야코비안(Jacobian) $J_f(z)$는 $m$차원 잠재 방향 $v$를 $n\times D$ 점 변위 $J_f(z)v$로 보낸다. 식 (10)은 이 변환을 내적의 양쪽에 적용해 잠재 계량 $G(z)\in\mathbb R^{m\times m}$을 정의한다.

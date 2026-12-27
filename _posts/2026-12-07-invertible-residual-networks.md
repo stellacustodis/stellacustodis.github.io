@@ -71,6 +71,8 @@ $$\frac{1}{1-L}\lVert z-w\rVert_2 \ge \lVert F^{-1}(z)-F^{-1}(w)\rVert_2$$
 
 하한 $(1-L)\lVert x-y\rVert_2$는 $F$가 서로 다른 두 입력을 얼마나 가깝게 붙일 수 있는지를 제한한다. $1-L>0$이면 이 부등식에서 $F(x)=F(y)$는 곧바로 $x=y$를 뜻하므로, 하한 자체가 단사성을 준다. 역함수의 상한 $1/(1-L)$은 출력 공간의 거리가 입력 공간에서 최대 몇 배로 벌어질 수 있는지를 나타낸다.
 
+이 절에 쓰인 식의 유도는 [립시츠 상수와 스펙트럼 노름](/posts/math-lipschitz/)에서 다룬다.
+
 ## Lip(g)<1이 야코비안 행렬식을 양수로 고정하는 방식
 
 $x\in\mathbb{R}^d$에서 $g$의 $d\times d$ 야코비안을 $J_g(x)$라 하면 잔차 층의 야코비안은 $J_F(x)=I+J_g(x)$다. Lemma 6은 $\operatorname{Lip}(g)<1$일 때 모든 $x$에서 $\lvert\det J_F(x)\rvert=\det J_F(x)$임을 보인다. 증명의 첫 단계에서 고윳값은 $\lambda_i(J_F)=\lambda_i(J_g)+1$로 1만큼 이동한다. 다음으로 $\operatorname{Lip}(g)<1$이므로 모든 $x$에서 $\lVert J_g(x)\rVert_2<1$이고, 스펙트럼 반경(spectral radius)은 스펙트럼 노름을 넘지 않으므로 $\lvert\lambda_i(J_g)\rvert<1$이다. 그러면 $\operatorname{Re}(\lambda_i(J_F))>0$이 되고, 증명은 이로부터 $\det J_F=\prod_i(\lambda_i(J_g)+1)>0$을 결론짓는다.
@@ -96,6 +98,8 @@ $$\sigma_d(A)^d \le \prod_i\sigma_i(A)=\lvert\det A\rvert \le \sigma_1(A)^d$$
 $$d\ln\big(1-\operatorname{Lip}(g_t)\big)\le\ln\det J_{F^t}(x)\le d\ln\big(1+\operatorname{Lip}(g_t)\big)$$
 
 블록 하나가 만드는 로그 부피 변화는 이처럼 립시츠 상수와 차원으로 제한된다. 큰 부피 변화는 여러 블록에 나눠 누적해야 한다고 해석할 수 있다.
+
+이 절에 쓰인 식의 유도는 [야코비안과 변수변환, Hutchinson 대각합 추정](/posts/math-change-of-variables/)에서 다룬다.
 
 ## 로그 행렬식 거듭제곱 급수를 n항에서 자를 때의 편향 상한
 

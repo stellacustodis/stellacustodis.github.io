@@ -91,6 +91,8 @@ $$\begin{cases} x_{1:d} = y_{1:d} \\ x_{d+1:D} = \big(y_{d+1:D} - t(y_{1:d})\big
 ![아핀 커플링 층의 정방향·역방향 계산 그래프](/assets/img/posts/density-estimation-using-real-nvp/figure2.png){: w="700" }
 _그림 2. (a) 정방향에서는 $x_1$로 $s$와 $t$를 계산하고, $x_2$에 배율을 곱한 뒤 오프셋을 더한다. (b) 역방향에서는 같은 $s$, $t$로 오프셋을 빼고 배율로 나눈다. 두 방향 모두 $s$와 $t$를 역으로 계산하지 않는다._
 
+이 절에 쓰인 식의 유도는 [야코비안과 변수변환, Hutchinson 대각합 추정](/posts/math-change-of-variables/)에서 다룬다.
+
 ## 이진 마스크로 쓴 커플링과 층 교대
 
 이미지에서는 앞쪽·뒤쪽 성분의 분할을 이진 마스크 $b$로 구현한다.
