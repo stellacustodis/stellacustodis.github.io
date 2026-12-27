@@ -602,6 +602,8 @@ GTN은 트렐리스 자체를 기계가 다루는 상태로 본다. 신경망이
 ![필기 단어 인식용 그래프 트랜스포머 네트워크](/assets/img/posts/tutorial-on-energy-based-learning/figure22.png){: w="480" }
 _그림 9. (원문 Figure 22) (a) 입력 이미지에서 만든 분할 그래프 Gr_seg. (b) 인식 트랜스포머, 경로 선택기, 비터비 트랜스포머가 그래프를 받아 그래프를 내는 계층 구조. Z가 고르는 경로가 분할 하나에 해당한다._
 
+이 절에 쓰인 원리는 [동적 계획법과 빔 서치](/posts/cs-dynamic-programming/)에서 다룬다.
+
 ### 두 가지 학습 방식
 
 **Discriminative Viterbi training**은 일반화된 퍼셉트론 손실이며, 갱신은 다음과 같다.

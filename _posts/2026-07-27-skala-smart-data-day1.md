@@ -71,6 +71,8 @@ COMMIT;
 
 MySQL에서는 저장 엔진에 따라서도 보장 수준이 달라진다. 현대 MySQL의 기본인 InnoDB는 Redo/Undo Log와 MVCC로 트랜잭션을 지원하지만, 과거 MyISAM은 롤백과 FK를 지원하지 않았다. PostgreSQL은 MVCC와 WAL, Serializable에서 SSI를 사용한다. 따라서 “RDBMS니까 ACID”라고 끝내지 말고 엔진, 격리 수준, 동기 커밋, 복제 설정까지 확인해야 한다.
 
+이 절에 쓰인 원리는 [트랜잭션 격리 수준과 MVCC](/posts/cs-transaction-mvcc/)에서 다룬다.
+
 ## WAL이 커밋을 지키는 방법
 
 WAL(Write-Ahead Logging)은 데이터 페이지보다 **변경 로그를 먼저 영구 저장**하는 원칙이다. PostgreSQL의 흐름을 단순화하면 다음과 같다.
@@ -98,6 +100,8 @@ SHOW checkpoint_timeout;
 
 엄밀히 말해 PostgreSQL 장애 복구는 커밋된 WAL 레코드를 재적용하는 Redo 중심이다. 미커밋 버전은 MVCC 가시성 규칙상 보이지 않으며 이후 VACUUM 대상이 된다. “모든 DB가 장애 복구 때 똑같이 Undo한다”라고 일반화하면 구현 차이를 놓칠 수 있다.
 
+이 절에 쓰인 원리는 [B+Tree와 LSM 트리](/posts/cs-storage-index/)에서 다룬다.
+
 ### WAL과 분산 합의는 해결하는 범위가 다르다
 
 WAL은 한 DB 인스턴스의 내구성과 복구를 위한 메커니즘이다. 분산 DB에서는 여러 노드가 같은 변경 순서에 동의해야 하므로 Raft나 Paxos 같은 합의 알고리즘이 추가된다.
@@ -118,6 +122,8 @@ WAL은 한 DB 인스턴스의 내구성과 복구를 위한 메커니즘이다. 
 | 대표 사례 | PostgreSQL WAL, InnoDB Redo Log | Raft, Paxos, Spanner 합의 |
 
 분산 합의는 가용성을 높일 수 있지만 공짜는 아니다. 특히 멀티 리전 쓰기는 과반수 합의의 네트워크 왕복 시간만큼 지연이 커진다.
+
+이 절에 쓰인 원리는 [분산 합의와 Raft](/posts/cs-consensus-raft/)에서 다룬다.
 
 ## 격리 수준과 동시성 이상 현상
 
@@ -598,6 +604,8 @@ SET search_path = app, public;
 - 접두사만 붙이는 방식은 단순하지만 DB 수준 권한과 이름 공간의 이점을 얻기 어렵다.
 
 PostgreSQL의 `search_path`는 편리하지만 같은 이름의 악성 객체가 앞선 스키마에 만들어지면 의도하지 않은 객체를 실행할 수 있다. 보안이 중요한 함수나 운영 SQL은 `app.orders`처럼 스키마를 명시하는 편이 안전하다.
+
+이 절에 쓰인 원리는 [동기화와 교착상태](/posts/cs-synchronization/)에서 다룬다.
 
 ## RDBMS를 비교할 때 볼 기준
 

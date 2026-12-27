@@ -166,6 +166,8 @@ def forward(X, code, c2_fp8, c1, mean, L1, L2, s):
 > `X @ W`를 그래디언트 추적에서 통째로 제외하면 $\partial E/\partial \mathbf{X}$의 $\mathbf{W}$ 항이 사라져 아래층 어댑터가 잘못된 그래디언트를 받는다. 추적에서 빼야 하는 것은 $\mathbf{W}$에 대한 그래디언트뿐이다.
 {: .prompt-warning }
 
+이 절에 쓰인 원리는 [부동소수점과 양자화](/posts/cs-floating-point/)에서 다룬다.
+
 ## 24GB를 조금 넘는 33B와 페이지드 옵티마이저
 
 배치 크기 1, 시퀀스 길이 512를 기준으로 한 그림 8의 메모리 총량은 7B 6.9GB, 13B 11.3GB, 33B 24.7GB, 65B 45.0GB다. 33B는 24GB GPU에 근소하게 들어가지 않는다. gradient checkpointing을 쓰더라도 긴 시퀀스가 든 미니배치에서는 메모리가 순간적으로 치솟는다.
@@ -176,6 +178,8 @@ def forward(X, code, c2_fp8, c1, mean, L1, L2, s):
 
 ![LLaMA 크기별 QLoRA 학습 메모리 구성](/assets/img/posts/qlora-efficient-finetuning-of-quantized-llms/figure8.png){: w="700" }
 _그림 8. 배치 크기 1, 시퀀스 길이 512에서의 메모리 구성. 막대 위 숫자의 단위는 MB다. 입력 그래디언트는 어댑터와 기반 모델 가중치에 대해서만 추정했고 어텐션은 포함하지 않는다._
+
+이 절에 쓰인 원리는 [가상 메모리와 페이징](/posts/cs-virtual-memory/)에서 다룬다.
 
 ## 쿼리·밸류에만 붙인 LoRA가 재현하지 못한 16비트 성능
 

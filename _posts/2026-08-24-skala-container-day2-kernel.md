@@ -47,6 +47,8 @@ description: "namespace·cgroup·OverlayFS·Capabilities가 각각 무엇을 격
 
 [다음 편](/posts/skala-container-day2-runtime-runc/)에서 `config.json`의 네임스페이스 항목을 지워서 이 격리를 실제로 깨 본다.
 
+이 절에 쓰인 원리는 [프로세스와 스레드, 컨텍스트 스위치](/posts/cs-process-thread/)에서 다룬다.
+
 ## cgroups — 쓸 수 있는 양을 나눈다
 
 namespace가 "무엇이 보이는가"라면 cgroups는 "얼마나 쓸 수 있는가"다. 동일 그룹에 속한 프로세스 집합의 CPU, Memory, I/O 사용량을 제한·격리·모니터링한다. 아래 컨트롤러 이름은 cgroup v1 기준이고, v2는 단일 계층에서 `cpu.*`·`memory.*`·`io.*` 같은 인터페이스를 쓴다.

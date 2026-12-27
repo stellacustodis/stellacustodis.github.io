@@ -86,6 +86,8 @@ TLS를 ALB에서 종료하면 ALB와 application 사이 traffic은 HTTP일 수 �
 
 관리 endpoint를 일반 Service port로 노출하지 않고, controller의 health check만 별도 management port를 사용하도록 구성할 수도 있다. 어떤 경우든 health endpoint는 민감한 내부 정보를 반환하지 않게 제한한다.
 
+이 절에 쓰인 원리는 [HTTP와 TLS의 연결 비용, 토큰 스트리밍](/posts/cs-http-tls/)에서 다룬다.
+
 ## 증상별 진단
 
 | 증상 | 먼저 확인할 것 |

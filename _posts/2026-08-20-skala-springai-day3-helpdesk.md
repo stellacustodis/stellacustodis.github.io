@@ -254,6 +254,8 @@ record AnswerDto(String answer, List<Source> sources, boolean toolUsed) {}
 
 `AnswerDto`의 `toolUsed`는 화면이 "실시간 데이터를 조회했음"을 표시할 수 있게 한다. 답변만 던지지 않는다는 것이 이 Phase의 요지다.
 
+이 절에 쓰인 원리는 [HTTP와 TLS의 연결 비용, 토큰 스트리밍](/posts/cs-http-tls/)에서 다룬다.
+
 ## 자주 막히는 지점
 
 3일차 실습 자료의 진단표다. 첫 줄이 압도적으로 흔하다.

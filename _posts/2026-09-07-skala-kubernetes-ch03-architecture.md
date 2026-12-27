@@ -27,6 +27,8 @@ worker node  : kubelet · container runtime · CNI · kube-proxy
 
 컴포넌트가 etcd를 직접 읽고 쓰는 구조가 아니라 API server를 공통 관문으로 사용한다. 그래서 API server가 일시적으로 멈춰도 이미 실행 중인 Pod와 기존 데이터 패킷은 곧바로 사라지지 않는다. 다만 조회·배포·새 스케줄링 같은 제어 작업은 막힌다.
 
+이 절에 쓰인 원리는 [분산 합의와 Raft](/posts/cs-consensus-raft/)에서 다룬다.
+
 ## Control plane 구성 요소
 
 | 구성 요소 | 역할 | 멈췄을 때 먼저 보이는 증상 |

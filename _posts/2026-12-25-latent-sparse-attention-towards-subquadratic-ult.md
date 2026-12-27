@@ -46,6 +46,8 @@ _그림 1(원문 Figure 2). H200 한 장, 512k~10M 토큰에서 잰 GLM-5.3-Flas
 ![Qwen-3.8-27B 128k RULER에서 Top-k 오라클 어텐션의 정확도](/assets/img/posts/latent-sparse-attention-towards-subquadratic-ult/figure8.png){: w="800" }
 _그림 2(원문 Figure 8). 128k 토큰 RULER에서 싱크 4개와 윈도 512개에 실제 상위 k개 키만 더해 어텐션한 Top-k 오라클. 모든 헤드가 목록 하나를 공유한다. LSA는 모든 키를 채점하지 않고 이 선택을 근사하려 한다._
 
+이 절에 쓰인 원리는 [복잡도와 분할 상환 분석](/posts/cs-complexity/)에서 다룬다.
+
 ## 키를 위치가 아닌 방향으로 묶는 Ward 군집화
 
 LSA의 인덱스 구성은 키 쪽 네 단계(1~4)와 쿼리 쪽 네 단계(A~D)로 나뉜다. 두 변형 모두 같은 절차로 어텐션할 키를 고른다. 인덱스 키 $k_j^{(\mathrm{idx})}$와 인덱스 쿼리 $q_i^{(\mathrm{idx})}$를 어디서 얻는지, 그리고 N-LSA가 버킷 점수를 헤드별 최댓값으로 정한다는 점은 각 변형의 절에서 다룬다. 기호와 D-LSA 설정값(Table 2)은 다음과 같다. 장거리 키 수 $k$와 개별 키 $k_j$는 논문 표기대로 같은 문자를 쓴다.

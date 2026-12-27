@@ -449,6 +449,8 @@ PoC는 평균 latency만 측정하지 않고 failover, connection storm, backup 
 
 Raft/Paxos 계열 quorum write는 과반수 복제본이 로그를 수락한 뒤 commit해 강한 일관성을 제공하지만, quorum에 도달하지 못하면 쓰기를 거부할 수 있다. eventual consistency 시스템은 쓰기를 더 받아들이고 나중에 충돌을 합칠 수 있다. 업무별로 계좌 잔액과 추천 클릭 로그의 요구가 같지 않다.
 
+이 절에 쓰인 원리는 [분산 합의와 Raft](/posts/cs-consensus-raft/)에서 다룬다.
+
 ### Serverless와 분산 Cloud DB
 
 서버리스 DB는 요청량에 따라 compute를 자동 조정하고 사용량 기반 과금을 제공한다. 유휴 비용을 줄이는 대신 cold start, 최소·최대 capacity, 급격한 scale 시 latency, connection 제한을 확인해야 한다.
@@ -1018,6 +1020,8 @@ HA는 장애 감지, leader 선출/승격, virtual endpoint 또는 DNS 전환, c
 | Cloud DB | service snapshot/log | Multi-AZ, managed failover |
 
 replica는 실수한 `DELETE`와 논리 손상도 복제하므로 백업을 대체하지 않는다.
+
+이 절에 쓰인 원리는 [샤딩과 복제, 일관성](/posts/cs-replication-sharding/)에서 다룬다.
 
 ### 복구 검증
 

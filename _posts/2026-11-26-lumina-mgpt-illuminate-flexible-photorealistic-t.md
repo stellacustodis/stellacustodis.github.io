@@ -130,6 +130,8 @@ $s=0$이면 전체 문맥으로 얻은 로짓 $l$을 그대로 쓴다. $s>0$이�
 ![온도와 top-k, CFG를 한 항목씩 바꾼 생성 이미지 비교](/assets/img/posts/lumina-mgpt-illuminate-flexible-photorealistic-t/figure8.jpg){: w="700" }
 _그림 8. 첫째 행은 온도, 둘째 행은 top-k, 셋째 행은 CFG를 바꿨을 때의 생성 샘플이다._
 
+이 절에 쓰인 원리는 [힙과 top-k 선택](/posts/cs-heap-topk/)에서 다룬다.
+
 ## LlamaGen·Parti·Lumina-Next-SFT와의 생성 비교
 
 Lumina-mGPT의 시연에는 $1024\times1024$뿐 아니라 $640\times1536$, $1280\times800$도 포함된다. Lumina-mGPT는 각 출력 해상도에 해당하는 이미지 코드 시퀀스를 직접 생성한다. 논문에서 비교한 LlamaGen은 $512\times512$ 고정 해상도를 사용했고, Parti는 추가 초해상도 모델로 $1024\times1024$를 생성했다.

@@ -34,6 +34,8 @@ GPU HBM만으로 이 용량을 감당하기 어렵기 때문에 NVIDIA Dynamo, v
 
 따라서 필요한 것은 단순히 더 큰 저장 공간이 아니다. GPU가 재연산을 피할 만큼 빠르면서, 여러 호스트가 공유할 수 있고, 용량을 늘려도 네트워크나 스위치가 새 병목이 되지 않는 메모리 계층이다.
 
+이 절에 쓰인 원리는 [메모리 계층과 지역성](/posts/cs-memory-hierarchy/)에서 다룬다.
+
 ### 분리형 추론에서는 KV 이동 경로가 TTFT를 지배한다
 
 Prefill과 Decode를 서로 다른 워커에서 실행하는 분리형 추론(disaggregated inference)은 각 단계의 자원을 독립적으로 구성할 수 있다는 장점이 있다. 반면 Prefill 워커가 만든 KV 텐서를 Decode 워커로 넘겨야 한다. 컨텍스트가 길어지면 이 전송 지연이 Time-to-First-Token(TTFT)의 주요 구성 요소가 된다.
@@ -59,6 +61,8 @@ GPUDirect RDMA는 PCIe BAR1 매핑을 이용해 NIC가 GPU 메모리를 직접 �
 
 ![RDMA와 CXL 공유 메모리를 이용한 KV 캐시 전송 경로의 변화](/assets/img/posts/photonic-cxl-memory-appliance/fig2.png){: w="700" }
 _그림 1. CPU 구동 RDMA에서 GPUDirect RDMA와 CXL 공유 메모리로 이동하면서 바운스 버퍼와 P2P 데이터 전송이 임계 경로에서 제거되는 과정을 보여준다._
+
+이 절에 쓰인 원리는 [HTTP와 TLS의 연결 비용, 토큰 스트리밍](/posts/cs-http-tls/)에서 다룬다.
 
 ### 전기적 CXL 풀도 규모가 커지면 스위치가 문제가 된다
 
@@ -426,6 +430,8 @@ _그림 6. 2 TB 구성에서는 작업 집합이 용량을 넘는 순간 히트�
 ### HBM3E 대역폭 헤드룸
 
 HBM3E를 광 링크보다 높은 대역폭으로 프로비저닝하고 직접 매핑 캐시로 사용함으로써 랜덤 접근에서도 링크 포화 상태를 유지했다. DDR5 용량은 큰 작업 집합을 담고, HBM3E는 접근 대역폭을 보완한다. 즉 32 TB라는 용량과 높은 랜덤 접근 처리량은 서로 다른 계층이 담당한다.
+
+이 절에 쓰인 원리는 [GPU 실행 모델과 메모리 대역폭](/posts/cs-gpu-execution/)에서 다룬다.
 
 ### 패시브 셔플
 

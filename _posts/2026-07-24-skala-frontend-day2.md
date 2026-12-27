@@ -1834,6 +1834,8 @@ form.addEventListener("submit", (e) => {
 | 2세대 (ES6) | **Promise** | 비동기 상태를 객체로 구조화. `.then()`/`.catch()` 체이닝으로 콜백 지옥 해소 |
 | 3세대 (ES8) | **async / await** | Promise 위에 얹은 문법으로, 비동기 코드를 동기식처럼 읽히게 만든다 |
 
+이 절에 쓰인 원리는 [페이지 캐시와 비동기 I/O](/posts/cs-io-async/)에서 다룬다.
+
 ### Promise
 
 Promise는 비동기 연산의 **최종 완료 또는 실패와 그 결과값**을 나타내는 객체다. "결과를 알려주겠다고 약속하는 객체"라고 이해하면 된다.

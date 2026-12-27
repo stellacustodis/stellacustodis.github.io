@@ -130,6 +130,8 @@ Root
 
 PostgreSQL의 MVCC 구조에서는 인덱스가 가리키는 heap tuple이 현재 트랜잭션에 보이는지 다시 확인해야 할 수 있다. `Index Only Scan`도 visibility map이 해당 heap page의 모든 튜플이 모두 보인다고 표시할 때 heap 방문을 피할 수 있다. 그래서 인덱스만 잘 만들어도 VACUUM이 뒤처지면 기대한 Index Only Scan의 효과가 줄 수 있다.
 
+이 절에 쓰인 원리는 [B+Tree와 LSM 트리](/posts/cs-storage-index/)에서 다룬다.
+
 ### 인덱스 종류와 연산자
 
 | 종류 | 잘 맞는 데이터·연산 | 예 |
@@ -502,6 +504,8 @@ Tx20이 커밋되기 전의 다른 스냅샷은 이전 버전을 보고, 커밋 
 
 MySQL InnoDB는 현재 레코드와 Undo Log를 이용해 필요한 과거 버전을 재구성한다. 구현은 다르지만 스냅샷 읽기로 동시성을 높인다는 목적은 같다.
 
+이 절에 쓰인 원리는 [트랜잭션 격리 수준과 MVCC](/posts/cs-transaction-mvcc/)에서 다룬다.
+
 ### PostgreSQL Read Committed와 Repeatable Read
 
 ```sql
@@ -597,6 +601,8 @@ Dead Lock은 두 트랜잭션이 서로 상대가 가진 자원을 기다리는 
 
 이런 경우에는 누구도 끝나지 못한다.
 DBMS는 보통 이 상황을 감지하면 하나의 트랜잭션을 취소해서 교착을 푼다.
+
+이 절에 쓰인 원리는 [동기화와 교착상태](/posts/cs-synchronization/)에서 다룬다.
 
 ### 교착을 줄이는 방법
 
@@ -837,6 +843,8 @@ Type 2 변경 시 기존 current 행의 `valid_to`와 `is_current`를 닫고 새
 | Directory | 임의 배치와 이동 유연 | 라우팅 메타데이터 의존 |
 
 좋은 shard key는 높은 카디널리티와 균등 분포를 가지며, 대부분의 쿼리·트랜잭션을 한 shard에 가둔다. 고객별 서비스라면 `tenant_id`가 후보지만 대형 tenant가 하나의 hot shard를 만들 수 있다. cross-shard JOIN, 전역 unique, 분산 트랜잭션, 재샤딩과 장애 복구 비용이 커지므로 단일 노드·read replica·partitioning 한계를 측정한 뒤 도입한다.
+
+이 절에 쓰인 원리는 [샤딩과 복제, 일관성](/posts/cs-replication-sharding/)에서 다룬다.
 
 ### CDC와 MSA 데이터 패턴
 

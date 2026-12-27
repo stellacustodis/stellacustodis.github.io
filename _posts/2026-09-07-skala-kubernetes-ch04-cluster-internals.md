@@ -26,6 +26,8 @@ related: [skala-kubernetes-roadmap, skala-kubernetes-ch03-architecture, skala-ku
 
 `Unauthorized`는 “누구인지 증명하지 못함”, `Forbidden`은 “누구인지는 알지만 이 작업 권한이 없음”이다. RBAC을 통과한 요청도 admission policy에서 거부될 수 있으므로 오류 메시지가 가리키는 관문을 구분한다.
 
+이 절에 쓰인 원리는 [분산 합의와 Raft](/posts/cs-consensus-raft/)에서 다룬다.
+
 ## 컨트롤러는 각자의 리소스를 감시한다
 
 controller manager 안에는 Deployment, ReplicaSet, Node, EndpointSlice, Namespace 등 여러 controller가 있다. 구현 대상은 다르지만 패턴은 동일하다.

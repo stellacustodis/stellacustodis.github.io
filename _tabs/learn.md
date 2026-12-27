@@ -1,7 +1,7 @@
 ---
 layout: page
 title: 학습 로드맵
-description: "논문 리뷰, SKALA 실습, 개발 기록을 주제별로 읽고 진행률을 확인하는 학습 로드맵."
+description: "논문 리뷰, CS 기초, SKALA 실습, 개발 기록을 주제별로 읽고 진행률을 확인하는 학습 로드맵."
 icon: fas fa-route
 order: 3
 permalink: /learn/
@@ -419,6 +419,66 @@ permalink: /learn/
 - [ALiBi: 짧게 학습하고 길게 쓰는 위치 인코딩]({{ '/posts/train-short-test-long-attention-with-linear-bias/' | relative_url }})
 - [MoH: 토큰마다 필요한 어텐션 헤드만 쓰기]({{ '/posts/moh/' | relative_url }})
 - [Deletion Tuning: 가중치를 지워서 하는 LLM 사후학습]({{ '/posts/deleting-weights/' | relative_url }})
+
+</section>
+
+<section class="learn-track" data-group="cs" data-short="컴퓨터·OS·네트워크" markdown="1">
+
+## 컴퓨터구조·운영체제·네트워크
+{: #learn-cs-systems}
+
+### 읽는 순서
+
+- [AI 엔지니어를 위한 CS 로드맵]({{ '/posts/cs-roadmap/' | relative_url }})
+
+### 컴퓨터구조
+
+- [메모리 계층과 지역성]({{ '/posts/cs-memory-hierarchy/' | relative_url }})
+- [부동소수점과 양자화]({{ '/posts/cs-floating-point/' | relative_url }})
+- [파이프라인과 분기 예측, SIMD]({{ '/posts/cs-pipeline-simd/' | relative_url }})
+- [GPU 실행 모델과 메모리 대역폭]({{ '/posts/cs-gpu-execution/' | relative_url }})
+
+### 운영체제
+
+- [프로세스와 스레드, 컨텍스트 스위치]({{ '/posts/cs-process-thread/' | relative_url }})
+- [동기화와 교착상태]({{ '/posts/cs-synchronization/' | relative_url }})
+- [가상 메모리와 페이징]({{ '/posts/cs-virtual-memory/' | relative_url }})
+- [스케줄링과 대기열]({{ '/posts/cs-scheduling/' | relative_url }})
+- [페이지 캐시와 비동기 I/O]({{ '/posts/cs-io-async/' | relative_url }})
+
+### 네트워크
+
+- [TCP의 신뢰성과 혼잡 제어]({{ '/posts/cs-tcp/' | relative_url }})
+- [HTTP와 TLS의 연결 비용, 토큰 스트리밍]({{ '/posts/cs-http-tls/' | relative_url }})
+
+</section>
+
+<section class="learn-track" data-group="cs" data-short="알고리즘·분산·AI 시스템" markdown="1">
+
+## 알고리즘·데이터베이스·AI 시스템
+{: #learn-cs-algorithms}
+
+### 자료구조와 알고리즘
+
+- [복잡도와 분할 상환 분석]({{ '/posts/cs-complexity/' | relative_url }})
+- [해시 테이블과 블룸 필터, LSH]({{ '/posts/cs-hash-table/' | relative_url }})
+- [균형 트리와 트라이, 래딕스 트리]({{ '/posts/cs-tree-trie/' | relative_url }})
+- [힙과 top-k 선택]({{ '/posts/cs-heap-topk/' | relative_url }})
+- [그래프 탐색: BFS, 다익스트라, A*, MCTS]({{ '/posts/cs-graph-search/' | relative_url }})
+- [동적 계획법과 빔 서치]({{ '/posts/cs-dynamic-programming/' | relative_url }})
+
+### 데이터베이스와 분산시스템
+
+- [B+Tree와 LSM 트리]({{ '/posts/cs-storage-index/' | relative_url }})
+- [트랜잭션 격리 수준과 MVCC]({{ '/posts/cs-transaction-mvcc/' | relative_url }})
+- [샤딩과 복제, 일관성]({{ '/posts/cs-replication-sharding/' | relative_url }})
+- [분산 합의와 Raft]({{ '/posts/cs-consensus-raft/' | relative_url }})
+
+### AI 시스템
+
+- [자동미분과 활성값 체크포인팅]({{ '/posts/cs-autodiff/' | relative_url }})
+- [집합통신과 분산학습]({{ '/posts/cs-collective-communication/' | relative_url }})
+- [근사 최근접 탐색: HNSW, IVF, PQ]({{ '/posts/cs-ann-search/' | relative_url }})
 
 </section>
 

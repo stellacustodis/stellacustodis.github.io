@@ -121,6 +121,8 @@ Client → Server : ACK      (연결 확립)
 
 현재 열려 있는 연결과 포트는 `netstat -an`(Windows) 또는 `lsof -i TCP -P -n`(macOS)으로 확인할 수 있다.
 
+이 절에 쓰인 원리는 [TCP의 신뢰성과 혼잡 제어](/posts/cs-tcp/)에서 다룬다.
+
 ### Application Layer
 
 사용자가 쓰는 앱과 직접 맞닿는 계층이다.
@@ -248,6 +250,8 @@ HTTPS는 HTTP에 SSL/TLS 암호화를 적용한 것이다. 여기서 흔히 오�
 
 > 브라우저는 HTTPS를 쓰지 않는 사이트에 "안전하지 않음" 경고를 표시한다. Live Server로 여는 `127.0.0.1:5500`도 HTTP이므로 같은 경고가 뜨는데, 로컬 개발 환경에서는 정상이다.
 {: .prompt-info }
+
+이 절에 쓰인 원리는 [HTTP와 TLS의 연결 비용, 토큰 스트리밍](/posts/cs-http-tls/)에서 다룬다.
 
 ## HTML이라는 언어
 

@@ -183,6 +183,8 @@ df["weekday"] = df["date"].dt.day_name()
 
 `.apply()`가 언제나 나쁜 것은 아니고, 벡터화된 대응물이 없는 복잡한 행 단위 로직에는 여전히 쓴다. 다만 **먼저 벡터화 방법을 찾아보고 없을 때 쓰는 것**이 순서다.
 
+이 절에 쓰인 원리는 [파이프라인과 분기 예측, SIMD](/posts/cs-pipeline-simd/)에서 다룬다.
+
 ## Polars와 DuckDB — 규모가 커질 때
 
 ### Pandas의 한계

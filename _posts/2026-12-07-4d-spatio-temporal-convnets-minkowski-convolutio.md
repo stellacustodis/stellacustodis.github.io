@@ -113,6 +113,8 @@ $$
 
 Minkowski Engine은 희소 텐서와 일반화 희소 합성곱을 위한 자동 미분 라이브러리다. C++/CUDA로 구현했고 PyTorch로 감쌌으며, 공개 저장소는 StanfordVL/MinkowskiEngine이다. 논문 본문은 이 가운데 엔지니어링 부담이 큰 GPU 순전파 함수를 중심으로 설명한다.
 
+이 절에 쓰인 원리는 [해시 테이블과 블룸 필터, LSH](/posts/cs-hash-table/)에서 다룬다.
+
 ### Algorithm 1: 좌표를 복셀로 모으고 레이블 충돌을 지우는 양자화
 
 입력은 다음 네 가지다.
