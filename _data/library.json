@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "facets": {
   "family": [
    {
@@ -110,6 +110,19 @@
    "kind": "method",
    "url": "https://arxiv.org/abs/2604.05182",
    "post": "/posts/lsrm-high-fidelity-object-centric-reconstruction/"
+  },
+  {
+   "id": "blog:lingbot-map-geometric-context-transformer-for-st",
+   "title": "LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
+   "year": "2026",
+   "author": "Lin-Zhuo Chen",
+   "family": [],
+   "task": [
+    "3d"
+   ],
+   "kind": "method",
+   "url": "https://technology.robbyant.com/lingbot-map",
+   "post": "/posts/lingbot-map-geometric-context-transformer-for-st/"
   },
   {
    "id": "HHWJRR6H",
@@ -1914,6 +1927,19 @@
    "post": "/posts/movebench/"
   },
   {
+   "id": "blog:world-in-world-world-models-in-a-closed-loop-wor",
+   "title": "World-in-World: World Models in a Closed-Loop World",
+   "year": "2026",
+   "author": "Jiahan Zhang",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "benchmark",
+   "url": "https://world-in-world.github.io",
+   "post": "/posts/world-in-world-world-models-in-a-closed-loop-wor/"
+  },
+  {
    "id": "N5WAKPU2",
    "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
    "year": "2025",
@@ -3003,6 +3029,19 @@
    "post": "/posts/uniform-in-time-weak-propagation-of-chaos-in-sha/"
   },
   {
+   "id": "blog:from-pixels-to-tokens-a-systematic-study-of-late",
+   "title": "From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models",
+   "year": "2026",
+   "author": "Yihan Lin",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "benchmark",
+   "url": "https://arxiv.org/abs/2605.04678",
+   "post": "/posts/from-pixels-to-tokens-a-systematic-study-of-late/"
+  },
+  {
    "id": "Q7NV38VA",
    "title": "Riemannian Metric Learning: Closer to You than You Imagine",
    "year": "2025",
@@ -3997,6 +4036,22 @@
    "post": ""
   },
   {
+   "id": "blog:gaussiangpt-towards-autoregressive-3d-gaussian-s",
+   "title": "GaussianGPT: Towards Autoregressive 3D Gaussian Scene Generation",
+   "year": "2026",
+   "author": "Nicolas von Lützow",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "3d",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2603.26661",
+   "post": "/posts/gaussiangpt-towards-autoregressive-3d-gaussian-s/"
+  },
+  {
    "id": "ULQWJJTT",
    "title": "3D Point Cloud Generation via Autoregressive Up-sampling",
    "year": "2025",
@@ -4269,6 +4324,36 @@
    "post": "/posts/obfuscation-atlas-mapping-where-honesty-emerges/"
   },
   {
+   "id": "blog:ragen-2-reasoning-collapse-in-agentic-rl",
+   "title": "RAGEN-2: Reasoning Collapse in Agentic RL",
+   "year": "2026",
+   "author": "Zihan Wang",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://ragen-ai.github.io/v2/",
+   "post": "/posts/ragen-2-reasoning-collapse-in-agentic-rl/"
+  },
+  {
+   "id": "blog:reasoning-with-sampling-your-base-model-is-smart",
+   "title": "Reasoning with Sampling: Your Base Model is Smarter Than You Think",
+   "year": "2026",
+   "author": "Aayush Karan",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2510.14901",
+   "post": "/posts/reasoning-with-sampling-your-base-model-is-smart/"
+  },
+  {
    "id": "BLNWL8V2",
    "title": "HMAR: Efficient Hierarchical Masked Auto-Regressive Image Generation",
    "year": "2025",
@@ -4417,6 +4502,21 @@
    "kind": "method",
    "url": "https://arxiv.org/abs/2505.06120",
    "post": "/posts/llms-get-lost-in-multi-turn-conversation/"
+  },
+  {
+   "id": "blog:nextstep-1-toward-autoregressive-image-generatio",
+   "title": "NextStep-1: Toward Autoregressive Image Generation with Continuous Tokens at Scale",
+   "year": "2025",
+   "author": "NextStep-Team",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://stepfun.ai/research/en/nextstep1",
+   "post": "/posts/nextstep-1-toward-autoregressive-image-generatio/"
   },
   {
    "id": "HAGEWS6I",
@@ -4959,6 +5059,22 @@
    "kind": "method",
    "url": "https://link.springer.com/10.1007/978-3-031-19787-1_41",
    "post": "/posts/nuwa-visual-synthesis-pre-training-for-neural-vi/"
+  },
+  {
+   "id": "blog:memagent-reshaping-long-context-llm-with-multi-c",
+   "title": "MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent",
+   "year": "2026",
+   "author": "Hongli Yu",
+   "family": [
+    "autoregressive"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2507.02259",
+   "post": "/posts/memagent-reshaping-long-context-llm-with-multi-c/"
   },
   {
    "id": "ASPQJ7Y9",
@@ -5832,6 +5948,22 @@
    "kind": "method",
    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Zhu_SeaLion_Semantic_Part-Aware_Latent_Point_Diffusion_Models_for_3D_Generation_CVPR_2025_paper.html",
    "post": "/posts/sealion-semantic-part-aware-latent-point-diffusi/"
+  },
+  {
+   "id": "blog:flashworld-high-quality-3d-scene-generation-with",
+   "title": "FlashWorld: High-quality 3D Scene Generation within Seconds",
+   "year": "2025",
+   "author": "Xinyang Li",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "3d",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://imlixinyang.github.io/FlashWorld-Project-Page/",
+   "post": "/posts/flashworld-high-quality-3d-scene-generation-with/"
   },
   {
    "id": "UJJH7G9Y",
@@ -7206,6 +7338,96 @@
    "post": "/posts/random-matrix-theory-perspective-on-the-consiste/"
   },
   {
+   "id": "blog:colored-noise-diffusion-sampling",
+   "title": "Colored Noise Diffusion Sampling",
+   "year": "2026",
+   "author": "Hadar Davidson",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://hadardavidson.github.io/CNS/",
+   "post": "/posts/colored-noise-diffusion-sampling/"
+  },
+  {
+   "id": "blog:diffusionnft-online-diffusion-reinforcement-with",
+   "title": "DiffusionNFT: Online Diffusion Reinforcement with Forward Process",
+   "year": "2026",
+   "author": "Kaiwen Zheng",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://research.nvidia.com/labs/dir/DiffusionNFT",
+   "post": "/posts/diffusionnft-online-diffusion-reinforcement-with/"
+  },
+  {
+   "id": "blog:motionstream-real-time-video-generation-with-int",
+   "title": "MotionStream: Real-Time Video Generation with Interactive Motion Controls",
+   "year": "2026",
+   "author": "Joonghyuk Shin",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2511.01266",
+   "post": "/posts/motionstream-real-time-video-generation-with-int/"
+  },
+  {
+   "id": "blog:spacetime-of-diffusion-models-an-information-geo",
+   "title": "The Spacetime of Diffusion Models: An Information Geometry Perspective",
+   "year": "2026",
+   "author": "Rafał Karczewski",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2505.17517",
+   "post": "/posts/spacetime-of-diffusion-models-an-information-geo/"
+  },
+  {
+   "id": "blog:stable-video-infinity-infinite-length-video-gene",
+   "title": "Stable Video Infinity: Infinite-Length Video Generation with Error Recycling",
+   "year": "2026",
+   "author": "Wuyang Li",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://stable-video-infinity.github.io/homepage/",
+   "post": "/posts/stable-video-infinity-infinite-length-video-gene/"
+  },
+  {
+   "id": "blog:syncworld-visual-calibration-enables-world-model",
+   "title": "SyncWorld: Visual Calibration Enables World Models as Zero-Shot Simulators",
+   "year": "2026",
+   "author": "Yuncong Yang",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://umass-embodied-agi.github.io/SyncWorld/",
+   "post": "/posts/syncworld-visual-calibration-enables-world-model/"
+  },
+  {
    "id": "H3F6AP3V",
    "title": "Diffusion Model Patching via Mixture-of-Prompts",
    "year": "2025",
@@ -8496,6 +8718,38 @@
    "post": "/posts/sana-efficient-high-resolution-text-to-image-syn/"
   },
   {
+   "id": "blog:sana-video-efficient-video-generation-with-block",
+   "title": "SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer",
+   "year": "2025",
+   "author": "Junsong Chen",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://nvlabs.github.io/Sana/Video",
+   "post": "/posts/sana-video-efficient-video-generation-with-block/"
+  },
+  {
+   "id": "blog:wedlm-reconciling-diffusion-language-models-with",
+   "title": "WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference",
+   "year": "2025",
+   "author": "Aiwei Liu",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://wedlm.github.io",
+   "post": "/posts/wedlm-reconciling-diffusion-language-models-with/"
+  },
+  {
    "id": "U59VNK2H",
    "title": "Attention-Driven Training-Free Efficiency Enhancement of Diffusion Models",
    "year": "2024",
@@ -9677,6 +9931,36 @@
    "post": "/posts/tutorial-on-energy-based-learning/"
   },
   {
+   "id": "blog:register-any-point-scaling-3d-point-cloud-regist",
+   "title": "Register Any Point: Scaling 3D Point Cloud Registration by Flow Matching",
+   "year": "2026",
+   "author": "Yue Pan",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "3d"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2512.01850",
+   "post": "/posts/register-any-point-scaling-3d-point-cloud-regist/"
+  },
+  {
+   "id": "blog:surflo-consistent-3d-surface-flow-model-with-glo",
+   "title": "Surflo: Consistent 3D Surface Flow Model with Global State",
+   "year": "2026",
+   "author": "Antoine Guédon",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "3d"
+   ],
+   "kind": "method",
+   "url": "https://anttwo.github.io/surflo",
+   "post": "/posts/surflo-consistent-3d-surface-flow-model-with-glo/"
+  },
+  {
    "id": "URA3JENF",
    "title": "Native and Compact Structured Latents for 3D Generation",
    "year": "2026",
@@ -9821,6 +10105,21 @@
    "post": "/posts/pointflow-3d-point-cloud-generation-with-continu/"
   },
   {
+   "id": "blog:slideredit-continuous-image-editing-with-fine-gr",
+   "title": "SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control",
+   "year": "2026",
+   "author": "Arman Zarei",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "editing"
+   ],
+   "kind": "method",
+   "url": "https://armanzarei.github.io/SliderEdit",
+   "post": "/posts/slideredit-continuous-image-editing-with-fine-gr/"
+  },
+  {
    "id": "S2H6X36X",
    "title": "FlowEdit: Inversion-Free Text-Based Editing Using Pre-Trained Flow Models",
    "year": "2025",
@@ -9864,6 +10163,22 @@
    "kind": "method",
    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/27998",
    "post": "/posts/latent-space-editing-in-transformer-based-flow-m/"
+  },
+  {
+   "id": "blog:editverse-unifying-image-and-video-editing-and-g",
+   "title": "EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning",
+   "year": "2026",
+   "author": "Xuan Ju",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "editing",
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2509.20360",
+   "post": "/posts/editverse-unifying-image-and-video-editing-and-g/"
   },
   {
    "id": "7AVSJTGN",
@@ -9954,6 +10269,36 @@
    "kind": "method",
    "url": "https://research.nvidia.com/labs/gear/robottt",
    "post": "/posts/robottt-context-scaling-for-robot-policies/"
+  },
+  {
+   "id": "blog:glass-flows-transition-sampling-for-alignment-of",
+   "title": "GLASS Flows: Transition Sampling for Alignment of Flow and Diffusion Models",
+   "year": "2026",
+   "author": "Peter Holderrieth",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2509.25170",
+   "post": "/posts/glass-flows-transition-sampling-for-alignment-of/"
+  },
+  {
+   "id": "blog:strong-stochastic-flow-maps",
+   "title": "Strong Stochastic Flow Maps",
+   "year": "2026",
+   "author": "Sam McCallum",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2606.01086",
+   "post": "/posts/strong-stochastic-flow-maps/"
   },
   {
    "id": "4KVYTKJS",
@@ -10369,6 +10714,22 @@
    "kind": "method",
    "url": "http://arxiv.org/abs/2603.06507",
    "post": "/posts/Self-Flow/"
+  },
+  {
+   "id": "blog:mimflow-integrating-masked-image-modeling-with-n",
+   "title": "MIMFlow: Integrating Masked Image Modeling with Normalizing Flows for End-to-End Image Generation",
+   "year": "2026",
+   "author": "Yang Chen",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation",
+    "representation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2606.26016",
+   "post": "/posts/mimflow-integrating-masked-image-modeling-with-n/"
   },
   {
    "id": "LTQ6QVWV",
