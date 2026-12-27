@@ -1,6 +1,44 @@
 {
  "generated": "2026-12-27",
  "facets": {
+  "domain": [
+   {
+    "id": "generative",
+    "label": "생성 모델"
+   },
+   {
+    "id": "3d-driving",
+    "label": "3D·자율주행"
+   },
+   {
+    "id": "llm-agent",
+    "label": "LLM·에이전트·검색"
+   },
+   {
+    "id": "robotics",
+    "label": "로봇·월드 모델·강화학습"
+   },
+   {
+    "id": "vision",
+    "label": "비전 인식·복원"
+   },
+   {
+    "id": "training-systems",
+    "label": "학습·최적화·시스템"
+   },
+   {
+    "id": "architecture",
+    "label": "표현학습·아키텍처"
+   },
+   {
+    "id": "theory-math",
+    "label": "이론·수학"
+   },
+   {
+    "id": "other",
+    "label": "기타 응용"
+   }
+  ],
   "family": [
    {
     "id": "diffusion",
@@ -28,7 +66,7 @@
    },
    {
     "id": "none",
-    "label": "계열 없음"
+    "label": "해당 없음"
    }
   ],
   "task": [
@@ -90,6 +128,7 @@
    "title": "Heat Kernel Textures: the Geodesic Gaussians That Do Not Splat",
    "year": "2026",
    "author": "Simone Foti",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d"
@@ -103,6 +142,7 @@
    "title": "LSRM: High-Fidelity Object-Centric Reconstruction via Scaled Context Windows",
    "year": "2026",
    "author": "Zhengqin Li",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d"
@@ -116,6 +156,7 @@
    "title": "LingBot-Map: Geometric Context Transformer for Streaming 3D Reconstruction",
    "year": "2026",
    "author": "Lin-Zhuo Chen",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d"
@@ -129,6 +170,7 @@
    "title": "FSC: Few-point Shape Completion",
    "year": "2024",
    "author": "Wu",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d"
@@ -142,6 +184,7 @@
    "title": "A Statistical Manifold Framework for Point Cloud Data",
    "year": "2022",
    "author": "Lee",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d"
@@ -155,6 +198,7 @@
    "title": "Canadian Adverse Driving Conditions Dataset",
    "year": "2021",
    "author": "Pitropov",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d"
@@ -168,6 +212,7 @@
    "title": "Deep Learning for 3D Point Clouds: A Survey",
    "year": "2021",
    "author": "Guo",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d"
@@ -181,6 +226,7 @@
    "title": "LIBRE: The Multiple 3D LiDAR Dataset",
    "year": "2020",
    "author": "Carballo",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d"
@@ -194,6 +240,7 @@
    "title": "ShapeNet: An Information-Rich 3D Model Repository",
    "year": "2015",
    "author": "Chang",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d"
@@ -207,7 +254,10 @@
    "title": "LPCG: A Self-conditional Architecture for Labeled Point Cloud Generation",
    "year": "2025",
    "author": "Huang",
-   "family": [],
+   "domain": "3d-driving",
+   "family": [
+    "diffusion"
+   ],
    "task": [
     "3d",
     "generation"
@@ -221,6 +271,7 @@
    "title": "RGB2Point: 3D Point Cloud Generation from Single RGB Images",
    "year": "2025",
    "author": "Lee",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -235,6 +286,7 @@
    "title": "Text2NeRF: Text-Driven 3D Scene Generation With Neural Radiance Fields",
    "year": "2024",
    "author": "Zhang",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -249,6 +301,7 @@
    "title": "Simulating Road Spray Effects in Automotive Lidar Sensor Models",
    "year": "2024",
    "author": "Scheuble",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -263,6 +316,7 @@
    "title": "Realistic Rainy Weather Simulation for LiDARs in CARLA Simulator",
    "year": "2024",
    "author": "Yang",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -277,6 +331,7 @@
    "title": "Advances in 3D Generation: A Survey",
    "year": "2024",
    "author": "Li",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -291,6 +346,7 @@
    "title": "2D Gaussian Splatting for Geometrically Accurate Radiance Fields",
    "year": "2024",
    "author": "Huang",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -305,7 +361,10 @@
    "title": "Generative Range Imaging for Learning Scene Priors of 3D LiDAR Data",
    "year": "2023",
    "author": "Nakashima",
-   "family": [],
+   "domain": "3d-driving",
+   "family": [
+    "gan"
+   ],
    "task": [
     "3d",
     "generation"
@@ -319,6 +378,7 @@
    "title": "3D Gaussian Splatting for Real-Time Radiance Field Rendering",
    "year": "2023",
    "author": "Kerbl",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -333,6 +393,7 @@
    "title": "Comprehensive Review of Deep Learning-Based 3D Point Cloud Completion Processing and Analysis",
    "year": "2022",
    "author": "Fei",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -347,6 +408,7 @@
    "title": "NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis",
    "year": "2020",
    "author": "Mildenhall",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -361,6 +423,7 @@
    "title": "SceneCompleter: Dense 3D Scene Completion for Generative Novel View Synthesis",
    "year": "2025",
    "author": "Chen",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -376,6 +439,7 @@
    "title": "LiDAR Light Scattering Augmentation (LISA): Physics-based Simulation of Adverse Weather Conditions for 3D Object Detection",
    "year": "2025",
    "author": "Kilic",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -390,6 +454,7 @@
    "title": "SGFormer: Satellite-Ground Fusion for 3D Semantic Scene Completion",
    "year": "2025",
    "author": "Guo",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -404,6 +469,7 @@
    "title": "SOAP: Vision-Centric 3D Semantic Scene Completion with Scene-Adaptive Decoder and Occluded Region-Aware View Projection",
    "year": "2025",
    "author": "Lee",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -418,6 +484,7 @@
    "title": "SDFormer: Vision-based 3D Semantic Scene Completion via SAM-assisted Dual-channel Voxel Transformer",
    "year": "2025",
    "author": "Xue",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -432,6 +499,7 @@
    "title": "Feed-Forward SceneDINO for Unsupervised Semantic Scene Completion",
    "year": "2025",
    "author": "Jevtić",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -446,6 +514,7 @@
    "title": "Disentangling Instance and Scene Contexts for 3D Semantic Scene Completion",
    "year": "2025",
    "author": "Liu",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -460,6 +529,7 @@
    "title": "VisHall3D: Monocular Semantic Scene Completion from Reconstructing the Visible Regions to Hallucinating the Invisible Regions",
    "year": "2025",
    "author": "Lu",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -474,6 +544,7 @@
    "title": "VLScene: Vision-Language Guidance Distillation for Camera-Based 3D Semantic Scene Completion",
    "year": "2025",
    "author": "Wang",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -488,6 +559,7 @@
    "title": "Semi-supervised 3D Semantic Scene Completion with 2D Vision Foundation Model Guidance",
    "year": "2025",
    "author": "Pham",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -502,6 +574,7 @@
    "title": "Point Cloud Based Scene Segmentation: A Survey",
    "year": "2025",
    "author": "Halperin",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -516,6 +589,7 @@
    "title": "Efficiently Reconstructing Dynamic Scenes One D4RT at a Time",
    "year": "2025",
    "author": "Chuhan Zhang",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -530,6 +604,7 @@
    "title": "Sunshine to Rainstorm: Cross-Weather Knowledge Distillation for Robust 3D Object Detection",
    "year": "2024",
    "author": "Huang",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -544,6 +619,7 @@
    "title": "Point Transformer V3: Simpler Faster Stronger",
    "year": "2024",
    "author": "Wu",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -558,6 +634,7 @@
    "title": "Effect of Fog Particle Size Distribution on 3D Object Detection Under Adverse Weather Conditions",
    "year": "2024",
    "author": "Shinde",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -572,6 +649,7 @@
    "title": "Enhancing Robustness of LiDAR-Based Perception in Adverse Weather using Point Cloud Augmentations",
    "year": "2023",
    "author": "Teufel",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -586,6 +664,7 @@
    "title": "SCPNet: Semantic Scene Completion on Point Cloud",
    "year": "2023",
    "author": "Xia",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -600,6 +679,7 @@
    "title": "PV-RCNN++: Point-Voxel Feature Set Abstraction With Local Vector Representation for 3D Object Detection",
    "year": "2023",
    "author": "Shi",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -614,6 +694,7 @@
    "title": "Towards Robust 3D Object Detection In Rainy Conditions",
    "year": "2023",
    "author": "Piroli",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -628,6 +709,7 @@
    "title": "Survey on LiDAR Perception in Adverse Weather Conditions",
    "year": "2023",
    "author": "Dreissig",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -642,6 +724,7 @@
    "title": "Geodesic Self-Attention for 3D Point Clouds",
    "year": "2022",
    "author": "Li",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -656,6 +739,7 @@
    "title": "Towards Robust Monocular Depth Estimation: Mixing Datasets for Zero-Shot Cross-Dataset Transfer",
    "year": "2022",
    "author": "Ranftl",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -670,6 +754,7 @@
    "title": "Simulating Realistic Rain, Snow, and Fog Variations For Comprehensive Performance Characterization of LiDAR Perception",
    "year": "2022",
    "author": "Teufel",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -684,6 +769,7 @@
    "title": "Point Transformer V2: Grouped Vector Attention and Partition-based Pooling",
    "year": "2022",
    "author": "Wu",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -698,6 +784,7 @@
    "title": "Parallel LiDARs Meet the Foggy Weather",
    "year": "2022",
    "author": "Liu",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -712,6 +799,7 @@
    "title": "LiDAR Snowfall Simulation for Robust 3D Object Detection",
    "year": "2022",
    "author": "Hahner",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -726,6 +814,7 @@
    "title": "Adaptive Graph Convolution for Point Cloud Analysis",
    "year": "2021",
    "author": "Zhou",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -740,6 +829,7 @@
    "title": "Fog Simulation ona Real LiDAR Point Clouds for 3D Object Detection in Adverse Weather",
    "year": "2021",
    "author": "Hahner",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -754,6 +844,7 @@
    "title": "Center-Based 3D Object Detection and Tracking",
    "year": "2021",
    "author": "Yin",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -768,6 +859,7 @@
    "title": "Point Transformer",
    "year": "2021",
    "author": "Zhao",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -782,6 +874,7 @@
    "title": "Convolution in the Cloud: Learning Deformable Kernels in 3D Graph Convolution Networks for Point Cloud Analysis",
    "year": "2020",
    "author": "Lin",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -796,6 +889,7 @@
    "title": "4D Spatio-Temporal ConvNets: Minkowski Convolutional Neural Networks",
    "year": "2019",
    "author": "Choy",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -810,6 +904,7 @@
    "title": "Dynamic Graph CNN for Learning on Point Clouds",
    "year": "2019",
    "author": "Wang",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -824,6 +919,7 @@
    "title": "KPConv: Flexible and Deformable Convolution for Point Clouds",
    "year": "2019",
    "author": "Thomas",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -838,6 +934,7 @@
    "title": "Multiresolution Tree Networks for 3D Point Cloud Processing",
    "year": "2018",
    "author": "Gadelha",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -852,6 +949,7 @@
    "title": "PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space",
    "year": "2017",
    "author": "Qi",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -866,6 +964,7 @@
    "title": "PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation",
    "year": "2017",
    "author": "Qi",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -880,6 +979,7 @@
    "title": "ScatterFormer: Efficient Voxel Transformer with Scattered Linear Attention",
    "year": "2024",
    "author": "He",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -895,6 +995,7 @@
    "title": "Point-Voxel CNN for Efficient 3D Deep Learning",
    "year": "2019",
    "author": "Liu",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -910,6 +1011,7 @@
    "title": "SLA: Scaling Spatial-Language-Action Model via Continual Pre-training",
    "year": "2026",
    "author": "Li",
+   "domain": "robotics",
    "family": [],
    "task": [
     "3d",
@@ -924,6 +1026,7 @@
    "title": "Fourier Decomposition for Explicit Representation of 3D Point Cloud Attributes",
    "year": "2025",
    "author": "Kim",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -938,6 +1041,7 @@
    "title": "Multi-View Representation is What You Need for Point-Cloud Pre-Training",
    "year": "2023",
    "author": "Yan",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -952,6 +1056,7 @@
    "title": "Unsupervised Point Cloud Representation Learning With Deep Neural Networks: A Survey",
    "year": "2023",
    "author": "Xiao",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -966,6 +1071,7 @@
    "title": "PointRWKV: Efficient RWKV-Like Model for Hierarchical Point Cloud Learning",
    "year": "2025",
    "author": "He",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -981,6 +1087,7 @@
    "title": "GenPC: Zero-shot Point Cloud Completion via 3D Generative Priors",
    "year": "2025",
    "author": "Li",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -995,6 +1102,7 @@
    "title": "Parametric Point Cloud Completion for Polygonal Surface Reconstruction",
    "year": "2025",
    "author": "Chen",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -1009,6 +1117,7 @@
    "title": "Geometric Alignment and Prior Modulation for View-Guided Point Cloud Completion on Unseen Categories",
    "year": "2025",
    "author": "Xiu",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -1023,6 +1132,7 @@
    "title": "Revisiting Point Cloud Completion: Are We Ready For The Real-World?",
    "year": "2025",
    "author": "Pathak",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -1037,6 +1147,7 @@
    "title": "InstaScene: Towards Complete 3D Instance Decomposition and Reconstruction from Cluttered Scenes",
    "year": "2025",
    "author": "Yang",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -1051,6 +1162,7 @@
    "title": "SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos",
    "year": "2025",
    "author": "Liu",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -1065,6 +1177,7 @@
    "title": "TripleMixer: A 3D Point Cloud Denoising Model for Adverse Weather",
    "year": "2024",
    "author": "Zhao",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -1079,6 +1192,7 @@
    "title": "SMART-Degradation: A Dataset for LiDAR Degradation Evaluation in Rain",
    "year": "2023",
    "author": "Zhang",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -1093,6 +1207,7 @@
    "title": "Advanced LiDAR Translation for Huge Domain Gap to Handle Adverse Weather Change",
    "year": "2023",
    "author": "Lee",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -1108,6 +1223,7 @@
    "title": "PointCloud-Text Matching: Benchmark Dataset and Baseline",
    "year": "2025",
    "author": "Feng",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -1122,6 +1238,7 @@
    "title": "Riemann-based Multi-scale Attention Reasoning Network for Text-3D Retrieval",
    "year": "2025",
    "author": "Li",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "3d",
@@ -1136,7 +1253,10 @@
    "title": "SmartEdit: Exploring Complex Instruction-Based Image Editing with Multimodal Large Language Models",
    "year": "2024",
    "author": "Huang",
-   "family": [],
+   "domain": "generative",
+   "family": [
+    "diffusion"
+   ],
    "task": [
     "editing"
    ],
@@ -1149,7 +1269,10 @@
    "title": "Guiding Instruction-based Image Editing via Multimodal Large Language Models",
    "year": "2023",
    "author": "Fu",
-   "family": [],
+   "domain": "generative",
+   "family": [
+    "diffusion"
+   ],
    "task": [
     "editing"
    ],
@@ -1162,6 +1285,7 @@
    "title": "Visual Prompting via Image Inpainting",
    "year": "2022",
    "author": "Bar",
+   "domain": "vision",
    "family": [],
    "task": [
     "editing"
@@ -1175,6 +1299,7 @@
    "title": "Text2LIVE: Text-Driven Layered Image and Video Editing",
    "year": "2022",
    "author": "Avidan",
+   "domain": "generative",
    "family": [],
    "task": [
     "editing"
@@ -1188,7 +1313,10 @@
    "title": "Contrastive Learning for Unpaired Image-to-Image Translation",
    "year": "2020",
    "author": "Park",
-   "family": [],
+   "domain": "generative",
+   "family": [
+    "gan"
+   ],
    "task": [
     "editing",
     "representation"
@@ -1202,6 +1330,7 @@
    "title": "Convergence of potential-preserving annealed Sinkhorn algorithm",
    "year": "2026",
    "author": "Lipinski",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "efficiency"
@@ -1215,6 +1344,7 @@
    "title": "SOAP, Muon, and Beyond: Pushing LLM Pretraining Scales",
    "year": "2026",
    "author": "Khona",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1228,6 +1358,7 @@
    "title": "The Best Optimizer Depends on Batch Size",
    "year": "2026",
    "author": "Dang",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1241,6 +1372,7 @@
    "title": "FlashAttention-4: Algorithm and Kernel Pipelining Co-Design for Asymmetric Hardware Scaling",
    "year": "2026",
    "author": "Zadouri",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1254,6 +1386,7 @@
    "title": "ActQuant: Sub-4-bit Action-Guided Backbone Weight-Only Quantization for Vision-Language-Action Models",
    "year": "2026",
    "author": "Akbari",
+   "domain": "robotics",
    "family": [],
    "task": [
     "efficiency"
@@ -1267,6 +1400,7 @@
    "title": "TurboVLA: Real-Time Vision-Language-Action Model at 32 Hz on an RTX 4090 with <1 GB VRAM",
    "year": "2026",
    "author": "Xie",
+   "domain": "robotics",
    "family": [],
    "task": [
     "efficiency"
@@ -1280,6 +1414,7 @@
    "title": "A Photonic-CXL Memory Appliance for Scalable KV Cache Management in LLM Inference",
    "year": "2026",
    "author": "Jing Ding",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1293,6 +1428,7 @@
    "title": "RDKV: Rate-Distortion Bit Allocation for Joint Eviction and Quantization of the KV Cache",
    "year": "2026",
    "author": "Junkai Zhang",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1306,6 +1442,7 @@
    "title": "The Surprising Effectiveness of Deleting Weights in LLM Post-Training",
    "year": "2026",
    "author": "Jack Lu",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1319,6 +1456,7 @@
    "title": "MoH: Multi-Head Attention as Mixture-of-Head Attention",
    "year": "2025",
    "author": "Jin",
+   "domain": "architecture",
    "family": [],
    "task": [
     "efficiency"
@@ -1332,6 +1470,7 @@
    "title": "Transformers without Normalization",
    "year": "2025",
    "author": "Zhu",
+   "domain": "architecture",
    "family": [],
    "task": [
     "efficiency"
@@ -1345,6 +1484,7 @@
    "title": "A Practical and Optimal First-Order Method for Large-Scale Convex Quadratic Programming",
    "year": "2025",
    "author": "Lu",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1358,6 +1498,7 @@
    "title": "SOAP: Improving and Stabilizing Shampoo using Adam for Language Modeling",
    "year": "2025",
    "author": "Vyas",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1371,6 +1512,7 @@
    "title": "Muon is Scalable for LLM Training",
    "year": "2025",
    "author": "Liu",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1384,6 +1526,7 @@
    "title": "COAT: Compressing Optimizer States and Activations for Memory-Efficient FP8 Training",
    "year": "2025",
    "author": "Xi",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1397,6 +1540,7 @@
    "title": "QServe: W4A8KV4 Quantization and System Co-design for Efficient LLM Serving",
    "year": "2025",
    "author": "Lin",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1410,6 +1554,7 @@
    "title": "FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving",
    "year": "2025",
    "author": "Ye",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1423,6 +1568,7 @@
    "title": "A Survey on Efficient Vision-Language-Action Models",
    "year": "2025",
    "author": "Yu",
+   "domain": "robotics",
    "family": [],
    "task": [
     "efficiency"
@@ -1436,6 +1582,7 @@
    "title": "Why Warmup the Learning Rate? Underlying Mechanisms and Improvements",
    "year": "2024",
    "author": "Kalra",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1449,6 +1596,7 @@
    "title": "The Road Less Scheduled",
    "year": "2024",
    "author": "Defazio",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1462,6 +1610,7 @@
    "title": "GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection",
    "year": "2024",
    "author": "Zhao",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1475,6 +1624,7 @@
    "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
    "year": "2023",
    "author": "Dettmers",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1488,6 +1638,7 @@
    "title": "Data management for production quality deep learning models: Challenges and solutions",
    "year": "2022",
    "author": "Munappy",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1501,6 +1652,7 @@
    "title": "Token Merging: Your ViT But Faster",
    "year": "2022",
    "author": "Bolya",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1514,6 +1666,7 @@
    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
    "year": "2022",
    "author": "Dao",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1527,6 +1680,7 @@
    "title": "Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
    "year": "2022",
    "author": "Fedus",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1540,6 +1694,7 @@
    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
    "year": "2022",
    "author": "Hu",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1553,6 +1708,7 @@
    "title": "EViT: Expediting Vision Transformers via Token Reorganizations",
    "year": "2021",
    "author": "Liang",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1566,6 +1722,7 @@
    "title": "DynamicViT: Efficient Vision Transformers with Dynamic Token Sparsification",
    "year": "2021",
    "author": "Rao",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1579,6 +1736,7 @@
    "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
    "year": "2020",
    "author": "Rajbhandari",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1592,6 +1750,7 @@
    "title": "Why gradient clipping accelerates training: A theoretical justification for adaptivity",
    "year": "2020",
    "author": "Zhang",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1605,6 +1764,7 @@
    "title": "Decoupled Weight Decay Regularization",
    "year": "2019",
    "author": "Loshchilov",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1618,6 +1778,7 @@
    "title": "Optimization Methods for Large-Scale Machine Learning",
    "year": "2018",
    "author": "Bottou",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1631,6 +1792,7 @@
    "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
    "year": "2015",
    "author": "Ioffe",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1644,6 +1806,7 @@
    "title": "Convex Optimization: Algorithms and Complexity",
    "year": "2015",
    "author": "Bubeck",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1657,6 +1820,7 @@
    "title": "Adam: A Method for Stochastic Optimization",
    "year": "2015",
    "author": "Kingma",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1670,6 +1834,7 @@
    "title": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
    "year": "2011",
    "author": "Duchi",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1683,6 +1848,7 @@
    "title": "A Stochastic Approximation Method",
    "year": "1951",
    "author": "Robbins",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "efficiency"
@@ -1696,6 +1862,7 @@
    "title": "Sinkhorn Distances: Lightspeed Computation of Optimal Transport",
    "year": "2013",
    "author": "Cuturi",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "efficiency",
@@ -1710,7 +1877,10 @@
    "title": "Nano World Models: A Minimalist Implementation of Future Video Prediction",
    "year": "2026",
    "author": "Huang",
-   "family": [],
+   "domain": "robotics",
+   "family": [
+    "diffusion"
+   ],
    "task": [
     "generation"
    ],
@@ -1723,6 +1893,7 @@
    "title": "Beyond Prompts: Measuring and Optimizing LLM Tool-Agent Harnesses",
    "year": "2026",
    "author": "Zhao",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -1736,6 +1907,7 @@
    "title": "MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability",
    "year": "2026",
    "author": "Chu",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -1749,6 +1921,7 @@
    "title": "τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment",
    "year": "2026",
    "author": "Barres",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -1762,6 +1935,7 @@
    "title": "Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces",
    "year": "2026",
    "author": "Merrill",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -1775,6 +1949,7 @@
    "title": "ToolTurns: Benchmarking LLM Agents in Multi-Turn Dialogue",
    "year": "2026",
    "author": "Gholami",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -1788,6 +1963,7 @@
    "title": "ManipArena: Comprehensive Real-world Evaluation of Reasoning-Oriented Generalist Robot Manipulation",
    "year": "2026",
    "author": "Sun",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1801,6 +1977,7 @@
    "title": "Vision-Language-Action Models: A Life-Cycle Survey of Design, Training and Deployment",
    "year": "2026",
    "author": "Kadam",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1814,6 +1991,7 @@
    "title": "Vision-Language-Action or World-Action? Just Action Models",
    "year": "2026",
    "author": "Yu",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1827,6 +2005,7 @@
    "title": "NS-VLA: Towards Neuro-Symbolic Vision-Language-Action Models",
    "year": "2026",
    "author": "Zhu",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1840,6 +2019,7 @@
    "title": "HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation",
    "year": "2026",
    "author": "Song",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1853,6 +2033,7 @@
    "title": "VersaCamVLA: Camera-Configurable VLA Policies for Robotic Manipulation",
    "year": "2026",
    "author": "Han",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1866,6 +2047,7 @@
    "title": "StreamPI: Streaming Multimodal Temporal Modeling for Vision-Language-Action Models",
    "year": "2026",
    "author": "Liu",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1879,6 +2061,7 @@
    "title": "World-Value-Action Model: Implicit Planning for Vision-Language-Action Systems",
    "year": "2026",
    "author": "Li",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1892,6 +2075,7 @@
    "title": "Say the Same, Act Differently: Diagnosing and Steering Text-Action Divergence in Reasoning VLAs",
    "year": "2026",
    "author": "Feng",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1905,6 +2089,7 @@
    "title": "AffordanceVLA: A Vision-Language-Action Model Empowering Action Generation through Affordance-Aware Understanding",
    "year": "2026",
    "author": "Yu",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1918,6 +2103,7 @@
    "title": "MoveBench: A Benchmark for Global-Scale Wildlife Movement Forecasting",
    "year": "2026",
    "author": "Kay",
+   "domain": "other",
    "family": [],
    "task": [
     "generation"
@@ -1931,6 +2117,7 @@
    "title": "World-in-World: World Models in a Closed-Loop World",
    "year": "2026",
    "author": "Jiahan Zhang",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1944,6 +2131,7 @@
    "title": "τ-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains",
    "year": "2025",
    "author": "Yao",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -1957,6 +2145,7 @@
    "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
    "year": "2025",
    "author": "Atreya",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1970,6 +2159,7 @@
    "title": "Gemini Robotics: Bringing AI into the Physical World",
    "year": "2025",
    "author": "Gemini Robotics Team",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -1983,6 +2173,7 @@
    "title": "Evaluating and Improving Compositional Text-to-Visual Generation",
    "year": "2024",
    "author": "Li",
+   "domain": "generative",
    "family": [],
    "task": [
     "generation"
@@ -1996,6 +2187,7 @@
    "title": "Should We Respect LLMs? A Cross-Lingual Study on the Influence of Prompt Politeness on LLM Performance",
    "year": "2024",
    "author": "Yin",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2009,6 +2201,7 @@
    "title": "The Effect of Sampling Temperature on Problem Solving in Large Language Models",
    "year": "2024",
    "author": "Renze",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2022,7 +2215,10 @@
    "title": "Generator Matching: Generative modeling with arbitrary Markov processes",
    "year": "2024",
    "author": "Holderrieth",
-   "family": [],
+   "domain": "generative",
+   "family": [
+    "flow"
+   ],
    "task": [
     "generation"
    ],
@@ -2035,7 +2231,10 @@
    "title": "Generative Image Dynamics",
    "year": "2024",
    "author": "Li",
-   "family": [],
+   "domain": "generative",
+   "family": [
+    "diffusion"
+   ],
    "task": [
     "generation"
    ],
@@ -2048,6 +2247,7 @@
    "title": "A Survey on Long Video Generation: Challenges, Methods, and Prospects",
    "year": "2024",
    "author": "Li",
+   "domain": "generative",
    "family": [],
    "task": [
     "generation"
@@ -2061,6 +2261,7 @@
    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
    "year": "2024",
    "author": "Wang",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2074,6 +2275,7 @@
    "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversations",
    "year": "2024",
    "author": "Wu",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2087,6 +2289,7 @@
    "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
    "year": "2024",
    "author": "Zhou",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2100,6 +2303,7 @@
    "title": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
    "year": "2024",
    "author": "Jimenez",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2113,6 +2317,7 @@
    "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
    "year": "2024",
    "author": "Yang",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2126,6 +2331,7 @@
    "title": "A Comprehensive Survey of AI-Generated Content (AIGC): A History of Generative AI from GAN to ChatGPT",
    "year": "2023",
    "author": "Cao",
+   "domain": "generative",
    "family": [],
    "task": [
     "generation"
@@ -2139,6 +2345,7 @@
    "title": "GenAug: Retargeting behaviors to unseen situations via Generative Augmentation",
    "year": "2023",
    "author": "Chen",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation"
@@ -2152,6 +2359,7 @@
    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
    "year": "2023",
    "author": "Yao",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2165,6 +2373,7 @@
    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
    "year": "2023",
    "author": "Schick",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2178,6 +2387,7 @@
    "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
    "year": "2023",
    "author": "Yao",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2191,6 +2401,7 @@
    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
    "year": "2023",
    "author": "Shinn",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2204,6 +2415,7 @@
    "title": "Generative Agents: Interactive Simulacra of Human Behavior",
    "year": "2023",
    "author": "Park",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2217,6 +2429,7 @@
    "title": "Self-Instruct: Aligning Language Models with Self-Generated Instructions",
    "year": "2023",
    "author": "Wang",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2230,6 +2443,7 @@
    "title": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society",
    "year": "2023",
    "author": "Li",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2243,6 +2457,7 @@
    "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
    "year": "2023",
    "author": "Rafailov",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2256,6 +2471,7 @@
    "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
    "year": "2023",
    "author": "Wang",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2269,6 +2485,7 @@
    "title": "Holistic Evaluation of Language Models",
    "year": "2023",
    "author": "Liang",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2282,6 +2499,7 @@
    "title": "From Sparse to Dense: GPT-4 Summarization with Chain of Density Prompting",
    "year": "2023",
    "author": "Griffin Adams",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2295,6 +2513,7 @@
    "title": "Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models",
    "year": "2023",
    "author": "Huaixiu Steven Zheng",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2308,6 +2527,7 @@
    "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
    "year": "2022",
    "author": "Wei",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2321,6 +2541,7 @@
    "title": "Rethinking the Role of Demonstrations: What Makes In-Context Learning Work?",
    "year": "2022",
    "author": "Min",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2334,6 +2555,7 @@
    "title": "MRKL Systems: A modular, neuro-symbolic architecture that combines large language models, external knowledge sources and discrete reasoning",
    "year": "2022",
    "author": "Karpas",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2347,6 +2569,7 @@
    "title": "Constitutional AI: Harmlessness from AI Feedback",
    "year": "2022",
    "author": "Bai",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2360,6 +2583,7 @@
    "title": "Assessing Generative Models via Precision and Recall",
    "year": "2018",
    "author": "Sajjadi",
+   "domain": "generative",
    "family": [],
    "task": [
     "generation"
@@ -2373,6 +2597,7 @@
    "title": "SentencePiece: A simple and language independent subword tokenizer and detokenizer for Neural Text Processing",
    "year": "2018",
    "author": "Kudo",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2386,6 +2611,7 @@
    "title": "Neural Machine Translation of Rare Words with Subword Units",
    "year": "2016",
    "author": "Sennrich",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2399,6 +2625,7 @@
    "title": "Numerical Solution of Stochastic Differential Equations",
    "year": "1992",
    "author": "Kloeden",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "generation"
@@ -2412,6 +2639,7 @@
    "title": "Is Temperature the Creativity Parameter of Large Language Models?",
    "year": "",
    "author": "",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2425,6 +2653,7 @@
    "title": "Large Language Models Understand and Can Be Enhanced by Emotional Stimuli",
    "year": "",
    "author": "Li",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation"
@@ -2438,6 +2667,7 @@
    "title": "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success",
    "year": "2025",
    "author": "Kim",
+   "domain": "robotics",
    "family": [],
    "task": [
     "generation",
@@ -2452,6 +2682,7 @@
    "title": "A Systematic Survey of Prompt Engineering in Large Language Models: Techniques and Applications",
    "year": "2025",
    "author": "Sahoo",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation",
@@ -2466,6 +2697,7 @@
    "title": "Generative Multimodal Models are In-Context Learners",
    "year": "2024",
    "author": "Sun",
+   "domain": "generative",
    "family": [],
    "task": [
     "generation",
@@ -2480,6 +2712,7 @@
    "title": "Gorilla: Large Language Model Connected with Massive APIs",
    "year": "2024",
    "author": "Patil",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation",
@@ -2494,6 +2727,7 @@
    "title": "MemGPT: Towards LLMs as Operating Systems",
    "year": "2023",
    "author": "Packer",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "generation",
@@ -2508,6 +2742,7 @@
    "title": "Targeted Review for AI-Assisted Biodiversity Surveys: Active Continuous-Score Occupancy Modeling",
    "year": "2026",
    "author": "Haucke",
+   "domain": "other",
    "family": [],
    "task": [
     "recognition"
@@ -2521,6 +2756,7 @@
    "title": "Scale-Sensitive Shattering: Learnability and Evaluability at Optimal Scale",
    "year": "2026",
    "author": "Aiyer",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "recognition"
@@ -2534,6 +2770,7 @@
    "title": "Rotary Position Embedding for Vision Transformer",
    "year": "2025",
    "author": "Heo",
+   "domain": "architecture",
    "family": [],
    "task": [
     "recognition"
@@ -2547,6 +2784,7 @@
    "title": "AEROBLADE: Training-Free Detection of Latent Diffusion Images Using Autoencoder Reconstruction Error",
    "year": "2024",
    "author": "Ricker",
+   "domain": "generative",
    "family": [],
    "task": [
     "recognition"
@@ -2560,6 +2798,7 @@
    "title": "Mitigating Spurious Correlations via Disagreement Probability",
    "year": "2024",
    "author": "Han",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2573,6 +2812,7 @@
    "title": "Learning With Imbalanced Noisy Data by Preventing Bias in Sample Selection",
    "year": "2024",
    "author": "Liu",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2586,6 +2826,7 @@
    "title": "Extracting Clean and Balanced Subset for Noisy Long-tailed Classification",
    "year": "2024",
    "author": "Li",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2599,6 +2840,7 @@
    "title": "A Unified Framework for U-Net Design and Analysis",
    "year": "2023",
    "author": "Williams",
+   "domain": "architecture",
    "family": [],
    "task": [
     "recognition"
@@ -2612,6 +2854,7 @@
    "title": "Benchmarks for Corruption Invariant Person Re-identification",
    "year": "2022",
    "author": "Chen",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2625,6 +2868,7 @@
    "title": "Exploring Plain Vision Transformer Backbones for Object Detection",
    "year": "2022",
    "author": "Li",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2638,6 +2882,7 @@
    "title": "Is Space-Time Attention All You Need for Video Understanding?",
    "year": "2021",
    "author": "Bertasius",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2651,6 +2896,7 @@
    "title": "Swin Transformer: Hierarchical Vision Transformer Using Shifted Windows",
    "year": "2021",
    "author": "Liu",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2664,6 +2910,7 @@
    "title": "Rethinking and Improving Relative Position Encoding for Vision Transformer",
    "year": "2021",
    "author": "Wu",
+   "domain": "architecture",
    "family": [],
    "task": [
     "recognition"
@@ -2677,6 +2924,7 @@
    "title": "Vision Transformers for Dense Prediction",
    "year": "2021",
    "author": "Ranftl",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2690,6 +2938,7 @@
    "title": "Uncertainty-based Traffic Accident Anticipation with Spatio-Temporal Relational Learning",
    "year": "2020",
    "author": "Bao",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2703,6 +2952,7 @@
    "title": "End-to-End Object Detection with Transformers",
    "year": "2020",
    "author": "Carion",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2716,6 +2966,7 @@
    "title": "Weather Influence and Classification with Automotive Lidar Sensors",
    "year": "2019",
    "author": "Heinzler",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "recognition"
@@ -2729,6 +2980,7 @@
    "title": "A Benchmark for Lidar Sensors in Fog: Is Detection Breaking Down?",
    "year": "2018",
    "author": "Bijelic",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "recognition"
@@ -2742,6 +2994,7 @@
    "title": "You Only Look Once: Unified, Real-Time Object Detection",
    "year": "2016",
    "author": "Redmon",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2755,6 +3008,7 @@
    "title": "Deep Residual Learning for Image Recognition",
    "year": "2016",
    "author": "He",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition"
@@ -2768,6 +3022,7 @@
    "title": "Effect of label noise in the complexity of classification problems",
    "year": "2015",
    "author": "Garcia",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "recognition"
@@ -2781,6 +3036,7 @@
    "title": "An Orthogonal Current-Reuse Amplifier for Multi-Channel Sensing",
    "year": "2013",
    "author": "Johnson",
+   "domain": "other",
    "family": [],
    "task": [
     "recognition"
@@ -2794,6 +3050,7 @@
    "title": "VideoMamba: State Space Model for Efficient Video Understanding",
    "year": "2025",
    "author": "Li",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition",
@@ -2808,6 +3065,7 @@
    "title": "Larger Language Models Do In-Context Learning Differently",
    "year": "2023",
    "author": "Jerry Wei",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "recognition",
@@ -2822,6 +3080,7 @@
    "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
    "year": "2020",
    "author": "Dosovitskiy",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition",
@@ -2836,6 +3095,7 @@
    "title": "ImageNet Classification with Deep Convolutional Neural Networks",
    "year": "2012",
    "author": "Alex Krizhevsky",
+   "domain": "vision",
    "family": [],
    "task": [
     "recognition",
@@ -2850,6 +3110,7 @@
    "title": "Seeing Through Fog Without Seeing Fog: Deep Multimodal Sensor Fusion in Unseen Adverse Weather",
    "year": "2020",
    "author": "Bijelic",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "recognition",
@@ -2864,6 +3125,7 @@
    "title": "Pretraining Data Scale Reverses the Muon-AdamW Fine-Tuning Gap",
    "year": "2026",
    "author": "Li",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "representation"
@@ -2877,6 +3139,7 @@
    "title": "The Planning Limits of Latent World Models",
    "year": "2026",
    "author": "Alrasheed",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -2890,7 +3153,10 @@
    "title": "π*₀.₆: a VLA That Learns From Experience",
    "year": "2026",
    "author": "Amin",
-   "family": [],
+   "domain": "robotics",
+   "family": [
+    "flow"
+   ],
    "task": [
     "representation"
    ],
@@ -2903,7 +3169,10 @@
    "title": "LAP: Language-Action Pre-training Enables Zero-Shot Cross-Embodiment Transfer",
    "year": "2026",
    "author": "Zha",
-   "family": [],
+   "domain": "robotics",
+   "family": [
+    "flow"
+   ],
    "task": [
     "representation"
    ],
@@ -2916,6 +3185,7 @@
    "title": "ALAM: Algebraically Consistent Latent Action Model for Vision-Language-Action Models",
    "year": "2026",
    "author": "Tang",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -2929,6 +3199,7 @@
    "title": "Geometry-aware similarity metrics for neural representations on Riemannian and statistical manifolds",
    "year": "2026",
    "author": "Cayco-Gajic",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -2942,6 +3213,7 @@
    "title": "Characterizing the Expressivity of Local Attention in Transformers",
    "year": "2026",
    "author": "Jiaoda Li",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -2955,6 +3227,7 @@
    "title": "FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control",
    "year": "2026",
    "author": "Donghu Kim",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -2968,6 +3241,7 @@
    "title": "Prediction Under Imperfect Compression: A Theory of Approximate MDL",
    "year": "2026",
    "author": "Qian Li",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "representation"
@@ -2981,6 +3255,7 @@
    "title": "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model",
    "year": "2026",
    "author": "Qiayuan Liao",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -2994,6 +3269,7 @@
    "title": "To Grok Grokking: Provable Grokking in Ridge Regression",
    "year": "2026",
    "author": "Mingyue Xu",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "representation"
@@ -3007,6 +3283,7 @@
    "title": "Transformers Are Inherently Succinct",
    "year": "2026",
    "author": "Pascal Bergsträßer",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3020,6 +3297,7 @@
    "title": "Uniform-in-Time Weak Propagation-of-Chaos in Shallow Neural Networks",
    "year": "2026",
    "author": "Margalit Glasgow",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "representation"
@@ -3033,6 +3311,7 @@
    "title": "From Pixels to Tokens: A Systematic Study of Latent Action Supervision for Vision-Language-Action Models",
    "year": "2026",
    "author": "Yihan Lin",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3046,6 +3325,7 @@
    "title": "Riemannian Metric Learning: Closer to You than You Imagine",
    "year": "2025",
    "author": "Gruffaz",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "representation"
@@ -3059,6 +3339,7 @@
    "title": "Mastering diverse control tasks through world models",
    "year": "2025",
    "author": "Hafner",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3072,6 +3353,7 @@
    "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
    "year": "2025",
    "author": "Assran",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3085,6 +3367,7 @@
    "title": "An Anatomy of Vision-Language-Action Models: From Modules to Milestones and Challenges",
    "year": "2025",
    "author": "Xu",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3098,6 +3381,7 @@
    "title": "Exploring Prompt Engineering: A Systematic Review with SWOT Analysis",
    "year": "2024",
    "author": "Singh",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "representation"
@@ -3111,6 +3395,7 @@
    "title": "Tree-Wasserstein Distance for High Dimensional Data with a Latent Feature Hierarchy",
    "year": "2024",
    "author": "Lin",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "representation"
@@ -3124,6 +3409,7 @@
    "title": "Scaling Instruction-Finetuned Language Models",
    "year": "2024",
    "author": "Chung",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "representation"
@@ -3137,7 +3423,10 @@
    "title": "LARP: Tokenizing Videos with a Learned Autoregressive Generative Prior",
    "year": "2024",
    "author": "Wang",
-   "family": [],
+   "domain": "generative",
+   "family": [
+    "autoregressive"
+   ],
    "task": [
     "representation"
    ],
@@ -3150,6 +3439,7 @@
    "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
    "year": "2024",
    "author": "Su",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3163,6 +3453,7 @@
    "title": "TD-MPC2: Scalable, Robust World Models for Continuous Control",
    "year": "2024",
    "author": "Hansen",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3176,6 +3467,7 @@
    "title": "Open X-Embodiment: Robotic Learning Datasets and RT-X Models",
    "year": "2024",
    "author": "O’Neill",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3189,6 +3481,7 @@
    "title": "Evaluating Real-World Robot Manipulation Policies in Simulation",
    "year": "2024",
    "author": "Li",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3202,6 +3495,7 @@
    "title": "SEMSCORE: Automated Evaluation of Instruction-Tuned LLMs based on Semantic Textual Similarity",
    "year": "2024",
    "author": "Ansar Aynetdinov",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "representation"
@@ -3215,6 +3509,7 @@
    "title": "Affordances From Human Videos as a Versatile Representation for Robotics",
    "year": "2023",
    "author": "Bahl",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3228,6 +3523,7 @@
    "title": "ViNT: A Foundation Model for Visual Navigation",
    "year": "2023",
    "author": "Shah",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3241,6 +3537,7 @@
    "title": "Foundation Models in Robotics: Applications, Challenges, and the Future",
    "year": "2023",
    "author": "Firoozi",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3254,6 +3551,7 @@
    "title": "DINOv2: Learning Robust Visual Features without Supervision",
    "year": "2023",
    "author": "Oquab",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3267,6 +3565,7 @@
    "title": "Language Quantized AutoEncoders: Towards Unsupervised Text-Image Alignment",
    "year": "2023",
    "author": "Liu",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3280,6 +3579,7 @@
    "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
    "year": "2023",
    "author": "Brohan",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3293,6 +3593,7 @@
    "title": "LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning",
    "year": "2023",
    "author": "Liu",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3306,6 +3607,7 @@
    "title": "CACTI: A Framework for Scalable Multi-Task Multi-Scene Visual Imitation Learning",
    "year": "2022",
    "author": "Mandi",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3319,6 +3621,7 @@
    "title": "Masked Autoencoders Are Scalable Vision Learners",
    "year": "2022",
    "author": "He",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3332,6 +3635,7 @@
    "title": "SiT: Self-supervised vIsion Transformer",
    "year": "2022",
    "author": "Atito",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3345,6 +3649,7 @@
    "title": "Generalizing from a Few Examples: A Survey on Few-shot Learning",
    "year": "2021",
    "author": "Wang",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3358,6 +3663,7 @@
    "title": "Emerging Properties in Self-Supervised Vision Transformers",
    "year": "2021",
    "author": "Caron",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3371,6 +3677,7 @@
    "title": "Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation",
    "year": "2021",
    "author": "Press",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3384,6 +3691,7 @@
    "title": "Learning Transferable Visual Models From Natural Language Supervision",
    "year": "2021",
    "author": "Radford",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3397,6 +3705,7 @@
    "title": "Improving Image Captioning with Better Use of Caption",
    "year": "2020",
    "author": "Shi",
+   "domain": "vision",
    "family": [],
    "task": [
     "representation"
@@ -3410,6 +3719,7 @@
    "title": "Data collection and quality challenges for deep learning",
    "year": "2020",
    "author": "Whang",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "representation"
@@ -3423,6 +3733,7 @@
    "title": "Big Self-Supervised Models are Strong Semi-Supervised Learners",
    "year": "2020",
    "author": "Chen",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3436,6 +3747,7 @@
    "title": "A Simple Framework for Contrastive Learning of Visual Representations",
    "year": "2020",
    "author": "Chen",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3449,6 +3761,7 @@
    "title": "Bootstrap Your Own Latent - A New Approach to Self-Supervised Learning",
    "year": "2020",
    "author": "Grill",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3462,6 +3775,7 @@
    "title": "Mastering Atari, Go, chess and shogi by planning with a learned model",
    "year": "2020",
    "author": "Schrittwieser",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3475,6 +3789,7 @@
    "title": "Autoencoders",
    "year": "2020",
    "author": "Dor Bank",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3488,6 +3803,7 @@
    "title": "Set Transformer: A Framework for Attention-based Permutation-Invariant Neural Networks",
    "year": "2019",
    "author": "Lee",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3501,6 +3817,7 @@
    "title": "Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations",
    "year": "2019",
    "author": "Raissi",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "representation"
@@ -3514,6 +3831,7 @@
    "title": "Neural Ordinary Differential Equations",
    "year": "2018",
    "author": "Chen",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3527,6 +3845,7 @@
    "title": "Deep Sets",
    "year": "2017",
    "author": "Zaheer",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3540,6 +3859,7 @@
    "title": "Attention is All you Need",
    "year": "2017",
    "author": "Vaswani",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation"
@@ -3553,6 +3873,7 @@
    "title": "Deep Reinforcement Learning from Human Preferences",
    "year": "2017",
    "author": "Christiano",
+   "domain": "robotics",
    "family": [],
    "task": [
     "representation"
@@ -3566,6 +3887,7 @@
    "title": "A primer on information theory, with applications to neuroscience",
    "year": "2013",
    "author": "Effenberger",
+   "domain": "theory-math",
    "family": [],
    "task": [
     "representation"
@@ -3579,6 +3901,7 @@
    "title": "Numerical optimization",
    "year": "2006",
    "author": "Nocedal",
+   "domain": "training-systems",
    "family": [],
    "task": [
     "representation"
@@ -3592,6 +3915,7 @@
    "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
    "year": "2024",
    "author": "Gu",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation",
@@ -3606,6 +3930,7 @@
    "title": "Image and Video Tokenization with Binary Spherical Quantization",
    "year": "2024",
    "author": "Zhao",
+   "domain": "generative",
    "family": [],
    "task": [
     "representation",
@@ -3620,6 +3945,7 @@
    "title": "Visual Prompt Tuning",
    "year": "2022",
    "author": "Avidan",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation",
@@ -3634,6 +3960,7 @@
    "title": "Linear Transformers Are Secretly Fast Weight Programmers",
    "year": "2021",
    "author": "Schlag",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation",
@@ -3648,6 +3975,7 @@
    "title": "TokenLearner: Adaptive Space-Time Tokenization for Videos",
    "year": "2021",
    "author": "Ryoo",
+   "domain": "architecture",
    "family": [],
    "task": [
     "representation",
@@ -3662,6 +3990,7 @@
    "title": "Unsupervised Pre-training for Person Re-identification",
    "year": "2021",
    "author": "Fu",
+   "domain": "vision",
    "family": [],
    "task": [
     "representation",
@@ -3676,6 +4005,7 @@
    "title": "AllWeatherNet:Unified Image Enhancement for Autonomous Driving under Adverse Weather and Lowlight-conditions",
    "year": "2025",
    "author": "Qian",
+   "domain": "vision",
    "family": [],
    "task": [
     "restoration"
@@ -3689,6 +4019,7 @@
    "title": "Curricular Contrastive Regularization for Physics-Aware Single Image Dehazing",
    "year": "2023",
    "author": "Zheng",
+   "domain": "vision",
    "family": [],
    "task": [
     "restoration"
@@ -3702,6 +4033,7 @@
    "title": "Retinexformer: One-stage Retinex-based Transformer for Low-light Image Enhancement",
    "year": "2023",
    "author": "Cai",
+   "domain": "vision",
    "family": [],
    "task": [
     "restoration"
@@ -3715,6 +4047,7 @@
    "title": "LMQFormer: A Laplace-Prior-Guided Mask Query Transformer for Lightweight Snow Removal",
    "year": "2023",
    "author": "Lin",
+   "domain": "vision",
    "family": [],
    "task": [
     "restoration"
@@ -3728,6 +4061,7 @@
    "title": "Toward Fast, Flexible, and Robust Low-Light Image Enhancement",
    "year": "2022",
    "author": "Ma",
+   "domain": "vision",
    "family": [],
    "task": [
     "restoration"
@@ -3741,6 +4075,7 @@
    "title": "Multi-Stage Progressive Image Restoration",
    "year": "2021",
    "author": "Zamir",
+   "domain": "vision",
    "family": [],
    "task": [
     "restoration"
@@ -3754,6 +4089,7 @@
    "title": "Density-Aware Single Image De-raining Using a Multi-stream Dense Network",
    "year": "2018",
    "author": "Zhang",
+   "domain": "vision",
    "family": [],
    "task": [
     "restoration"
@@ -3767,6 +4103,7 @@
    "title": "DesnowNet: Context-Aware Deep Network for Snow Removal",
    "year": "2018",
    "author": "Liu",
+   "domain": "vision",
    "family": [],
    "task": [
     "restoration"
@@ -3780,6 +4117,7 @@
    "title": "A Model-Based Approach to Simulate Rain Effects on Automotive Surround Sensor Data",
    "year": "2018",
    "author": "Hasirlioglu",
+   "domain": "3d-driving",
    "family": [],
    "task": [
     "restoration"
@@ -3793,6 +4131,7 @@
    "title": "Clearing the Skies: A Deep Network Architecture for Single-Image Rain Removal",
    "year": "2017",
    "author": "Fu",
+   "domain": "vision",
    "family": [],
    "task": [
     "restoration"
@@ -3806,6 +4145,7 @@
    "title": "Towards simulating foggy and hazy images and evaluating their authenticity",
    "year": "2017",
    "author": "Zhang",
+   "domain": "vision",
    "family": [],
    "task": [
     "restoration"
@@ -3819,6 +4159,7 @@
    "title": "ITER: Interaction-Aware Retrieval for Agentic Search",
    "year": "2026",
    "author": "Chen",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval"
@@ -3832,6 +4173,7 @@
    "title": "RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn’t",
    "year": "2026",
    "author": "Liu",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval"
@@ -3845,6 +4187,7 @@
    "title": "Scalable Person Re-identification: A Benchmark",
    "year": "2015",
    "author": "Zheng",
+   "domain": "vision",
    "family": [],
    "task": [
     "retrieval"
@@ -3858,6 +4201,7 @@
    "title": "When More Cores Hurts: The Vector Database Scaling Paradox in HPC",
    "year": "2026",
    "author": "Seth Ockerman",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -3872,6 +4216,7 @@
    "title": "TigerVector: Supporting Vector Search in Graph Databases for Advanced RAGs",
    "year": "2025",
    "author": "Shige Liu",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -3886,6 +4231,7 @@
    "title": "When Large Language Models Meet Vector Databases: A Survey",
    "year": "2024",
    "author": "Zhi Jing",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -3900,6 +4246,7 @@
    "title": "A Comprehensive Survey on Vector Database: Storage and Retrieval Technique, Challenge",
    "year": "2023",
    "author": "Le Ma",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -3914,6 +4261,7 @@
    "title": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
    "year": "2025",
    "author": "Aditi Singh",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -3928,6 +4276,7 @@
    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
    "year": "2024",
    "author": "Asai",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -3942,6 +4291,7 @@
    "title": "Modular RAG: Transforming RAG Systems into LEGO-like Reconfigurable Frameworks",
    "year": "2024",
    "author": "Yunfan Gao",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -3956,6 +4306,7 @@
    "title": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions",
    "year": "2023",
    "author": "Trivedi",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -3970,6 +4321,7 @@
    "title": "Lost in the Middle: How Language Models Use Long Contexts",
    "year": "2023",
    "author": "Nelson F. Liu",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -3984,6 +4336,7 @@
    "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
    "year": "2023",
    "author": "Yunfan Gao",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -3998,6 +4351,7 @@
    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
    "year": "2020",
    "author": "Lewis",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -4012,6 +4366,7 @@
    "title": "TAPIR: Tracking Any Point with per-frame Initialization and temporal Refinement",
    "year": "2023",
    "author": "Doersch",
+   "domain": "vision",
    "family": [],
    "task": [
     "retrieval",
@@ -4026,6 +4381,7 @@
    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
    "year": "2020",
    "author": "Karpukhin",
+   "domain": "llm-agent",
    "family": [],
    "task": [
     "retrieval",
@@ -4040,6 +4396,7 @@
    "title": "GaussianGPT: Towards Autoregressive 3D Gaussian Scene Generation",
    "year": "2026",
    "author": "Nicolas von Lützow",
+   "domain": "3d-driving",
    "family": [
     "autoregressive"
    ],
@@ -4056,6 +4413,7 @@
    "title": "3D Point Cloud Generation via Autoregressive Up-sampling",
    "year": "2025",
    "author": "Meng",
+   "domain": "3d-driving",
    "family": [
     "autoregressive"
    ],
@@ -4072,6 +4430,7 @@
    "title": "PointGrow: Autoregressively Learned Point Cloud Generation with Self-Attention",
    "year": "2020",
    "author": "Sun",
+   "domain": "3d-driving",
    "family": [
     "autoregressive"
    ],
@@ -4088,6 +4447,7 @@
    "title": "Visual Autoregressive Modeling for Instruction-Guided Image Editing",
    "year": "2025",
    "author": "Mao",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4103,6 +4463,7 @@
    "title": "Training-Free Text-Guided Image Editing with Visual Autoregressive Model",
    "year": "2025",
    "author": "Wang",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4118,6 +4479,7 @@
    "title": "Efficient and Robust Drafting with Multi-Token Prediction",
    "year": "2026",
    "author": "Galgani",
+   "domain": "training-systems",
    "family": [
     "autoregressive"
    ],
@@ -4133,6 +4495,7 @@
    "title": "Gossamer: A Utility-Driven Architecture for Constant-Budget KV Cache Compression in Reasoning LLMs",
    "year": "2026",
    "author": "Cheng",
+   "domain": "training-systems",
    "family": [
     "autoregressive"
    ],
@@ -4148,6 +4511,7 @@
    "title": "Latent Sparse Attention: Towards Subquadratic Ultra-Long Context Attention",
    "year": "2026",
    "author": "Kubicek",
+   "domain": "training-systems",
    "family": [
     "autoregressive"
    ],
@@ -4163,6 +4527,7 @@
    "title": "How Much Can Language Models Gain from Test-Time Computation?",
    "year": "2026",
    "author": "Yang",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4178,6 +4543,7 @@
    "title": "EAGLE-3: Scaling up Inference Acceleration of Large Language Models via Training-Time Test",
    "year": "2025",
    "author": "Li",
+   "domain": "training-systems",
    "family": [
     "autoregressive"
    ],
@@ -4193,6 +4559,7 @@
    "title": "Scaling LLM Test-Time Compute Optimally Can be More Effective than Scaling Parameters for Reasoning",
    "year": "2025",
    "author": "Snell",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4208,6 +4575,7 @@
    "title": "SGLang: Efficient Execution of Structured Language Model Programs",
    "year": "2024",
    "author": "Zheng",
+   "domain": "training-systems",
    "family": [
     "autoregressive"
    ],
@@ -4223,6 +4591,7 @@
    "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
    "year": "2023",
    "author": "Kwon",
+   "domain": "training-systems",
    "family": [
     "autoregressive"
    ],
@@ -4238,6 +4607,7 @@
    "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
    "year": "2023",
    "author": "Ainslie",
+   "domain": "training-systems",
    "family": [
     "autoregressive"
    ],
@@ -4253,6 +4623,7 @@
    "title": "An empirical analysis of compute-optimal large language model training",
    "year": "2022",
    "author": "Hoffmann",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4268,6 +4639,7 @@
    "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
    "year": "2019",
    "author": "Shoeybi",
+   "domain": "training-systems",
    "family": [
     "autoregressive"
    ],
@@ -4283,6 +4655,7 @@
    "title": "Demystifying Reinforcement Learning Post-Training of Language Models",
    "year": "2026",
    "author": "Clay",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4298,6 +4671,7 @@
    "title": "The Imperfective Paradox in Large Language Models",
    "year": "2026",
    "author": "Bolei Ma",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4313,6 +4687,7 @@
    "title": "The Obfuscation Atlas: Mapping Where Honesty Emerges in RLVR with Deception Probes",
    "year": "2026",
    "author": "Mohammad Taufeeque",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4328,6 +4703,7 @@
    "title": "RAGEN-2: Reasoning Collapse in Agentic RL",
    "year": "2026",
    "author": "Zihan Wang",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4343,6 +4719,7 @@
    "title": "Reasoning with Sampling: Your Base Model is Smarter Than You Think",
    "year": "2026",
    "author": "Aayush Karan",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4358,6 +4735,7 @@
    "title": "HMAR: Efficient Hierarchical Masked Auto-Regressive Image Generation",
    "year": "2025",
    "author": "Kumbong",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4373,6 +4751,7 @@
    "title": "Scalable Graph Generative Modeling via Substructure Sequences",
    "year": "2025",
    "author": "Wang",
+   "domain": "architecture",
    "family": [
     "autoregressive"
    ],
@@ -4388,6 +4767,7 @@
    "title": "Qwen3 Technical Report",
    "year": "2025",
    "author": "Yang",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4403,6 +4783,7 @@
    "title": "Tülu 3: Pushing Frontiers in Open Language Model Post-Training",
    "year": "2025",
    "author": "Lambert",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4418,6 +4799,7 @@
    "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
    "year": "2025",
    "author": "Guo",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4433,6 +4815,7 @@
    "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
    "year": "2025",
    "author": "Kim",
+   "domain": "robotics",
    "family": [
     "autoregressive"
    ],
@@ -4448,6 +4831,7 @@
    "title": "RynnVLA-002: A Unified Vision-Language-Action and World Model",
    "year": "2025",
    "author": "Cen",
+   "domain": "robotics",
    "family": [
     "autoregressive"
    ],
@@ -4463,6 +4847,7 @@
    "title": "Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models",
    "year": "2025",
    "author": "Wang",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4478,6 +4863,7 @@
    "title": "How much do language models memorize?",
    "year": "2025",
    "author": "John X. Morris",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4493,6 +4879,7 @@
    "title": "LLMs Get Lost In Multi-Turn Conversation",
    "year": "2025",
    "author": "Philippe Laban",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4508,6 +4895,7 @@
    "title": "NextStep-1: Toward Autoregressive Image Generation with Continuous Tokens at Scale",
    "year": "2025",
    "author": "NextStep-Team",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4523,6 +4911,7 @@
    "title": "Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction",
    "year": "2024",
    "author": "Tian",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4538,6 +4927,7 @@
    "title": "VideoPoet: A Large Language Model for Zero-Shot Video Generation",
    "year": "2024",
    "author": "Kondratyuk",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4553,6 +4943,7 @@
    "title": "Infinity: Scaling Bitwise AutoRegressive Modeling for High-Resolution Image Synthesis",
    "year": "2024",
    "author": "Han",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4568,6 +4959,7 @@
    "title": "Fluid: Scaling Autoregressive Text-to-image Generative Models with Continuous Tokens",
    "year": "2024",
    "author": "Fan",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4583,6 +4975,7 @@
    "title": "Denoising Autoregressive Transformers for Scalable Text-to-Image Generation",
    "year": "2024",
    "author": "Gu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4598,6 +4991,7 @@
    "title": "Autoregressive Models in Vision: A Survey",
    "year": "2024",
    "author": "Xiong",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4613,6 +5007,7 @@
    "title": "Autoregressive Model Beats Diffusion: Llama for Scalable Image Generation",
    "year": "2024",
    "author": "Sun",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4628,6 +5023,7 @@
    "title": "OLMo: Accelerating the Science of Language Models",
    "year": "2024",
    "author": "Groeneveld",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4643,6 +5039,7 @@
    "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
    "year": "2024",
    "author": "Shao",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4658,6 +5055,7 @@
    "title": "Genie: Generative Interactive Environments",
    "year": "2024",
    "author": "Bruce",
+   "domain": "robotics",
    "family": [
     "autoregressive"
    ],
@@ -4673,6 +5071,7 @@
    "title": "Language Model Beats Diffusion - Tokenizer is key to visual generation",
    "year": "2023",
    "author": "Yu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4688,6 +5087,7 @@
    "title": "Scaling Autoregressive Multi-Modal Models: Pretraining and Instruction Tuning",
    "year": "2023",
    "author": "Yu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4703,6 +5103,7 @@
    "title": "PaLM: Scaling Language Modeling with Pathways",
    "year": "2023",
    "author": "Chowdhery",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4718,6 +5119,7 @@
    "title": "MAGVIT: Masked Generative Video Transformer",
    "year": "2023",
    "author": "Yu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4733,6 +5135,7 @@
    "title": "LLaMA: Open and Efficient Foundation Language Models",
    "year": "2023",
    "author": "Touvron",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4748,6 +5151,7 @@
    "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
    "year": "2023",
    "author": "Touvron",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4763,6 +5167,7 @@
    "title": "CogVideo: Large-scale Pretraining for Text-to-Video Generation via Transformers",
    "year": "2022",
    "author": "Hong",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4778,6 +5183,7 @@
    "title": "MaskGIT: Masked Generative Image Transformer",
    "year": "2022",
    "author": "Chang",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4793,6 +5199,7 @@
    "title": "Scaling Autoregressive Models for Content-Rich Text-to-Image Generation",
    "year": "2022",
    "author": "Yu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4808,6 +5215,7 @@
    "title": "NUWA-Infinity: Autoregressive over Autoregressive Generation for Infinite Visual Synthesis",
    "year": "2022",
    "author": "Liang",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4823,6 +5231,7 @@
    "title": "Make-A-Scene: Scene-Based Text-to-Image Generation with Human Priors",
    "year": "2022",
    "author": "Gafni",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4838,6 +5247,7 @@
    "title": "CogView2: Faster and Better Text-to-Image Generation via Hierarchical Transformers",
    "year": "2022",
    "author": "Ding",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4853,6 +5263,7 @@
    "title": "Training language models to follow instructions with human feedback",
    "year": "2022",
    "author": "Ouyang",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4868,6 +5279,7 @@
    "title": "GODIVA: Generating Open-DomaIn Videos from nAtural Descriptions",
    "year": "2021",
    "author": "Wu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4883,6 +5295,7 @@
    "title": "Zero-Shot Text-to-Image Generation",
    "year": "2021",
    "author": "Ramesh",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4898,6 +5311,7 @@
    "title": "Taming Transformers for High-Resolution Image Synthesis",
    "year": "2021",
    "author": "Esser",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4913,6 +5327,7 @@
    "title": "Language Models are Few-Shot Learners",
    "year": "2020",
    "author": "Brown",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4928,6 +5343,7 @@
    "title": "Scaling Laws for Neural Language Models",
    "year": "2020",
    "author": "Kaplan",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -4943,6 +5359,7 @@
    "title": "Scaling Laws for Autoregressive Generative Modeling",
    "year": "2020",
    "author": "Henighan",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4958,6 +5375,7 @@
    "title": "Image Transformer",
    "year": "2018",
    "author": "Parmar",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4973,6 +5391,7 @@
    "title": "PixelSNAIL: An Improved Autoregressive Generative Model",
    "year": "2018",
    "author": "Chen",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -4988,6 +5407,7 @@
    "title": "PixelCNN++: Improving the PixelCNN with Discretized Logistic Mixture Likelihood and Other Modifications",
    "year": "2017",
    "author": "Salimans",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5003,6 +5423,7 @@
    "title": "Conditional Image Generation with PixelCNN Decoders",
    "year": "2016",
    "author": "van den Oord",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5018,6 +5439,7 @@
    "title": "Pixel Recurrent Neural Networks",
    "year": "2016",
    "author": "Oord",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5033,6 +5455,7 @@
    "title": "EditAR: Unified Conditional Generation with Autoregressive Models",
    "year": "2025",
    "author": "Mu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5049,6 +5472,7 @@
    "title": "NÜWA: Visual Synthesis Pre-training for Neural visUal World creAtion",
    "year": "2022",
    "author": "Avidan",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5065,6 +5489,7 @@
    "title": "MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent",
    "year": "2026",
    "author": "Hongli Yu",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -5081,6 +5506,7 @@
    "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
    "year": "2025",
    "author": "Pertsch",
+   "domain": "robotics",
    "family": [
     "autoregressive"
    ],
@@ -5097,6 +5523,7 @@
    "title": "Kimi Linear: An Expressive, Efficient Attention Architecture",
    "year": "2025",
    "author": "Kimi Team",
+   "domain": "architecture",
    "family": [
     "autoregressive"
    ],
@@ -5113,6 +5540,7 @@
    "title": "Parallelizing Linear Transformers with the Delta Rule over Sequence Length",
    "year": "2024",
    "author": "Yang",
+   "domain": "architecture",
    "family": [
     "autoregressive"
    ],
@@ -5129,6 +5557,7 @@
    "title": "HART: Efficient Visual Generation with Hybrid Autoregressive Transformer",
    "year": "2024",
    "author": "Tang",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5145,6 +5574,7 @@
    "title": "DeepSeek-V3 Technical Report",
    "year": "2024",
    "author": "DeepSeek-AI",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -5161,6 +5591,7 @@
    "title": "Fast Inference from Transformers via Speculative Decoding",
    "year": "2023",
    "author": "Leviathan",
+   "domain": "training-systems",
    "family": [
     "autoregressive"
    ],
@@ -5177,6 +5608,7 @@
    "title": "Autoregressive Image Generation using Residual Quantization",
    "year": "2022",
    "author": "Lee",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5193,6 +5625,7 @@
    "title": "Chameleon: Mixed-Modal Early-Fusion Foundation Models",
    "year": "2025",
    "author": "Team",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5209,6 +5642,7 @@
    "title": "Janus: Decoupling Visual Encoding for Unified Multimodal Understanding and Generation",
    "year": "2025",
    "author": "Wu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5225,6 +5659,7 @@
    "title": "Unified-IO 2: Scaling Autoregressive Multimodal Models with Vision Language Audio and Action",
    "year": "2024",
    "author": "Lu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5241,6 +5676,7 @@
    "title": "SEED-X: Multimodal Models with Unified Multi-granularity Comprehension and Generation",
    "year": "2024",
    "author": "Ge",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5257,6 +5693,7 @@
    "title": "Lumina-mGPT: Illuminate Flexible Photorealistic Text-to-Image Generation with Multimodal Generative Pretraining",
    "year": "2024",
    "author": "Liu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5273,6 +5710,7 @@
    "title": "Emu3: Next-Token Prediction is All You Need",
    "year": "2024",
    "author": "Wang",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5289,6 +5727,7 @@
    "title": "UNIFIED-IO: A Unified Model for Vision, Language, and Multi-modal Tasks",
    "year": "2022",
    "author": "Lu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5305,6 +5744,7 @@
    "title": "An Image is Worth 32 Tokens for Reconstruction and Generation",
    "year": "2024",
    "author": "Yu",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5321,6 +5761,7 @@
    "title": "Planting a SEED of Vision in Large Language Model",
    "year": "2023",
    "author": "Ge",
+   "domain": "generative",
    "family": [
     "autoregressive"
    ],
@@ -5337,6 +5778,7 @@
    "title": "Transformers are Sample-Efficient World Models",
    "year": "2023",
    "author": "Micheli",
+   "domain": "robotics",
    "family": [
     "autoregressive"
    ],
@@ -5353,6 +5795,7 @@
    "title": "Generative Pretraining From Pixels",
    "year": "2020",
    "author": "Chen",
+   "domain": "architecture",
    "family": [
     "autoregressive"
    ],
@@ -5369,6 +5812,7 @@
    "title": "A Neural Probabilistic Language Model",
    "year": "2003",
    "author": "Bengio",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -5385,6 +5829,7 @@
    "title": "Data-Constrained Language Model Pretraining: Improved Regularization and Scaling Laws",
    "year": "2026",
    "author": "Xu",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -5400,6 +5845,7 @@
    "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
    "year": "2023",
    "author": "Zitkovich",
+   "domain": "robotics",
    "family": [
     "autoregressive"
    ],
@@ -5415,6 +5861,7 @@
    "title": "BEiT: BERT Pre-Training of Image Transformers",
    "year": "2021",
    "author": "Bao",
+   "domain": "architecture",
    "family": [
     "autoregressive"
    ],
@@ -5430,6 +5877,7 @@
    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
    "year": "2019",
    "author": "Devlin",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -5445,6 +5893,7 @@
    "title": "Sequential Modeling Enables Scalable Learning for Large Vision Models",
    "year": "2024",
    "author": "Bai",
+   "domain": "architecture",
    "family": [
     "autoregressive"
    ],
@@ -5461,6 +5910,7 @@
    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
    "year": "2020",
    "author": "Raffel",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -5477,6 +5927,7 @@
    "title": "Improving Language Understanding by Generative Pre-Training",
    "year": "2018",
    "author": "Radford",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -5493,6 +5944,7 @@
    "title": "GRASP: GRanularity-Aware Search Policy for Agentic RAG",
    "year": "2026",
    "author": "Gandhi",
+   "domain": "llm-agent",
    "family": [
     "autoregressive"
    ],
@@ -5508,6 +5960,7 @@
    "title": "Transfusion: Predict the Next Token and Diffuse Images with One Multi-Modal Model",
    "year": "2024",
    "author": "Zhou",
+   "domain": "generative",
    "family": [
     "autoregressive",
     "diffusion"
@@ -5524,6 +5977,7 @@
    "title": "Hierarchical Text-Conditional Image Generation with CLIP Latents",
    "year": "2022",
    "author": "Ramesh",
+   "domain": "generative",
    "family": [
     "autoregressive",
     "diffusion"
@@ -5540,6 +5994,7 @@
    "title": "ImageBART: Bidirectional Context with Multinomial Diffusion for Autoregressive Image Synthesis",
    "year": "2021",
    "author": "Esser",
+   "domain": "generative",
    "family": [
     "autoregressive",
     "diffusion"
@@ -5556,6 +6011,7 @@
    "title": "Denoising Token Prediction in Masked Autoregressive Models",
    "year": "",
    "author": "Yao",
+   "domain": "generative",
    "family": [
     "autoregressive",
     "diffusion"
@@ -5572,6 +6028,7 @@
    "title": "Show-o: One Single Transformer to Unify Multimodal Understanding and Generation",
    "year": "2024",
    "author": "Xie",
+   "domain": "generative",
    "family": [
     "autoregressive",
     "diffusion"
@@ -5589,6 +6046,7 @@
    "title": "FlowAR: Scale-wise Autoregressive Image Generation Meets Flow Matching",
    "year": "2025",
    "author": "Ren",
+   "domain": "generative",
    "family": [
     "autoregressive",
     "flow"
@@ -5605,6 +6063,7 @@
    "title": "CogView: Mastering Text-to-Image Generation via Transformers",
    "year": "2021",
    "author": "Ding",
+   "domain": "generative",
    "family": [
     "autoregressive",
     "vae"
@@ -5621,6 +6080,7 @@
    "title": "Diffusion Reflectance Map: Single-Image Stochastic Inverse Rendering of Illumination and Reflectance",
    "year": "2024",
    "author": "Enyo",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5636,6 +6096,7 @@
    "title": "IPoD: Implicit Field Learning with Point Diffusion for Generalizable 3D Object Reconstruction from Single RGB-D Images",
    "year": "2024",
    "author": "Wu",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5651,6 +6112,7 @@
    "title": "Bayesian Diffusion Models for 3D Shape Reconstruction",
    "year": "2024",
    "author": "Xu",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5666,6 +6128,7 @@
    "title": "Viewpoint Textual Inversion: Discovering Scene Representations and 3D View Control in 2D Diffusion Models",
    "year": "2025",
    "author": "Leonardis",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5682,6 +6145,7 @@
    "title": "Diffusion Handles Enabling 3D Edits for Diffusion Models by Lifting Activations to 3D",
    "year": "2024",
    "author": "Pandey",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -5698,6 +6162,7 @@
    "title": "ConsistDreamer: 3D-Consistent 2D Diffusion for High-Fidelity Scene Editing",
    "year": "2024",
    "author": "Chen",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5714,6 +6179,7 @@
    "title": "InstructP2P: Learning to Edit 3D Point Clouds with Text Instructions",
    "year": "2023",
    "author": "Xu",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5730,6 +6196,7 @@
    "title": "Rethinking Metrics and Diffusion Architecture for 3D Point Cloud Generation",
    "year": "2026",
    "author": "Bastico",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5746,6 +6213,7 @@
    "title": "FoldDiff: Folding in Point Cloud Diffusion",
    "year": "2025",
    "author": "Zhao",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5762,6 +6230,7 @@
    "title": "Quartet of Diffusions: Structure-Aware Point Cloud Generation through Part and Symmetry Guidance",
    "year": "2025",
    "author": "Zhou",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5778,6 +6247,7 @@
    "title": "Voyager: Long-Range and World-Consistent Video Diffusion for Explorable 3D Scene Generation",
    "year": "2025",
    "author": "Huang",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5794,6 +6264,7 @@
    "title": "WonderWorld: Interactive 3D Scene Generation from a Single Image",
    "year": "2025",
    "author": "Yu",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5810,6 +6281,7 @@
    "title": "RealmDreamer: Text-Driven 3D Scene Generation with Inpainting and Depth Diffusion",
    "year": "2025",
    "author": "Shriram",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5826,6 +6298,7 @@
    "title": "DreamScene360: Unconstrained Text-to-3D Scene Generation with Panoramic Gaussian Splatting",
    "year": "2025",
    "author": "Leonardis",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5842,6 +6315,7 @@
    "title": "Bolt3D: Generating 3D Scenes in Seconds",
    "year": "2025",
    "author": "Szymanowicz",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5858,6 +6332,7 @@
    "title": "SpatialCrafter: Unleashing the Imagination of Video Diffusion Models for Scene Reconstruction from Limited Observations",
    "year": "2025",
    "author": "Zhang",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5874,6 +6349,7 @@
    "title": "VistaDream: Sampling multiview consistent images for single-view scene reconstruction",
    "year": "2025",
    "author": "Wang",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5890,6 +6366,7 @@
    "title": "TopoDiT-3D: Topology-Aware Diffusion Transformer with Bottleneck Structure for 3D Point Cloud Generation",
    "year": "2025",
    "author": "Guan",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5906,6 +6383,7 @@
    "title": "3D Diffuser Actor: Policy Diffusion with 3D Scene Representations",
    "year": "2025",
    "author": "Ke",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -5922,6 +6400,7 @@
    "title": "PDT: Point Distribution Transformation with Diffusion Models",
    "year": "2025",
    "author": "Wang",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5938,6 +6417,7 @@
    "title": "SeaLion: Semantic Part-Aware Latent Point Diffusion Models for 3D Generation",
    "year": "2025",
    "author": "Zhu",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5954,6 +6434,7 @@
    "title": "FlashWorld: High-quality 3D Scene Generation within Seconds",
    "year": "2025",
    "author": "Xinyang Li",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5970,6 +6451,7 @@
    "title": "TIGER: Time-Varying Denoising Model for 3D Point Cloud Generation with Diffusion Process",
    "year": "2024",
    "author": "Ren",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -5986,6 +6468,7 @@
    "title": "ConsistNet: Enforcing 3D Consistency for Multi-View Images Diffusion",
    "year": "2024",
    "author": "Yang",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6002,6 +6485,7 @@
    "title": "DiffAssemble: A Unified Graph-Diffusion Model for 2D and 3D Reassembly",
    "year": "2024",
    "author": "Scarpellini",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6018,6 +6502,7 @@
    "title": "WonderJourney: Going from Anywhere to Everywhere",
    "year": "2024",
    "author": "Yu",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6034,6 +6519,7 @@
    "title": "ComPC: Completing a 3D Point Cloud with 2D Diffusion Priors",
    "year": "2024",
    "author": "Huang",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6050,6 +6536,7 @@
    "title": "Compositional 3D Scene Generation using Locally Conditioned Diffusion",
    "year": "2024",
    "author": "Po",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6066,6 +6553,7 @@
    "title": "XCube: Large-Scale 3D Generative Modeling using Sparse Voxel Hierarchies",
    "year": "2024",
    "author": "Ren",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6082,6 +6570,7 @@
    "title": "MVDiffusion: Enabling Holistic Multi-view Image Generation with Correspondence-Aware Diffusion",
    "year": "2023",
    "author": "Tang",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6098,6 +6587,7 @@
    "title": "Generative Novel View Synthesis with 3D-Aware Diffusion Models",
    "year": "2023",
    "author": "Chan",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6114,6 +6604,7 @@
    "title": "StructDiffusion: Language-Guided Creation of Physically-Valid Structures using Unseen Objects",
    "year": "2023",
    "author": "Liu",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -6130,6 +6621,7 @@
    "title": "Point Cloud Completion with Pretrained Text-to-Image Diffusion Models",
    "year": "2023",
    "author": "Kasten",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6146,6 +6638,7 @@
    "title": "DiT-3D: Exploring Plain Diffusion Transformers for 3D Shape Generation",
    "year": "2023",
    "author": "Mo",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6162,6 +6655,7 @@
    "title": "DreamFusion: Text-to-3D using 2D Diffusion",
    "year": "2022",
    "author": "Poole",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6178,6 +6672,7 @@
    "title": "Point-E: A System for Generating 3D Point Clouds from Complex Prompts",
    "year": "2022",
    "author": "Nichol",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6194,6 +6689,7 @@
    "title": "LION: Latent Point Diffusion Models for 3D Shape Generation",
    "year": "2022",
    "author": "Zeng",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6210,6 +6706,7 @@
    "title": "3D Shape Generation and Completion Through Point-Voxel Diffusion",
    "year": "2021",
    "author": "Zhou",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6226,6 +6723,7 @@
    "title": "Learning Gradient Fields for Shape Generation",
    "year": "2020",
    "author": "Cai",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6242,6 +6740,7 @@
    "title": "Pyramid Diffusion for Fine 3D Large Scene Generation",
    "year": "",
    "author": "Liu",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6258,6 +6757,7 @@
    "title": "EdgeDiff: Edge-aware Diffusion Network for Building Reconstruction from Point Clouds",
    "year": "",
    "author": "Liu",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6274,6 +6774,7 @@
    "title": "State of the Art on Diffusion Models for Visual Computing",
    "year": "2024",
    "author": "Po",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6291,6 +6792,7 @@
    "title": "ConTiCoM-3D: A Continuous-Time Consistency Model for 3D Point Cloud Generation",
    "year": "2026",
    "author": "Eilermann",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6308,6 +6810,7 @@
    "title": "Fast Training of Diffusion Transformer with Extreme Masking for 3D Point Clouds Generation",
    "year": "2025",
    "author": "Leonardis",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6325,6 +6828,7 @@
    "title": "TFDM: Time-Variant Frequency-Based Point Cloud Diffusion with Mamba",
    "year": "2025",
    "author": "Liu",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6342,6 +6846,7 @@
    "title": "NeuSDFusion: A Spatial-Aware Generative Model for 3D Shape Completion, Reconstruction, and Generation",
    "year": "2025",
    "author": "Leonardis",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6359,6 +6864,7 @@
    "title": "Atlantis: Enabling Underwater Depth Estimation with Stable Diffusion",
    "year": "2024",
    "author": "Zhang",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6375,6 +6881,7 @@
    "title": "SuperPC: A Single Diffusion Model for Point Cloud Completion, Upsampling, Denoising, and Colorization",
    "year": "2025",
    "author": "Du",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6391,6 +6898,7 @@
    "title": "PCDreamer: Point Cloud Completion Through Multi-view Diffusion Priors",
    "year": "2025",
    "author": "Wei",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6407,6 +6915,7 @@
    "title": "DiffSSC: Semantic LiDAR Scan Completion using Denoising Diffusion Probabilistic Models",
    "year": "2025",
    "author": "Cao",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6423,6 +6932,7 @@
    "title": "DIFIX3D+: Improving 3D Reconstructions with Single-Step Diffusion Models",
    "year": "2025",
    "author": "Wu",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6439,6 +6949,7 @@
    "title": "Distilling Diffusion Models to Efficient 3D LiDAR Scene Completion",
    "year": "2025",
    "author": "Zhang",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -6456,6 +6967,7 @@
    "title": "ChordEdit: One-Step Low-Energy Transport for Image Editing",
    "year": "2026",
    "author": "Liangsi Lu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6471,6 +6983,7 @@
    "title": "Exploring Fixed Point in Image Editing: Theoretical Support and Convergence Optimization",
    "year": "2025",
    "author": "Hang",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6486,6 +6999,7 @@
    "title": "Click2Mask: Local Editing with Dynamic Mask Generation",
    "year": "2025",
    "author": "Regev",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6501,6 +7015,7 @@
    "title": "Exploring Multimodal Diffusion Transformers for Enhanced Prompt-based Image Editing",
    "year": "2025",
    "author": "Shin",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6516,6 +7031,7 @@
    "title": "DiT4Edit: Diffusion Transformer for Image Editing",
    "year": "2025",
    "author": "Feng",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6531,6 +7047,7 @@
    "title": "SwapAnything: Enabling Arbitrary Object Swapping in Personalized Image Editing",
    "year": "2025",
    "author": "Gu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6546,6 +7063,7 @@
    "title": "Iterative Multi-granular Image Editing using Diffusion Models",
    "year": "2024",
    "author": "Joseph",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6561,6 +7079,7 @@
    "title": "DiffMorpher: Unleashing the Capability of Diffusion Models for Image Morphing",
    "year": "2024",
    "author": "Zhang",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6576,6 +7095,7 @@
    "title": "An Edit Friendly DDPM Noise Space: Inversion and Manipulations",
    "year": "2024",
    "author": "Huberman-Spiegelglas",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6591,6 +7111,7 @@
    "title": "ZONE: Zero-Shot Instruction-Guided Local Editing",
    "year": "2024",
    "author": "Li",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6606,6 +7127,7 @@
    "title": "Contrastive Denoising Score for Text-Guided Latent Diffusion Image Editing",
    "year": "2024",
    "author": "Nam",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6621,6 +7143,7 @@
    "title": "Distraction is All You Need: Memory-Efficient Image Immunization against Diffusion-Based Image Editing",
    "year": "2024",
    "author": "Lo",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6636,6 +7159,7 @@
    "title": "DiffEditor: Boosting Accuracy and Flexibility on Diffusion-Based Image Editing",
    "year": "2024",
    "author": "Mou",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6651,6 +7175,7 @@
    "title": "Focus on Your Instruction: Fine-grained and Multi-instruction Image Editing by Attention Modulation",
    "year": "2024",
    "author": "Guo",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6666,6 +7191,7 @@
    "title": "Alchemist: Parametric Control of Material Properties with Diffusion Models",
    "year": "2024",
    "author": "Sharma",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6681,6 +7207,7 @@
    "title": "Drag Your Noise: Interactive Point-based Editing via Diffusion Semantic Propagation",
    "year": "2024",
    "author": "Liu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6696,6 +7223,7 @@
    "title": "Lightning-Fast Image Inversion and Editing for Text-to-Image Diffusion Models",
    "year": "2024",
    "author": "Samuel",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6711,6 +7239,7 @@
    "title": "Inversion-Free Image Editing with Language-Guided Diffusion Models",
    "year": "2024",
    "author": "Xu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6726,6 +7255,7 @@
    "title": "DEADiff: An Efficient Stylization Diffusion Model with Disentangled Representations",
    "year": "2024",
    "author": "Qi",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6741,6 +7271,7 @@
    "title": "Zero-Shot Video Editing through Adaptive Sliding Score Distillation",
    "year": "2024",
    "author": "Zhu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6756,6 +7287,7 @@
    "title": "TurboEdit: Text-Based Image Editing Using Few-Step Diffusion Models",
    "year": "2024",
    "author": "Deutch",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6771,6 +7303,7 @@
    "title": "Text-Driven Image Editing via Learnable Regions",
    "year": "2024",
    "author": "Lin",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6786,6 +7319,7 @@
    "title": "Referring Image Editing: Object-Level Image Editing via Referring Expressions",
    "year": "2024",
    "author": "Liu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6801,6 +7335,7 @@
    "title": "ProxEdit: Improving Tuning-Free Real Image Editing with Proximal Guidance",
    "year": "2024",
    "author": "Han",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6816,6 +7351,7 @@
    "title": "PAIR Diffusion: A Comprehensive Multimodal Object-Level Image Editor",
    "year": "2024",
    "author": "Goel",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6831,6 +7367,7 @@
    "title": "LoMOE: Localized Multi-Object Editing via Multi-Diffusion",
    "year": "2024",
    "author": "Chakrabarty",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6846,6 +7383,7 @@
    "title": "LEDITS++: Limitless Image Editing Using Text-to-Image Models",
    "year": "2024",
    "author": "Brack",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6861,6 +7399,7 @@
    "title": "Improving Tuning-Free Real Image Editing with Proximal Guidance",
    "year": "2023",
    "author": "Han",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6876,6 +7415,7 @@
    "title": "Delta Denoising Score",
    "year": "2023",
    "author": "Hertz",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6891,6 +7431,7 @@
    "title": "InstructPix2Pix: Learning to Follow Image Editing Instructions",
    "year": "2023",
    "author": "Brooks",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6906,6 +7447,7 @@
    "title": "A Latent Space of Stochastic Diffusion Models for Zero-Shot Image Editing and Guidance",
    "year": "2023",
    "author": "Wu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6921,6 +7463,7 @@
    "title": "EDICT: Exact Diffusion Inversion via Coupled Transformations",
    "year": "2023",
    "author": "Wallace",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6936,6 +7479,7 @@
    "title": "DragonDiffusion: Enabling Drag-style Manipulation on Diffusion Models",
    "year": "2023",
    "author": "Mou",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6951,6 +7495,7 @@
    "title": "Zero-shot Image-to-Image Translation",
    "year": "2023",
    "author": "Parmar",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6966,6 +7511,7 @@
    "title": "Visual Instruction Inversion: Image Editing via Image Prompting",
    "year": "2023",
    "author": "Nguyen",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6981,6 +7527,7 @@
    "title": "PnP Inversion: Boosting Diffusion-based Editing with 3 Lines of Code",
    "year": "2023",
    "author": "Ju",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -6996,6 +7543,7 @@
    "title": "Plug-and-Play Diffusion Features for Text-Driven Image-to-Image Translation",
    "year": "2023",
    "author": "Tumanyan",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7011,6 +7559,7 @@
    "title": "Object-Aware Inversion and Reassembly for Image Editing",
    "year": "2023",
    "author": "Yang",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7026,6 +7575,7 @@
    "title": "Null-text Inversion for Editing Real Images using Guided Diffusion Models",
    "year": "2023",
    "author": "Mokady",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7041,6 +7591,7 @@
    "title": "Noise Map Guidance: Inversion with Spatial Context for Real Image Editing",
    "year": "2023",
    "author": "Cho",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7056,6 +7607,7 @@
    "title": "MasaCtrl: Tuning-Free Mutual Self-Attention Control for Consistent Image Synthesis and Editing",
    "year": "2023",
    "author": "Cao",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7071,6 +7623,7 @@
    "title": "DiffEdit: Diffusion-based semantic image editing with mask guidance",
    "year": "2022",
    "author": "Couairon",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7086,6 +7639,7 @@
    "title": "Dual Diffusion Implicit Bridges for Image-to-Image Translation",
    "year": "2022",
    "author": "Su",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7101,6 +7655,7 @@
    "title": "DiffusionCLIP: Text-Guided Diffusion Models for Robust Image Manipulation",
    "year": "2022",
    "author": "Kim",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7116,6 +7671,7 @@
    "title": "Diffusion-based Image Translation using disentangled style and content representation",
    "year": "2022",
    "author": "Kwon",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7131,6 +7687,7 @@
    "title": "Prompt-to-Prompt Image Editing with Cross-Attention Control",
    "year": "2022",
    "author": "Hertz",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7146,6 +7703,7 @@
    "title": "Lazy Diffusion Transformer for Interactive Image Editing",
    "year": "2025",
    "author": "Leonardis",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7162,6 +7720,7 @@
    "title": "SVDiff: Compact Parameter Space for Diffusion Fine-Tuning",
    "year": "2023",
    "author": "Han",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7177,6 +7736,7 @@
    "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
    "year": "2026",
    "author": "Ni",
+   "domain": "llm-agent",
    "family": [
     "diffusion"
    ],
@@ -7192,6 +7752,7 @@
    "title": "Back to Basics: Let Denoising Generative Models Denoise",
    "year": "2026",
    "author": "Li",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7207,6 +7768,7 @@
    "title": "Rethinking the design space of Vanilla Pixel Diffusion Transformers",
    "year": "2026",
    "author": "Mukhopadhyay",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7222,6 +7784,7 @@
    "title": "Hierarchical Diffusion Transformer for End-to-End Image Generation",
    "year": "2026",
    "author": "Wu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7237,6 +7800,7 @@
    "title": "Interactive World Simulation with Cosmos for Physical AI",
    "year": "2026",
    "author": "NVIDIA",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -7252,6 +7816,7 @@
    "title": "Do World Action Models Generalize Better than VLAs? A Robustness Study",
    "year": "2026",
    "author": "Zhang",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -7267,6 +7832,7 @@
    "title": "UniWAM: Unified World-Action Model",
    "year": "2026",
    "author": "Song",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -7282,6 +7848,7 @@
    "title": "World Action Models are Zero-shot Policies",
    "year": "2026",
    "author": "Ye",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -7297,6 +7864,7 @@
    "title": "High-accuracy sampling for diffusion models and log-concave distributions",
    "year": "2026",
    "author": "Fan Chen",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7312,6 +7880,7 @@
    "title": "Motion Attribution for Video Generation",
    "year": "2026",
    "author": "Xindi Wu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7327,6 +7896,7 @@
    "title": "A Random Matrix Theory Perspective on the Consistency of Diffusion Models",
    "year": "2026",
    "author": "Binxu Wang",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7342,6 +7912,7 @@
    "title": "Colored Noise Diffusion Sampling",
    "year": "2026",
    "author": "Hadar Davidson",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7357,6 +7928,7 @@
    "title": "DiffusionNFT: Online Diffusion Reinforcement with Forward Process",
    "year": "2026",
    "author": "Kaiwen Zheng",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7372,6 +7944,7 @@
    "title": "MotionStream: Real-Time Video Generation with Interactive Motion Controls",
    "year": "2026",
    "author": "Joonghyuk Shin",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7387,6 +7960,7 @@
    "title": "The Spacetime of Diffusion Models: An Information Geometry Perspective",
    "year": "2026",
    "author": "Rafał Karczewski",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7402,6 +7976,7 @@
    "title": "Stable Video Infinity: Infinite-Length Video Generation with Error Recycling",
    "year": "2026",
    "author": "Wuyang Li",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7417,6 +7992,7 @@
    "title": "SyncWorld: Visual Calibration Enables World Models as Zero-Shot Simulators",
    "year": "2026",
    "author": "Yuncong Yang",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -7432,6 +8008,7 @@
    "title": "Diffusion Model Patching via Mixture-of-Prompts",
    "year": "2025",
    "author": "Ham",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7447,6 +8024,7 @@
    "title": "A Survey on Video Diffusion Models",
    "year": "2025",
    "author": "Xing",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7462,6 +8040,7 @@
    "title": "Aligning Text to Image in Diffusion Models is Easier Than You Think",
    "year": "2025",
    "author": "Lee",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7477,6 +8056,7 @@
    "title": "Large Language Diffusion Models",
    "year": "2025",
    "author": "Nie",
+   "domain": "llm-agent",
    "family": [
     "diffusion"
    ],
@@ -7492,6 +8072,7 @@
    "title": "Minority-Focused Text-to-Image Generation via Prompt Optimization",
    "year": "2025",
    "author": "Um",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7507,6 +8088,7 @@
    "title": "MIGC++: Advanced Multi-Instance Generation Controller for Image Synthesis",
    "year": "2025",
    "author": "Zhou",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7522,6 +8104,7 @@
    "title": "Training Agents Inside of Scalable World Models",
    "year": "2025",
    "author": "Hafner",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -7537,6 +8120,7 @@
    "title": "Diffusion policy: Visuomotor policy learning via action diffusion",
    "year": "2025",
    "author": "Chi",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -7552,6 +8136,7 @@
    "title": "RDT-1B: a Diffusion Foundation Model for Bimanual Manipulation",
    "year": "2024",
    "author": "Liu",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -7567,6 +8152,7 @@
    "title": "Analyzing and Improving the Training Dynamics of Diffusion Models",
    "year": "2024",
    "author": "Karras",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7582,6 +8168,7 @@
    "title": "Balancing Act: Distribution-Guided Debiasing in Diffusion Models",
    "year": "2024",
    "author": "Parihar",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7597,6 +8184,7 @@
    "title": "CONFORM: Contrast is All You Need For High-Fidelity Text-to-Image Diffusion Models",
    "year": "2024",
    "author": "Salih Meral",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7612,6 +8200,7 @@
    "title": "Don't Drop Your Samples! Coherence-Aware Training Benefits Conditional Diffusion",
    "year": "2024",
    "author": "Dufour",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7627,6 +8216,7 @@
    "title": "JeDi: Joint-Image Diffusion Models for Finetuning-Free Personalized Text-to-Image Generation",
    "year": "2024",
    "author": "Zeng",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7642,6 +8232,7 @@
    "title": "InstanceDiffusion: Instance-Level Control for Image Generation",
    "year": "2024",
    "author": "Wang",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7657,6 +8248,7 @@
    "title": "DREAM: Diffusion Rectification and Estimation-Adaptive Models",
    "year": "2024",
    "author": "Zhou",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -7672,6 +8264,7 @@
    "title": "Correcting Diffusion Generation Through Resampling",
    "year": "2024",
    "author": "Liu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7687,6 +8280,7 @@
    "title": "Can Protective Perturbation Safeguard Personal Data from Being Exploited by Stable Diffusion?",
    "year": "2024",
    "author": "Zhao",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7702,6 +8296,7 @@
    "title": "U-DiTs: Downsample Tokens in U-Shaped Diffusion Transformers",
    "year": "2024",
    "author": "Tian",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7717,6 +8312,7 @@
    "title": "NoMaD: Goal Masked Diffusion Policies for Navigation and Exploration",
    "year": "2024",
    "author": "Sridhar",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -7732,6 +8328,7 @@
    "title": "Enhancing MMDiT-Based Text-to-Image Models for Similar Subject Generation",
    "year": "2024",
    "author": "Wei",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7747,6 +8344,7 @@
    "title": "Theoretical insights for diffusion guidance: A case study for Gaussian mixture models",
    "year": "2024",
    "author": "Wu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7762,6 +8360,7 @@
    "title": "Stochastic Conditional Diffusion Models for Robust Semantic Image Synthesis",
    "year": "2024",
    "author": "Ko",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7777,6 +8376,7 @@
    "title": "Residual Denoising Diffusion Models",
    "year": "2024",
    "author": "Liu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7792,6 +8392,7 @@
    "title": "Physics-Informed Diffusion Models",
    "year": "2024",
    "author": "Bastek",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7807,6 +8408,7 @@
    "title": "Personalized Residuals for Concept-Driven Text-to-Image Generation",
    "year": "2024",
    "author": "Ham",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7822,6 +8424,7 @@
    "title": "MS-Diffusion: Multi-subject Zero-shot Image Personalization with Layout Guidance",
    "year": "2024",
    "author": "Wang",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7837,6 +8440,7 @@
    "title": "MIGC: Multi-Instance Generation Controller for Text-to-Image Synthesis",
    "year": "2024",
    "author": "Zhou",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7852,6 +8456,7 @@
    "title": "Hierarchical Patch Diffusion Models for High-Resolution Video Generation",
    "year": "2024",
    "author": "Skorokhodov",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7867,6 +8472,7 @@
    "title": "Generating Images of Rare Concepts Using Pre-trained Diffusion Models",
    "year": "2024",
    "author": "Samuel",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7882,6 +8488,7 @@
    "title": "D^4: Dataset Distillation via Disentangled Diffusion Model",
    "year": "2024",
    "author": "Su",
+   "domain": "training-systems",
    "family": [
     "diffusion"
    ],
@@ -7897,6 +8504,7 @@
    "title": "CommonCanvas: Open Diffusion Models Trained on Creative-Commons Images",
    "year": "2024",
    "author": "Gokaslan",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7912,6 +8520,7 @@
    "title": "Adapting Diffusion Models for Improved Prompt Compliance and Controllable Image Synthesis",
    "year": "2024",
    "author": "Sridhar",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7927,6 +8536,7 @@
    "title": "A Survey on Generative Diffusion Models",
    "year": "2024",
    "author": "Cao",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7942,6 +8552,7 @@
    "title": "A Survey of Text-to-Image Diffusion Models in Generative AI",
    "year": "2024",
    "author": "Kandwal",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -7957,6 +8568,7 @@
    "title": "Simple and Effective Masked Diffusion Language Models",
    "year": "2024",
    "author": "Sahoo",
+   "domain": "llm-agent",
    "family": [
     "diffusion"
    ],
@@ -7972,6 +8584,7 @@
    "title": "Diffusion for World Modeling: Visual Details Matter in Atari",
    "year": "2024",
    "author": "Alonso",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -7987,6 +8600,7 @@
    "title": "CogACT: A Foundational Vision-Language-Action Model for Synergizing Cognition and Action in Robotic Manipulation",
    "year": "2024",
    "author": "Li",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -8002,6 +8616,7 @@
    "title": "DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation",
    "year": "2023",
    "author": "Ruiz",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8017,6 +8632,7 @@
    "title": "All Are Worth Words: A ViT Backbone for Diffusion Models",
    "year": "2023",
    "author": "Bao",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8032,6 +8648,7 @@
    "title": "Attend-and-Excite: Attention-Based Semantic Guidance for Text-to-Image Diffusion Models",
    "year": "2023",
    "author": "Chefer",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8047,6 +8664,7 @@
    "title": "Diffusion Models in Vision: A Survey",
    "year": "2023",
    "author": "Croitoru",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8062,6 +8680,7 @@
    "title": "Collaborative Score Distillation for Consistent Visual Synthesis",
    "year": "2023",
    "author": "Kim",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8077,6 +8696,7 @@
    "title": "Stable Video Diffusion: Scaling Latent Video Diffusion Models to Large Datasets",
    "year": "2023",
    "author": "Blattmann",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8092,6 +8712,7 @@
    "title": "DALL-E-Bot: Introducing Web-Scale Diffusion Models to Robotics",
    "year": "2023",
    "author": "Kapelyukh",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -8107,6 +8728,7 @@
    "title": "Affordance Diffusion: Synthesizing Hand-Object Interactions",
    "year": "2023",
    "author": "Ye",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8122,6 +8744,7 @@
    "title": "Towards Safe Self-Distillation of Internet-Scale Text-to-Image Diffusion Models",
    "year": "2023",
    "author": "Kim",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8137,6 +8760,7 @@
    "title": "StyleDrop: Text-to-Image Synthesis of Any Style",
    "year": "2023",
    "author": "Sohn",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8152,6 +8776,7 @@
    "title": "simple diffusion: End-to-end diffusion for high resolution images",
    "year": "2023",
    "author": "Hoogeboom",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8167,6 +8792,7 @@
    "title": "SDXL: Improving Latent Diffusion Models for High-Resolution Image Synthesis",
    "year": "2023",
    "author": "Podell",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8182,6 +8808,7 @@
    "title": "Scalable Diffusion Models with Transformers",
    "year": "2023",
    "author": "Peebles",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8197,6 +8824,7 @@
    "title": "On the Importance of Noise Scheduling for Diffusion Models",
    "year": "2023",
    "author": "Chen",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8212,6 +8840,7 @@
    "title": "NUWA-XL: Diffusion over Diffusion for eXtremely Long Video Generation",
    "year": "2023",
    "author": "Yin",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8227,6 +8856,7 @@
    "title": "MultiDiffusion: Fusing Diffusion Paths for Controlled Image Generation",
    "year": "2023",
    "author": "Bar-Tal",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8242,6 +8872,7 @@
    "title": "Localizing Object-level Shape Variations with Text-to-Image Diffusion Models",
    "year": "2023",
    "author": "Patashnik",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8257,6 +8888,7 @@
    "title": "Perception Prioritized Training of Diffusion Models",
    "year": "2022",
    "author": "Choi",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8272,6 +8904,7 @@
    "title": "Planning with Diffusion for Flexible Behavior Synthesis",
    "year": "2022",
    "author": "Janner",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -8287,6 +8920,7 @@
    "title": "Riemannian Score-Based Generative Modelling",
    "year": "2022",
    "author": "De Bortoli",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8302,6 +8936,7 @@
    "title": "Understanding Diffusion Models: A Unified Perspective",
    "year": "2022",
    "author": "Luo",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8317,6 +8952,7 @@
    "title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
    "year": "2022",
    "author": "Saharia",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8332,6 +8968,7 @@
    "title": "Compositional Visual Generation with Composable Diffusion Models",
    "year": "2022",
    "author": "Avidan",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8347,6 +8984,7 @@
    "title": "Classifier-Free Diffusion Guidance",
    "year": "2021",
    "author": "Ho",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8362,6 +9000,7 @@
    "title": "Diffusion Models Beat GANs on Image Synthesis",
    "year": "2021",
    "author": "Dhariwal",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8377,6 +9016,7 @@
    "title": "Structured Denoising Diffusion Models in Discrete State-Spaces",
    "year": "2021",
    "author": "Austin",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8392,6 +9032,7 @@
    "title": "Variational Diffusion Models",
    "year": "2021",
    "author": "Kingma",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8407,6 +9048,7 @@
    "title": "Denoising Diffusion Probabilistic Models",
    "year": "2020",
    "author": "Ho",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8422,6 +9064,7 @@
    "title": "Score-Based Generative Modeling through Stochastic Differential Equations",
    "year": "2020",
    "author": "Song",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8437,6 +9080,7 @@
    "title": "Improved Techniques for Training Score-Based Generative Models (NCSNv2)",
    "year": "2020",
    "author": "Yang Song",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8452,6 +9096,7 @@
    "title": "Generative Modeling by Estimating Gradients of the Data Distribution",
    "year": "2019",
    "author": "Song",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8467,6 +9112,7 @@
    "title": "Deep Unsupervised Learning using Nonequilibrium Thermodynamics",
    "year": "2015",
    "author": "Sohl-Dickstein",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8482,6 +9128,7 @@
    "title": "Deep Generative Models - Diffusion Models",
    "year": "",
    "author": "Beigy",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8497,6 +9144,7 @@
    "title": "Editable Image Elements for Controllable Synthesis",
    "year": "2025",
    "author": "Leonardis",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8513,6 +9161,7 @@
    "title": "Diffusion Model-Based Image Editing: A Survey",
    "year": "2025",
    "author": "Huang",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8529,6 +9178,7 @@
    "title": "CFG++: Manifold-constrained Classifier Free Guidance for Diffusion Models",
    "year": "2024",
    "author": "Chung",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8545,6 +9195,7 @@
    "title": "Break-A-Scene: Extracting Multiple Concepts from a Single Image",
    "year": "2023",
    "author": "Avrahami",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8561,6 +9212,7 @@
    "title": "Key-Locked Rank One Editing for Text-to-Image Personalization",
    "year": "2023",
    "author": "Tewel",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8577,6 +9229,7 @@
    "title": "Multi-Concept Customization of Text-to-Image Diffusion",
    "year": "2023",
    "author": "Kumari",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8593,6 +9246,7 @@
    "title": "An Image is Worth One Word: Personalizing Text-to-Image Generation using Textual Inversion",
    "year": "2022",
    "author": "Gal",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8609,6 +9263,7 @@
    "title": "Controllable Weather Synthesis and Removal with Video Diffusion Models",
    "year": "2025",
    "author": "Lin",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8626,6 +9281,7 @@
    "title": "Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding",
    "year": "2026",
    "author": "Wu",
+   "domain": "training-systems",
    "family": [
     "diffusion"
    ],
@@ -8642,6 +9298,7 @@
    "title": "On-Policy Codec Distillation for Efficient All-in-One Video Generation",
    "year": "2026",
    "author": "Wang",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8658,6 +9315,7 @@
    "title": "GigaWorld-Policy: An Efficient Action-Centered World--Action Model",
    "year": "2026",
    "author": "Ye",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -8674,6 +9332,7 @@
    "title": "Efficient Diffusion Transformer with Step-Wise Dynamic Attention Mediators",
    "year": "2025",
    "author": "Leonardis",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8690,6 +9349,7 @@
    "title": "Towards Stabilized and Efficient Diffusion Transformers through Long-Skip-Connections with Spectral Constraints",
    "year": "2025",
    "author": "Chen",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8706,6 +9366,7 @@
    "title": "SANA: Efficient High-Resolution Text-to-Image Synthesis with Linear Diffusion Transformers",
    "year": "2025",
    "author": "Xie",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8722,6 +9383,7 @@
    "title": "SANA-Video: Efficient Video Generation with Block Linear Diffusion Transformer",
    "year": "2025",
    "author": "Junsong Chen",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8738,6 +9400,7 @@
    "title": "WeDLM: Reconciling Diffusion Language Models with Standard Causal Attention for Fast Inference",
    "year": "2025",
    "author": "Aiwei Liu",
+   "domain": "training-systems",
    "family": [
     "diffusion"
    ],
@@ -8754,6 +9417,7 @@
    "title": "Attention-Driven Training-Free Efficiency Enhancement of Diffusion Models",
    "year": "2024",
    "author": "Wang",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8770,6 +9434,7 @@
    "title": "Common Diffusion Noise Schedules and Sample Steps are Flawed",
    "year": "2024",
    "author": "Lin",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8786,6 +9451,7 @@
    "title": "Accelerating Diffusion Sampling with Optimized Time Steps",
    "year": "2024",
    "author": "Xue",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8802,6 +9468,7 @@
    "title": "ACT-Diffusion: Efficient Adversarial Consistency Training for One-Step Diffusion Models",
    "year": "2024",
    "author": "Kong",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8818,6 +9485,7 @@
    "title": "DistriFusion: Distributed Parallel Inference for High-Resolution Diffusion Models",
    "year": "2024",
    "author": "Li",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8834,6 +9502,7 @@
    "title": "Diffusion Models Without Attention",
    "year": "2024",
    "author": "Yan",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8850,6 +9519,7 @@
    "title": "Distilling ODE Solvers of Diffusion Models into Smaller Steps",
    "year": "2024",
    "author": "Kim",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8866,6 +9536,7 @@
    "title": "Clockwork Diffusion: Efficient Generation With Model-Step Distillation",
    "year": "2024",
    "author": "Habibian",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8882,6 +9553,7 @@
    "title": "CoDi: Conditional Diffusion Distillation for Higher-Fidelity and Faster Image Generation",
    "year": "2024",
    "author": "Mei",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8898,6 +9570,7 @@
    "title": "Boosting Diffusion Models with Moving Average Sampling in Frequency Domain",
    "year": "2024",
    "author": "Qian",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8914,6 +9587,7 @@
    "title": "Dynamic Diffusion Transformer",
    "year": "2024",
    "author": "Zhao",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8930,6 +9604,7 @@
    "title": "Learning-to-Cache: Accelerating Diffusion Transformer via Layer Caching",
    "year": "2024",
    "author": "Ma",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8946,6 +9621,7 @@
    "title": "SCEdit: Efficient and Controllable Image Diffusion Generation via Skip Connection Editing",
    "year": "2024",
    "author": "Jiang",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8962,6 +9638,7 @@
    "title": "Dimba: Transformer-Mamba Diffusion Models",
    "year": "2024",
    "author": "Fei",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8978,6 +9655,7 @@
    "title": "DiM: Diffusion Mamba for Efficient High-Resolution Image Synthesis",
    "year": "2024",
    "author": "Teng",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -8994,6 +9672,7 @@
    "title": "DeepCache: Accelerating Diffusion Models for Free",
    "year": "2024",
    "author": "Ma",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9010,6 +9689,7 @@
    "title": "Cache Me if You Can: Accelerating Diffusion Models through Block Caching",
    "year": "2024",
    "author": "Wimbauer",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9026,6 +9706,7 @@
    "title": "One-step Diffusion with Distribution Matching Distillation",
    "year": "2024",
    "author": "Yin",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9042,6 +9723,7 @@
    "title": "PixArt-$\\alpha$: Fast Training of Diffusion Transformer for Photorealistic Text-to-Image Synthesis",
    "year": "2023",
    "author": "Chen",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9058,6 +9740,7 @@
    "title": "CADS: Unleashing the Diversity of Diffusion Models through Condition-Annealed Sampling",
    "year": "2023",
    "author": "Sadat",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9074,6 +9757,7 @@
    "title": "Token Merging for Fast Stable Diffusion",
    "year": "2023",
    "author": "Bolya",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9090,6 +9774,7 @@
    "title": "Fast Training of Diffusion Models with Masked Transformers",
    "year": "2023",
    "author": "Zheng",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9106,6 +9791,7 @@
    "title": "DiffFit: Unlocking Transferability of Large Diffusion Models via Simple Parameter-efficient Fine-Tuning",
    "year": "2023",
    "author": "Xie",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9122,6 +9808,7 @@
    "title": "SnapFusion: Text-to-Image Diffusion Model on Mobile Devices within Two Seconds",
    "year": "2023",
    "author": "Li",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9138,6 +9825,7 @@
    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
    "year": "2022",
    "author": "Rombach",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9154,6 +9842,7 @@
    "title": "Elucidating the Design Space of Diffusion-Based Generative Models",
    "year": "2022",
    "author": "Karras",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9170,6 +9859,7 @@
    "title": "DPM-Solver: A Fast ODE Solver for Diffusion Probabilistic Model Sampling in Around 10 Steps",
    "year": "2022",
    "author": "Lu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9186,6 +9876,7 @@
    "title": "Improved Denoising Diffusion Probabilistic Models",
    "year": "2021",
    "author": "Nichol",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9202,6 +9893,7 @@
    "title": "Denoising Diffusion Implicit Models",
    "year": "2020",
    "author": "Song",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9218,6 +9910,7 @@
    "title": "DiffuMask: Synthesizing Images with Pixel-level Annotations for Semantic Segmentation Using Diffusion Models",
    "year": "2023",
    "author": "Wu",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9234,6 +9927,7 @@
    "title": "Diffusion Transformers with Representation Autoencoders",
    "year": "2026",
    "author": "Zheng",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9250,6 +9944,7 @@
    "title": "Co-Evolving Latent Action World Models",
    "year": "2026",
    "author": "Wang",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -9266,6 +9961,7 @@
    "title": "Robust-WAM: Bridging Generative Pretraining and Semantic Foresight in World-Action Models",
    "year": "2026",
    "author": "Yan",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -9282,6 +9978,7 @@
    "title": "Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think",
    "year": "2024",
    "author": "Yu",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9298,6 +9995,7 @@
    "title": "Arbitrary-Scale Image Generation and Upsampling Using Latent Diffusion Model and Implicit Neural Decoder",
    "year": "2024",
    "author": "Kim",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9314,6 +10012,7 @@
    "title": "Derivative-Free Diffusion Manifold-Constrained Gradient for Unified XAI",
    "year": "2025",
    "author": "Kim",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9329,6 +10028,7 @@
    "title": "Exploring Cross-Attention Maps in Multi-modal Diffusion Transformers for Training-Free Semantic Segmentation",
    "year": "2025",
    "author": "Cho",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9344,6 +10044,7 @@
    "title": "CrowdDiff: Multi-Hypothesis Crowd Density Estimation Using Diffusion Models",
    "year": "2024",
    "author": "Ranasinghe",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9359,6 +10060,7 @@
    "title": "Diffuse Attend and Segment: Unsupervised Zero-Shot Segmentation using Stable Diffusion",
    "year": "2024",
    "author": "Tian",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9374,6 +10076,7 @@
    "title": "Open-vocabulary Object Segmentation with Diffusion Models",
    "year": "2023",
    "author": "Li",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9389,6 +10092,7 @@
    "title": "World Models as Native Latent Action Models",
    "year": "2026",
    "author": "Li",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -9404,6 +10108,7 @@
    "title": "Harnessing Text-to-Image Diffusion Models for Point Cloud Self-Supervised Learning",
    "year": "2025",
    "author": "Chen",
+   "domain": "3d-driving",
    "family": [
     "diffusion"
    ],
@@ -9419,6 +10124,7 @@
    "title": "Interpreting the Weight Space of Customized Diffusion Models",
    "year": "2024",
    "author": "Dravid",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9434,6 +10140,7 @@
    "title": "De-Diffusion Makes Text a Strong Cross-Modal Interface",
    "year": "2024",
    "author": "Wei",
+   "domain": "architecture",
    "family": [
     "diffusion"
    ],
@@ -9449,6 +10156,7 @@
    "title": "Octo: An Open-Source Generalist Robot Policy",
    "year": "2024",
    "author": "Ghosh",
+   "domain": "robotics",
    "family": [
     "diffusion"
    ],
@@ -9464,6 +10172,7 @@
    "title": "Understanding the Latent Space of Diffusion Models through the Lens of Riemannian Geometry",
    "year": "2023",
    "author": "Park",
+   "domain": "generative",
    "family": [
     "diffusion"
    ],
@@ -9479,6 +10188,7 @@
    "title": "Amodal Completion via Progressive Mixed Context Diffusion",
    "year": "2024",
    "author": "Xu",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9494,6 +10204,7 @@
    "title": "Diff-Plugin: Revitalizing Details for Diffusion-Based Low-Level Tasks",
    "year": "2024",
    "author": "Liu",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9509,6 +10220,7 @@
    "title": "Genuine Knowledge from Practice: Diffusion Test-Time Adaptation for Video Adverse Weather Removal",
    "year": "2024",
    "author": "Yang",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9524,6 +10236,7 @@
    "title": "Global structure-aware diffusion process for low-light image enhancement",
    "year": "2024",
    "author": "Hou",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9539,6 +10252,7 @@
    "title": "Diffusion Models, Image Super-Resolution, and Everything: A Survey",
    "year": "2024",
    "author": "Moser",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9554,6 +10268,7 @@
    "title": "CDFormer: When Degradation Prediction Embraces Diffusion Model for Blind Image Super-Resolution",
    "year": "2024",
    "author": "Liu",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9569,6 +10284,7 @@
    "title": "Beyond First-Order Tweedie: Solving Inverse Problems using Latent Diffusion",
    "year": "2024",
    "author": "Rout",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9584,6 +10300,7 @@
    "title": "Diffusion Models for Image Restoration and Enhancement -- A Comprehensive Survey",
    "year": "2023",
    "author": "Li",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9599,6 +10316,7 @@
    "title": "Diffusion Posterior Sampling for General Noisy Inverse Problems",
    "year": "2022",
    "author": "Chung",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9614,6 +10332,7 @@
    "title": "Deep Equilibrium Diffusion Restoration with Parallel Sampling",
    "year": "2024",
    "author": "Cao",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9630,6 +10349,7 @@
    "title": "CompoDiff: Versatile Composed Image Retrieval With Latent Diffusion",
    "year": "2024",
    "author": "Gu",
+   "domain": "vision",
    "family": [
     "diffusion"
    ],
@@ -9645,6 +10365,7 @@
    "title": "Trajectory Forcing: Exploiting Diffusion Trajectories for Autoregressive Long Video Generation",
    "year": "2026",
    "author": "Wang",
+   "domain": "generative",
    "family": [
     "diffusion",
     "autoregressive"
@@ -9661,6 +10382,7 @@
    "title": "Block Diffusion: Interpolating Between Autoregressive and Diffusion Language Models",
    "year": "2025",
    "author": "Arriola",
+   "domain": "llm-agent",
    "family": [
     "diffusion",
     "autoregressive"
@@ -9677,6 +10399,7 @@
    "title": "Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion",
    "year": "2025",
    "author": "Huang",
+   "domain": "generative",
    "family": [
     "diffusion",
     "autoregressive"
@@ -9693,6 +10416,7 @@
    "title": "Cosmos World Foundation Model Platform for Physical AI",
    "year": "2025",
    "author": "NVIDIA",
+   "domain": "robotics",
    "family": [
     "diffusion",
     "autoregressive"
@@ -9709,6 +10433,7 @@
    "title": "Diffusion Forcing: Next-token Prediction Meets Full-Sequence Diffusion",
    "year": "2024",
    "author": "Chen",
+   "domain": "generative",
    "family": [
     "diffusion",
     "autoregressive"
@@ -9725,6 +10450,7 @@
    "title": "From Slow Bidirectional to Fast Autoregressive Video Diffusion Models",
    "year": "2025",
    "author": "Yin",
+   "domain": "generative",
    "family": [
     "diffusion",
     "autoregressive"
@@ -9742,6 +10468,7 @@
    "title": "Reduce, Reuse, Recycle: Compositional Generation with Energy-Based Diffusion Models and MCMC",
    "year": "2023",
    "author": "Du",
+   "domain": "generative",
    "family": [
     "diffusion",
     "ebm"
@@ -9758,6 +10485,7 @@
    "title": "PixelDiT: Pixel Diffusion Transformers for Image Generation",
    "year": "2026",
    "author": "Yongsheng Yu",
+   "domain": "generative",
    "family": [
     "diffusion",
     "flow"
@@ -9774,6 +10502,7 @@
    "title": "An Introduction to Flow Matching and Diffusion Models",
    "year": "2025",
    "author": "Holderrieth",
+   "domain": "generative",
    "family": [
     "diffusion",
     "flow"
@@ -9790,6 +10519,7 @@
    "title": "Diffusion Normalizing Flow",
    "year": "2021",
    "author": "Zhang",
+   "domain": "generative",
    "family": [
     "diffusion",
     "flow"
@@ -9806,6 +10536,7 @@
    "title": "One Step Diffusion via Shortcut Models",
    "year": "2025",
    "author": "Frans",
+   "domain": "generative",
    "family": [
     "diffusion",
     "flow"
@@ -9823,6 +10554,7 @@
    "title": "PeRFlow: Piecewise Rectified Flow as Universal Plug-and-Play Accelerator",
    "year": "2024",
    "author": "Yan",
+   "domain": "generative",
    "family": [
     "diffusion",
     "flow"
@@ -9840,6 +10572,7 @@
    "title": "Diffusion-Driven GAN Inversion for Multi-Modal Face Image Generation",
    "year": "2024",
    "author": "Kim",
+   "domain": "generative",
    "family": [
     "diffusion",
     "gan"
@@ -9856,6 +10589,7 @@
    "title": "Improved Distribution Matching Distillation for Fast Image Synthesis",
    "year": "2024",
    "author": "Yin",
+   "domain": "generative",
    "family": [
     "diffusion",
     "gan"
@@ -9873,6 +10607,7 @@
    "title": "Flow to the Mode: Mode-Seeking Diffusion Autoencoders for State-of-the-Art Image Tokenization",
    "year": "",
    "author": "Sargent",
+   "domain": "generative",
    "family": [
     "diffusion",
     "vae"
@@ -9889,6 +10624,7 @@
    "title": "Controllable and Compositional Generation with Latent-Space Energy-Based Models",
    "year": "2021",
    "author": "Nie",
+   "domain": "generative",
    "family": [
     "ebm"
    ],
@@ -9904,6 +10640,7 @@
    "title": "Sliced Score Matching: A Scalable Approach to Density and Score Estimation",
    "year": "2019",
    "author": "Yang Song",
+   "domain": "generative",
    "family": [
     "ebm"
    ],
@@ -9920,6 +10657,7 @@
    "title": "A Tutorial on Energy-Based Learning",
    "year": "2006",
    "author": "Lecun",
+   "domain": "generative",
    "family": [
     "ebm"
    ],
@@ -9935,6 +10673,7 @@
    "title": "Register Any Point: Scaling 3D Point Cloud Registration by Flow Matching",
    "year": "2026",
    "author": "Yue Pan",
+   "domain": "3d-driving",
    "family": [
     "flow"
    ],
@@ -9950,6 +10689,7 @@
    "title": "Surflo: Consistent 3D Surface Flow Model with Global State",
    "year": "2026",
    "author": "Antoine Guédon",
+   "domain": "3d-driving",
    "family": [
     "flow"
    ],
@@ -9965,6 +10705,7 @@
    "title": "Native and Compact Structured Latents for 3D Generation",
    "year": "2026",
    "author": "Xiang",
+   "domain": "3d-driving",
    "family": [
     "flow"
    ],
@@ -9981,6 +10722,7 @@
    "title": "TokenFlow: Latent Token Rectified Flow Matching for 3D Point Cloud Generation",
    "year": "2026",
    "author": "Wang",
+   "domain": "3d-driving",
    "family": [
     "flow"
    ],
@@ -9997,6 +10739,7 @@
    "title": "EAGLE: Contextual Point Cloud Generation via Adaptive Continuous Normalizing Flow with Self-Attention",
    "year": "2025",
    "author": "Wang",
+   "domain": "3d-driving",
    "family": [
     "flow"
    ],
@@ -10013,6 +10756,7 @@
    "title": "Structured 3D Latents for Scalable and Versatile 3D Generation",
    "year": "2025",
    "author": "Xiang",
+   "domain": "3d-driving",
    "family": [
     "flow"
    ],
@@ -10029,6 +10773,7 @@
    "title": "SAM 3D: 3Dfy Anything in Images",
    "year": "2025",
    "author": "SAM 3D Team",
+   "domain": "3d-driving",
    "family": [
     "flow"
    ],
@@ -10045,6 +10790,7 @@
    "title": "Fast Point Cloud Generation With Straight Flows",
    "year": "2023",
    "author": "Wu",
+   "domain": "3d-driving",
    "family": [
     "flow"
    ],
@@ -10061,6 +10807,7 @@
    "title": "Discrete Point Flow Networks for Efficient Point Cloud Generation",
    "year": "2020",
    "author": "Vedaldi",
+   "domain": "3d-driving",
    "family": [
     "flow"
    ],
@@ -10077,6 +10824,7 @@
    "title": "SoftFlow: Probabilistic Framework for Normalizing Flow on Manifolds",
    "year": "2020",
    "author": "Kim",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10093,6 +10841,7 @@
    "title": "PointFlow: 3D Point Cloud Generation With Continuous Normalizing Flows",
    "year": "2019",
    "author": "Yang",
+   "domain": "3d-driving",
    "family": [
     "flow"
    ],
@@ -10109,6 +10858,7 @@
    "title": "SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control",
    "year": "2026",
    "author": "Arman Zarei",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10124,6 +10874,7 @@
    "title": "FlowEdit: Inversion-Free Text-Based Editing Using Pre-Trained Flow Models",
    "year": "2025",
    "author": "Kulikov",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10139,6 +10890,7 @@
    "title": "Semantic Image Inversion and Editing using Rectified Stochastic Differential Equations",
    "year": "2024",
    "author": "Rout",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10154,6 +10906,7 @@
    "title": "Latent Space Editing in Transformer-Based Flow Matching",
    "year": "2024",
    "author": "Hu",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10169,6 +10922,7 @@
    "title": "EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning",
    "year": "2026",
    "author": "Xuan Ju",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10185,6 +10939,7 @@
    "title": "FASTER: Rethinking Real-Time Flow VLAs",
    "year": "2026",
    "author": "Lu",
+   "domain": "robotics",
    "family": [
     "flow"
    ],
@@ -10200,6 +10955,7 @@
    "title": "${\\pi}_{0.7}$: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities",
    "year": "2026",
    "author": "Physical Intelligence",
+   "domain": "robotics",
    "family": [
     "flow"
    ],
@@ -10215,6 +10971,7 @@
    "title": "Potential-Guided Flow Matching for Vision-Language-Action Policy Improvement",
    "year": "2026",
    "author": "Mei",
+   "domain": "robotics",
    "family": [
     "flow"
    ],
@@ -10230,6 +10987,7 @@
    "title": "Frequency-Conditioned Flow Matching for Vision-Language-Action Models",
    "year": "2026",
    "author": "Niu",
+   "domain": "robotics",
    "family": [
     "flow"
    ],
@@ -10245,6 +11003,7 @@
    "title": "NitroGen: An Open Foundation Model for Generalist Gaming Agents",
    "year": "2026",
    "author": "Loïc Magne",
+   "domain": "robotics",
    "family": [
     "flow"
    ],
@@ -10260,6 +11019,7 @@
    "title": "RoboTTT: Context Scaling for Robot Policies",
    "year": "2026",
    "author": "Yunfan Jiang",
+   "domain": "robotics",
    "family": [
     "flow"
    ],
@@ -10275,6 +11035,7 @@
    "title": "GLASS Flows: Transition Sampling for Alignment of Flow and Diffusion Models",
    "year": "2026",
    "author": "Peter Holderrieth",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10290,6 +11051,7 @@
    "title": "Strong Stochastic Flow Maps",
    "year": "2026",
    "author": "Sam McCallum",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10305,6 +11067,7 @@
    "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
    "year": "2025",
    "author": "Black",
+   "domain": "robotics",
    "family": [
     "flow"
    ],
@@ -10320,6 +11083,7 @@
    "title": "π₀.₅: a Vision-Language-Action Model with Open-World Generalization",
    "year": "2025",
    "author": "Black",
+   "domain": "robotics",
    "family": [
     "flow"
    ],
@@ -10335,6 +11099,7 @@
    "title": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
    "year": "2025",
    "author": "NVIDIA",
+   "domain": "robotics",
    "family": [
     "flow"
    ],
@@ -10350,6 +11115,7 @@
    "title": "Metric Flow Matching for Smooth Interpolations on the Data Manifold",
    "year": "2024",
    "author": "Kapuśniak",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10365,6 +11131,7 @@
    "title": "Categorical Flow Matching on Statistical Manifolds",
    "year": "2024",
    "author": "Cheng",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10380,6 +11147,7 @@
    "title": "Discrete Flow Matching",
    "year": "2024",
    "author": "Gat",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10395,6 +11163,7 @@
    "title": "Improving the Training of Rectified Flows",
    "year": "2024",
    "author": "Lee",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10410,6 +11179,7 @@
    "title": "Flow Matching Guide and Code",
    "year": "2024",
    "author": "Lipman",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10425,6 +11195,7 @@
    "title": "Flow Matching on General Geometries",
    "year": "2023",
    "author": "Chen",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10440,6 +11211,7 @@
    "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
    "year": "2022",
    "author": "Liu",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10455,6 +11227,7 @@
    "title": "Flow Matching for Generative Modeling",
    "year": "2022",
    "author": "Lipman",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10470,6 +11243,7 @@
    "title": "Flow++: Improving Flow-Based Generative Models with Variational Dequantization and Architecture Design",
    "year": "2019",
    "author": "Ho",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10485,6 +11259,7 @@
    "title": "Residual Flows for Invertible Generative Modeling",
    "year": "2019",
    "author": "Chen",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10500,6 +11275,7 @@
    "title": "Neural Spline Flows",
    "year": "2019",
    "author": "Durkan",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10515,6 +11291,7 @@
    "title": "Glow: Generative Flow with Invertible 1x1 Convolutions",
    "year": "2018",
    "author": "Kingma",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10530,6 +11307,7 @@
    "title": "FFJORD: Free-Form Continuous Dynamics for Scalable Reversible Generative Models",
    "year": "2018",
    "author": "Grathwohl",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10545,6 +11323,7 @@
    "title": "Density estimation using Real NVP",
    "year": "2017",
    "author": "Dinh",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10560,6 +11339,7 @@
    "title": "Improved Mean Flows: On the Challenges of Fastforward Generative Models",
    "year": "2026",
    "author": "Geng",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10576,6 +11356,7 @@
    "title": "Mean Flow Distillation: Robust and Stable Distillation for Flow Matching Models",
    "year": "2026",
    "author": "Zhao",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10592,6 +11373,7 @@
    "title": "Expected Batch Optimal Transport Plans and Consequences for Flow Matching",
    "year": "2026",
    "author": "Boïté",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10608,6 +11390,7 @@
    "title": "Coupling Execution Horizon and Sampling Depth in Flow-Matching VLA Policies",
    "year": "2026",
    "author": "Yang",
+   "domain": "robotics",
    "family": [
     "flow"
    ],
@@ -10624,6 +11407,7 @@
    "title": "SnapFlow: One-Step Action Generation for Flow-Matching VLAs via Progressive Self-Distillation",
    "year": "2026",
    "author": "Luan",
+   "domain": "robotics",
    "family": [
     "flow"
    ],
@@ -10640,6 +11424,7 @@
    "title": "Mean Flows for One-step Generative Modeling",
    "year": "2025",
    "author": "Geng",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10656,6 +11441,7 @@
    "title": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
    "year": "2024",
    "author": "Esser",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10672,6 +11458,7 @@
    "title": "Pyramidal Flow Matching for Efficient Video Generative Modeling",
    "year": "2024",
    "author": "Jin",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10688,6 +11475,7 @@
    "title": "Exploring Straighter Trajectories of Flow Matching with Diffusion Guidance",
    "year": "2023",
    "author": "Xing",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10704,6 +11492,7 @@
    "title": "Self-Supervised Flow Matching for Scalable Multi-Modal Synthesis",
    "year": "2026",
    "author": "Chefer",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10720,6 +11509,7 @@
    "title": "MIMFlow: Integrating Masked Image Modeling with Normalizing Flows for End-to-End Image Generation",
    "year": "2026",
    "author": "Yang Chen",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10736,6 +11526,7 @@
    "title": "Invertible Residual Networks",
    "year": "2019",
    "author": "Behrmann",
+   "domain": "generative",
    "family": [
     "flow"
    ],
@@ -10752,6 +11543,7 @@
    "title": "ChainFlow-VLA: Causal Flow Planning with Vision-Language Models",
    "year": "2026",
    "author": "Wang",
+   "domain": "robotics",
    "family": [
     "flow",
     "autoregressive"
@@ -10768,6 +11560,7 @@
    "title": "SurVAE Flows: Surjections to Bridge the Gap between VAEs and Flows",
    "year": "2020",
    "author": "Nielsen",
+   "domain": "generative",
    "family": [
     "flow",
     "vae"
@@ -10784,6 +11577,7 @@
    "title": "Variational Inference with Normalizing Flows",
    "year": "2015",
    "author": "Rezende",
+   "domain": "generative",
    "family": [
     "flow",
     "vae"
@@ -10800,6 +11594,7 @@
    "title": "NICE: Non-linear Independent Components Estimation",
    "year": "2015",
    "author": "Dinh",
+   "domain": "generative",
    "family": [
     "flow",
     "vae"
@@ -10816,6 +11611,7 @@
    "title": "GAN Inversion: A Survey",
    "year": "2023",
    "author": "Xia",
+   "domain": "generative",
    "family": [
     "gan"
    ],
@@ -10831,6 +11627,7 @@
    "title": "Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold",
    "year": "2023",
    "author": "Pan",
+   "domain": "generative",
    "family": [
     "gan"
    ],
@@ -10846,6 +11643,7 @@
    "title": "Large Scale GAN Training for High Fidelity Natural Image Synthesis",
    "year": "2018",
    "author": "Brock",
+   "domain": "generative",
    "family": [
     "gan"
    ],
@@ -10861,6 +11659,7 @@
    "title": "Unrolled Generative Adversarial Networks",
    "year": "2017",
    "author": "Metz",
+   "domain": "generative",
    "family": [
     "gan"
    ],
@@ -10876,6 +11675,7 @@
    "title": "Plug & Play Generative Networks: Conditional Iterative Generation of Images in Latent Space",
    "year": "2017",
    "author": "Nguyen",
+   "domain": "generative",
    "family": [
     "gan"
    ],
@@ -10891,6 +11691,7 @@
    "title": "NIPS 2016 Tutorial: Generative Adversarial Networks",
    "year": "2017",
    "author": "Goodfellow",
+   "domain": "generative",
    "family": [
     "gan"
    ],
@@ -10906,6 +11707,7 @@
    "title": "Learning in Implicit Generative Models",
    "year": "2016",
    "author": "Mohamed",
+   "domain": "generative",
    "family": [
     "gan"
    ],
@@ -10921,6 +11723,7 @@
    "title": "Generative Adversarial Nets",
    "year": "2014",
    "author": "Goodfellow",
+   "domain": "generative",
    "family": [
     "gan"
    ],
@@ -10936,6 +11739,7 @@
    "title": "GAN-Based Rain Noise Removal From Single-Image Considering Rain Composite Models",
    "year": "2020",
    "author": "Matsui",
+   "domain": "vision",
    "family": [
     "gan"
    ],
@@ -10951,6 +11755,7 @@
    "title": "Image Inversion: A Survey from GANs to Diffusion and Beyond",
    "year": "2025",
    "author": "Chen",
+   "domain": "generative",
    "family": [
     "gan",
     "diffusion"
@@ -10968,6 +11773,7 @@
    "title": "VideoVAE+: Large Motion Video Autoencoding with Cross-modal Video VAE",
    "year": "2025",
    "author": "Xing",
+   "domain": "generative",
    "family": [
     "vae"
    ],
@@ -10983,6 +11789,7 @@
    "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
    "year": "2023",
    "author": "Zhao",
+   "domain": "robotics",
    "family": [
     "vae"
    ],
@@ -10998,6 +11805,7 @@
    "title": "SetVAE: Learning Hierarchical Composition for Generative Modeling of Set-Structured Data",
    "year": "2021",
    "author": "Kim",
+   "domain": "3d-driving",
    "family": [
     "vae"
    ],
@@ -11013,6 +11821,7 @@
    "title": "Improved Video VAE for Latent Video Diffusion Model",
    "year": "2025",
    "author": "Wu",
+   "domain": "generative",
    "family": [
     "vae"
    ],
@@ -11029,6 +11838,7 @@
    "title": "Geometry-Aware Generative Autoencoders for Warped Riemannian Metric Learning and Generative Modeling on Data Manifolds",
    "year": "2025",
    "author": "Sun",
+   "domain": "architecture",
    "family": [
     "vae"
    ],
@@ -11045,6 +11855,7 @@
    "title": "Learning Latent Dynamics for Planning from Pixels",
    "year": "2019",
    "author": "Hafner",
+   "domain": "robotics",
    "family": [
     "vae"
    ],
@@ -11061,6 +11872,7 @@
    "title": "Auto-Encoding Variational Bayes",
    "year": "2022",
    "author": "Kingma",
+   "domain": "generative",
    "family": [
     "vae"
    ],
@@ -11076,6 +11888,7 @@
    "title": "Mastering Atari with Discrete World Models",
    "year": "2021",
    "author": "Hafner",
+   "domain": "robotics",
    "family": [
     "vae"
    ],
@@ -11091,6 +11904,7 @@
    "title": "Dream to Control: Learning Behaviors by Latent Imagination",
    "year": "2020",
    "author": "Hafner",
+   "domain": "robotics",
    "family": [
     "vae"
    ],
@@ -11106,6 +11920,7 @@
    "title": "Variational Lossy Autoencoder",
    "year": "2017",
    "author": "Chen",
+   "domain": "generative",
    "family": [
     "vae"
    ],
@@ -11121,6 +11936,7 @@
    "title": "Neural Variational Inference and Learning in Belief Networks",
    "year": "2014",
    "author": "Mnih",
+   "domain": "generative",
    "family": [
     "vae"
    ],
@@ -11136,6 +11952,7 @@
    "title": "Recurrent World Models Facilitate Policy Evolution",
    "year": "2018",
    "author": "Ha",
+   "domain": "robotics",
    "family": [
     "vae"
    ],
@@ -11152,6 +11969,7 @@
    "title": "Neural Discrete Representation Learning",
    "year": "2017",
    "author": "van den Oord",
+   "domain": "generative",
    "family": [
     "vae",
     "autoregressive"

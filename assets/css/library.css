@@ -136,7 +136,7 @@
 }
 
 /* ------------------------------------------------------------------ */
-/* 계열 빠른 칩                                                          */
+/* 분야 빠른 칩                                                          */
 /* ------------------------------------------------------------------ */
 
 .library-chips {
@@ -703,11 +703,13 @@ button.library-chip:hover {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 2.45rem;
     grid-template-areas:
       "search search reset"
-      "family task   task"
-      "year   toggle toggle";
+      "domain family family"
+      "task   year   year"
+      "toggle toggle toggle";
   }
 
   .library-graph .library-toolbar > .graph-search { grid-area: search; }
+  .library-graph .library-toolbar > label:has(#library-domain) { grid-area: domain; }
   .library-graph .library-toolbar > label:has(#library-family) { grid-area: family; }
   .library-graph .library-toolbar > label:has(#library-task) { grid-area: task; }
   .library-graph .library-toolbar > label:has(#library-year) { grid-area: year; }

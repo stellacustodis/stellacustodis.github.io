@@ -14,7 +14,7 @@ permalink: /library/
 <div class="knowledge-graph library-graph" id="library-graph" data-view="list">
   <header class="graph-intro library-intro">
     <p>
-      Zotero에 등록한 논문과 블로그에서 리뷰한 논문을 모델 계열·주제·성격별로 볼 수 있습니다.
+      Zotero에 등록한 논문과 블로그에서 리뷰한 논문을 분야·계열·주제·성격별로 볼 수 있습니다.
       목록에서 바로 찾아 읽거나, 그래프에서 제1저자가 같은 논문끼리 이어 볼 수 있습니다.
     </p>
     <div class="graph-stats" aria-label="라이브러리 통계">
@@ -28,6 +28,12 @@ permalink: /library/
     <label class="graph-search">
       <i class="fas fa-search" aria-hidden="true"></i>
       <input id="library-search" type="search" aria-label="논문 검색" placeholder="제목이나 저자 검색" autocomplete="off">
+    </label>
+
+    <label>
+      <select id="library-domain" aria-label="분야 필터">
+        <option value="">모든 분야</option>
+      </select>
     </label>
 
     <label>
@@ -58,7 +64,7 @@ permalink: /library/
     </button>
   </div>
 
-  <div id="library-family-chips" class="library-chips" role="group" aria-label="계열 빠른 선택"></div>
+  <div id="library-domain-chips" class="library-chips" role="group" aria-label="분야 빠른 선택"></div>
 
   <div class="library-viewbar">
     <div class="library-tabs" role="tablist" aria-label="보기 방식">
@@ -81,6 +87,7 @@ permalink: /library/
     <label class="library-viewbar__control library-graph-only" for="library-cluster">
       묶음
       <select id="library-cluster" aria-label="군집 기준">
+        <option value="domain">분야</option>
         <option value="family">계열</option>
         <option value="task">주제</option>
         <option value="kind">성격</option>

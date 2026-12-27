@@ -25,6 +25,7 @@
   const detail = document.getElementById('library-detail');
   const searchInput = document.getElementById('library-search');
   const clusterSelect = document.getElementById('library-cluster');
+  const domainSelect = document.getElementById('library-domain');
   const familySelect = document.getElementById('library-family');
   const taskSelect = document.getElementById('library-task');
   const yearSelect = document.getElementById('library-year');
@@ -37,7 +38,7 @@
   const listCount = document.getElementById('library-list-count');
   const listEmpty = document.getElementById('library-list-empty');
   const listSort = document.getElementById('library-list-sort');
-  const familyChips = document.getElementById('library-family-chips');
+  const domainChips = document.getElementById('library-domain-chips');
   const tabs = [...root.querySelectorAll('.library-tabs [role="tab"]')];
   const panels = {
     list: document.getElementById('library-panel-list'),
@@ -58,12 +59,15 @@
     }
     return colors.get(key);
   }
+  // 분야 색은 필터 상태와 상관없이 늘 같아야 하므로 먼저 배정한다.
+  (facets.domain || []).forEach((f) => colorOf(f.id));
 
-  // 한 논문이 여러 라벨을 갖는다. 군집은 하나여야 하므로 첫 라벨로 자리를 정하고,
+  // 분야는 논문마다 하나지만 계열·주제는 여러 개일 수 있다. 군집은 하나여야 하므로 첫 라벨로 자리를 정하고,
   // 나머지 라벨은 필터와 상세창에서 살아 있게 한다. 그래서 `문제: 효율` 로 거르면
   // 계열 군집 여기저기에 흩어져 걸린다 — 그게 이 논문들의 실제 모습이다.
   function labelsOf(paper, facet) {
     if (facet === 'kind') return [paper.kind || 'method'];
+    if (facet === 'domain') return [paper.domain || 'none'];
     const list = paper[facet] || [];
     return list.length ? list : ['none'];
   }
@@ -77,6 +81,7 @@
     (list || []).forEach((f) => select.add(new Option(f.label, f.id)));
   }
 
+  fill(domainSelect, facets.domain, '모든 분야');
   fill(familySelect, facets.family, '모든 계열');
   fill(taskSelect, facets.task, '모든 주제');
   [...new Set(papers.map((p) => p.year).filter(Boolean))].sort().reverse()
@@ -183,11 +188,13 @@
   }
 
   function applyFilters() {
+    const domain = domainSelect.value;
     const fam = familySelect.value;
     const task = taskSelect.value;
     const year = yearSelect.value;
 
     const visible = papers
+      .filter((p) => !domain || p.domain === domain)
       .filter((p) => !fam || (fam === 'none' ? !p.family.length : p.family.includes(fam)))
       .filter((p) => !task || p.task.includes(task))
       .filter((p) => !year || p.year === year)
@@ -254,7 +261,7 @@
         }));
       }
       const t = svgEl('title');
-      const tags = [...node.family, ...node.task].map((x) => label.get(x) || x).join(', ');
+      const tags = [node.domain, ...node.family, ...node.task].filter(Boolean).map((x) => label.get(x) || x).join(', ');
       t.textContent = `${node.title}${node.year ? ` (${node.year})` : ''}\n${tags}`;
       group.appendChild(t);
       const caption = svgEl('text', {
@@ -353,6 +360,7 @@
     out.push(`<p class="graph-detail-meta">${escapeHtml([node.year, node.author].filter(Boolean).join(' · '))}</p>`);
 
     const rows = [];
+    if (node.domain) rows.push(['분야', chip(node.domain, 'domain')]);
     if (node.family.length) rows.push(['계열', node.family.map((x) => chip(x, 'family')).join('')]);
     if (node.task.length) rows.push(['주제', node.task.map((x) => chip(x, 'task')).join('')]);
     if (node.kind) rows.push(['성격', `<span class="graph-tag">${escapeHtml(label.get(node.kind) || node.kind)}</span>`]);
@@ -385,7 +393,7 @@
   }
 
   function applyFacet(facet, value) {
-    (facet === 'family' ? familySelect : taskSelect).value = value;
+    ({ domain: domainSelect, family: familySelect, task: taskSelect })[facet].value = value;
     onFilterChange();
   }
 
@@ -512,6 +520,7 @@
         author.textContent = paper.author;
         meta.append(author);
       }
+      if (paper.domain) meta.append(facetChip(paper.domain, 'domain'));
       for (const id of paper.family) meta.append(facetChip(id, 'family'));
       for (const id of paper.task) meta.append(facetChip(id, 'task'));
       if (paper.kind && paper.kind !== 'method') {
@@ -570,18 +579,17 @@
     return button;
   }
 
-  // ── 계열 빠른 칩 ───────────────────────────────────────
-  function renderFamilyChips() {
+  // ── 분야 빠른 칩 ───────────────────────────────────────
+  function renderDomainChips() {
     const counts = new Map();
     for (const paper of papers) {
-      const keys = paper.family.length ? paper.family : ['none'];
-      for (const key of keys) counts.set(key, (counts.get(key) || 0) + 1);
+      counts.set(paper.domain, (counts.get(paper.domain) || 0) + 1);
     }
     const entries = [{ id: '', label: '전체', count: papers.length }]
-      .concat((facets.family || []).map((f) => ({ ...f, count: counts.get(f.id) || 0 }))
+      .concat((facets.domain || []).map((f) => ({ ...f, count: counts.get(f.id) || 0 }))
         .filter((f) => f.count > 0)
-        .sort((a, b) => (a.id === 'none') - (b.id === 'none') || b.count - a.count));
-    familyChips.replaceChildren(...entries.map((f) => {
+        .sort((a, b) => b.count - a.count));
+    domainChips.replaceChildren(...entries.map((f) => {
       const button = document.createElement('button');
       button.type = 'button';
       button.className = 'library-quick';
@@ -598,17 +606,17 @@
       count.textContent = f.count;
       button.append(count);
       button.addEventListener('click', () => {
-        familySelect.value = f.id;
+        domainSelect.value = f.id;
         onFilterChange();
       });
       return button;
     }));
-    syncFamilyChips();
+    syncDomainChips();
   }
 
-  function syncFamilyChips() {
-    for (const button of familyChips.children) {
-      button.setAttribute('aria-pressed', String(button.dataset.value === familySelect.value));
+  function syncDomainChips() {
+    for (const button of domainChips.children) {
+      button.setAttribute('aria-pressed', String(button.dataset.value === domainSelect.value));
     }
   }
 
@@ -784,7 +792,8 @@
       const value = params.get(name);
       select.value = [...select.options].some((option) => option.value === value) ? value : fallback;
     };
-    restoreSelect(clusterSelect, 'cluster', 'family');
+    restoreSelect(clusterSelect, 'cluster', 'domain');
+    restoreSelect(domainSelect, 'domain');
     restoreSelect(familySelect, 'family');
     restoreSelect(taskSelect, 'task');
     restoreSelect(yearSelect, 'year');
@@ -797,7 +806,8 @@
   function writeParams() {
     const url = new URL(window.location.href);
     const state = {
-      cluster: clusterSelect.value === 'family' ? '' : clusterSelect.value,
+      cluster: clusterSelect.value === 'domain' ? '' : clusterSelect.value,
+      domain: domainSelect.value,
       family: familySelect.value,
       task: taskSelect.value,
       year: yearSelect.value,
@@ -816,14 +826,14 @@
   function restoreState() {
     readParams();
     applyFilters();
-    syncFamilyChips();
+    syncDomainChips();
     setView(view, { persist: false });
     revealSelectedRow();
   }
 
   function onFilterChange() {
     applyFilters();
-    syncFamilyChips();
+    syncDomainChips();
     writeParams();
   }
 
@@ -867,11 +877,11 @@
       setView(next.dataset.view, { focus: true });
     });
   });
-  [clusterSelect, familySelect, taskSelect, yearSelect, reviewedOnly]
+  [clusterSelect, domainSelect, familySelect, taskSelect, yearSelect, reviewedOnly]
     .forEach((el) => el.addEventListener('change', onFilterChange));
   document.getElementById('library-reset').addEventListener('click', () => {
-    clusterSelect.value = 'family';
-    familySelect.value = ''; taskSelect.value = ''; yearSelect.value = '';
+    clusterSelect.value = 'domain';
+    domainSelect.value = ''; familySelect.value = ''; taskSelect.value = ''; yearSelect.value = '';
     reviewedOnly.checked = false; searchInput.value = '';
     selectedId = null;
     onFilterChange();
@@ -943,5 +953,5 @@
 
   window.addEventListener('popstate', restoreState);
   restoreState();
-  renderFamilyChips();
+  renderDomainChips();
 })();
