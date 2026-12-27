@@ -11,7 +11,8 @@ description: "벡터 데이터베이스의 저장 구조와 검색 인덱스를 
 related: [llms-meet-vector-databases, tigervector, vector-database-scaling-paradox, rag-survey]
 paper:
   authors: "Le Ma, Ran Zhang, Yikun Han, Shirui Yu, Zaitian Wang, Zhiyuan Ning, Jinghan Zhang, Ping Xu, Pengjiang Li, Ziyue Qiao, Wei Ju, Chong Chen, Dongjie Wang, Kunpeng Liu, Pengyang Wang, Pengfei Wang, Yanjie Fu, Chunjiang Liu, Yuanchun Zhou, Chang-Tien Lu"
-  venue: "Preprint submitted to Elsevier"
+  venue: "arXiv 2023"
+  institutions: ["Sichuan University", "Chinese Academy of Sciences", "University of Chinese Academy of Sciences", "University of Illinois Urbana-Champaign", "Portland State University", "Great Bay University", "Terminus Group", "University of Kansas", "University of Macau", "Arizona State University", "Virginia Tech"]
   arxiv: "2310.11703v4"
 ---
 

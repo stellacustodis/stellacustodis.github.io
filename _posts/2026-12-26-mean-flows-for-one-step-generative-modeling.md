@@ -12,6 +12,9 @@ related: [flow-matching, cfg, rectified-flow, improved-mean-flows-on-the-challen
 paper:
   authors: "Zhengyang Geng, Mingyang Deng, Xingjian Bai, J. Zico Kolter, Kaiming He"
   venue: "NeurIPS 2025"
+  presentation: "Oral"
+  institutions: ["Carnegie Mellon University", "MIT"]
+  notable_authors: ["Kaiming He"]
   code: "https://github.com/gsunshine/meanflow"
 ---
 

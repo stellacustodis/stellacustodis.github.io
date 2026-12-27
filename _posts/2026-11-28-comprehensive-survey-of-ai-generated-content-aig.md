@@ -11,7 +11,9 @@ description: "2023년 AIGC 서베이를 바탕으로 언어·이미지 생성 �
 related: [paper-review-transformer, auto-encoding-variational-bayes, survey-of-text-to-image-diffusion-models-in-gene]
 paper:
   authors: "Yihan Cao, Siyu Li, Yixin Liu, Zhiling Yan, Yutong Dai, Philip S. Yu, and Lichao Sun"
-  venue: "arXiv, 2023"
+  venue: "arXiv 2023"
+  institutions: ["Lehigh University", "Carnegie Mellon University", "University of Illinois Chicago"]
+  notable_authors: ["Philip S. Yu"]
   arxiv: "https://arxiv.org/abs/2303.04226v1"
 ---
 

@@ -11,7 +11,10 @@ description: "DIFIX3D+는 단일 스텝 확산 모델로 중간 시점의 렌더
 related: [3d-gaussian-splatting-for-real-time-radiance-fie, nerf-representing-scenes-as-neural-radiance-fiel, generative-novel-view-synthesis-with-3d-aware-di, spatialcrafter-unleashing-the-imagination-of-vid, scenecompleter-dense-3d-scene-completion-for-gen]
 paper:
   authors: "Jay Zhangjie Wu, Yuxuan Zhang, Haithem Turki, Xuanchi Ren, Jun Gao, Mike Zheng Shou, Sanja Fidler, Zan Gojcic, Huan Ling"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Oral"
+  institutions: ["NVIDIA", "National University of Singapore", "University of Toronto", "Vector Institute"]
+  notable_authors: ["Sanja Fidler"]
   url: "https://research.nvidia.com/labs/toronto-ai/difix3d"
 ---
 

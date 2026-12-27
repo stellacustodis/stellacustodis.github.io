@@ -11,7 +11,8 @@ description: "영상 확산 모델이 프레임 간 관계를 학습하고 포�
 related: [ddpm, score-sde]
 paper:
   authors: "Zhen Xing, Qijun Feng, Haoran Chen, Qi Dai, Han Hu, Hang Xu, Zuxuan Wu, and Yu-Gang Jiang"
-  venue: "arXiv preprint, v2 (September 2024)"
+  venue: "ACM Computing Surveys 2025"
+  institutions: ["Fudan University", "Microsoft Research Asia", "Huawei Noah's Ark Lab"]
   arxiv: "https://arxiv.org/abs/2310.10647v2"
   code: "https://github.com/ChenHsing/Awesome-Video-Diffusion-Models"
 ---

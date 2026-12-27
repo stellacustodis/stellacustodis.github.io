@@ -11,7 +11,9 @@ description: "WebText2로 학습한 Transformer 언어 모델의 손실이 비�
 related: [language-models-are-few-shot-learners, palm-scaling-language-modeling-with-pathways, paper-review-alignment-scaling]
 paper:
   authors: "Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, Dario Amodei"
-  venue: "arXiv, 2020"
+  venue: "arXiv 2020"
+  institutions: ["Johns Hopkins University", "OpenAI"]
+  notable_authors: ["Alec Radford", "Dario Amodei", "Jared Kaplan", "Sam McCandlish"]
   arxiv: "https://arxiv.org/abs/2001.08361"
 ---
 

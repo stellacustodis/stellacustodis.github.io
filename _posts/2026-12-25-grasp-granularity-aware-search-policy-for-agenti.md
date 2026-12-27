@@ -11,7 +11,8 @@ description: "에이전트형 RAG에서 의미 검색·키워드 검색·부모 
 related: [agentic-rag-survey, rag-survey, self-rag]
 paper:
   authors: "Varun Gandhi, Jaewook Lee, Shantanu Todmal, Franck Dernoncourt, Ryan Rossi, Andrew Lan, Zichao Wang"
-  venue: "Findings of EMNLP, 2026"
+  venue: "Findings of EMNLP 2026"
+  institutions: ["University of Massachusetts Amherst", "Adobe Research"]
   code: "https://vgandhi13.github.io/GRASP-Project-Page/"
 ---
 

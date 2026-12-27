@@ -12,6 +12,8 @@ related: [auto-encoding-variational-bayes, vqgan, autoregressive-models-in-visio
 paper:
   authors: "Ming Ding, Zhuoyi Yang, Wenyi Hong, Wendi Zheng, Chang Zhou, Da Yin, Junyang Lin, Xu Zou, Zhou Shao, Hongxia Yang, Jie Tang"
   venue: "NeurIPS 2021"
+  presentation: "Poster"
+  institutions: ["Tsinghua University", "BAAI"]
   code: "https://github.com/THUDM/CogView"
 ---
 

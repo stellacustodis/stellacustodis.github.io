@@ -11,7 +11,10 @@ description: "XCube는 거친 격자에서 장면의 전체 구조를 생성하�
 related: [auto-encoding-variational-bayes, ddpm, diffusion-models-beat-gans]
 paper:
   authors: "Xuanchi Ren, Jiahui Huang, Xiaohui Zeng, Ken Museth, Sanja Fidler, Francis Williams"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["NVIDIA", "University of Toronto", "Vector Institute"]
+  notable_authors: ["Sanja Fidler"]
 ---
 
 ## 장면 배치와 표면 세부 구조를 나누는 희소 복셀 계층

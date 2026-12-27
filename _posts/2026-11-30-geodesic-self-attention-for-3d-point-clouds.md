@@ -11,7 +11,9 @@ description: "Point-GT는 블록별 이웃 그래프 또는 오블리크 매니�
 related: [paper-review-transformer, point-transformer-v3-simpler-faster-stronger]
 paper:
   authors: "Zhengyu Li, Xuan Tang, Zihao Xu, Xihao Wang, Hui Yu, Mingsong Chen, Xian Wei"
-  venue: "36th Conference on Neural Information Processing Systems (NeurIPS 2022)"
+  venue: "NeurIPS 2022"
+  presentation: "Poster"
+  institutions: ["East China Normal University", "Technical University of Munich", "Fujian Institute of Research on the Structure of Matter, Chinese Academy of Sciences"]
 ---
 
 ## 표면 경로를 따라 형성되는 패치 간 관계

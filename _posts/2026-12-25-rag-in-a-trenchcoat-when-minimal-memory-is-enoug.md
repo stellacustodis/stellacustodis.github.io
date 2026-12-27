@@ -11,7 +11,9 @@ description: "블록 노트·하이브리드 검색·시간순 렌더만 갖춘 
 related: [lost-in-the-middle, rag-survey, agentic-rag-survey]
 paper:
   authors: "Jingyu Liu, Zongze Li, Zach Xu, Zhanhui Zhou, Tahseen Rabbani, Dawn Song, Ce Zhang"
-  venue: "NeurIPS, 2026"
+  venue: "NeurIPS 2026"
+  presentation: "Poster"
+  institutions: ["University of Chicago", "UC Berkeley"]
   arxiv: "https://arxiv.org/abs/2611.22179"
   code: "https://github.com/Jingyu6/rag-in-a-trenchcoat"
 ---

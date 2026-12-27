@@ -11,7 +11,10 @@ description: "선형 어텐션의 누적합 성질로 고정 크기 KV 캐시를
 related: [sana-efficient-high-resolution-text-to-image-syn, self-forcing-bridging-the-train-test-gap-in-auto, from-slow-bidirectional-to-fast-autoregressive-v, roformer-enhanced-transformer-with-rotary-positi]
 paper:
   authors: "Junsong Chen, Yuyang Zhao, Jincheng Yu, Ruihang Chu, Junyu Chen, Shuai Yang, Xianbang Wang, Yicheng Pan, Daquan Zhou, Huan Ling, Haozhe Liu, Hongwei Yi, Hao Zhang, Muyang Li, Yukang Chen, Han Cai, Sanja Fidler, Ping Luo, Song Han, Enze Xie"
-  venue: "arXiv:2509.24695v2, 2025"
+  venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["NVIDIA", "The University of Hong Kong", "MIT", "Tsinghua University", "Peking University", "KAUST"]
+  notable_authors: ["Sanja Fidler", "Song Han"]
   url: "https://nvlabs.github.io/Sana/Video"
   arxiv: "https://arxiv.org/abs/2509.24695"
 ---

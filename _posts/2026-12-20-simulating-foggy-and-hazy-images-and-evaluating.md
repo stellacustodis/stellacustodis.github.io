@@ -11,7 +11,8 @@ description: "깊이 대신 화소별 고도로 구한 입자층 통과 거리�
 related: [curricular-contrastive-regularization-for-physic, controllable-weather-synthesis-and-removal-with, fog-simulation-ona-real-lidar-point-clouds-for-3]
 paper:
   authors: "Ning Zhang, Lin Zhang, Zaixi Cheng"
-  venue: "ICONIP, 2017"
+  venue: "ICONIP 2017"
+  institutions: ["Tongji University"]
   url: "https://doi.org/10.1007/978-3-319-70090-8_42"
   code: "https://github.com/noahzn/FoHIS"
 ---

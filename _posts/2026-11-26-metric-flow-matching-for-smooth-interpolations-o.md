@@ -12,6 +12,9 @@ related: [flow-matching, rectified-flow]
 paper:
   authors: "Kacper Kapuśniak, Peter Potaptchik, Teodora Reu, Leo Zhang, Alexander Tong, Michael Bronstein, Avishek Joey Bose, Francesco Di Giovanni"
   venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["University of Oxford", "Mila", "Université de Montréal", "AITHYRA"]
+  notable_authors: ["Michael M. Bronstein"]
   code: "https://github.com/kksniak/metric-flow-matching"
 ---
 

@@ -11,7 +11,10 @@ description: "캡션의 BPE 토큰과 dVAE 이미지 토큰을 한 시퀀스로 
 related: [auto-encoding-variational-bayes, vqgan, cogview-mastering-text-to-image-generation-via-t, scaling-autoregressive-models-for-content-rich-t, hierarchical-text-conditional-image-generation-w]
 paper:
   authors: "Aditya Ramesh, Mikhail Pavlov, Gabriel Goh, Scott Gray, Chelsea Voss, Alec Radford, Mark Chen, Ilya Sutskever"
-  venue: "ICML (PMLR 139)"
+  venue: "ICML 2021"
+  presentation: "Spotlight"
+  institutions: ["OpenAI"]
+  notable_authors: ["Ilya Sutskever", "Alec Radford"]
   code: "https://github.com/openai/DALL-E"
 ---
 

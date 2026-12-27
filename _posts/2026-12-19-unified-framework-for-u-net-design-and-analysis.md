@@ -11,7 +11,10 @@ description: "U-Net을 중첩 부분공간 위의 여섯 성분과 재귀식으�
 related: [ddpm, deep-residual-learning, ldm, simple-diffusion, neural-ordinary-differential-equations, invertible-residual-networks, riemannian-score-based-generative-modelling]
 paper:
   authors: "Christopher Williams, Fabian Falck, George Deligiannidis, Chris Holmes, Arnaud Doucet, Saifuddin Syed"
-  venue: "NeurIPS, 2023"
+  venue: "NeurIPS 2023"
+  presentation: "Poster"
+  institutions: ["University of Oxford", "The Alan Turing Institute"]
+  notable_authors: ["Arnaud Doucet"]
   code: "https://github.com/FabianFalck/unet-design"
 ---
 

@@ -12,6 +12,9 @@ related: [flashattention-fast-and-memory-efficient-exact-a, llama-2-open-foundat
 paper:
   authors: "Haocheng Xi, Han Cai, Ligeng Zhu, Yao Lu, Kurt Keutzer, Jianfei Chen, Song Han"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["UC Berkeley", "NVIDIA", "MIT", "Tsinghua University"]
+  notable_authors: ["Kurt Keutzer", "Song Han"]
   url: "https://nvlabs.github.io/COAT/"
   code: "https://github.com/NVlabs/COAT"
 ---

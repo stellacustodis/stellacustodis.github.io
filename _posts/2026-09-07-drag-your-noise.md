@@ -11,7 +11,9 @@ description: "Drag Your Noise는 U-Net 보틀넥 특징을 단일 타임스텝�
 related: [drag-your-gan-interactive-point-based-manipulati, dragondiffusion-enabling-drag-style-manipulation, ddim, diffeditor-boosting-accuracy-and-flexibility-on, masactrl]
 paper:
   authors: "Haofeng Liu, Chenshu Xu, Yifei Yang, Lihua Zeng, Shengfeng He"
-  venue: "CVPR paper (IEEE Xplore, pp. 6743–6752)"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Singapore Management University", "South China Normal University"]
   code: "https://github.com/haofengl/DragNoise"
 ---
 

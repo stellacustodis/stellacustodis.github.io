@@ -11,7 +11,8 @@ description: "SceneDepict-3D2T가 객체 설명을 장면 단위 검색에 맞�
 related: [point-cloud-based-scene-segmentation-a-survey]
 paper:
   authors: "Yanglin Feng, Yang Qin, Dezhong Peng, Hongyuan Zhu, Xi Peng, Peng Hu"
-  venue: "IEEE Transactions on Multimedia, Vol. 27, 2025"
+  venue: "IEEE TMM 2025"
+  institutions: ["Sichuan University", "Sichuan National Innovation New Vision UHD Video Technology Company, Ltd.", "Tianfu Jincheng Laboratory", "Institute for Infocomm Research (I2R)"]
   url: "https://doi.org/10.1109/TMM.2025.3590931"
   code: "https://github.com/Yangl1nFeng/RoMa"
 ---

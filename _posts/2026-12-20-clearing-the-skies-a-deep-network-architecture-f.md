@@ -11,7 +11,8 @@ description: "DerainNet은 이미지를 저역 통과 필터로 기저·상세 �
 related: [density-aware-single-image-de-raining-using-a-mu, gan-based-rain-noise-removal-from-single-image-c, multi-stage-progressive-image-restoration]
 paper:
   authors: "Xueyang Fu, Jiabin Huang, Xinghao Ding, Yinghao Liao, John Paisley"
-  venue: "arXiv:1609.02087v2 [cs.CV], 2017"
+  venue: "IEEE TIP 2017"
+  institutions: ["Xiamen University", "Columbia University"]
   arxiv: "https://arxiv.org/abs/1609.02087"
   code: "http://smartdsp.xmu.edu.cn/derainNet.html"
 ---

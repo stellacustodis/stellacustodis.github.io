@@ -11,7 +11,10 @@ description: "32배 압축 오토인코더, 선형 어텐션 DiT, Gemma-2 텍스
 related: [dit, pixart-alpha, sd3, dpm-solver, ldm]
 paper:
   authors: "Enze Xie, Junsong Chen, Junyu Chen, Han Cai, Haotian Tang, Yujun Lin, Zhekai Zhang, Muyang Li, Ligeng Zhu, Yao Lu, Song Han"
-  venue: "ICLR, 2025"
+  venue: "ICLR 2025"
+  presentation: "Oral"
+  institutions: ["NVIDIA", "MIT", "Tsinghua University"]
+  notable_authors: ["Song Han"]
   url: "https://nvlabs.github.io/Sana"
 ---
 

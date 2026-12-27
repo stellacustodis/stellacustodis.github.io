@@ -11,7 +11,8 @@ description: "3D Gaussian Splatting은 희소 점군에서 시작해 이방성 �
 related: [2d-gaussian-splatting-for-geometrically-accurate, difix3d-improving-3d-reconstructions-with-single]
 paper:
   authors: "Bernhard Kerbl, Georgios Kopanas, Thomas Leimkühler, and George Drettakis"
-  venue: "ACM Trans. Graph. 42, 4, Article 1 (August 2023)"
+  venue: "SIGGRAPH 2023"
+  institutions: ["Inria", "Max Planck Institute for Informatics"]
   url: "https://doi.org/10.1145/3592433"
   arxiv: "https://arxiv.org/abs/2308.04079"
   code: "https://repo-sam.inria.fr/fungraph/3d-gaussian-splatting/"

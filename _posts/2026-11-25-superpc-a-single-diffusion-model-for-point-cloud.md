@@ -11,7 +11,9 @@ description: "SuperPC는 영상과 관측 점군에서 얻은 원시·국소·�
 related: [ddpm, pcdreamer-point-cloud-completion-through-multi-v, revisiting-point-cloud-completion-are-we-ready-f]
 paper:
   authors: "Yi Du, Zhipeng Zhao, Shaoshu Su, Sharath Golluri, Haoze Zheng, Runmao Yao, Chen Wang"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["University at Buffalo"]
   url: "https://sairlab.org/superpc/"
 ---
 

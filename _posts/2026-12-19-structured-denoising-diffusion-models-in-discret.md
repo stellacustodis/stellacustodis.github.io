@@ -11,7 +11,9 @@ description: "범주형 데이터에 전이 행렬을 반복해 곱하는 이산
 related: [ddpm, improved-ddpm, unsupervised-learning-using-nonequilibrium-therm, bert-pre-training-of-deep-bidirectional-transfor, score-sde]
 paper:
   authors: "Jacob Austin, Daniel D. Johnson, Jonathan Ho, Daniel Tarlow, Rianne van den Berg"
-  venue: "NeurIPS, 2021"
+  venue: "NeurIPS 2021"
+  presentation: "Poster"
+  institutions: ["Google Research", "Microsoft Research"]
   code: "https://github.com/google-research/google-research/tree/master/d3pm"
 ---
 

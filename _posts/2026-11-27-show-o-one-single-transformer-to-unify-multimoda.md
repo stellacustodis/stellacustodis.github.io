@@ -12,6 +12,8 @@ related: [chameleon-mixed-modal-early-fusion-foundation-mo, ldm]
 paper:
   authors: "Jinheng Xie, Weijia Mao, Zechen Bai, David Junhao Zhang, Weihao Wang, Kevin Qinghong Lin, Yuchao Gu, Zhijie Chen, Zhenheng Yang, Mike Zheng Shou"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["National University of Singapore", "ByteDance"]
   code: "https://github.com/showlab/Show-o"
 ---
 

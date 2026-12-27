@@ -11,6 +11,9 @@ description: "Make-A-Scene은 세그멘테이션을 장면 토큰으로 만들�
 related: [vqgan, zero-shot-text-to-image-generation, cfg, cogview-mastering-text-to-image-generation-via-t, scaling-autoregressive-models-for-content-rich-t]
 paper:
   authors: "Oran Gafni, Adam Polyak, Oron Ashual, Shelly Sheynin, Devi Parikh, and Yaniv Taigman"
+  venue: "ECCV 2022"
+  institutions: ["Meta AI"]
+  notable_authors: ["Devi Parikh"]
 ---
 
 ## 장면 토큰을 텍스트와 이미지 사이에 놓는다

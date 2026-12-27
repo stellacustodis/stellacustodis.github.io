@@ -11,7 +11,9 @@ description: "GenPC는 부분 점군에서 얻은 깊이와 텍스트를 조건�
 related: [3d-point-cloud-generation-via-autoregressive-up, eagle-contextual-point-cloud-generation-via-adap]
 paper:
   authors: "An Li, Zhe Zhu, Mingqiang Wei"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["Nanjing University of Aeronautics and Astronautics"]
   code: "https://github.com/liannuaa/GenPC"
 ---
 

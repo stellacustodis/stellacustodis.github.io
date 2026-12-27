@@ -11,7 +11,8 @@ description: "RLVR 후학습의 성패를 기본 모델의 사전 확률, 보상
 related: [paper-review-alignment-scaling, llama-2-open-foundation-and-fine-tuned-chat-mode]
 paper:
   authors: "Donovan Clay, Saket Gollapudi, Sankar Harilal, Min Jang, Jacob Morrison, Sewoong Oh, Natasha Jaques"
-  venue: "arXiv, 2026"
+  venue: "arXiv 2026"
+  institutions: ["University of Washington", "Allen Institute for AI"]
   url: "https://minjang10.github.io/demystifying-rl-finetuning-web/"
   arxiv: "https://arxiv.org/abs/2608.24949"
   code: "https://github.com/sankarh-1/demystifying-rl-finetuning"

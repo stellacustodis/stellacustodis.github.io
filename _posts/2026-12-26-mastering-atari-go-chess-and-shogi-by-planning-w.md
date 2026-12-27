@@ -11,7 +11,9 @@ description: "MuZero는 게임 규칙 시뮬레이터 대신 보상·정책·가
 related: [mastering-diverse-control-tasks-through-world-mo, td-mpc2-scalable-robust-world-models-for-continu, planning-limits-of-latent-world-models]
 paper:
   authors: "Julian Schrittwieser, Ioannis Antonoglou, Thomas Hubert, Karen Simonyan, Laurent Sifre, Simon Schmitt, Arthur Guez, Edward Lockhart, Demis Hassabis, Thore Graepel, Timothy Lillicrap, David Silver"
-  venue: "arXiv:1911.08265v2 [cs.LG], 21 Feb 2020"
+  venue: "Nature 2020"
+  institutions: ["DeepMind", "University College London"]
+  notable_authors: ["Demis Hassabis", "Karen Simonyan", "David Silver", "Timothy Lillicrap", "Thore Graepel"]
   arxiv: "https://arxiv.org/abs/1911.08265"
 ---
 

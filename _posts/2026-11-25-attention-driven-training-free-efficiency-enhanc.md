@@ -11,7 +11,9 @@ description: "AT-EDM은 어텐션 맵으로 SD-XL의 토큰을 골라 재학습 
 related: [token-merging-for-fast-stable-diffusion, deepcache, evit-expediting-vision-transformers-via-token-re, dynamicvit-efficient-vision-transformers-with-dy, clockwork-diffusion-efficient-generation-with-mo]
 paper:
   authors: "Hongjie Wang, Difan Liu, Yan Kang, Yijun Li, Zhe Lin, Niraj K. Jha, Yuchen Liu"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Princeton University", "Adobe"]
 ---
 
 ## SD-XL에서 디노이징 한 단계의 비용을 줄이는 자리

@@ -11,7 +11,10 @@ description: "휴머노이드 동작 추종 정책을 학습된 미분 가능 �
 related: [dream-to-control-learning-behaviors-by-latent-im, mastering-diverse-control-tasks-through-world-mo, td-mpc2-scalable-robust-world-models-for-continu]
 paper:
   authors: "Qiayuan Liao, Yiyang Shao, Junfeng Long, Kevin Zakka, Roberto Horowitz, Pieter Abbeel, Koushil Sreenath"
-  venue: "10th Conference on Robot Learning (CoRL 2026)"
+  venue: "CoRL 2026"
+  presentation: "Oral"
+  institutions: ["UC Berkeley"]
+  notable_authors: ["Pieter Abbeel"]
   url: "https://supermimic.github.io"
   arxiv: "https://arxiv.org/abs/2610.28480"
 ---

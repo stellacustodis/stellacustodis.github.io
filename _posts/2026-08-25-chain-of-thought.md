@@ -11,7 +11,10 @@ description: "퓨샷 예시에 자연어 중간 추론을 넣는 체인 오브 �
 related: [rethinking-the-role-of-demonstrations]
 paper:
   authors: "Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Brian Ichter, Fei Xia, Ed H. Chi, Quoc V. Le, Denny Zhou"
-  venue: "36th Conference on Neural Information Processing Systems (NeurIPS 2022)"
+  venue: "NeurIPS 2022"
+  presentation: "Poster"
+  institutions: ["Google Research"]
+  notable_authors: ["Quoc V. Le", "Ed H. Chi", "Denny Zhou", "Dale Schuurmans"]
   url: "https://openreview.net/forum?id=_VjQlMeSB_J"
 ---
 

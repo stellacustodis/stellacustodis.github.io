@@ -11,7 +11,8 @@ description: "Stable Diffusion 3의 결합 어텐션에서 클래스별 분할 �
 related: [sd3, diffuse-attend-and-segment-unsupervised-zero-sho, open-vocabulary-object-segmentation-with-diffusi, diffumask-synthesizing-images-with-pixel-level-a, exploring-multimodal-diffusion-transformers-for]
 paper:
   authors: "Rento Yamaguchi and Keiji Yanai"
-  venue: "ACCV 2024 workshop"
+  venue: "ACCV 2024 Workshop"
+  institutions: ["The University of Electro-Communications"]
 ---
 
 ## MM-DiT의 결합 어텐션을 이용한 의미 분할

@@ -11,7 +11,10 @@ description: "토큰마다 독립된 노이즈 레벨로 인과 시퀀스 모델
 related: [planning-with-diffusion-for-flexible-behavior-sy, ddpm, ddim, diffusion-models-beat-gans, the-importance-of-noise-scheduling-for-diffusion]
 paper:
   authors: "Boyuan Chen, Diego Martí Monsó, Yilun Du, Max Simchowitz, Russ Tedrake, Vincent Sitzmann"
-  venue: "NeurIPS, 2024"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["MIT", "Technical University of Munich"]
+  notable_authors: ["Russ Tedrake"]
   url: "https://boyuan.space/diffusion-forcing/"
 ---
 

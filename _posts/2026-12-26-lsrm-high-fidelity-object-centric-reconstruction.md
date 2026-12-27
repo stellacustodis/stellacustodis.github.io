@@ -11,7 +11,9 @@ description: "희소 어텐션, 3D 거리 기반 블록 선택, 블록 단위 �
 related: [gqa-training-generalized-multi-query-transformer, 3d-gaussian-splatting-for-real-time-radiance-fie, native-and-compact-structured-latents-for-3d-gen, structured-3d-latents-for-scalable-and-versatile]
 paper:
   authors: "Zhengqin Li, Cheng Zhang, Jakob Engel, Zhao Dong"
-  venue: "arXiv, 2026"
+  venue: "ECCV 2026"
+  presentation: "Oral"
+  institutions: ["Meta Reality Labs Research"]
   arxiv: "https://arxiv.org/abs/2604.05182"
 ---
 

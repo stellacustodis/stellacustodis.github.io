@@ -11,7 +11,9 @@ description: "Contrastive Denoising Score는 DDS에 셀프 어텐션 특징의 �
 related: [ldm, ddpm, plug-and-play-diffusion-features]
 paper:
   authors: "Hyelin Nam, Gihyun Kwon, Geon Yeong Park, Jong Chul Ye"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["KAIST"]
   url: "https://hyelinnam.github.io/CDS/"
 ---
 

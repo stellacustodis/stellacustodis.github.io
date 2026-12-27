@@ -11,7 +11,9 @@ description: "FreeMCG가 확산 모델로 만든 입자와 분류기 로짓의 �
 related: [ddim, diffusion-posterior-sampling]
 paper:
   authors: "Won Jun Kim, Hyungjin Chung, Jaemin Kim, Sangmin Lee, Byeongsu Sim, Jong Chul Ye"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["KAIST", "EverEx"]
   code: "https://github.com/one-june/FreeMCG"
 ---
 

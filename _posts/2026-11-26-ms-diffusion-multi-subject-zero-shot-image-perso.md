@@ -12,6 +12,8 @@ related: [ldm]
 paper:
   authors: "Xierui Wang, Siming Fu, Qihan Huang, Wanggui He, Hao Jiang"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["Alibaba Group", "Zhejiang University"]
   url: "https://MS-Diffusion.github.io"
 ---
 

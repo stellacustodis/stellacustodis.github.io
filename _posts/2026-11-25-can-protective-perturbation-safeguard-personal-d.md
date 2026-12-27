@@ -11,7 +11,9 @@ description: "Stable Diffusion의 얼굴·화풍 미세조정에서 보호 섭�
 related: [distraction-is-all-you-need-memory-efficient-ima, dreambooth, image-is-worth-one-word-personalizing-text-to-im, safe-self-distillation-of-internet-scale-text-to, aeroblade-training-free-detection-of-latent-diff]
 paper:
   authors: "Zhengyue Zhao, Jinhao Duan, Kaidi Xu, Chenan Wang, Rui Zhang, Zidong Du, Qi Guo, Xing Hu"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Chinese Academy of Sciences", "University of Chinese Academy of Sciences", "Drexel University", "Shanghai Innovation Center for Processor Technologies"]
   code: "https://github.com/ZhengyueZhao/GrIDPure"
 ---
 

@@ -11,7 +11,9 @@ description: "SiT는 이웃 패치 묶음을 노이즈나 다른 이미지 조�
 related: [masked-autoencoders-are-scalable-vision-learners, beit-bert-pre-training-of-image-transformers, bert-pre-training-of-deep-bidirectional-transfor]
 paper:
   authors: "Sara Atito, Muhammad Awais, Josef Kittler"
-  venue: "arXiv preprint arXiv:2104.03602v3, 2022"
+  venue: "arXiv 2021"
+  institutions: ["University of Surrey"]
+  notable_authors: ["Josef Kittler"]
   arxiv: "https://arxiv.org/abs/2104.03602"
   code: "https://github.com/Sara-Ahmed/SiT"
 ---

@@ -11,7 +11,9 @@ description: "단일 이미지의 깊이로 확산 모델의 중간 활성화를
 related: [masactrl, vision-transformers-for-dense-prediction, dragondiffusion-enabling-drag-style-manipulation, plug-and-play-diffusion-features, viewpoint-textual-inversion-discovering-scene-re]
 paper:
   authors: "Karran Pandey, Paul Guerrero, Matheus Gadelha, Yannick Hold-Geoffroy, Karan Singh, Niloy J. Mitra"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["University of Toronto", "Adobe Research", "University College London"]
   url: "https://diffusionhandles.github.io/"
 ---
 

@@ -11,7 +11,10 @@ description: "두 확산 모델이 추정한 스코어의 차이로 생성 분�
 related: [edm, score-sde, dreamfusion-text-to-3d-using-2d-diffusion, cfg, rectified-flow]
 paper:
   authors: "Tianwei Yin, Michaël Gharbi, Richard Zhang, Eli Shechtman, Frédo Durand, William T. Freeman, Taesung Park"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["MIT", "Adobe Research"]
+  notable_authors: ["William T. Freeman", "Eli Shechtman", "Frédo Durand"]
   url: "https://tianweiy.github.io/dmd/"
 ---
 

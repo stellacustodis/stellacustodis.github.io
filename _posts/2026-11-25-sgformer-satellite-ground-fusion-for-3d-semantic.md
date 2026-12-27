@@ -11,7 +11,9 @@ description: "SGFormer는 지상 복셀 특징으로 위성 조감도 특징을 
 related: [sdformer-vision-based-3d-semantic-scene-completi]
 paper:
   authors: "Xiyue Guo, Jiarui Hu, Junjie Hu, Hujun Bao, Guofeng Zhang"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["Zhejiang University", "The Chinese University of Hong Kong, Shenzhen"]
   code: "https://github.com/gxytcrc/SGFormer"
 ---
 

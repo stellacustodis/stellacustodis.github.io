@@ -13,7 +13,8 @@ paper:
   url: "https://aclanthology.org/2024.sicon-1.2/"
   doi: "10.18653/v1/2024.sicon-1.2"
   authors: "Ziqi Yin, Hao Wang, Kaito Horio, Daisuke Kawahara, Satoshi Sekine"
-  venue: "Proceedings of the Second Workshop on Social Influence in Conversations (SICon 2024), pages 9–35"
+  venue: "SICon 2024 (EMNLP Workshop)"
+  institutions: ["Waseda University", "RIKEN", "NII"]
 ---
 
 ## 원어민이 순위를 매긴 여덟 가지 요청문

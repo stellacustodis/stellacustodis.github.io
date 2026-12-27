@@ -11,7 +11,9 @@ description: "가중치 4비트·활성 8비트·KV 캐시 4비트 모델을 INT
 related: [flashattention-4-algorithm-and-kernel-pipelining, eagle-3-scaling-up-inference-acceleration-of-lar]
 paper:
   authors: "Yujun Lin, Haotian Tang, Shang Yang, Zhekai Zhang, Guangxuan Xiao, Chuang Gan, Song Han"
-  venue: "MLSys, 2025"
+  venue: "MLSys 2025"
+  institutions: ["MIT", "University of Massachusetts Amherst", "MIT-IBM Watson AI Lab", "NVIDIA"]
+  notable_authors: ["Song Han"]
   url: "https://hanlab.mit.edu/projects/qserve"
   code: "https://github.com/mit-han-lab/omniserve"
 ---

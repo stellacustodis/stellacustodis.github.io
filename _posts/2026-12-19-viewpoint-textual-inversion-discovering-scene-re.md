@@ -11,6 +11,9 @@ description: "Stable Diffusion의 단어 임베딩 공간에서 카메라 시점
 related: [image-is-worth-one-word-personalizing-text-to-im, prompt-to-prompt-image-editing-with-cross-attent, break-a-scene-extracting-multiple-concepts-from, ldm, dreamfusion-text-to-3d-using-2d-diffusion, generative-novel-view-synthesis-with-3d-aware-di]
 paper:
   authors: "James Burgess, Kuan-Chieh Wang, Serena Yeung-Levy"
+  venue: "ECCV 2024"
+  presentation: "Poster"
+  institutions: ["Stanford University", "Snap Inc."]
   code: "https://github.com/jmhb0/view_neti"
 ---
 

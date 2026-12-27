@@ -13,6 +13,8 @@ paper:
   zotero_key: "NBXMRQLA"
   authors: "Zhengqi Li, Richard Tucker, Noah Snavely, Aleksander Holynski"
   venue: "CVPR 2024"
+  presentation: "Oral"
+  institutions: ["Google Research"]
   url: "https://generative-dynamics.github.io"
 ---
 

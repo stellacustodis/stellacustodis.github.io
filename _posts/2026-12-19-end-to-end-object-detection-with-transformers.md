@@ -11,6 +11,9 @@ description: "DETR은 객체 검출을 이분 매칭 손실과 병렬 디코딩 
 related: [deep-residual-learning, paper-review-transformer, exploring-plain-vision-transformer-backbones-for]
 paper:
   authors: "Nicolas Carion, Francisco Massa, Gabriel Synnaeve, Nicolas Usunier, Alexander Kirillov, Sergey Zagoruyko"
+  venue: "ECCV 2020"
+  institutions: ["Paris Dauphine University", "Facebook AI"]
+  notable_authors: ["Gabriel Synnaeve", "Nicolas Usunier"]
   code: "https://github.com/facebookresearch/detr"
 ---
 

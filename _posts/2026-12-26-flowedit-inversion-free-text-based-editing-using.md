@@ -11,7 +11,9 @@ description: "인버전 없이 소스 분포와 타깃 분포를 직접 잇는 O
 related: [rectified-flow, sd3, delta-denoising-score, semantic-image-inversion-and-editing-using-recti, edit-friendly-ddpm-noise-space-inversion-and-man]
 paper:
   authors: "Vladimir Kulikov, Matan Kleiner, Inbar Huberman-Spiegelglas, Tomer Michaeli"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Oral"
+  institutions: ["Technion"]
 ---
 
 FlowEdit은 사전학습된 텍스트-이미지(text-to-image, T2I) 플로우 모델로 실제 이미지를 편집하는 방법이다. 이미지를 노이즈로 되돌리는 인버전(inversion)을 거치지 않고, 소스 프롬프트의 분포에서 타깃 프롬프트의 분포로 직접 이동하는 상미분방정식(ODE)을 푼다. 테스트 시점 최적화나 어텐션 맵 주입이 없고 속도장(velocity field) 호출만 필요하므로, Stable Diffusion 3(SD3)와 FLUX에 같은 절차를 적용할 수 있다.

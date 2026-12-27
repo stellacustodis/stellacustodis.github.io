@@ -11,7 +11,8 @@ description: "트랜스포머 층 내부의 행렬곱을 열과 행으로 나누
 related: [zero-memory-optimizations-toward-training-trilli, attention-is-all-you-need, bert-pre-training-of-deep-bidirectional-transfor]
 paper:
   authors: "Mohammad Shoeybi, Mostofa Patwary, Raul Puri, Patrick LeGresley, Jared Casper, Bryan Catanzaro"
-  venue: "arXiv:1909.08053v4, 2020"
+  venue: "arXiv 2019"
+  institutions: ["NVIDIA"]
   arxiv: "https://arxiv.org/abs/1909.08053"
   code: "https://github.com/NVIDIA/Megatron-LM"
 ---

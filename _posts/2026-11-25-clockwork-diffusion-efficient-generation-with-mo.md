@@ -11,7 +11,10 @@ description: "Clockwork Diffusion은 직전 샘플링 스텝의 특징을 재사
 related: [dpm-solver]
 paper:
   authors: "Amirhossein Habibian, Amir Ghodrati, Noor Fathima, Guillaume Sautiere, Risheek Garrepalli, Fatih Porikli, Jens Petersen"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["Qualcomm AI Research"]
+  notable_authors: ["Fatih Porikli"]
   code: "https://github.com/Qualcomm-AI-research/clockwork-diffusion"
 ---
 

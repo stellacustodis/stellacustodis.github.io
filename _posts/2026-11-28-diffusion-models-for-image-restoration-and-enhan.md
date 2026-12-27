@@ -11,6 +11,8 @@ description: "확산 기반 이미지 복원에서 관측을 학습과 샘플링
 related: [ddpm, score-sde, diffusion-posterior-sampling]
 paper:
   authors: "Xin Li, Yulin Ren, Xin Jin, Cuiling Lan, Xingrui Wang, Wenjun Zeng, Xinchao Wang, Zhibo Chen"
+  venue: "IJCV 2025"
+  institutions: ["University of Science and Technology of China", "National University of Singapore", "Eastern Institute for Advanced Study", "Microsoft Research Asia"]
   arxiv: "https://arxiv.org/abs/2308.09388v3"
   code: "https://github.com/lixinustc/Awesome-diffusion-model-for-image-processing/"
 ---

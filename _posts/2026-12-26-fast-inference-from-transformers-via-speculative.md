@@ -11,7 +11,9 @@ description: "작은 근사 모델이 추측한 토큰을 타깃 모델이 한 �
 related: [eagle-3-scaling-up-inference-acceleration-of-lar, efficient-and-robust-drafting-with-multi-token-p, attention-is-all-you-need]
 paper:
   authors: "Yaniv Leviathan, Matan Kalman, Yossi Matias"
-  venue: "Proceedings of the 40th International Conference on Machine Learning, PMLR 202, 2023"
+  venue: "ICML 2023"
+  presentation: "Oral"
+  institutions: ["Google Research"]
 ---
 
 자기회귀 모델은 토큰 K개를 만들 때 모델을 K번 직렬로 실행한다. 이 논문이 제안하는 추측 디코딩(speculative decoding)은 작은 근사 모델이 토큰 여러 개를 먼저 추측하고, 큰 타깃 모델이 이를 한 번에 병렬로 검증해 직렬 호출 수를 줄인다. 추측이 틀린 자리에서는 보정된 분포로 토큰을 다시 뽑으므로, 재학습이나 구조 변경 없이 타깃 모델의 출력 분포가 그대로 유지된다. T5-XXL 11B에서 T5X 구현 대비 2~3배의 속도 향상을 보고한다.

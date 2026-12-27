@@ -11,7 +11,9 @@ description: "ScoreLiDAR는 LiDiff를 적은 샘플링 스텝으로 증류하고
 related: [diffssc-semantic-lidar-scan-completion-using-den, scpnet-semantic-scene-completion-on-point-cloud, codi-conditional-diffusion-distillation-for-high, superpc-a-single-diffusion-model-for-point-cloud]
 paper:
   authors: "Shengyuan Zhang, An Zhao, Ling Yang, Zejian Li, Chenye Meng, Haoran Xu, Tianrun Chen, AnYang Wei, Perry Pengyun GU, Lingyun Sun"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Oral"
+  institutions: ["Zhejiang University", "Peking University", "Zhejiang Green Zhixing Technology"]
   code: "https://github.com/happyw1nd/ScoreLiDAR"
 ---
 

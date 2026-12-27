@@ -10,7 +10,8 @@ tags: [paper-review, information-theory, mutual-information, transfer-entropy, n
 description: "신경과학 독자를 위한 정보이론 입문 장으로, 엔트로피·상호정보량·KL 발산·전이 엔트로피를 확률론에서부터 정의한다. 히스토그램 추정의 편향, 스파이크 열의 최대 엔트로피, 전이 엔트로피를 인과로 읽을 때의 한계까지 다룬다."
 paper:
   authors: "Felix Effenberger"
-  venue: "arXiv preprint, 2013"
+  venue: "arXiv 2013"
+  institutions: ["Max Planck Institute for Mathematics in the Sciences"]
   arxiv: "https://arxiv.org/abs/1304.2333"
 ---
 

@@ -11,7 +11,10 @@ description: "양방향 비디오 확산 교사를 4스텝 인과 학생으로 �
 related: [one-step-diffusion-with-distribution-matching-di, improved-distribution-matching-distillation-for, diffusion-forcing-next-token-prediction-meets-fu, self-forcing-bridging-the-train-test-gap-in-auto, pyramidal-flow-matching-for-efficient-video-gene]
 paper:
   authors: "Tianwei Yin, Qiang Zhang, Richard Zhang, William T. Freeman, Frédo Durand, Eli Shechtman, Xun Huang"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["MIT", "Adobe"]
+  notable_authors: ["William T. Freeman", "Eli Shechtman", "Frédo Durand"]
   url: "https://causvid.github.io/"
 ---
 

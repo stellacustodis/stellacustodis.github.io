@@ -11,7 +11,8 @@ description: "TFDM은 역확산 말기에 고역 통과 필터로 세부 형상�
 related: [mamba, DiT-3D]
 paper:
   authors: "Jiaxu Liu, Li Li, Hubert P. H. Shum, Toby P. Breckon"
-  venue: "arXiv preprint, v1 (2025)"
+  venue: "arXiv 2025"
+  institutions: ["Durham University", "King's College London"]
   arxiv: "https://arxiv.org/abs/2503.13004v1"
 ---
 

@@ -11,7 +11,8 @@ description: "TigerVector가 분산 그래프 데이터베이스 안에서 벡�
 related: [comprehensive-survey-vector-database, llms-meet-vector-databases, vector-database-scaling-paradox, agentic-rag-survey]
 paper:
   authors: "Shige Liu, Zhifang Zeng, Li Chen, Adil Ainihaer, Arun Ramasami, Songting Chen, Yu Xu, Mingxi Wu, Jianguo Wang"
-  venue: "SIGMOD 2025 Industrial Track (accepted)"
+  venue: "SIGMOD 2025 (Industrial Track)"
+  institutions: ["Purdue University", "TigerGraph"]
   url: "https://arxiv.org/abs/2501.11216"
   arxiv: "2501.11216"
 ---

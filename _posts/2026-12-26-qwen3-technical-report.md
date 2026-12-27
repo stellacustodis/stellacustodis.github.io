@@ -11,7 +11,8 @@ description: "사고 모드와 비사고 모드를 한 모델에 넣은 Qwen3의
 related: [deepseek-r1-incentivizes-reasoning-in-llms-throu, chain-of-thought, scaling-llm-test-time-compute-optimally-can-be-m]
 paper:
   authors: "Qwen Team"
-  venue: "arXiv, 2025"
+  venue: "arXiv 2025"
+  institutions: ["Alibaba Group"]
   arxiv: "https://arxiv.org/abs/2505.09388"
   code: "https://github.com/QwenLM/Qwen3"
 ---

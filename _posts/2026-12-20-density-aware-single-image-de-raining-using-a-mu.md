@@ -11,7 +11,9 @@ description: "추정한 비 잔차로 비 밀도를 light·medium·heavy 중 하
 related: [multi-stage-progressive-image-restoration, gan-based-rain-noise-removal-from-single-image-c]
 paper:
   authors: "He Zhang, Vishal M. Patel"
-  venue: "CVPR"
+  venue: "CVPR 2018"
+  institutions: ["Rutgers University"]
+  notable_authors: ["Vishal M. Patel"]
   code: "https://github.com/hezhangsprinter/DID-MDN"
 ---
 

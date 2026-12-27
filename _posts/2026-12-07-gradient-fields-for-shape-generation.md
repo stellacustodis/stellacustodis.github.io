@@ -11,7 +11,10 @@ description: "점구름을 형상 표면 근처에 몰린 3D 점 분포의 표�
 related: [ncsn, sliced-score-matching, 3d-shape-generation-and-completion-through-point, lion-latent-point-diffusion-models-for-3d-shape]
 paper:
   authors: "Ruojin Cai, Guandao Yang, Hadar Averbuch-Elor, Zekun Hao, Serge Belongie, Noah Snavely, Bharath Hariharan"
-  venue: "arXiv, 2020"
+  venue: "ECCV 2020"
+  presentation: "Spotlight"
+  institutions: ["Cornell University"]
+  notable_authors: ["Serge Belongie"]
   arxiv: "https://arxiv.org/abs/2008.06520"
   code: "https://github.com/RuojinCai/ShapeGF"
 ---

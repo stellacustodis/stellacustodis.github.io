@@ -11,7 +11,8 @@ description: "물체의 RGB 이미지 한 장에서 손의 위치·크기·접�
 related: [ddpm, ldm]
 paper:
   authors: "Yufei Ye, Xueting Li, Abhinav Gupta, Shalini De Mello, Stan Birchfield, Jiaming Song, Shubham Tulsiani, Sifei Liu"
-  venue: "CVPR"
+  venue: "CVPR 2023"
+  institutions: ["Carnegie Mellon University", "NVIDIA"]
   url: "https://judyye.github.io/affordiffusion-www"
 ---
 

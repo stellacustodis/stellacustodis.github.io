@@ -11,7 +11,9 @@ description: "그린스크린 부스, 과제 스키마, 10회 층화 시행, 단
 related: [pi-0-7-a-steerable-generalist-robotic-foundation, rdt-1b-a-diffusion-foundation-model-for-bimanual, foundation-models-in-robotics-applications-chall]
 paper:
   authors: "Yu Sun, Meng Cao, Yang Ping, Kaidong Zhang, Qingxuan Chen, Rongtao Xu, Liangwang Ruan, Xuecheng Chen, Dongxiu Liu, Yunxiao Yan, Zunnan Xu, Runze Xu, Charles Yang, Peilun Zhang, Xiaofan Li, Ruyi Gan, Liang Ma, Yuehao Yin, Jincheng Yu, Lufang Chen, Yuxin Liang, Peng Zhai, Hao Wang, Ivan Laptev, Ian Reid, Qian Wang, Xiaodan Liang"
-  venue: "arXiv preprint, 2026"
+  venue: "arXiv 2026"
+  institutions: ["Sun Yat-sen University", "X Square Robot", "MBZUAI", "Tsinghua University", "University of Zurich"]
+  notable_authors: ["Ivan Laptev"]
   arxiv: "https://arxiv.org/abs/2603.28545"
 ---
 

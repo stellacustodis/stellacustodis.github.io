@@ -11,7 +11,9 @@ description: "DRMNet은 표면 법선이 주어진 균질 재질 물체의 사�
 related: [ddpm, diffusion-posterior-sampling]
 paper:
   authors: "Yuto Enyo, Ko Nishino"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["Kyoto University"]
 ---
 
 ## 표면 반사가 감쇠시키는 조명 주파수

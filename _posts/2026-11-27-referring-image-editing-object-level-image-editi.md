@@ -11,7 +11,9 @@ description: "ReferDiffusion은 자연어 지시에서 편집할 객체와 편�
 related: [instructpix2pix]
 paper:
   authors: "Chang Liu, Xiangtai Li, Henghui Ding"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Fudan University", "Nanyang Technological University", "A*STAR"]
 ---
 
 ## 선수의 윤곽과 트럭을 그릴 영역

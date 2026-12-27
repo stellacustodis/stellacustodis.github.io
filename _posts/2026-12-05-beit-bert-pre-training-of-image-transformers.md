@@ -11,7 +11,10 @@ description: "BEiT는 dVAE 토크나이저가 만든 시각 토큰을 가려진 
 related: [auto-encoding-variational-bayes, maskgit-masked-generative-image-transformer]
 paper:
   authors: "Hangbo Bao, Li Dong, Songhao Piao, Furu Wei"
-  venue: "ICLR, 2022"
+  venue: "ICLR 2022"
+  presentation: "Oral"
+  institutions: ["Harbin Institute of Technology", "Microsoft Research"]
+  notable_authors: ["Furu Wei"]
   code: "https://github.com/microsoft/unilm"
 ---
 

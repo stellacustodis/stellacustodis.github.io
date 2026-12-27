@@ -11,7 +11,8 @@ description: "부분 관측 조건에서 LLM 멀티 에이전트의 Protocol·Me
 related: [self-consistency]
 paper:
   authors: "Qizhi Chu, Zekai Yu, Sijie Wen, Yang Liu, Chen Qian, Cheng Yang, Chuan Shi, Zhiyuan Liu"
-  venue: "arXiv preprint, 2026"
+  venue: "arXiv 2026"
+  institutions: ["Beijing University of Posts and Telecommunications", "Shanghai Jiao Tong University", "Tsinghua University"]
   arxiv: "https://arxiv.org/abs/2610.04672"
   code: "https://github.com/BUPT-GAMMA/MASBench"
 ---

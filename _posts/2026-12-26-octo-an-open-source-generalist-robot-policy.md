@@ -11,7 +11,9 @@ description: "800k개 로봇 궤적으로 사전학습한 조작 정책 Octo를 
 related: [open-x-embodiment-robotic-learning-datasets-and, diffusion-policy-visuomotor-policy-learning-via, ddpm, vint-a-foundation-model-for-visual-navigation]
 paper:
   authors: "Octo Model Team (Dibya Ghosh, Homer Walke, Karl Pertsch, Kevin Black, Oier Mees, Sudeep Dasari, Joey Hejna, Tobias Kreiman, Charles Xu, Jianlan Luo, You Liang Tan, Lawrence Yunliang Chen, Pannag Sanketi, Quan Vuong, Ted Xiao, Dorsa Sadigh, Chelsea Finn, Sergey Levine)"
-  venue: "Robotics: Science and Systems, 2024"
+  venue: "RSS 2024"
+  institutions: ["UC Berkeley", "Stanford University", "Carnegie Mellon University", "Google DeepMind"]
+  notable_authors: ["Sergey Levine", "Chelsea Finn"]
   url: "https://octo-models.github.io"
 ---
 

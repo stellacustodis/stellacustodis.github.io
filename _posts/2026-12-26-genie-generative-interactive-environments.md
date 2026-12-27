@@ -11,7 +11,10 @@ description: "행동 레이블 없는 인터넷 게임 영상에서 8개의 잠�
 related: [maskgit-masked-generative-image-transformer, neural-discrete-representation-learning, world-models-as-native-latent-action-models, co-evolving-latent-action-world-models]
 paper:
   authors: "Jake Bruce, Michael Dennis, Ashley Edwards, Jack Parker-Holder, Yuge (Jimmy) Shi, Edward Hughes, Matthew Lai, Aditi Mavalankar, Richie Steigerwald, Chris Apps, Yusuf Aytar, Sarah Bechtle, Feryal Behbahani, Stephanie Chan, Nicolas Heess, Lucy Gonzalez, Simon Osindero, Sherjil Ozair, Scott Reed, Jingwei Zhang, Konrad Zolna, Jeff Clune, Nando de Freitas, Satinder Singh, Tim Rocktäschel"
-  venue: "Proceedings of the 41st International Conference on Machine Learning, PMLR 235, 2024"
+  venue: "ICML 2024"
+  presentation: "Oral"
+  institutions: ["Google DeepMind", "University of British Columbia"]
+  notable_authors: ["Nando de Freitas", "Nicolas Heess", "Simon Osindero"]
 ---
 
 Genie는 행동 레이블과 텍스트 주석이 없는 인터넷 게임 영상만으로 학습해, 이미지 한 장을 프레임 단위로 조작할 수 있는 환경으로 바꾸는 생성 모델이다. 연속한 프레임 사이의 변화를 8개의 이산 코드 중 하나로 압축하는 잠재 행동 모델(latent action model, LAM)을 비지도로 학습하고, 이 코드를 조건으로 다음 프레임의 토큰을 예측한다. 최종 모델은 세 구성 요소를 합쳐 10.7B 파라미터이며, 논문은 이를 11B 규모의 파운데이션 월드 모델(foundation world model)로 부른다.

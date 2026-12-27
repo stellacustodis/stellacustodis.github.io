@@ -12,6 +12,8 @@ related: [variational-diffusion-models, introduction-to-flow-matching-and-diffus
 paper:
   authors: "Jiatao Gu, Yuyang Wang, Yizhe Zhang, Qihang Zhang, Dinghuai Zhang, Navdeep Jaitly, Josh Susskind, Shuangfei Zhai"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["Apple", "The Chinese University of Hong Kong", "Mila"]
 ---
 
 ## 깨끗한 이미지에서 각 잡음 상태를 독립적으로 만들기

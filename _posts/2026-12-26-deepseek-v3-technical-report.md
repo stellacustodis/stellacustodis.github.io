@@ -11,7 +11,8 @@ description: "671B 규모 MoE 언어 모델 DeepSeek-V3의 MLA, bias 기반 부�
 related: [deepseek-r1-incentivizes-reasoning-in-llms-throu, eagle-3-scaling-up-inference-acceleration-of-lar, efficient-and-robust-drafting-with-multi-token-p]
 paper:
   authors: "DeepSeek-AI"
-  venue: "arXiv preprint, v2 (2025-02-18)"
+  venue: "arXiv 2024"
+  institutions: ["DeepSeek"]
   arxiv: "https://arxiv.org/abs/2412.19437"
   code: "https://github.com/deepseek-ai/DeepSeek-V3"
 ---

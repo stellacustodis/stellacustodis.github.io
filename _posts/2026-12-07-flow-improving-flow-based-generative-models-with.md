@@ -11,7 +11,10 @@ description: "Flow++는 균등 디퀀타이제이션, 아핀 커플링, 합성�
 related: [survae-flows, invertible-residual-networks, variational-lossy-autoencoder, auto-encoding-variational-bayes]
 paper:
   authors: "Jonathan Ho, Xi Chen, Aravind Srinivas, Yan Duan, Pieter Abbeel"
-  venue: "ICML (PMLR 97), 2019"
+  venue: "ICML 2019"
+  presentation: "Oral"
+  institutions: ["UC Berkeley", "Covariant"]
+  notable_authors: ["Pieter Abbeel", "Xi Chen"]
   code: "https://github.com/aravindsrinivas/flowpp"
 ---
 

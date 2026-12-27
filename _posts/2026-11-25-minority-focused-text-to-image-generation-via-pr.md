@@ -11,7 +11,9 @@ description: "MinorityPrompt는 텍스트-이미지 확산 모델의 추론 중�
 related: [ddim]
 paper:
   authors: "Soobin Um, Jong Chul Ye"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Oral"
+  institutions: ["KAIST"]
   code: "https://github.com/soobin-um/MinorityPrompt"
 ---
 

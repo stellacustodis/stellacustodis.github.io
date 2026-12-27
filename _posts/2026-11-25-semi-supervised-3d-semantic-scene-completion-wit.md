@@ -11,7 +11,8 @@ description: "VFG-SSC는 2D 영상에서 얻은 깊이와 의미 단서를 3D �
 related: [sdformer-vision-based-3d-semantic-scene-completi]
 paper:
   authors: "Duc-Hai Pham, Duc-Dung Nguyen, Anh Pham, Tuan Ho, Phong Nguyen, Khoi Nguyen, Rang Nguyen"
-  venue: "The Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI-25)"
+  venue: "AAAI 2025"
+  institutions: ["VinAI Research", "AITech Lab", "Ho Chi Minh City University of Technology"]
 ---
 
 ## 가시 표면의 3D 단서와 가림 영역의 점유 예측

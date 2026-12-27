@@ -12,7 +12,9 @@ related: [ddpm, ddim, variational-diffusion-models, diffusion-models-beat-gans, 
 paper:
   zotero_key: "H8RJ5S35"
   authors: "Alex Nichol, Prafulla Dhariwal"
-  venue: "Proceedings of the 38th International Conference on Machine Learning (ICML), PMLR 139, 2021"
+  venue: "ICML 2021"
+  presentation: "Spotlight"
+  institutions: ["OpenAI"]
   code: "https://github.com/openai/improved-diffusion"
 ---
 

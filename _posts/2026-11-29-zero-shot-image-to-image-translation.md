@@ -11,7 +11,9 @@ description: "pix2pix-zero는 출발·목표 문장의 CLIP 임베딩 차이로 
 related: [ddim, ldm, instructpix2pix]
 paper:
   authors: "Gaurav Parmar, Krishna Kumar Singh, Richard Zhang, Yijun Li, Jingwan Lu, and Jun-Yan Zhu"
-  venue: "SIGGRAPH ’23 Conference Proceedings"
+  venue: "SIGGRAPH 2023"
+  institutions: ["Carnegie Mellon University", "Adobe"]
+  notable_authors: ["Jun-Yan Zhu"]
   url: "https://doi.org/10.1145/3588432.3591513"
 ---
 

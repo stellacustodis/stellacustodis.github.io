@@ -12,6 +12,8 @@ related: [decoupled-weight-decay-regularization, auto-encoding-variational-bayes
 paper:
   authors: "Diederik P. Kingma, Jimmy Lei Ba"
   venue: "ICLR 2015"
+  institutions: ["University of Amsterdam", "OpenAI", "University of Toronto"]
+  notable_authors: ["Diederik P. Kingma", "Jimmy Ba"]
   arxiv: "https://arxiv.org/abs/1412.6980"
 ---
 

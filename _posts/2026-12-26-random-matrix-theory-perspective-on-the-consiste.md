@@ -11,7 +11,9 @@ description: "겹치지 않는 데이터로 학습한 확산 모델이 같은 �
 related: [edm, score-sde, dit]
 paper:
   authors: "Binxu Wang, Jacob A. Zavatone-Veth, Cengiz Pehlevan"
-  venue: "Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 2026"
+  venue: "ICML 2026"
+  presentation: "Oral"
+  institutions: ["Harvard University"]
   arxiv: "https://arxiv.org/abs/2602.02908"
 ---
 

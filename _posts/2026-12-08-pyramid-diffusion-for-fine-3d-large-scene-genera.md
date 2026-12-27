@@ -11,6 +11,10 @@ description: "Pyramid Discrete Diffusion(PDD)은 32×32×4에서 256×256×16까
 related: [ddpm, lion-latent-point-diffusion-models-for-3d-shape, 3d-shape-generation-and-completion-through-point, photorealistic-text-to-image-diffusion-models-wi, xcube-large-scale-3d-generative-modeling-using-s]
 paper:
   authors: "Yuheng Liu, Xinke Li, Xueting Li, Lu Qi, Chongshou Li, Ming-Hsuan Yang"
+  venue: "ECCV 2024"
+  presentation: "Oral"
+  institutions: ["Southwest Jiaotong University", "University of Leeds", "City University of Hong Kong", "NVIDIA", "UC Merced", "Yonsei University"]
+  notable_authors: ["Ming-Hsuan Yang"]
   code: "https://github.com/yuhengliu02/pyramid-discrete-diffusion"
 ---
 

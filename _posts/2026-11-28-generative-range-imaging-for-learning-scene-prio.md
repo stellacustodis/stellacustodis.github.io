@@ -12,6 +12,7 @@ related: [gan-inversion-a-survey, realistic-rainy-weather-simulation-for-lidars-
 paper:
   authors: "Kazuto Nakashima, Yumi Iwashita, Ryo Kurazume"
   venue: "WACV 2023"
+  institutions: ["Kyushu University", "Jet Propulsion Laboratory"]
   code: "https://github.com/kazuto1011/dusty-gan-v2"
 ---
 

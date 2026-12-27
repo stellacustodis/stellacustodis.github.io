@@ -11,7 +11,9 @@ description: "DragGAN은 StyleGAN2의 중간 특징으로 이미지의 여러 �
 related: [diffusion-driven-gan-inversion-for-multi-modal-f]
 paper:
   authors: "Xingang Pan, Ayush Tewari, Thomas Leimkühler, Lingjie Liu, Abhimitra Meka, and Christian Theobalt"
-  venue: "SIGGRAPH ’23 Conference Proceedings"
+  venue: "SIGGRAPH 2023"
+  institutions: ["Max Planck Institute for Informatics", "MIT", "Google"]
+  notable_authors: ["Christian Theobalt"]
   url: "https://doi.org/10.1145/3588432.3591500"
   arxiv: "https://arxiv.org/abs/2305.10973v2"
 ---

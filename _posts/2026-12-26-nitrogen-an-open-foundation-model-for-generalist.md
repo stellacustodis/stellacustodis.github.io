@@ -11,7 +11,9 @@ description: "공개 게임 영상의 입력 오버레이에서 행동 레이블
 related: [flow-matching, dit, voyager-an-open-ended-embodied-agent-with-large, openvla-an-open-source-vision-language-action-mo]
 paper:
   authors: "Loïc Magne, Anas Awadalla, Guanzhi Wang, Yinzhen Xu, Joshua Belofsky, Fengyuan Hu, Joohwan Kim, Ludwig Schmidt, Georgia Gkioxari, Jan Kautz, Yisong Yue, Yejin Choi, Yuke Zhu, Linxi “Jim” Fan"
-  venue: "arXiv preprint, 2026"
+  venue: "CVPR 2026"
+  institutions: ["NVIDIA", "Stanford University", "Caltech", "University of Chicago", "UT Austin"]
+  notable_authors: ["Jan Kautz"]
   url: "https://nitrogen.minedojo.org"
   arxiv: "https://arxiv.org/abs/2601.02427"
 ---

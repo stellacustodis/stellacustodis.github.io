@@ -12,6 +12,9 @@ related: [flow-matching, rectified-flow, cfg, sd3, dpm-solver]
 paper:
   authors: "Kaiwen Zheng, Huayu Chen, Haotian Ye, Haoxiang Wang, Qinsheng Zhang, Kai Jiang, Hang Su, Stefano Ermon, Jun Zhu, Ming-Yu Liu"
   venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["Tsinghua University", "NVIDIA", "Stanford University"]
+  notable_authors: ["Stefano Ermon"]
   url: "https://research.nvidia.com/labs/dir/DiffusionNFT"
   arxiv: "https://arxiv.org/abs/2509.16117"
 ---

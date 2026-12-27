@@ -11,7 +11,10 @@ description: "이미지를 고정 크기 패치의 시퀀스로 바꿔 표준 Tr
 related: [bert-pre-training-of-deep-bidirectional-transfor, generative-pretraining-from-pixels, deep-residual-learning, swin-transformer-hierarchical-vision-transformer, masked-autoencoders-are-scalable-vision-learners]
 paper:
   authors: "Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn, Xiaohua Zhai, Thomas Unterthiner, Mostafa Dehghani, Matthias Minderer, Georg Heigold, Sylvain Gelly, Jakob Uszkoreit, Neil Houlsby"
-  venue: "ICLR, 2021"
+  venue: "ICLR 2021"
+  presentation: "Oral"
+  institutions: ["Google Research"]
+  notable_authors: ["Jakob Uszkoreit", "Alexey Dosovitskiy", "Neil Houlsby", "Lucas Beyer", "Alexander Kolesnikov"]
   arxiv: "https://arxiv.org/abs/2010.11929"
   code: "https://github.com/google-research/vision_transformer"
 ---

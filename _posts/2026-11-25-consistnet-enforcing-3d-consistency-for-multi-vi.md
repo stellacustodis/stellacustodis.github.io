@@ -11,7 +11,9 @@ description: "ConsistNet은 동결된 Zero123-XL의 시점별 디코더 특징�
 related: [ldm, ddim]
 paper:
   authors: "Jiayu Yang, Ziang Cheng, Yunfei Duan, Pan Ji, Hongdong Li"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Tencent", "Australian National University"]
   code: "https://github.com/JiayuYANG/ConsistNet"
 ---
 

@@ -11,7 +11,8 @@ description: "젖은 도로에서 차량이 일으키는 비산수를 라이다 
 related: [realistic-rainy-weather-simulation-for-lidars-in, effect-of-fog-particle-size-distribution-on-3d-o]
 paper:
   authors: "Clemens Linnhoff, Dominik Scheuble, Mario Bijelic, Lukas Elster, Philipp Rosenberger, Werner Ritter, Dengxin Dai and Hermann Winner"
-  venue: "arXiv 프리프린트 (2022)"
+  venue: "IEEE IV 2024"
+  institutions: ["TU Darmstadt", "Mercedes-Benz", "Princeton University", "Max Planck Institute for Informatics"]
   arxiv: "https://arxiv.org/abs/2212.08558v1"
   code: "https://github.com/openMSL/reflection-based-lidar-object-model/tree/master/src/model/strategies/lidar-environmental-effects-strategy"
 ---

@@ -11,7 +11,10 @@ description: "여러 시점의 영상과 DINO 특징으로 3D 특징장을 학�
 related: [Emerging Properties in Self-Supervised Vision Transformers, dinov2-learning-robust-visual-features-without-s, semi-supervised-3d-semantic-scene-completion-wit, nerf-representing-scenes-as-neural-radiance-fiel, vishall3d-monocular-semantic-scene-completion-fr]
 paper:
   authors: "Aleksandar Jevtić, Christoph Reich, Felix Wimbauer, Oliver Hahn, Christian Rupprecht, Stefan Roth, Daniel Cremers"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Technical University of Munich", "TU Darmstadt", "University of Oxford", "Munich Center for Machine Learning", "ELIZA", "hessian.AI"]
+  notable_authors: ["Daniel Cremers"]
   url: "https://visinf.github.io/scenedino"
 ---
 

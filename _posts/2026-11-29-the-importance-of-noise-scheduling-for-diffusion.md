@@ -11,7 +11,8 @@ description: "클래스 조건부 ImageNet 생성에서 잡음 스케줄과 입�
 related: [ddpm, improved-ddpm, ddim, simple-diffusion]
 paper:
   authors: "Ting Chen"
-  venue: "arXiv"
+  venue: "arXiv 2023"
+  institutions: ["Google Research"]
   url: "https://arxiv.org/abs/2301.10972v4"
   arxiv: "2301.10972v4"
 ---

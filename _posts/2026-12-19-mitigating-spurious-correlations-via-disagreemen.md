@@ -11,7 +11,9 @@ description: "편향 레이블 없이, 의도적으로 편향시킨 모델과 �
 related: [extracting-clean-and-balanced-subset-for-noisy-l, balancing-act-distribution-guided-debiasing-in-d, with-imbalanced-noisy-data-by-preventing-bias-in, data-collection-and-quality-challenges-for-deep]
 paper:
   authors: "Hyeonggeun Han, Sehwan Kim, Hyungjun Joo, Sangwoo Hong, Jungwoo Lee"
-  venue: "NeurIPS, 2024"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["Seoul National University", "Hodoo AI Labs"]
 ---
 
 경험적 위험 최소화(empirical risk minimization, ERM)로 학습한 분류기는 레이블과 쉽게 학습되는 속성 사이의 허위 상관(spurious correlation)에 기대는 경향이 있다. 그 결과 상관이 성립하지 않는 소수 표본에서 성능이 떨어진다. 이 논문(NeurIPS 2024)은 편향 레이블 없이 이 문제를 다룬다. 먼저 편향 정렬(bias-aligned) 그룹과 편향 충돌(bias-conflicting) 그룹 중 평균 손실이 큰 쪽을 최소화하는 목표를 세우고, 이를 표본별 가중 손실로 바꾼다. 가중치는 의도적으로 편향시킨 모델의 예측과 정답 레이블 사이의 불일치 확률(disagreement probability)로 추정한다. 이렇게 얻은 재표집(resampling) 방법이 DPR(Disagreement Probability based Resampling for debiasing)이며, 저자들은 여섯 벤치마크 결과와 그룹 간 손실 격차의 상한 정리를 근거로 제시한다.

@@ -11,7 +11,9 @@ description: "τ-bench는 LM 사용자와의 대화, 도메인 API 호출, 정�
 related: [2-bench-evaluating-conversational-agents-in-a-du, toolturns-benchmarking-llm-agents-in-multi-turn]
 paper:
   authors: "Shunyu Yao, Noah Shinn, Pedram Razavi, Karthik Narasimhan"
-  venue: "ICLR, 2025"
+  venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["Sierra"]
   code: "https://github.com/sierra-research/tau-bench"
 ---
 

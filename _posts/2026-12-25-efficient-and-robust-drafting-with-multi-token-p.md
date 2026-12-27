@@ -11,7 +11,8 @@ description: "Gemma 4 backbone의 마지막 hidden state와 KV cache를 그대�
 related: [attention-is-all-you-need, flashattention-fast-and-memory-efficient-exact-a]
 paper:
   authors: "Filippo Galgani, Ziwei Ji, Omri Homburger, Ganesh Jawahar, Michelle Ramanovich, Ivan Korotkov, Luciano Martins, Utku Evci, Edouard Yvinec, Pooja Consul, Vivek Kumar, Tal Schuster"
-  venue: "arXiv preprint, 2026"
+  venue: "arXiv 2026"
+  institutions: ["Google"]
   arxiv: "https://arxiv.org/abs/2611.25813"
   code: "https://github.com/google-research/gemma4-mtp-drafter-domain-adaptation"
 ---

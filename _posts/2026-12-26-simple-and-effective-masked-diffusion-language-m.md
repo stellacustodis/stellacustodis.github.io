@@ -11,7 +11,9 @@ description: "이산 확산의 노이즈를 마스킹으로 제한해 ELBO를 ML
 related: [structured-denoising-diffusion-models-in-discret, bert-pre-training-of-deep-bidirectional-transfor, llada, block-diffusion-interpolating-between-autoregres]
 paper:
   authors: "Subham Sekhar Sahoo, Marianne Arriola, Yair Schiff, Aaron Gokaslan, Edgar Marroquin, Justin T Chiu, Alexander Rush, Volodymyr Kuleshov"
-  venue: "NeurIPS, 2024"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["Cornell University"]
   url: "https://s-sahoo.com/mdlm"
   code: "https://github.com/kuleshov-group/mdlm"
 ---

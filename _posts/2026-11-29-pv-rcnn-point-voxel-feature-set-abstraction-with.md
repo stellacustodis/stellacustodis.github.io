@@ -11,7 +11,9 @@ description: "PV-RCNN은 희소 복셀 특징을 키포인트에 모아 3D 후�
 related: [scatterformer-efficient-voxel-transformer-with-s]
 paper:
   authors: "Shaoshuai Shi, Li Jiang, Jiajun Deng, Zhe Wang, Chaoxu Guo, Jianping Shi, Xiaogang Wang, Hongsheng Li"
-  venue: "International Journal of Computer Vision (2023) 131:531–551"
+  venue: "IJCV 2023"
+  institutions: ["The Chinese University of Hong Kong", "Max Planck Institute for Informatics", "The University of Sydney", "SenseTime"]
+  notable_authors: ["Jianping Shi", "Hongsheng Li"]
   url: "https://doi.org/10.1007/s11263-022-01710-9"
   code: "https://github.com/open-mmlab/OpenPCDet"
 ---

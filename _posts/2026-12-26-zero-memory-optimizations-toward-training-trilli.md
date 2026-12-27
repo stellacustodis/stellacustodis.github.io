@@ -11,7 +11,8 @@ description: "옵티마이저 상태·기울기·파라미터를 데이터 병�
 related: [coat-compressing-optimizer-states-and-activation, galore-memory-efficient-llm-training-by-gradient]
 paper:
   authors: "Samyam Rajbhandari, Jeff Rasley, Olatunji Ruwase, Yuxiong He"
-  venue: "arXiv:1910.02054v3, 2020"
+  venue: "SC 2020"
+  institutions: ["Microsoft"]
   arxiv: "https://arxiv.org/abs/1910.02054"
   code: "https://github.com/microsoft/deepspeed"
 ---

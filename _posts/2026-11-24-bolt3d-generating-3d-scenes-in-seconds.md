@@ -11,7 +11,10 @@ description: "Bolt3D는 소수의 관측 이미지에서 새 시점의 색과 �
 related: [ldm, auto-encoding-variational-bayes, u-vit]
 paper:
   authors: "Stanislaw Szymanowicz, Jason Y. Zhang, Pratul Srinivasan, Ruiqi Gao, Arthur Brussee, Aleksander Holynski, Ricardo Martin-Brualla, Jonathan T. Barron, Philipp Henzler"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Google", "University of Oxford", "Google DeepMind"]
+  notable_authors: ["Jonathan T. Barron"]
   url: "https://szymanowiczs.github.io/bolt3d/"
 ---
 

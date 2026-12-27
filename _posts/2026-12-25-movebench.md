@@ -11,7 +11,9 @@ description: "110종 800개체의 GPS 경로와 160개 환경 변수로 이동 �
 related: [generative-image-dynamics, planning-with-diffusion-for-flexible-behavior-sy, vint-a-foundation-model-for-visual-navigation]
 paper:
   authors: "Justin Kay, Shir Bar, Ellen O. Aikens, Martin Becker, Francesca Cagnacci, Juliet Cohen, Scott W. Forrest, Jessica Kendall-Bar 외"
-  venue: "40th Conference on Neural Information Processing Systems (NeurIPS 2026), Track on Evaluations and Datasets"
+  venue: "NeurIPS 2026"
+  presentation: "Oral"
+  institutions: ["MIT", "University of Wyoming", "Marburg University", "Fondazione Edmund Mach", "UC Santa Barbara", "Queensland University of Technology", "UC San Diego", "Colorado State University", "Yale University", "Harvard University", "University of St Andrews", "UNIS", "Nanyang Technological University", "Max Planck Institute of Animal Behavior", "UC Berkeley", "Senckenberg Biodiversity and Climate Research Centre", "North Carolina State University", "Smithsonian National Zoological Park and Conservation Biology Institute", "Smithsonian Institution", "Giraffe Conservation Foundation"]
   url: "https://openreview.net/forum?id=6ss3Wyzv27"
   arxiv: "https://arxiv.org/abs/2609.15780"
   code: "https://data.csail.mit.edu/movebench"

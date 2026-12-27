@@ -11,7 +11,8 @@ description: "딥 리서치 에이전트의 메인 질문·사전 검색 추론�
 related: [agentic-rag-survey, rag-survey, grasp-granularity-aware-search-policy-for-agenti]
 paper:
   authors: "Haodong Chen, Shuai Wang, Yu Yin, Shengyao Zhuang, Guido Zuccon, Teerapong Leelanupab"
-  venue: "arXiv preprint (under review), 2026"
+  venue: "arXiv 2026"
+  institutions: ["The University of Queensland"]
   arxiv: "https://arxiv.org/abs/2608.27912"
   code: "https://github.com/ielab/ITER"
 ---

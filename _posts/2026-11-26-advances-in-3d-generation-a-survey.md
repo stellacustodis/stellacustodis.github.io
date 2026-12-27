@@ -11,6 +11,8 @@ description: "3D 생성 방법을 장면 표현, 생성 절차, 감독 신호에
 related: [auto-encoding-variational-bayes, ddpm]
 paper:
   authors: "Xiaoyu Li, Qi Zhang, Di Kang, Weihao Cheng, Yiming Gao, Jingbo Zhang, Zhihao Liang, Jing Liao, Yan-Pei Cao, Ying Shan"
+  venue: "arXiv 2024"
+  institutions: ["Tencent AI Lab", "Tencent", "City University of Hong Kong", "South China University of Technology"]
   arxiv: "https://arxiv.org/abs/2401.17807v1"
 ---
 

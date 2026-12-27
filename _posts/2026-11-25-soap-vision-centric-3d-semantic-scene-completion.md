@@ -11,7 +11,9 @@ description: "SOAP은 과거 프레임의 복셀 특징으로 카메라 가림�
 related: [sdformer-vision-based-3d-semantic-scene-completi, sgformer-satellite-ground-fusion-for-3d-semantic, disentangling-instance-and-scene-contexts-for-3d, vlscene-vision-language-guidance-distillation-fo]
 paper:
   authors: "Hyo-Jun Lee, Yeong Jun Koh, Hanul Kim, Hyunseop Kim, Yonguk Lee, Jinu Lee"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["Kangwon National University", "Chungnam National University", "Seoul National University of Science and Technology", "42dot"]
   code: "https://github.com/gywns6287/SOAP"
 ---
 

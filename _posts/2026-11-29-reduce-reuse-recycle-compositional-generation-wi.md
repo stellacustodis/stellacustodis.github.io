@@ -11,7 +11,10 @@ description: "확산 모델을 합성할 때 개별 스코어를 더한 뒤 표�
 related: [ddpm, score-sde, diffusion-models-beat-gans, multidiffusion]
 paper:
   authors: "Yilun Du, Conor Durkan, Robin Strudel, Joshua B. Tenenbaum, Sander Dieleman, Rob Fergus, Jascha Sohl-Dickstein, Arnaud Doucet, Will Grathwohl"
-  venue: "ICML 2023 (PMLR 202)"
+  venue: "ICML 2023"
+  presentation: "Poster"
+  institutions: ["MIT", "Google DeepMind"]
+  notable_authors: ["Rob Fergus", "Joshua B. Tenenbaum", "Arnaud Doucet", "Jascha Sohl-Dickstein"]
   url: "https://energy-based-model.github.io/reduce-reuse-recycle/"
 ---
 

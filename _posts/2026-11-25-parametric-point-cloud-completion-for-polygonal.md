@@ -11,7 +11,9 @@ description: "PaCo는 불완전한 점군에서 평면 파라미터와 인라이
 related: [edgediff-edge-aware-diffusion-network-for-buildi, comprehensive-review-of-deep-learning-based-3d-p, end-to-end-object-detection-with-transformers, revisiting-point-cloud-completion-are-we-ready-f]
 paper:
   authors: "Zhaiyu Chen, Yuqing Wang, Liangliang Nan, Xiao Xiang Zhu"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["Technical University of Munich", "Delft University of Technology", "Munich Center for Machine Learning"]
 ---
 
 ## 평면 조립에 필요한 파라미터와 인라이어

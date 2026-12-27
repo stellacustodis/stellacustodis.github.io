@@ -11,7 +11,8 @@ description: "확산 모델의 우도 하한을 마르코프 계층형 VAE에서
 related: [auto-encoding-variational-bayes, variational-diffusion-models]
 paper:
   authors: "Calvin Luo"
-  venue: "arXiv"
+  venue: "arXiv 2022"
+  institutions: ["Google Research"]
   arxiv: "https://arxiv.org/abs/2208.11970v1"
 ---
 

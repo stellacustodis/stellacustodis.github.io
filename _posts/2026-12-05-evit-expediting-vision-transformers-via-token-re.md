@@ -11,7 +11,9 @@ description: "EViT는 ViT 인코더의 MHSA와 FFN 사이에서 [CLS] 어텐션 
 related: [token-merging-your-vit-but-faster]
 paper:
   authors: "Youwei Liang, Chongjian Ge, Zhan Tong, Yibing Song, Jue Wang, Pengtao Xie"
-  venue: "ICLR, 2022"
+  venue: "ICLR 2022"
+  presentation: "Spotlight"
+  institutions: ["UC San Diego", "The University of Hong Kong", "Tencent AI Lab"]
   code: "https://github.com/youweiliang/evit"
 ---
 

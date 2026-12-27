@@ -11,6 +11,9 @@ description: "짝 없는 이미지 변환에서 사이클 일관성 대신 같�
 related: [contrastive-denoising-score-for-text-guided-late, dual-diffusion-implicit-bridges-for-image-to-ima]
 paper:
   authors: "Taesung Park, Alexei A. Efros, Richard Zhang, Jun-Yan Zhu"
+  venue: "ECCV 2020"
+  institutions: ["UC Berkeley", "Adobe"]
+  notable_authors: ["Alexei A. Efros", "Jun-Yan Zhu"]
 ---
 
 이미지 변환(image-to-image translation)의 출력은 목표 도메인의 외형을 갖추면서 입력의 구조를 따라야 한다. 이 논문은 구조 보존을 사이클 일관성(cycle-consistency) 대신 대조 학습(contrastive learning)으로 강제한다. 같은 위치에 있는 입력 패치와 출력 패치 사이의 상호정보량(mutual information)을 최대화하는 방식이다. 이 방식으로 역방향 생성기와 판별기 없이 한 방향만 학습하는 CUT과 FastCUT을 만들고, 같은 손실을 도메인마다 이미지가 한 장뿐인 설정까지 확장한다.

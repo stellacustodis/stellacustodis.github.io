@@ -11,7 +11,8 @@ description: "LLM·사람·도구를 백엔드로 둔 에이전트들이 같은 
 related: [masbench-benchmarking-llm-based-multi-agent-coll, gorilla-large-language-model-connected-with-mass, agentic-rag-survey]
 paper:
   authors: "Qingyun Wu, Gagan Bansal, Jieyu Zhang, Yiran Wu, Beibin Li, Erkang Zhu, Li Jiang, Xiaoyun Zhang, Shaokun Zhang, Jiale Liu, Ahmed Awadallah, Ryen W. White, Doug Burger, Chi Wang"
-  venue: "arXiv preprint (v2), 2023"
+  venue: "COLM 2024"
+  institutions: ["Microsoft Research", "Pennsylvania State University", "University of Washington", "Xidian University"]
   arxiv: "https://arxiv.org/abs/2308.08155"
   code: "https://github.com/microsoft/autogen"
 ---

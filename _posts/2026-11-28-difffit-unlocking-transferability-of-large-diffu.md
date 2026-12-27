@@ -11,7 +11,9 @@ description: "DiffFit은 사전학습된 DiT의 바이어스, 정규화, 클래�
 related: [dit, ldm]
 paper:
   authors: "Enze Xie, Lewei Yao, Han Shi, Zhili Liu, Daquan Zhou, Zhaoqiang Liu, Jiawei Li, Zhenguo Li"
-  venue: "ICCV"
+  venue: "ICCV 2023"
+  presentation: "Oral"
+  institutions: ["Huawei", "National University of Singapore"]
 ---
 
 ## BitFit에서 출발한 DiT의 갱신 범위

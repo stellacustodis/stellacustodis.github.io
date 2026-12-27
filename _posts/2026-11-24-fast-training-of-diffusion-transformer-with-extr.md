@@ -11,6 +11,10 @@ description: "FastDiT-3D는 전경과 배경의 마스킹 비율을 달리해 �
 related: [dit]
 paper:
   authors: "Shentong Mo, Enze Xie, Yue Wu, Junsong Chen, Matthias Nießner, Zhenguo Li"
+  venue: "ECCV 2024"
+  presentation: "Poster"
+  institutions: ["MBZUAI", "Huawei Noah's Ark Lab", "Technical University of Munich"]
+  notable_authors: ["Matthias Nießner"]
 ---
 
 ## 복셀 해상도가 높아질수록 늘어나는 DiT-3D의 패치 수

@@ -9,6 +9,10 @@ categories:
 tags: [paper-review, contrastive-learning, self-supervised-learning, data-augmentation, simclr]
 description: "SimCLR 논문 부록을 따라 기본 증강의 세부 값, 배치 크기별 선형·제곱근 학습률 규칙, 투영 헤드 분석, ImageNet 준지도·전이 평가 프로토콜과 CIFAR-10 추가 실험을 정리한다."
 related: [deep-residual-learning, batch-normalization-accelerating-deep-network-tr, dinov2-learning-robust-visual-features-without-s, masked-autoencoders-are-scalable-vision-learners]
+paper:
+  venue: "ICML 2020"
+  institutions: ["Google Research"]
+  notable_authors: ["Geoffrey E. Hinton", "Mohammad Norouzi"]
 ---
 
 SimCLR은 대조 학습(contrastive learning) 프레임워크다. 같은 이미지에 무작위 증강을 각각 적용해 두 뷰(view)를 만들고, 모든 뷰가 하나의 기반 인코더(base encoder)를 공유한다. 예측에는 패치나 중간층이 아니라 두 증강 뷰의 최종 표현을 쓴다. 기반 인코더 출력 $h$에는 비선형 투영 헤드(projection head) $g$를 적용해 $z = g(h)$를 만들고, 표현으로는 투영 앞의 $h$를 쓴다. 손실은 교차 엔트로피 계열의 NT-Xent로, ℓ2 정규화(normalization)와 온도(temperature) τ로 유사도 점수의 범위를 제한한다. 음성 예제(negative example)는 메모리 뱅크(memory bank) 없이 같은 배치 안에서 뽑는다.

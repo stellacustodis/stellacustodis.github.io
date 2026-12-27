@@ -11,7 +11,10 @@ description: "인과 합성곱과 셀프 어텐션을 교차 배치한 자기회
 related: [image-transformer, variational-lossy-autoencoder]
 paper:
   authors: "Xi Chen, Nikhil Mishra, Mostafa Rohaninejad, Pieter Abbeel"
-  venue: "ICML, 2018"
+  venue: "ICML 2018"
+  presentation: "Oral"
+  institutions: ["Covariant", "UC Berkeley"]
+  notable_authors: ["Pieter Abbeel", "Xi Chen"]
   code: "https://github.com/neocxi/pixelsnail-public"
 ---
 

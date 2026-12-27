@@ -12,6 +12,8 @@ related: [instructpix2pix]
 paper:
   authors: "Thao Nguyen, Yuheng Li, Utkarsh Ojha, Yong Jae Lee"
   venue: "NeurIPS 2023"
+  presentation: "Poster"
+  institutions: ["University of Wisconsin–Madison"]
   url: "https://thaoshibe.github.io/visii/"
 ---
 

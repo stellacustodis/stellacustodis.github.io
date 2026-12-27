@@ -11,7 +11,9 @@ description: "스코어 평가만으로 거부 샘플링을 실행하는 FORS를
 related: [ddpm, score-sde, dpm-solver]
 paper:
   authors: "Fan Chen, Sinho Chewi, Constantinos Daskalakis, Alexander Rakhlin"
-  venue: "arXiv:2602.01338v2 [cs.LG], 27 Apr 2026"
+  venue: "ICML 2026"
+  presentation: "Oral"
+  institutions: ["MIT", "Yale University"]
   arxiv: "https://arxiv.org/abs/2602.01338"
 ---
 

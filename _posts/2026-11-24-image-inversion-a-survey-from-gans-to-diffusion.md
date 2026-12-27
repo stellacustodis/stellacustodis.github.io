@@ -11,6 +11,8 @@ description: "GAN의 잠재 코드 추정과 확산 모델의 초기 노이즈 �
 related: [ddpm, ddim, dit, rectified-flow]
 paper:
   authors: "Yinan Chen, Jiangning Zhang, Yali Bi, Xiaobin Hu, Teng Hu, Zhucun Xue, Ran Yi, Yong Liu, Ying Tai"
+  venue: "arXiv 2025"
+  institutions: ["Zhejiang University", "Tencent", "Southwest University", "Shanghai Jiao Tong University", "Nanjing University"]
   arxiv: "https://arxiv.org/abs/2502.11974v1"
   code: "https://github.com/RyanChenYN/ImageInversion"
 ---

@@ -11,7 +11,8 @@ description: "같은 장면의 흐린 입력과 기존 복원 모델의 결과�
 related: [allweathernet-unified-image-enhancement-for-auto, diffusion-models-for-image-restoration-and-enhan, contrastive-learning-for-unpaired-image-to-image]
 paper:
   authors: "Yu Zheng, Jiahui Zhan, Shengfeng He, Junyu Dong, Yong Du"
-  venue: "CVPR"
+  venue: "CVPR 2023"
+  institutions: ["Ocean University of China", "Singapore Management University"]
   code: "https://github.com/YuZheng9/C2PNet"
 ---
 

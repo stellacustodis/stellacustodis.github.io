@@ -11,7 +11,9 @@ description: "dLLM의 임의 순서 생성이 추론에서 오히려 해가 된�
 related: [ddpm, ddim, skala-transformer-day2]
 paper:
   authors: "Zanlin Ni, Shenzhi Wang, Yang Yue, Tianyu Yu, Weilin Zhao, Yeguo Hua, Tianyi Chen, Jun Song, Cheng Yu, Bo Zheng, Gao Huang"
-  venue: "ICML 2026 (Outstanding Paper)"
+  venue: "ICML 2026"
+  presentation: "Oral"
+  institutions: ["Tsinghua University", "Alibaba Group"]
   url: "https://nzl-thu.github.io/the-flexibility-trap/"
   arxiv: "https://arxiv.org/abs/2601.15165"
   code: "https://github.com/LeapLabTHU/JustGRPO"

@@ -11,7 +11,10 @@ description: "순환과 합성곱 없이 어텐션만으로 인코더-디코더�
 related: [paper-review-transformer, bert-pre-training-of-deep-bidirectional-transfor, image-is-worth-16x16-words-transformers-for-imag, flashattention-fast-and-memory-efficient-exact-a, train-short-test-long-attention-with-linear-bias]
 paper:
   authors: "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin"
-  venue: "NIPS, 2017"
+  venue: "NeurIPS 2017"
+  presentation: "Spotlight"
+  institutions: ["Google Brain", "Google Research", "University of Toronto"]
+  notable_authors: ["Jakob Uszkoreit", "Łukasz Kaiser", "Noam Shazeer"]
   code: "https://github.com/tensorflow/tensor2tensor"
 ---
 

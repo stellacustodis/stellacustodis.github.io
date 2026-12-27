@@ -11,7 +11,9 @@ description: "DiffEditor가 이미지 프롬프트로 세부 묘사를 유지하
 related: [dragondiffusion-enabling-drag-style-manipulation, drag-your-noise, masactrl, pair-diffusion-a-comprehensive-multimodal-object, drag-your-gan-interactive-point-based-manipulati]
 paper:
   authors: "Chong Mou, Xintao Wang, Jiechong Song, Ying Shan, Jian Zhang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Peking University", "Tencent", "Rabbitpre"]
   code: "https://github.com/MC-E/DragonDiffusion"
 ---
 

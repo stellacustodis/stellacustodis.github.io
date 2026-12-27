@@ -11,7 +11,9 @@ description: "AREdit은 Infinity-2B의 초기 스케일을 재사용하고, 목�
 related: [visual-autoregressive-modeling]
 paper:
   authors: "Yufei Wang, Lanqing Guo, Zhihao Li, Jiaxing Huang, Pichao Wang, Bihan Wen, Jian Wang"
-  venue: "arXiv"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Snap Inc.", "Nanyang Technological University", "UT Austin"]
   arxiv: "https://arxiv.org/abs/2503.23897"
   code: "https://github.com/wyf0912/AREdit"
 ---

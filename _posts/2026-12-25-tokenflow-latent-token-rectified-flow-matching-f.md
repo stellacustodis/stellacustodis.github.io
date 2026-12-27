@@ -11,7 +11,8 @@ description: "3D 점구름을 잠재 토큰 집합으로 표현하고 토큰 흐
 related: [pointflow-3d-point-cloud-generation-with-continu, rectified-flow, flow-matching, lion-latent-point-diffusion-models-for-3d-shape]
 paper:
   authors: "Linhao Wang, Dongjin Huang"
-  venue: "arXiv preprint, 2026"
+  venue: "arXiv 2026"
+  institutions: ["Shanghai University"]
   arxiv: "https://arxiv.org/abs/2610.27418"
 ---
 

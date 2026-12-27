@@ -11,7 +11,8 @@ description: "물방울 크기 분포와 미 산란 이론으로 안개 속 라�
 related: [effect-of-fog-particle-size-distribution-on-3d-o, survey-on-lidar-perception-in-adverse-weather-co]
 paper:
   authors: "Yuhang Liu, Yonglin Tian, Boyi Sun, Yiyao Wang, and Fei-Yue Wang"
-  venue: "IEEE Journal of Radio Frequency Identification, Vol. 6, 2022"
+  venue: "IEEE JRFID 2022"
+  institutions: ["Chinese Academy of Sciences", "University of Chinese Academy of Sciences"]
   url: "https://doi.org/10.1109/JRFID.2022.3203733"
 ---
 

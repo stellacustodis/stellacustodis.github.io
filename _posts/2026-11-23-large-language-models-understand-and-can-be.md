@@ -11,7 +11,8 @@ description: "과제 지시 뒤에 감정적 문구를 붙이면 언어 모델�
 related: [chain-of-thought, language-models-are-few-shot-learners]
 paper:
   authors: "Cheng Li, Jindong Wang, Yixuan Zhang, Kaijie Zhu, Wenxin Hou, Jianxun Lian, Fang Luo, Qiang Yang, Xing Xie"
-  venue: "arXiv"
+  venue: "arXiv 2023"
+  institutions: ["Institute of Software, CAS", "Microsoft", "William & Mary", "Beijing Normal University", "The Hong Kong University of Science and Technology"]
   arxiv: "https://arxiv.org/abs/2307.11760v7"
 ---
 

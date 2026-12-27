@@ -11,7 +11,8 @@ description: "추론 LLM의 KV 캐시를 고정 예산 안에서 축출·병합�
 related: [attention-is-all-you-need, flashattention-fast-and-memory-efficient-exact-a]
 paper:
   authors: "Feng Cheng, Cong Guo, Junyao Zhang, Haoxuan Shan, Chiyue Wei, Hong Wang, Hai Li, Yiran Chen"
-  venue: "arXiv preprint (cs.AR), 2026"
+  venue: "MICRO 2026"
+  institutions: ["Duke University", "Intel"]
   arxiv: "https://arxiv.org/abs/2611.29497"
 ---
 

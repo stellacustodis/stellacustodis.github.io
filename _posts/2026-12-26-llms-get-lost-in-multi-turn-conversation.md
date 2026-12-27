@@ -11,7 +11,9 @@ description: "같은 지시문을 여러 턴에 나눠 주면 LLM 15종의 성�
 related: [lost-in-the-middle, toolturns-benchmarking-llm-agents-in-multi-turn, bench-a-benchmark-for-tool-agent-user-interactio]
 paper:
   authors: "Philippe Laban, Hiroaki Hayashi, Yingbo Zhou, Jennifer Neville"
-  venue: "arXiv preprint, 2025"
+  venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["Microsoft Research", "Salesforce Research"]
   arxiv: "https://arxiv.org/abs/2505.06120"
 ---
 

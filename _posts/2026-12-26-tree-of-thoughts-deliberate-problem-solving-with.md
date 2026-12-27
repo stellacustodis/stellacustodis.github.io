@@ -11,7 +11,10 @@ description: "언어 모델이 생각 단위의 후보를 만들고 스스로 �
 related: [chain-of-thought, self-consistency]
 paper:
   authors: "Shunyu Yao, Dian Yu, Jeffrey Zhao, Izhak Shafran, Thomas L. Griffiths, Yuan Cao, Karthik Narasimhan"
-  venue: "NeurIPS, 2023"
+  venue: "NeurIPS 2023"
+  presentation: "Oral"
+  institutions: ["Princeton University", "Google DeepMind"]
+  notable_authors: ["Thomas L. Griffiths", "Karthik Narasimhan"]
   code: "https://github.com/princeton-nlp/tree-of-thought-llm"
 ---
 

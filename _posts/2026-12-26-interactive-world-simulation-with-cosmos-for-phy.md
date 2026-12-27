@@ -11,7 +11,8 @@ description: "Cosmos 3를 행동과 장면 제어에 따라 관측을 이어 생
 related: [self-forcing-bridging-the-train-test-gap-in-auto, improved-distribution-matching-distillation-for, from-slow-bidirectional-to-fast-autoregressive-v, diffusion-forcing-next-token-prediction-meets-fu, rectified-flow]
 paper:
   authors: "NVIDIA"
-  venue: "NVIDIA Technical Report, 2026"
+  venue: "NVIDIA Technical Report 2026"
+  institutions: ["NVIDIA"]
   url: "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation"
   code: "https://github.com/nvidia/cosmos"
 ---

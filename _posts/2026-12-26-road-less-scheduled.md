@@ -12,6 +12,8 @@ related: [pretraining-data-scale-reverses-the-muon-adamw-f, analyzing-and-improv
 paper:
   authors: "Aaron Defazio, Xingyu (Alice) Yang, Harsh Mehta, Konstantin Mishchenko, Ahmed Khaled, Ashok Cutkosky"
   venue: "NeurIPS 2024"
+  presentation: "Oral"
+  institutions: ["Meta AI", "Google Research", "Samsung AI Center", "Princeton University", "Boston University"]
   code: "https://github.com/facebookresearch/schedule_free"
 ---
 

@@ -11,7 +11,8 @@ description: "비전 트랜스포머용 상대 위치 인코딩 iRPE의 bias·co
 related: [rotary-position-embedding-for-vision-transformer, paper-review-transformer]
 paper:
   authors: "Kan Wu, Houwen Peng, Minghao Chen, Jianlong Fu, Hongyang Chao"
-  venue: "ICCV"
+  venue: "ICCV 2021"
+  institutions: ["Sun Yat-sen University", "Microsoft Research Asia"]
   code: "https://github.com/microsoft/Cream/tree/main/iRPE"
 ---
 

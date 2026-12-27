@@ -11,7 +11,8 @@ description: "GenAug는 실제 로봇 시연의 행동 레이블을 재사용하
 related: [cacti-a-framework-for-scalable-multi-task-multi, dall-e-bot-introducing-web-scale-diffusion-model, affordances-from-human-videos-as-a-versatile-rep, foundation-models-in-robotics-applications-chall]
 paper:
   authors: "Zoey Chen, Sho Kiami, Abhishek Gupta, Vikash Kumar"
-  venue: "Robotics: Science and Systems 2023"
+  venue: "RSS 2023"
+  institutions: ["University of Washington", "Meta AI"]
   url: "https://genaug.github.io"
 ---
 

@@ -13,7 +13,8 @@ paper:
   url: "http://arxiv.org/abs/2605.23993"
   doi: "10.48550/arXiv.2605.23993"
   authors: "Siqiao Huang, Partha Kaushik, Michael Chen, Hengkai Pan, Kaiwen Geng, Omar Chehab, Fernando Moreno-Pino, Max Simchowitz"
-  venue: "arXiv"
+  venue: "arXiv 2026"
+  institutions: ["Tsinghua University", "Carnegie Mellon University", "University of Bristol", "University of Oxford", "Amazon FAR"]
   arxiv: "https://arxiv.org/abs/2605.23993v2"
   code: "https://github.com/simchowitzlabpublic/nano-world-model"
 ---

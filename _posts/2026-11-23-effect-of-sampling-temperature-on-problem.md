@@ -13,7 +13,8 @@ paper:
   url: "https://aclanthology.org/2024.findings-emnlp.432/"
   doi: "10.18653/v1/2024.findings-emnlp.432"
   authors: "Matthew Renze, Erhan Guven"
-  venue: "Findings of the Association for Computational Linguistics: EMNLP 2024"
+  venue: "Findings of EMNLP 2024"
+  institutions: ["Johns Hopkins University"]
   code: "https://github.com/matthewrenze/jhu-llm-temperature"
 ---
 

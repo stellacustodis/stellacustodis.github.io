@@ -11,7 +11,10 @@ description: "층 정규화가 극단 활성값을 압축하는 모습에서 출
 related: [paper-review-transformer, dit]
 paper:
   authors: "Jiachen Zhu, Xinlei Chen, Kaiming He, Yann LeCun, Zhuang Liu"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["Meta AI", "New York University", "MIT", "Princeton University"]
+  notable_authors: ["Yann LeCun", "Kaiming He"]
 ---
 
 ## 토큰별 직선이 겹쳐 만든 S자 곡선

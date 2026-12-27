@@ -11,7 +11,9 @@ description: "사전학습 비디오 생성 모델(OpenSora)을 잠재 행동 �
 related: [neural-discrete-representation-learning, dit, rectified-flow, stable-video-diffusion-scaling-latent-video-diff]
 paper:
   authors: "Yucen Wang, Fengming Zhang, De-Chuan Zhan, Li Zhao, Kaixin Wang, Jiang Bian"
-  venue: "ICML (PMLR 306), 2026"
+  venue: "ICML 2026"
+  presentation: "Poster"
+  institutions: ["Microsoft Research", "Nanjing University", "Microsoft Research Asia"]
 ---
 
 사전학습 비디오 생성 모델을 잠재 행동(latent action)으로 조종하는 월드 모델(world model)로 바꾸는 주된 방식은 2단계 구조다. 먼저 잠재 행동 모델(latent action model, LAM)을 학습해 고정하고, 그 라벨로 월드 모델을 따로 미세조정한다. CoLA-World는 LAM의 순동역학 모델 자리에 사전학습된 OpenSora를 넣어 두 모델을 끝단 간(end-to-end)으로 함께 학습한다. 처음부터 학습하는 LAM을 사전학습 OpenSora와 바로 묶으면 코드북이 붕괴하는데, CoLA-World는 월드 모델을 고정한 웜업(warm-up) 단계를 두어 이 붕괴를 피한다. 2단계 방식과의 비교에서 선형 프로빙은 양쪽 모두 30K 스텝 학습한 LAM을 맞대고, 잠재 행동 조건 영상 예측은 두 방식에 같은 60K 스텝을 준 비교가 중심이다. 실제 행동 어댑터를 거친 영상 예측과 VP² 시각 계획은 CoLA-World의 38K 스텝 체크포인트를 2단계의 60K 스텝 체크포인트와 맞댄다.

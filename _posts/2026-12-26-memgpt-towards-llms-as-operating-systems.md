@@ -11,7 +11,9 @@ description: "고정된 문맥 창과 외부 저장소 사이의 정보 이동�
 related: [lost-in-the-middle, generative-agents-interactive-simulacra-of-human]
 paper:
   authors: "Charles Packer, Sarah Wooders, Kevin Lin, Vivian Fang, Shishir G. Patil, Ion Stoica, Joseph E. Gonzalez"
-  venue: "arXiv:2310.08560v2, 2024"
+  venue: "arXiv 2023"
+  institutions: ["UC Berkeley"]
+  notable_authors: ["Ion Stoica"]
   arxiv: "https://arxiv.org/abs/2310.08560"
   code: "https://research.memgpt.ai"
 ---

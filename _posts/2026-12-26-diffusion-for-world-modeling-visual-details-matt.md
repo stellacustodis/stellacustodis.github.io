@@ -11,7 +11,9 @@ description: "DIAMOND는 이산 토큰 대신 이미지 공간에서 다음 프�
 related: [edm, ddpm, score-sde, mastering-diverse-control-tasks-through-world-mo]
 paper:
   authors: "Eloi Alonso, Adam Jelley, Vincent Micheli, Anssi Kanervisto, Amos Storkey, Tim Pearce, François Fleuret"
-  venue: "NeurIPS, 2024"
+  venue: "NeurIPS 2024"
+  presentation: "Spotlight"
+  institutions: ["University of Geneva", "University of Edinburgh", "Microsoft Research"]
   url: "https://diamond-wm.github.io"
   code: "https://github.com/eloialonso/diamond"
 ---

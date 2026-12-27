@@ -11,7 +11,9 @@ description: "PixelRNN이 이미지 분포를 RGB 채널 단위 조건부 곱으
 related: [conditional-image-generation-with-pixelcnn-decod, pixelcnn-improving-the-pixelcnn-with-discretized, pixelsnail-an-improved-autoregressive-generative, image-transformer, autoregressive-models-in-vision-a-survey]
 paper:
   authors: "Aäron van den Oord, Nal Kalchbrenner, Koray Kavukcuoglu"
-  venue: "ICML, 2016"
+  venue: "ICML 2016"
+  institutions: ["Google DeepMind"]
+  notable_authors: ["Koray Kavukcuoglu", "Aaron van den Oord", "Nal Kalchbrenner"]
 ---
 
 PixelRNN은 자연 이미지의 결합분포를 조건부 분포의 곱으로 분해한다. 분해 단위는 픽셀 하나의 색 채널 하나다. 각 조건부는 256개 값에 대한 소프트맥스(softmax)로 모델링하므로, 로그우도를 정확히 계산할 수 있는 자기회귀(autoregressive) 생성 모델이 된다. 구성 요소는 세 가지다. 첫째, 2차원 LSTM 상태를 행 단위(Row LSTM) 또는 대각선 단위(Diagonal BiLSTM)로 한 번에 계산하는 두 종류의 층이다. 둘째, RGB 채널 간 조건부 순서를 가중치 마스크로 강제하는 마스크 합성곱(masked convolution)이다. 셋째, LSTM을 12층까지 쌓게 한 잔차 연결(residual connection)이다. 논문은 같은 부품에서 순환을 뺀 PixelCNN도 함께 제안한다. Diagonal BiLSTM은 CIFAR-10 테스트 세트에서 3.00 bits/dim, 이진 MNIST에서 79.20 nats(7층, $h=16$)를 기록했다. 32×32·64×64 ImageNet의 로그우도 기준값도 함께 제시된다.

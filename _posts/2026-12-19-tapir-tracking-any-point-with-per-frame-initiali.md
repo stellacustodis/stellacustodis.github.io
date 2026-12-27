@@ -11,7 +11,10 @@ description: "TAPIR는 프레임별 전역 매칭으로 잡은 초기 궤적을 
 related: [drag-your-gan-interactive-point-based-manipulati, generative-image-dynamics, is-space-time-attention-all-you-need-for-video-u]
 paper:
   authors: "Carl Doersch, Yi Yang, Mel Vecerik, Dilara Gokay, Ankush Gupta, Yusuf Aytar, Joao Carreira, Andrew Zisserman"
-  venue: "ICCV"
+  venue: "ICCV 2023"
+  presentation: "Poster"
+  institutions: ["Google DeepMind", "University College London", "University of Oxford"]
+  notable_authors: ["Andrew Zisserman"]
   url: "https://deepmind-tapir.github.io"
   code: "https://www.github.com/deepmind/tapnet"
 ---

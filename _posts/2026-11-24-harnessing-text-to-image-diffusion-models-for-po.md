@@ -11,7 +11,9 @@ description: "PointSD는 포인트 클라우드로 Stable Diffusion에 조건을
 related: [ldm, ddpm]
 paper:
   authors: "Yiyang Chen, Shanshan Zhao, Lunhao Duan, Changxing Ding, Dacheng Tao"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["South China University of Technology", "Alibaba International Digital Commerce Group", "Pazhou Lab", "Nanyang Technological University"]
   code: "https://github.com/wdttt/PointSD"
 ---
 

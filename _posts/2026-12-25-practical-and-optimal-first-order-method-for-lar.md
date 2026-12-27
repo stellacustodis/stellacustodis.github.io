@@ -10,7 +10,8 @@ tags: [paper-review, convex-optimization, quadratic-programming, primal-dual, gp
 description: "행렬 인수분해 없이 볼록 QP를 푸는 rAPDHG의 재시작·가속 구조와 선형 수렴 증명을 따라가고, Julia 솔버 PDQP.jl의 벤치마크 결과를 문제 크기와 정밀도별로 정리한다."
 paper:
   authors: "Haihao Lu, Jinwen Yang"
-  venue: "arXiv:2311.07710v4 [math.OC], 14 Jul 2025"
+  venue: "Mathematical Programming 2026"
+  institutions: ["MIT", "University of Chicago"]
   arxiv: "https://arxiv.org/abs/2311.07710"
   code: "https://github.com/jinwen-yang/PDQP.jl"
 ---

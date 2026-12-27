@@ -12,6 +12,8 @@ related: [dit, ddpm, ddim, u-vit, pixart-alpha]
 paper:
   authors: "Wangbo Zhao, Yizeng Han, Jiasheng Tang, Kai Wang, Yibing Song, Gao Huang, Fan Wang, Yang You"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["National University of Singapore", "Alibaba DAMO Academy", "Tsinghua University"]
   code: "https://github.com/NUS-HPC-AI-Lab/Dynamic-Diffusion-Transformer"
 ---
 

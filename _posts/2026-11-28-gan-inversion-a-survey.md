@@ -11,6 +11,9 @@ description: "GAN 역변환이 실제 이미지를 사전학습된 생성기의 
 related: [image-inversion-a-survey-from-gans-to-diffusion, diffusion-driven-gan-inversion-for-multi-modal-f]
 paper:
   authors: "Weihao Xia, Yulun Zhang, Yujiu Yang, Jing-Hao Xue, Bolei Zhou, Ming-Hsuan Yang"
+  venue: "IEEE TPAMI 2023"
+  institutions: ["Tsinghua University", "ETH Zurich", "University College London", "UCLA", "UC Merced"]
+  notable_authors: ["Ming-Hsuan Yang", "Bolei Zhou"]
   arxiv: "https://arxiv.org/abs/2101.05278v5"
 ---
 

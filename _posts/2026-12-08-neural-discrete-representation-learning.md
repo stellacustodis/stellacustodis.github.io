@@ -11,7 +11,10 @@ description: "VQ-VAE는 인코더 출력을 코드북의 최근접 임베딩으�
 related: [auto-encoding-variational-bayes, variational-lossy-autoencoder, vqgan, rq-vae]
 paper:
   authors: "Aaron van den Oord, Oriol Vinyals, Koray Kavukcuoglu"
-  venue: "NIPS, 2017"
+  venue: "NeurIPS 2017"
+  presentation: "Poster"
+  institutions: ["Google DeepMind"]
+  notable_authors: ["Oriol Vinyals", "Koray Kavukcuoglu", "Aaron van den Oord"]
 ---
 
 VQ-VAE(Vector Quantised-Variational AutoEncoder)는 인코더 출력을 학습 가능한 임베딩 테이블에서 가장 가까운 벡터로 바꾼다. 이 방식으로 이산 잠재변수를 다루는 VAE다. 이 글에서는 이 임베딩 테이블을 코드북이라 부른다. 기존 VAE와 다른 점은 두 가지다. 인코더가 연속 코드 대신 이산 코드를 내고, 사전분포(prior)를 고정하지 않고 학습한다. VQ-VAE 학습 중에는 사전분포를 균등분포로 둔다. 학습이 끝나면 이산 코드 위에 PixelCNN·WaveNet 같은 자기회귀(autoregressive) 사전분포를 따로 맞추고, 이 사전분포로 이미지·영상·음성을 생성한다.

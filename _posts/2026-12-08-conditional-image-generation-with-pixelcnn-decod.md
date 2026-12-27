@@ -11,7 +11,10 @@ description: "PixelCNN에 tanh·sigmoid 게이트와 수직·수평 두 합성�
 related: [pixelsnail-an-improved-autoregressive-generative, neural-discrete-representation-learning, variational-lossy-autoencoder, autoregressive-models-in-vision-a-survey]
 paper:
   authors: "Aäron van den Oord, Nal Kalchbrenner, Oriol Vinyals, Lasse Espeholt, Alex Graves, Koray Kavukcuoglu"
-  venue: "NIPS, 2016"
+  venue: "NeurIPS 2016"
+  presentation: "Poster"
+  institutions: ["Google DeepMind"]
+  notable_authors: ["Oriol Vinyals", "Koray Kavukcuoglu", "Alex Graves", "Aaron van den Oord", "Nal Kalchbrenner"]
 ---
 
 PixelCNN은 자기회귀(autoregressive) 밀도 모델이다. 이미지를 픽셀 단위 조건부 분포의 곱으로 분해하고, 각 조건부 분포를 마스크드 합성곱(masked convolution)으로 계산한다. 이 논문은 PixelCNN에 tanh·sigmoid 게이트와 수직·수평 두 합성곱 스택을 더한 Gated PixelCNN을 제안한다. 저자들은 이 모델이 CIFAR와 ImageNet에서 PixelRNN 수준의 로그우도를 절반이 안 되는 학습 시간으로 달성했다고 보고한다. Gated PixelCNN의 모든 층에 조건 벡터 $\mathbf{h}$의 항을 더한 것이 Conditional PixelCNN이며, 논문은 이 모델로 클래스 레이블, 얼굴 임베딩, 오토인코더 병목을 조건으로 이미지를 생성한다. 논문이 드는 장점은 생성적 적대 신경망(GAN)과 달리 명시적인 확률밀도를 내놓는다는 점이다. 그래서 압축이나 확률적 계획·탐색 같은 분야에 적용하기 쉽다는 것이다.

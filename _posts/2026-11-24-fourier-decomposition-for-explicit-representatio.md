@@ -11,7 +11,8 @@ description: "색상 포인트 클라우드를 RGB와 점유 채널을 가진 �
 related: [tfdm-time-variant-frequency-based-point-cloud-di, point-voxel-cnn-for-efficient-3d-deep-learning, pointnet-deep-learning-on-point-sets-for-3d-clas, learning-for-3d-point-clouds-a-survey]
 paper:
   authors: "Donghyun Kim, Hyunah Ko, Chanyoung Kim, Seong Jae Hwang"
-  venue: "arXiv"
+  venue: "arXiv 2025"
+  institutions: ["Yonsei University"]
   arxiv: "https://arxiv.org/abs/2503.10055v1"
 ---
 

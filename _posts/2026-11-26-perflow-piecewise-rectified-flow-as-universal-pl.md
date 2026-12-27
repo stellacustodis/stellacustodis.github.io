@@ -11,7 +11,9 @@ description: "PeRFlow는 확산 모델의 생성 경로를 시간 구간별로 �
 related: [rectified-flow, ddim, dpm-solver, flow-matching]
 paper:
   authors: "Hanshu Yan, Xingchao Liu, Jiachun Pan, Jun Hao Liew, Qiang Liu, Jiashi Feng"
-  venue: "38th Conference on Neural Information Processing Systems (NeurIPS 2024)"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["ByteDance", "UT Austin", "National University of Singapore"]
   code: "https://github.com/magic-research/piecewise-rectified-flow"
 ---
 

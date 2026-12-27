@@ -11,7 +11,9 @@ description: "BERT 이중 인코더를 질문–문단 쌍으로만 미세조정
 related: [bert-pre-training-of-deep-bidirectional-transfor, rag-survey, comprehensive-survey-vector-database]
 paper:
   authors: "Vladimir Karpukhin, Barlas Oğuz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen, Wen-tau Yih"
-  venue: "EMNLP, 2020"
+  venue: "EMNLP 2020"
+  institutions: ["Facebook AI", "University of Washington", "Princeton University"]
+  notable_authors: ["Danqi Chen", "Wen-tau Yih"]
   code: "https://github.com/facebookresearch/DPR"
 ---
 

@@ -11,7 +11,10 @@ description: "연속 시간 확산 모델의 VLB를 SNR 적분으로 재표현�
 related: [ddpm, score-sde, improved-ddpm, auto-encoding-variational-bayes, understanding-diffusion-models-a-unified-perspec]
 paper:
   authors: "Diederik Kingma, Tim Salimans, Ben Poole, Jonathan Ho"
-  venue: "Advances in Neural Information Processing Systems"
+  venue: "NeurIPS 2021"
+  presentation: "Poster"
+  institutions: ["Google Research"]
+  notable_authors: ["Diederik P. Kingma", "Tim Salimans"]
   url: "https://proceedings.neurips.cc/paper/2021/hash/b578f2a52a0229873fefc2a4b06377fa-Abstract.html"
 ---
 

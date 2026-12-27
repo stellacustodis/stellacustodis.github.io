@@ -11,7 +11,9 @@ description: "GAGA는 가까운 관측점의 거리를 보존하도록 인코더
 related: [flow-matching]
 paper:
   authors: "Xingzhi Sun, Danqi Liao, Kincaid MacDonald, Yanlei Zhang, Guillaume Huguet, Guy Wolf, Ian Adelstein, Tim G. J. Rudner, Smita Krishnaswamy"
-  venue: "AISTATS 2025, PMLR Volume 258"
+  venue: "AISTATS 2025"
+  presentation: "Poster"
+  institutions: ["Yale University", "Mila", "Université de Montréal"]
 ---
 
 ## 표본 밀도와 매니폴드 위의 경로

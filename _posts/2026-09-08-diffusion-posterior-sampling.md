@@ -13,6 +13,8 @@ paper:
   zotero_key: "GHMIABNB"
   authors: "Hyungjin Chung*1,2, Jeongsol Kim*1, Michael T. Mccann2, Marc L. Klasky2, Jong Chul Ye1 (* Joint first authors)"
   venue: "ICLR 2023"
+  presentation: "Spotlight"
+  institutions: ["KAIST", "Los Alamos National Laboratory"]
   arxiv: "https://arxiv.org/abs/2209.14687"
   code: "https://github.com/DPS2022/diffusion-posterior-sampling"
 ---

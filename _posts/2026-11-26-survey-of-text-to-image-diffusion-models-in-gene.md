@@ -11,7 +11,8 @@ description: "텍스트-이미지 확산 모델의 잡음 제거와 가이던스
 related: [ddpm]
 paper:
   authors: "Siddharth Kandwal, Vibha Nehra"
-  venue: "2024 14th International Conference on Cloud Computing, Data Science & Engineering (Confluence)"
+  venue: "Confluence 2024"
+  institutions: ["Amity University Uttar Pradesh"]
   url: "https://doi.org/10.1109/CONFLUENCE60223.2024.10463372"
 ---
 

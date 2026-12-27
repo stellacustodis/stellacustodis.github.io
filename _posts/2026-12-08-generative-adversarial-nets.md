@@ -11,6 +11,10 @@ description: "생성자와 판별자의 미니맥스 게임으로 생성 모델�
 related: [nips-2016-tutorial-generative-adversarial-networ, auto-encoding-variational-bayes, unrolled-generative-adversarial-networks, large-scale-gan-training-for-high-fidelity-natur]
 paper:
   authors: "Ian J. Goodfellow, Jean Pouget-Abadie, Mehdi Mirza, Bing Xu, David Warde-Farley, Sherjil Ozair, Aaron Courville, Yoshua Bengio"
+  venue: "NeurIPS 2014"
+  presentation: "Poster"
+  institutions: ["Université de Montréal"]
+  notable_authors: ["Ian J. Goodfellow", "Yoshua Bengio"]
   code: "http://www.github.com/goodfeli/adversarial"
 ---
 

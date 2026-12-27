@@ -11,7 +11,9 @@ description: "확산 SDE 샘플러가 주입하는 잡음을 아직 형성되지
 related: [score-sde, back-to-basics-let-denoising-generative-models-d, edm, boosting-diffusion-models-with-moving-average-sa]
 paper:
   authors: "Hadar Davidson, Noam Issachar, Sagie Benaim"
-  venue: "arXiv preprint, 2026"
+  venue: "NeurIPS 2026"
+  presentation: "Oral"
+  institutions: ["The Hebrew University of Jerusalem"]
   url: "https://hadardavidson.github.io/CNS/"
   arxiv: "https://arxiv.org/abs/2605.30332"
 ---

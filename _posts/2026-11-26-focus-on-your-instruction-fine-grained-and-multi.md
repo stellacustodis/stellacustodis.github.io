@@ -11,7 +11,9 @@ description: "FoI는 InstructPix2Pix의 첫 디노이징 단계에서 하위 지
 related: [instructpix2pix, diffedit]
 paper:
   authors: "Qin Guo, Tianwei Lin"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Peking University", "Horizon Robotics"]
   code: "https://github.com/guoqincode/Focus-on-Your-Instruction"
 ---
 

@@ -11,7 +11,9 @@ description: "GODIVA는 프레임별로 양자화한 영상 토큰을 자연어 
 related: [cogvideo-large-scale-pretraining-for-text-to-vid, magvit-masked-generative-video-transformer]
 paper:
   authors: "Chenfei Wu, Lun Huang, Qianxi Zhang, Binyang Li, Lei Ji, Fan Yang, Guillermo Sapiro, Nan Duan"
-  venue: "Preprint. Under review."
+  venue: "arXiv 2021"
+  institutions: ["Microsoft Research Asia", "Duke University"]
+  notable_authors: ["Guillermo Sapiro"]
   arxiv: "https://arxiv.org/abs/2104.14806v1"
 ---
 

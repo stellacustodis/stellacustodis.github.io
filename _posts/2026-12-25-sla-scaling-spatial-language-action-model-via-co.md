@@ -11,7 +11,8 @@ description: "π0.5에서 출발해 VLA의 중간 시각 토큰을 동결된 Omn
 related: [pi-0-7-a-steerable-generalist-robotic-foundation, lap-language-action-pre-training-enables-zero-sh, rdt-1b-a-diffusion-foundation-model-for-bimanual, repa, vision-transformers-for-dense-prediction]
 paper:
   authors: "Fuhao Li, Wenxuan Song, Qizhou Huang, Ziyang Zhou, Jingbo Wang, Junwu E, Pengwei Wang, Yan Wang, Shunbo Zhou, Haoang Li"
-  venue: "arXiv:2611.08373v1 [cs.RO], 2026"
+  venue: "arXiv 2026"
+  institutions: ["The Hong Kong University of Science and Technology (Guangzhou)", "OLA Dimensions", "BAAI", "Tsinghua University"]
   arxiv: "https://arxiv.org/abs/2611.08373"
 ---
 

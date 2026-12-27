@@ -11,7 +11,10 @@ description: "PixelCNN의 256-way softmax를 이산화 로지스틱 혼합 우�
 related: [pixelsnail-an-improved-autoregressive-generative, density-estimation-using-real-nvp, auto-encoding-variational-bayes]
 paper:
   authors: "Tim Salimans, Andrej Karpathy, Xi Chen, Diederik P. Kingma"
-  venue: "ICLR, 2017"
+  venue: "ICLR 2017"
+  presentation: "Poster"
+  institutions: ["OpenAI"]
+  notable_authors: ["Diederik P. Kingma", "Xi Chen", "Tim Salimans"]
   code: "https://github.com/openai/pixel-cnn"
 ---
 

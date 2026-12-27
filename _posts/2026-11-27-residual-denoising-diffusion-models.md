@@ -11,7 +11,9 @@ description: "RDDM은 목표 영상에서 열화 입력으로 향하는 잔차�
 related: [ddpm, ddim]
 paper:
   authors: "Jiawei Liu, Qiang Wang, Huijie Fan, Yinong Wang, Yandong Tang, Liangqiong Qu"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Chinese Academy of Sciences", "University of Chinese Academy of Sciences", "Shenyang University", "The University of Hong Kong"]
   code: "https://github.com/nachifur/RDDM"
 ---
 

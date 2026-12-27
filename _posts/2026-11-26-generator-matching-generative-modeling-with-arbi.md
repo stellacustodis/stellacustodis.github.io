@@ -12,6 +12,9 @@ related: [flow-matching, discrete-flow-matching]
 paper:
   authors: "Peter Holderrieth, Marton Havasi, Jason Yim, Neta Shaul, Itai Gat, Tommi Jaakkola, Brian Karrer, Ricky T. Q. Chen, Yaron Lipman"
   venue: "ICLR 2025"
+  presentation: "Oral"
+  institutions: ["MIT", "Meta AI", "Weizmann Institute of Science"]
+  notable_authors: ["Tommi Jaakkola"]
 ---
 
 ## 같은 확률 경로를 만드는 여러 전이 규칙

@@ -12,6 +12,8 @@ related: [dit, u-vit, dpm-solver]
 paper:
   authors: "Xinyin Ma, Gongfan Fang, Michael Bi Mi, Xinchao Wang"
   venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["National University of Singapore", "Huawei"]
   code: "https://github.com/horseee/learning-to-cache"
 ---
 

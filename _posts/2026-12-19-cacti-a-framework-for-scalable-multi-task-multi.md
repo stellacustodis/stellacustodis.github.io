@@ -11,7 +11,8 @@ description: "소량의 로봇 시연을 수집·증강·시각 임베딩 압축
 related: [ldm, genaug-retargeting-behaviors-to-unseen-situation]
 paper:
   authors: "Anonymous Author(s)"
-  venue: "Submitted to CoRL 2022 (6th Conference on Robot Learning)"
+  venue: "arXiv 2022"
+  institutions: ["Columbia University", "Meta AI", "Carnegie Mellon University"]
 ---
 
 CACTI는 주방 환경의 로봇 조작에서 하나의 시각 정책이 여러 과제와 여러 장면 배치를 다루도록 학습 과정을 네 단계로 나눈 프레임워크다. 네 단계는 수집(Collect), 증강(Augment), 압축(Compress), 학습(TraIn)이다. 전문가 시연은 적게 모으고, 재생한 궤적 위에서 장면의 외형과 배치를 바꿔 데이터를 늘린 뒤, 이미지를 저차원 시각 임베딩으로 바꿔 입력으로 받는 단일 목표 조건 정책을 행동 복제(behavior cloning)로 학습한다. 시뮬레이션 주방에서는 18개 과제와 과제당 최대 50개 레이아웃으로, 실제 Franka 로봇에서는 5개 과제로 이 구성을 실험한다. 실로봇 증강에는 Stable Diffusion 기반 인페인팅(inpainting)을 쓴다. 이 글은 CoRL 2022에 심사용으로 제출된 익명 버전을 기준으로 한다.

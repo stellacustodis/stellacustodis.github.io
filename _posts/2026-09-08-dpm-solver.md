@@ -12,7 +12,9 @@ related: [ddim, score-sde, edm, accelerating-diffusion-sampling-with-optimized-t
 paper:
   zotero_key: "G9D4WMD2"
   authors: "Cheng Lu, Yuhao Zhou, Fan Bao, Jianfei Chen, Chongxuan Li, Jun Zhu"
-  venue: "NeurIPS 2022 (36th Conference on Neural Information Processing Systems)"
+  venue: "NeurIPS 2022"
+  presentation: "Spotlight"
+  institutions: ["Tsinghua University", "Renmin University of China"]
   code: "https://github.com/LuChengTHU/dpm-solver"
 ---
 

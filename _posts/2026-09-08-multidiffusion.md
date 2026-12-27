@@ -13,6 +13,8 @@ paper:
   zotero_key: "RSRP6RMA"
   authors: "Omer Bar-Tal, Lior Yariv, Yaron Lipman, Tali Dekel"
   venue: "ICML 2023"
+  presentation: "Poster"
+  institutions: ["Weizmann Institute of Science", "Meta AI"]
   url: "https://multidiffusion.github.io"
 ---
 

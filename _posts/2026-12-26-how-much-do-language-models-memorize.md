@@ -11,7 +11,9 @@ description: "언어모델의 기억을 비의도적 기억과 일반화로 나�
 related: [scaling-laws-for-neural-language-models, primer-on-information-theory-with-applications-t]
 paper:
   authors: "John X. Morris, Chawin Sitawarin, Chuan Guo, Narine Kokhlikyan, G. Edward Suh, Alexander M. Rush, Kamalika Chaudhuri, Saeed Mahloujifar"
-  venue: "arXiv preprint (v3), 2025"
+  venue: "ICML 2026"
+  presentation: "Oral"
+  institutions: ["Meta", "Google DeepMind", "Cornell University", "NVIDIA"]
   arxiv: "https://arxiv.org/abs/2505.24832"
 ---
 

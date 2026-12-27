@@ -11,7 +11,10 @@ description: "DPM 검출 박스와 50만 장 방해 집합을 담은 사람 재�
 related: [benchmarks-for-corruption-invariant-person-re-id, unsupervised-pre-training-for-person-re-identifi]
 paper:
   authors: "Liang Zheng, Liyue Shen, Lu Tian, Shengjin Wang, Jingdong Wang, Qi Tian"
-  venue: "ICCV"
+  venue: "ICCV 2015"
+  presentation: "Poster"
+  institutions: ["Tsinghua University", "University of Texas at San Antonio", "Microsoft Research"]
+  notable_authors: ["Qi Tian"]
   code: "http://www.liangzheng.com.cn"
 ---
 

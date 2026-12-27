@@ -11,7 +11,9 @@ description: "NUWA-Infinity는 앞선 패치의 은닉 상태를 문맥으로 �
 related: [vqgan, maskgit-masked-generative-image-transformer]
 paper:
   authors: "Jian Liang, Chenfei Wu, Xiaowei Hu, Zhe Gan, Jianfeng Wang, Lijuan Wang, Zicheng Liu, Yuejian Fang, Nan Duan"
-  venue: "36th Conference on Neural Information Processing Systems (NeurIPS 2022)"
+  venue: "NeurIPS 2022"
+  presentation: "Poster"
+  institutions: ["Peking University", "Microsoft Research Asia", "Microsoft Azure AI"]
   url: "https://nuwa-infinity.microsoft.com"
 ---
 

@@ -11,7 +11,9 @@ description: "LEDITS++는 추가 학습이나 입력별 최적화 없이 2차 �
 related: [edit-friendly-ddpm-noise-space-inversion-and-man, null-text-inversion, cfg, prompt-to-prompt-image-editing-with-cross-attent, lomoe-localized-multi-object-editing-via-multi-d]
 paper:
   authors: "Manuel Brack*†, Felix Friedrich*, Katharina Kornmeier*, Linoy Tsaban, Patrick Schramowski, Kristian Kersting, Apolinário Passos"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["TU Darmstadt", "DFKI", "hessian.AI", "Hugging Face"]
   code: "https://huggingface.co/spaces/leditsplusplus/project"
 ---
 

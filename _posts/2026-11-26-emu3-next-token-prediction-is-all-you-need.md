@@ -11,7 +11,8 @@ description: "Emu3는 텍스트, 이미지, 영상을 이산 토큰 시퀀스로
 related: [chameleon-mixed-modal-early-fusion-foundation-mo, vqgan]
 paper:
   authors: "Emu3 Team, BAAI"
-  venue: "arXiv"
+  venue: "arXiv 2024"
+  institutions: ["BAAI"]
   url: "https://emu.baai.ac.cn"
   arxiv: "https://arxiv.org/abs/2409.18869v1"
 ---

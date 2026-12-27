@@ -11,7 +11,10 @@ description: "PointFlow는 점 구름을 형태의 분포와 형태 위 점의 �
 related: [neural-ordinary-differential-equations, variational-lossy-autoencoder, auto-encoding-variational-bayes, pointgrow-autoregressively-learned-point-cloud-g]
 paper:
   authors: "Guandao Yang, Xun Huang, Zekun Hao, Ming-Yu Liu, Serge Belongie, Bharath Hariharan"
-  venue: "ICCV"
+  venue: "ICCV 2019"
+  presentation: "Oral"
+  institutions: ["Cornell University", "Cornell Tech", "NVIDIA"]
+  notable_authors: ["Serge Belongie"]
   url: "https://www.guandaoyang.com/PointFlow/"
   code: "https://github.com/stevenygd/PointFlow"
 ---

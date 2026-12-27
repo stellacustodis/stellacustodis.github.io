@@ -11,7 +11,9 @@ description: "LLM에 메모리 스트림, 성찰, 계획을 결합해 가상 마
 related: [chain-of-thought, language-models-are-few-shot-learners, autogen-enabling-next-gen-llm-applications-via-m]
 paper:
   authors: "Joon Sung Park, Joseph C. O'Brien, Carrie J. Cai, Meredith Ringel Morris, Percy Liang, Michael S. Bernstein"
-  venue: "The 36th Annual ACM Symposium on User Interface Software and Technology (UIST '23), 2023"
+  venue: "UIST 2023"
+  institutions: ["Stanford University", "Google Research", "Google DeepMind"]
+  notable_authors: ["Percy Liang", "Michael S. Bernstein"]
   url: "https://doi.org/10.1145/3586183.3606763"
   arxiv: "https://arxiv.org/abs/2304.03442"
   code: "https://github.com/joonspk-research/generative_agents"

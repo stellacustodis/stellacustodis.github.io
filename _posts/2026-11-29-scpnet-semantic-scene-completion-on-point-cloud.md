@@ -11,7 +11,9 @@ description: "SCPNet은 단일 라이다 프레임에서 복셀 격자의 해상
 related: [soap-vision-centric-3d-semantic-scene-completion]
 paper:
   authors: "Zhaoyang Xia, Youquan Liu, Xin Li, Xinge Zhu, Yuexin Ma, Yikang Li, Yuenan Hou, and Yu Qiao"
-  venue: "CVPR"
+  venue: "CVPR 2023"
+  presentation: "Highlight"
+  institutions: ["Shanghai AI Laboratory", "East China Normal University", "The Chinese University of Hong Kong", "ShanghaiTech University"]
 ---
 
 ## 해상도를 유지하는 복셀 완성과 다중 경로 블록

@@ -11,7 +11,8 @@ description: "확산 기반 영상 초해상도를 조건화, 상태 표현, 교
 related: [ddpm, improved-ddpm, diffusion-posterior-sampling]
 paper:
   authors: "Brian B. Moser, Arundhati S. Shanbhag, Federico Raue, Stanislav Frolov, Sebastian Palacio, and Andreas Dengel"
-  venue: "IEEE Transactions on Neural Networks and Learning Systems, Vol. 36, No. 7, July 2025"
+  venue: "IEEE TNNLS 2025"
+  institutions: ["DFKI", "RPTU Kaiserslautern-Landau"]
   url: "https://doi.org/10.1109/TNNLS.2024.3476671"
 ---
 

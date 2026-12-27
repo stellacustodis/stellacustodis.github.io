@@ -11,7 +11,9 @@ description: "겹치지 않는 지역 창 안에서만 셀프 어텐션을 계�
 related: [deep-residual-learning, exploring-plain-vision-transformer-backbones-for, paper-review-transformer]
 paper:
   authors: "Ze Liu, Yutong Lin, Yue Cao, Han Hu, Yixuan Wei, Zheng Zhang, Stephen Lin, Baining Guo"
-  venue: "ICCV"
+  venue: "ICCV 2021"
+  institutions: ["Microsoft Research", "University of Science and Technology of China", "Xi'an Jiaotong University", "Tsinghua University"]
+  notable_authors: ["Han Hu", "Stephen Lin", "Baining Guo", "Yue Cao"]
   code: "https://github.com/microsoft/Swin-Transformer"
 ---
 

@@ -11,7 +11,10 @@ description: "입력 영상의 3차원 특징을 목표 카메라에서 렌더�
 related: [edm]
 paper:
   authors: "Eric R. Chan, Koki Nagano, Matthew A. Chan, Alexander W. Bergman, Jeong Joon Park, Axel Levy, Miika Aittala, Shalini De Mello, Tero Karras, and Gordon Wetzstein"
-  venue: "ICCV"
+  venue: "ICCV 2023"
+  presentation: "Oral"
+  institutions: ["Stanford University", "NVIDIA"]
+  notable_authors: ["Tero Karras", "Gordon Wetzstein"]
 ---
 
 ## 관측 범위를 벗어나면 회귀 예측이 흐려지는 이유

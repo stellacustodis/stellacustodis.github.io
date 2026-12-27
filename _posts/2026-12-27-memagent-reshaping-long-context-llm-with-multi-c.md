@@ -12,6 +12,8 @@ related: [lost-in-the-middle, memgpt-towards-llms-as-operating-systems]
 paper:
   authors: "Hongli Yu, Tinghong Chen, Jiangtao Feng, Jiangjie Chen, Weinan Dai, Qiying Yu, Ya-Qin Zhang, Wei-Ying Ma, Jingjing Liu, Mingxuan Wang, Hao Zhou"
   venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["Tsinghua University", "ByteDance"]
   arxiv: "https://arxiv.org/abs/2507.02259"
 ---
 

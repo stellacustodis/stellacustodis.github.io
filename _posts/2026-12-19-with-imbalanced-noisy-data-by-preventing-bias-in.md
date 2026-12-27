@@ -11,7 +11,8 @@ description: "클래스 불균형이 있으면 덜 학습된 꼬리 클래스의
 related: [extracting-clean-and-balanced-subset-for-noisy-l]
 paper:
   authors: "Huafeng Liu, Mengmeng Sheng, Zeren Sun, Yazhou Yao, Xian-Sheng Hua, Heng-Tao Shen"
-  venue: "arXiv, 2024"
+  venue: "IEEE TMM 2024"
+  institutions: ["Nanjing University of Science and Technology", "Terminus Group", "Tongji University"]
   arxiv: "https://arxiv.org/abs/2402.11242"
   code: "https://github.com/NUST-Machine-Intelligence-Laboratory/CBS"
 ---

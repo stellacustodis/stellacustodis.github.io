@@ -11,7 +11,9 @@ description: "DiffSeg는 사전학습된 Stable Diffusion의 자기 어텐션을
 related: [ldm, exploring-cross-attention-maps-in-multi-modal-di, open-vocabulary-object-segmentation-with-diffusi, diffumask-synthesizing-images-with-pixel-level-a, Emerging Properties in Self-Supervised Vision Transformers]
 paper:
   authors: "Junjiao Tian, Lavisha Aggarwal, Andrea Colaco, Zsolt Kira, Mar Gonzalez-Franco"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Georgia Institute of Technology", "Google"]
 ---
 
 ## 대상 이미지 한 장에서 픽셀 그룹 찾기

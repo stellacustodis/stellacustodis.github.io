@@ -11,6 +11,8 @@ description: "AdaptConv는 점 쌍의 특징에서 간선별 커널을 생성하
 related: [point-cloud-based-scene-segmentation-a-survey, point-transformer-v2-grouped-vector-attention-an]
 paper:
   authors: "Haoran Zhou, Yidan Feng, Mingsheng Fang, Mingqiang Wei, Jing Qin, Tong Lu"
+  venue: "ICCV 2021"
+  institutions: ["Nanjing University", "Nanjing University of Aeronautics and Astronautics", "The Hong Kong Polytechnic University"]
   arxiv: "https://arxiv.org/abs/2108.08035v2"
   code: "https://github.com/hrzhou2/AdaptConv-master"
 ---

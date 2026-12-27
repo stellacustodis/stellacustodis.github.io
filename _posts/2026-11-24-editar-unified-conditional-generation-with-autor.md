@@ -11,7 +11,9 @@ description: "EditAR는 이미지 편집과 깊이·경계·분할 조건부 생
 related: [vqgan]
 paper:
   authors: "Jiteng Mu, Nuno Vasconcelos, Xiaolong Wang"
-  venue: "arXiv (2025)"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["UC San Diego", "NVIDIA"]
   arxiv: "https://arxiv.org/abs/2501.04699"
 ---
 

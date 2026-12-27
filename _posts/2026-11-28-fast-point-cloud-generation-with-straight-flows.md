@@ -11,7 +11,8 @@ description: "Point Straight Flow는 점군 생성 경로를 리플로로 곧게
 related: [rectified-flow, flow-matching, ddim]
 paper:
   authors: "Lemeng Wu, Dilin Wang, Chengyue Gong, Xingchao Liu, Yunyang Xiong, Rakesh Ranjan, Raghuraman Krishnamoorthi, Vikas Chandra, Qiang Liu"
-  venue: "CVPR"
+  venue: "CVPR 2023"
+  institutions: ["UT Austin", "Meta"]
 ---
 
 ## PVD의 반복 샘플링과 PSF의 한 스텝 갱신

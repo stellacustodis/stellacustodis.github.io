@@ -11,6 +11,8 @@ description: "가려진 3D 표면을 복원하는 딥러닝 방법을 비교하�
 related: [fsc-few-point-shape-completion, revisiting-point-cloud-completion-are-we-ready-f]
 paper:
   authors: "Ben Fei, Weidong Yang, Wen-Ming Chen, Zhijun Li, Yikang Li, Tao Ma, Xing Hu and Lipeng Ma"
+  venue: "IEEE T-ITS 2022"
+  institutions: ["Fudan University", "University of Science and Technology of China", "Shanghai AI Laboratory", "University of Shanghai for Science and Technology"]
   arxiv: "https://arxiv.org/abs/2203.03311v3"
 ---
 

@@ -11,7 +11,10 @@ description: "VistaDream은 사진 한 장의 시야를 넓혀 초기 3D 장면�
 related: [ddpm]
 paper:
   authors: "Haiping Wang, Yuan Liu, Ziwei Liu, Wenping Wang, Zhen Dong, Bisheng Yang"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Wuhan University", "The Hong Kong University of Science and Technology", "Nanyang Technological University", "Texas A&M University"]
+  notable_authors: ["Ziwei Liu"]
   code: "https://vistadream-project-page.github.io/"
 ---
 

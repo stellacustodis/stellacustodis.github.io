@@ -11,7 +11,9 @@ description: "100만 시간이 넘는 영상으로 사전학습한 인코더를 
 related: [dinov2-learning-robust-visual-features-without-s, masked-autoencoders-are-scalable-vision-learners, planning-limits-of-latent-world-models, open-x-embodiment-robotic-learning-datasets-and]
 paper:
   authors: "Mahmoud Assran, Adrien Bardes, David Fan, Quentin Garrido, Russell Howes, Mojtaba Komeili, Matthew Muckley, Ammar Rizvi, Claire Roberts, Koustuv Sinha, Artem Zholus, Sergio Arnaud, Abha Gejji, Ada Martin, Francois Robert Hogan, Daniel Dugas, Piotr Bojanowski, Vasil Khalidov, Patrick Labatut, Francisco Massa, Marc Szafraniec, Kapil Krishnakumar, Yong Li, Xiaodong Ma, Sarath Chandar, Franziska Meier, Yann LeCun, Michael Rabbat, Nicolas Ballas"
-  venue: "arXiv, 2025"
+  venue: "arXiv 2025"
+  institutions: ["Meta AI", "Mila", "Polytechnique Montréal"]
+  notable_authors: ["Yann LeCun", "Piotr Bojanowski"]
   arxiv: "https://arxiv.org/abs/2506.09985"
   code: "https://github.com/facebookresearch/vjepa2"
 ---

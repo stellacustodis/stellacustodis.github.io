@@ -11,7 +11,9 @@ description: "Ian Goodfellow의 NIPS 2016 GAN 튜토리얼을 최대우도 기�
 related: [auto-encoding-variational-bayes, density-estimation-using-real-nvp, variational-lossy-autoencoder]
 paper:
   authors: "Ian Goodfellow"
-  venue: "NIPS 2016 Tutorial (arXiv:1701.00160v4, 2017)"
+  venue: "NIPS 2016 Tutorial"
+  institutions: ["OpenAI"]
+  notable_authors: ["Ian Goodfellow"]
   arxiv: "https://arxiv.org/abs/1701.00160"
 ---
 

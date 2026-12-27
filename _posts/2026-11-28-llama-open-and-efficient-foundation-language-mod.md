@@ -11,7 +11,9 @@ description: "LLaMA는 추론 예산을 고려해 7B–65B 모델을 1.0T–1.4T
 related: [paper-review-transformer]
 paper:
   authors: "Hugo Touvron, Thibaut Lavril, Gautier Izacard, Xavier Martinet, Marie-Anne Lachaux, Timothee Lacroix, Baptiste Rozière, Naman Goyal, Eric Hambro, Faisal Azhar, Aurelien Rodriguez, Armand Joulin, Edouard Grave, Guillaume Lample"
-  venue: "arXiv (2023)"
+  venue: "arXiv 2023"
+  institutions: ["Meta AI"]
+  notable_authors: ["Naman Goyal", "Armand Joulin", "Edouard Grave", "Guillaume Lample"]
   arxiv: "https://arxiv.org/abs/2302.13971v1"
   code: "https://github.com/facebookresearch/llama"
 ---

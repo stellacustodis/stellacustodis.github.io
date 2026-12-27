@@ -11,7 +11,10 @@ description: "사전학습된 BART에 위키피디아 밀집 벡터 색인을 �
 related: [dense-passage-retrieval-for-open-domain-question, bert-pre-training-of-deep-bidirectional-transfor, self-rag, rag-survey]
 paper:
   authors: "Patrick Lewis, Ethan Perez, Aleksandra Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich Küttler, Mike Lewis, Wen-tau Yih, Tim Rocktäschel, Sebastian Riedel, Douwe Kiela"
-  venue: "NeurIPS, 2020"
+  venue: "NeurIPS 2020"
+  presentation: "Poster"
+  institutions: ["Facebook AI Research", "University College London", "New York University"]
+  notable_authors: ["Naman Goyal", "Mike Lewis", "Sebastian Riedel", "Wen-tau Yih"]
   code: "https://github.com/huggingface/transformers/blob/master/examples/rag/"
 ---
 

@@ -11,7 +11,9 @@ description: "정답 레이블을 무작위로 바꾼 시연에서도 인컨텍�
 related: [chain-of-thought, larger-language-models-icl, language-models-are-few-shot-learners]
 paper:
   authors: "Sewon Min, Xinxi Lyu, Ari Holtzman, Mikel Artetxe, Mike Lewis, Hannaneh Hajishirzi, Luke Zettlemoyer"
-  venue: "Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing"
+  venue: "EMNLP 2022"
+  institutions: ["University of Washington", "Meta AI", "Allen Institute for AI"]
+  notable_authors: ["Luke Zettlemoyer", "Mike Lewis", "Hannaneh Hajishirzi"]
   url: "https://aclanthology.org/2022.emnlp-main.759/"
   doi: "10.18653/v1/2022.emnlp-main.759"
   code: "https://github.com/Alrope123/rethinking-demonstrations"

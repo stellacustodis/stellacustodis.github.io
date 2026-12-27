@@ -11,6 +11,10 @@ description: "Step-Back Prompting이 상위 원리와 개념을 먼저 도출해
 related: [chain-of-thought, self-consistency, rag-survey, systematic-survey-of-prompt-engineering-in, palm-scaling-language-modeling-with-pathways]
 paper:
   authors: "Huaixiu Steven Zheng, Swaroop Mishra, Xinyun Chen, Heng-Tze Cheng, Ed H. Chi, Quoc V Le, Denny Zhou"
+  venue: "ICLR 2024"
+  presentation: "Poster"
+  institutions: ["Google DeepMind"]
+  notable_authors: ["Quoc V. Le", "Ed H. Chi", "Denny Zhou"]
   arxiv: "https://arxiv.org/abs/2310.06117"
 ---
 

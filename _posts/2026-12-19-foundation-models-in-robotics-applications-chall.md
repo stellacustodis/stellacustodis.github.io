@@ -11,7 +11,9 @@ description: "인터넷 규모 데이터로 사전학습한 파운데이션 모�
 related: [language-models-are-few-shot-learners, bert-pre-training-of-deep-bidirectional-transfor, ddpm, hierarchical-text-conditional-image-generation-w, dinov2-learning-robust-visual-features-without-s, nerf-representing-scenes-as-neural-radiance-fiel, dall-e-bot-introducing-web-scale-diffusion-model, structdiffusion-language-guided-creation-of-phys, genaug-retargeting-behaviors-to-unseen-situation, affordances-from-human-videos-as-a-versatile-rep]
 paper:
   authors: "Roya Firoozi, Johnathan Tucker, Stephen Tian, Anirudha Majumdar, Jiankai Sun, Weiyu Liu, Yuke Zhu, Shuran Song, Ashish Kapoor, Karol Hausman, Brian Ichter, Danny Driess, Jiajun Wu, Cewu Lu, Mac Schwager"
-  venue: "arXiv (cs.RO), 2023"
+  venue: "IJRR 2025"
+  institutions: ["Stanford University", "Princeton University", "UT Austin", "NVIDIA", "Scaled Foundations", "Google DeepMind", "TU Berlin", "Shanghai Jiao Tong University"]
+  notable_authors: ["Jiajun Wu"]
   arxiv: "https://arxiv.org/abs/2312.07843"
 ---
 

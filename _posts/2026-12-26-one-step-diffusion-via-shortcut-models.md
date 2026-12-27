@@ -11,7 +11,10 @@ description: "스텝 크기 d를 조건으로 받는 단일 모델을 한 번 �
 related: [flow-matching, rectified-flow, mean-flows-for-one-step-generative-modeling, dit]
 paper:
   authors: "Kevin Frans, Danijar Hafner, Sergey Levine, Pieter Abbeel"
-  venue: "ICLR, 2025"
+  venue: "ICLR 2025"
+  presentation: "Oral"
+  institutions: ["UC Berkeley"]
+  notable_authors: ["Sergey Levine"]
   code: "https://github.com/kvfrans/shortcut-models"
 ---
 

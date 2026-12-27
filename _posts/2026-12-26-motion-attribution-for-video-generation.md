@@ -11,7 +11,10 @@ description: "비디오 생성 모델의 움직임에 영향을 준 학습 클�
 related: [v-jepa-2-self-supervised-video-models-enable-und, stable-video-diffusion-scaling-latent-video-diff, flow-matching]
 paper:
   authors: "Xindi Wu, Despoina Paschalidou, Jun Gao, Antonio Torralba, Laura Leal-Taixé, Olga Russakovsky, Sanja Fidler, Jonathan Lorraine"
-  venue: "arXiv:2601.08828v2, 2026"
+  venue: "ICML 2026"
+  presentation: "Oral"
+  institutions: ["NVIDIA", "Princeton University", "MIT", "University of Michigan", "University of Toronto", "Vector Institute"]
+  notable_authors: ["Antonio Torralba", "Sanja Fidler", "Olga Russakovsky"]
   url: "https://research.nvidia.com/labs/sil/projects/MOTIVE/"
   arxiv: "https://arxiv.org/abs/2601.08828"
 ---

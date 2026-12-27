@@ -11,7 +11,8 @@ description: "Text2NeRF는 텍스트로 생성한 이미지와 단안 깊이로 
 related: [dreamfusion-text-to-3d-using-2d-diffusion, nerf-representing-scenes-as-neural-radiance-fiel, realmdreamer-text-driven-3d-scene-generation-wit, wonderjourney-going-from-anywhere-to-everywhere, dreamscene360-unconstrained-text-to-3d-scene-gen]
 paper:
   authors: "Jingbo Zhang, Xiaoyu Li, Ziyu Wan, Can Wang, and Jing Liao"
-  venue: "IEEE Transactions on Visualization and Computer Graphics, Vol. 30, No. 12, December 2024"
+  venue: "IEEE TVCG 2024"
+  institutions: ["City University of Hong Kong", "Tencent AI Lab"]
   url: "https://doi.org/10.1109/TVCG.2024.3361502"
   code: "https://github.com/eckertzhang/Text2NeRF"
 ---

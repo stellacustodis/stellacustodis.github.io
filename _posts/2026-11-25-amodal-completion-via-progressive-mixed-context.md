@@ -11,7 +11,9 @@ description: "사전학습된 확산 인페인팅 모델로 가려진 물체를 
 related: [ldm, break-a-scene-extracting-multiple-concepts-from, instascene-towards-complete-3d-instance-decompos, visual-prompting-via-image-inpainting]
 paper:
   authors: "Katherine Xu, Lingzhi Zhang, Jianbo Shi"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["University of Pennsylvania", "Adobe"]
   code: "https://k8xu.github.io/amodal/"
 ---
 

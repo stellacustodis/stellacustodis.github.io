@@ -12,6 +12,7 @@ related: [attention-is-all-you-need]
 paper:
   authors: "Taku Kudo, John Richardson"
   venue: "EMNLP 2018 (System Demonstrations)"
+  institutions: ["Google"]
   code: "https://github.com/google/sentencepiece"
 ---
 

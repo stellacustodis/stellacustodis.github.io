@@ -13,7 +13,10 @@ paper:
   url: "https://openaccess.thecvf.com/content/ICCV2025/html/Lin_Controllable_Weather_Synthesis_and_Removal_with_Video_Diffusion_Models_ICCV_2025_paper.html"
   doi: "10.1109/ICCV51701.2025.01261"
   authors: "Chih-Hao Lin, Zian Wang, Ruofan Liang, Yuxuan Zhang, Sanja Fidler, Shenlong Wang, Zan Gojcic"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["NVIDIA", "University of Illinois Urbana-Champaign", "University of Toronto", "Vector Institute"]
+  notable_authors: ["Sanja Fidler"]
 ---
 
 ## 빗줄기와 웅덩이를 따로 조절하는 여섯 가지 강도

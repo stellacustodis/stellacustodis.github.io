@@ -11,7 +11,8 @@ description: "기후 챔버(VLP16·Scala)와 실도로(VLP16) 데이터로 안�
 related: [survey-on-lidar-perception-in-adverse-weather-co, fog-simulation-ona-real-lidar-point-clouds-for-3, realistic-rainy-weather-simulation-for-lidars-in, smart-degradation-a-dataset-for-lidar-degradatio, canadian-adverse-driving-conditions-dataset]
 paper:
   authors: "Robin Heinzler, Philipp Schindler, Jürgen Seekircher, Werner Ritter, Wilhelm Stork"
-  venue: "arXiv preprint, 2019"
+  venue: "IEEE IV 2019"
+  institutions: ["Mercedes-Benz", "Karlsruhe Institute of Technology"]
   arxiv: "https://arxiv.org/abs/1906.07675"
 ---
 

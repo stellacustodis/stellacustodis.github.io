@@ -11,7 +11,10 @@ description: "여러 번의 LLM 호출을 엮은 프로그램을 빠르게 실�
 related: [flashinfer-efficient-and-customizable-attention, flashattention-fast-and-memory-efficient-exact-a, self-consistency]
 paper:
   authors: "Lianmin Zheng, Liangsheng Yin, Zhiqiang Xie, Chuyue Sun, Jeff Huang, Cody Hao Yu, Shiyi Cao, Christos Kozyrakis, Ion Stoica, Joseph E. Gonzalez, Clark Barrett, Ying Sheng"
-  venue: "NeurIPS, 2024"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["UC Berkeley", "Shanghai Jiao Tong University", "Stanford University", "Texas A&M University"]
+  notable_authors: ["Ion Stoica", "Joseph E. Gonzalez"]
   code: "https://github.com/sgl-project/sglang"
 ---
 

@@ -11,7 +11,9 @@ description: "Coherence-Aware Diffusion은 이미지와 조건의 일치도를 �
 related: [ddim]
 paper:
   authors: "Nicolas Dufour, Victor Besnier, Vicky Kalogeiton, David Picard"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["École des Ponts ParisTech", "École Polytechnique", "Valeo.ai", "Univ Gustave Eiffel"]
 ---
 
 ## 어긋난 캡션을 걸러낼 때 함께 사라지는 학습 신호

@@ -11,7 +11,10 @@ description: "Alchemist는 재질만 바꿔 렌더링한 이미지 쌍으로 잠
 related: [instructpix2pix]
 paper:
   authors: "Prafull Sharma, Varun Jampani, Yuanzhen Li, Xuhui Jia, Dmitry Lagun, Fredo Durand, Bill Freeman, Mark Matthews"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Oral"
+  institutions: ["MIT", "Google Research"]
+  notable_authors: ["Frédo Durand"]
 ---
 
 ## 기준 렌더와 재질 강도 $s$

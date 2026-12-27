@@ -11,7 +11,10 @@ description: "MAE는 이미지 패치의 75%를 무작위로 지우고 보이는
 related: [beit-bert-pre-training-of-image-transformers, bert-pre-training-of-deep-bidirectional-transfor, generative-pretraining-from-pixels]
 paper:
   authors: "Kaiming He, Xinlei Chen, Saining Xie, Yanghao Li, Piotr Dollár, Ross Girshick"
-  venue: "CVPR"
+  venue: "CVPR 2022"
+  presentation: "Oral"
+  institutions: ["Facebook AI Research"]
+  notable_authors: ["Ross Girshick", "Saining Xie", "Kaiming He"]
 ---
 
 MAE(masked autoencoder)는 이미지를 패치로 나누고 그 대부분을 무작위로 지운 뒤, 지워진 패치의 픽셀 값을 복원하도록 Vision Transformer(ViT)를 자기지도(self-supervised) 방식으로 사전학습한다. 인코더는 남은 패치(기본 설정에서 전체의 25%)만 처리한다. 빈자리를 나타내는 마스크 토큰은 사전학습에만 쓰는 가벼운 디코더에서 처음 들어간다. 논문은 이 비대칭 구조와 75%라는 높은 마스킹 비율을 함께 써서 사전학습을 3배 이상 가속하고 정확도도 높였다고 보고한다. ImageNet-1K 데이터만 쓴 vanilla ViT-Huge는 448 크기로 미세조정했을 때 87.8%를 기록한다.

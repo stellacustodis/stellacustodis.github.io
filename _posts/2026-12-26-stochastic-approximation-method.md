@@ -11,7 +11,8 @@ description: "잡음 섞인 응답만 관측해 M(x)=α의 근을 찾는 Robbins
 related: [adam-a-method-for-stochastic-optimization, road-less-scheduled]
 paper:
   authors: "Herbert Robbins, Sutton Monro"
-  venue: "The Annals of Mathematical Statistics, Vol. 22, No. 3, 1951, pp. 400-407"
+  venue: "The Annals of Mathematical Statistics 1951"
+  institutions: ["University of North Carolina"]
   url: "https://www.jstor.org/stable/2236626"
 ---
 

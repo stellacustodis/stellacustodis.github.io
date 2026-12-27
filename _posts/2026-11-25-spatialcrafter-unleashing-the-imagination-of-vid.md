@@ -11,7 +11,9 @@ description: "SpatialCrafter는 한 장 또는 몇 장의 이미지에서 카메
 related: [mamba, difix3d-improving-3d-reconstructions-with-single]
 paper:
   authors: "Songchun Zhang, Huiyao Xu, Sitong Guo, Zhongwei Xie, Hujun Bao, Weiwei Xu, Changqing Zou"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Zhejiang University", "The Hong Kong University of Science and Technology", "Zhejiang Lab"]
 ---
 
 ## 관측이 드문 장면에 추가 시점을 만드는 이유

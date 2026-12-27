@@ -11,7 +11,9 @@ description: "점군을 커널 밀도로 표현하고 피셔 정보 계량으로
 related: [unsupervised-point-cloud-representation-learning]
 paper:
   authors: "Yonghyeon Lee, Seungyeon Kim, Jinwon Choi, Frank C Park"
-  venue: "Proceedings of the 39th International Conference on Machine Learning, Baltimore, Maryland, USA, PMLR 162, 2022"
+  venue: "ICML 2022"
+  presentation: "Spotlight"
+  institutions: ["Seoul National University", "Kakao Enterprise", "Saige Research"]
   code: "https://github.com/seungyeon-k/SMF-public"
 ---
 

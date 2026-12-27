@@ -11,7 +11,8 @@ description: "LLM 툴 에이전트의 하네스 탐색을 예산 제약 아래�
 related: [systematic-survey-of-prompt-engineering-in, exploring-prompt-engineering]
 paper:
   authors: "Cen Mia Zhao, Haibo Ruan, Wenjie Chen, Pei-fen Tu, Usman Abbasi, Joel Hesch"
-  venue: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+  venue: "Findings of EMNLP 2026"
+  institutions: ["Airbnb"]
   code: "https://github.com/airbnb/agent-harness-optimizer"
 ---
 

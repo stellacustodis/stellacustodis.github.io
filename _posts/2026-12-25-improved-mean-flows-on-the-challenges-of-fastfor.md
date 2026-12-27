@@ -11,7 +11,9 @@ description: "MeanFlow의 목적함수를 네트워크와 무관한 타깃을 �
 related: [flow-matching, rectified-flow, cfg, dit, repa]
 paper:
   authors: "Zhengyang Geng, Yiyang Lu, Zongze Wu, Eli Shechtman, J. Zico Kolter, Kaiming He"
-  venue: "CVPR"
+  venue: "CVPR 2026"
+  institutions: ["Carnegie Mellon University", "MIT", "Adobe", "Tsinghua University"]
+  notable_authors: ["Eli Shechtman", "J. Zico Kolter", "Kaiming He"]
 ---
 
 MeanFlow(MF)는 두 시점 사이의 평균 속도(average velocity)를 네트워크로 직접 예측한다. 이렇게 해서 사전분포 표본을 한 번의 함수 평가(1-NFE)만으로 데이터 쪽으로 옮긴다. 원래 MF에는 두 문제가 남아 있다. 하나는 학습 타깃이 네트워크 자신의 예측에 의존한다는 점이다. 다른 하나는 classifier-free guidance(CFG) 스케일을 학습 전에 고정해야 한다는 점이다. 저자들은 목적함수를 순간 속도(instantaneous velocity)에 대한 회귀로 다시 쓰고, CFG 관련 값을 조건 입력으로 바꾼 improved MeanFlow(iMF)를 제안한다. iMF는 증류나 정렬용 사전학습 모델 없이 생성기를 처음부터 학습한다. 생성은 사전학습된 VAE 토크나이저의 잠재 공간에서 이루어지며, ImageNet 256×256 클래스 조건 생성에서 1-NFE FID 1.72를 기록했다.

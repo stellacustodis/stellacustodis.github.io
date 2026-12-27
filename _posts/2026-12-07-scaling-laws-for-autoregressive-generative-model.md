@@ -11,7 +11,9 @@ description: "이미지·비디오·이미지↔텍스트·수학 네 도메인�
 related: [generative-pretraining-from-pixels, language-models-are-few-shot-learners]
 paper:
   authors: "Tom Henighan, Jared Kaplan, Mor Katz, Mark Chen, Christopher Hesse, Jacob Jackson, Heewoo Jun, Tom B. Brown, Prafulla Dhariwal, Scott Gray, Chris Hallacy, Benjamin Mann, Alec Radford, Aditya Ramesh, Nick Ryder, Daniel M. Ziegler, John Schulman, Dario Amodei, Sam McCandlish"
-  venue: "arXiv preprint, 2020"
+  venue: "arXiv 2020"
+  institutions: ["OpenAI", "Johns Hopkins University"]
+  notable_authors: ["Alec Radford", "John Schulman", "Dario Amodei", "Jared Kaplan", "Sam McCandlish"]
   arxiv: "https://arxiv.org/abs/2010.14701"
 ---
 

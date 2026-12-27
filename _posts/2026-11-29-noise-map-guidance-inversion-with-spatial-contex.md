@@ -12,6 +12,8 @@ related: [ddim, null-text-inversion, masactrl]
 paper:
   authors: "Hansam Cho, Jonghyun Lee, Seoung Bum Kim, Tae-Hyun Oh, Yonghyun Jeong"
   venue: "ICLR 2024"
+  presentation: "Poster"
+  institutions: ["Korea University", "NAVER Cloud", "POSTECH", "Yonsei University"]
   code: "https://github.com/hansam95/NMG"
 ---
 

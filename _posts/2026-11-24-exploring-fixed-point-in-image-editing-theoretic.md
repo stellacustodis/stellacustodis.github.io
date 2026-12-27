@@ -12,6 +12,8 @@ related: [ddim, ddpm]
 paper:
   authors: "Chen Hang, Zhe Ma, Haoming Chen, Xuwei Fang, Weisheng Xie, Faming Fang, Guixu Zhang, Hongbin Wang"
   venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["East China Normal University", "Ant Group", "Bestpay AI Lab"]
 ---
 
 ## DDIM 역변환에서 현재 잠재 상태가 미지수가 되는 이유

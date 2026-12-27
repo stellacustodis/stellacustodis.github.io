@@ -11,6 +11,8 @@ description: "조건부 속도 회귀가 분포를 옮기는 흐름을 학습하
 related: [flow-matching, rectified-flow, score-sde]
 paper:
   authors: "Yaron Lipman, Marton Havasi, Peter Holderrieth, Neta Shaul, Matt Le, Brian Karrer, Ricky T. Q. Chen, David Lopez-Paz, Heli Ben-Hamu, Itai Gat"
+  venue: "arXiv 2024"
+  institutions: ["Meta AI", "MIT", "Weizmann Institute of Science"]
   arxiv: "https://arxiv.org/abs/2412.06264v1"
   code: "https://github.com/facebookresearch/flow_matching"
 ---

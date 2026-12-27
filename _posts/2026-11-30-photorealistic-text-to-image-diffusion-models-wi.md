@@ -11,7 +11,10 @@ description: "Imagen이 고정된 T5-XXL과 계단식 확산으로 고해상도 
 related: [hierarchical-text-conditional-image-generation-w, cfg-manifold-constrained-classifier-free-guidanc]
 paper:
   authors: "Chitwan Saharia, William Chan, Saurabh Saxena, Lala Li, Jay Whang, Emily Denton, Seyed Kamyar Seyed Ghasemipour, Burcu Karagol Ayan, S. Sara Mahdavi, Raphael Gontijo-Lopes, Tim Salimans, Jonathan Ho, David J Fleet, Mohammad Norouzi"
-  venue: "36th Conference on Neural Information Processing Systems (NeurIPS 2022)"
+  venue: "NeurIPS 2022"
+  presentation: "Poster"
+  institutions: ["Google Research", "University of Toronto", "Vector Institute"]
+  notable_authors: ["Mohammad Norouzi", "Tim Salimans", "David J. Fleet"]
 ---
 
 ## $64 \times 64$에서 $1024 \times 1024$로 이어지는 Imagen

@@ -11,6 +11,8 @@ description: "벡터 데이터베이스가 RAG, 시맨틱 캐시, 대화 메모�
 related: [comprehensive-survey-vector-database, rag-survey, modular-rag, tigervector]
 paper:
   authors: "Zhi Jing, Yongye Su, Yikun Han, Bo Yuan, Haiyun Xu, Chunjiang Liu, Kehai Chen, Min Zhang"
+  venue: "AIxMM 2025"
+  institutions: ["Carnegie Mellon University", "Purdue University", "University of Michigan", "Harbin Institute of Technology, Shenzhen", "Chinese Academy of Sciences", "Shandong University of Technology"]
   arxiv: "https://arxiv.org/abs/2402.01763"
 ---
 

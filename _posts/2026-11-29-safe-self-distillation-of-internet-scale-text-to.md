@@ -11,7 +11,8 @@ description: "Stable Diffusion에서 제거 대상 개념의 노이즈 예측을
 related: [ldm]
 paper:
   authors: "Sanghyun Kim, Seohyeon Jung, Balhae Kim, Moonseok Choi, Jinwoo Shin, Juho Lee"
-  venue: "ICML 2023 Workshop on Challenges in Deployable Generative AI"
+  venue: "ICML 2023 Workshop"
+  institutions: ["KAIST", "AITRICS"]
   code: "https://github.com/nannullna/safe-diffusion"
 ---
 

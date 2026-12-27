@@ -11,7 +11,8 @@ description: "unCLIP은 캡션에 맞는 CLIP 이미지 임베딩을 먼저 샘�
 related: [ddpm, ddim, diffusion-models-beat-gans]
 paper:
   authors: "Aditya Ramesh∗, Prafulla Dhariwal∗, Alex Nichol∗, Casey Chu∗, Mark Chen"
-  venue: "arXiv (2022)"
+  venue: "arXiv 2022"
+  institutions: ["OpenAI"]
   arxiv: "https://arxiv.org/abs/2204.06125v1"
 ---
 

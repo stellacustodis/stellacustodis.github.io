@@ -12,6 +12,9 @@ related: [llama-open-and-efficient-foundation-language-mod, rag-survey, toolturn
 paper:
   authors: "Shishir G. Patil, Tianjun Zhang, Xin Wang, Joseph E. Gonzalez"
   venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["UC Berkeley", "Microsoft Research"]
+  notable_authors: ["Joseph E. Gonzalez"]
   code: "https://github.com/ShishirPatil/gorilla"
 ---
 

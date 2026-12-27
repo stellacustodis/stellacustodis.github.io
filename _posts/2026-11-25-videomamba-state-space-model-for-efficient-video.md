@@ -11,6 +11,9 @@ description: "VideoMamba는 비디오 패치를 양방향 선택적 상태 공�
 related: [mamba]
 paper:
   authors: "Kunchang Li, Xinhao Li, Yi Wang, Yinan He, Yali Wang, Limin Wang, Yu Qiao"
+  venue: "ECCV 2024"
+  presentation: "Poster"
+  institutions: ["Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences", "University of Chinese Academy of Sciences", "Shanghai AI Laboratory", "Nanjing University"]
   code: "https://github.com/OpenGVLab/VideoMamba"
 ---
 

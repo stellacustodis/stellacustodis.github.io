@@ -11,7 +11,9 @@ description: "복합 지시문의 각 지시에 강도 슬라이더를 붙이는
 related: [lora-low-rank-adaptation-of-large-language-model, instructpix2pix, cfg, focus-on-your-instruction-fine-grained-and-multi, sd3]
 paper:
   authors: "Arman Zarei, Samyadeep Basu, Mobina Pournemat, Sayan Nag, Ryan Rossi, Soheil Feizi"
-  venue: "arXiv, 2025"
+  venue: "CVPR 2026"
+  presentation: "Oral"
+  institutions: ["University of Maryland", "Adobe"]
   url: "https://armanzarei.github.io/SliderEdit"
   arxiv: "https://arxiv.org/abs/2511.09715"
 ---

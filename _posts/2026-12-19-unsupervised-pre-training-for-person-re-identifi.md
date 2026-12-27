@@ -11,7 +11,9 @@ description: "YouTube 거리 영상에서 만든 무라벨 인물 데이터셋 L
 related: [benchmarks-for-corruption-invariant-person-re-id, deep-residual-learning, batch-normalization-accelerating-deep-network-tr]
 paper:
   authors: "Dengpan Fu, Dongdong Chen, Jianmin Bao, Hao Yang, Lu Yuan, Lei Zhang, Houqiang Li, Dong Chen"
-  venue: "CVPR, 2021"
+  venue: "CVPR 2021"
+  institutions: ["University of Science and Technology of China", "Microsoft Research"]
+  notable_authors: ["Houqiang Li"]
 ---
 
 이 논문은 YouTube 거리 영상에서 무라벨 인물 이미지 4,180,243장을 잘라내 LUPerson 데이터셋을 만든다. 그 위에서 MoCo v2 대조학습으로 백본을 사전학습한다. 이어서 기존 사람 재식별(person re-identification, Re-ID) 방법의 ImageNet 초기화를 이 백본으로 바꾸고, 사전학습 특징 뒤에 재보정용 배치 정규화(batch normalization, BN) 층을 넣는다. 일반 이미지용 MoCo v2 설정은 Re-ID에서 잘 동작하지 않았다. 저자들은 CUHK03 전이 실험으로 ColorJitter 제거, 강한 RandomErasing, 더 낮은 온도 τ라는 세 가지 조정을 찾았다. 이렇게 얻은 가중치는 지도 방법 Trip·IDE·MGN·BDB와 비지도 방법 SpCL에서 모두 mAP를 올렸다. 저자들은 학습 데이터가 작을수록 효과가 더 크다고 보고하며, 이 경향은 Market1501·DukeMTMC에서 학습 ID 수를 줄인 설정에서 가장 분명하다.

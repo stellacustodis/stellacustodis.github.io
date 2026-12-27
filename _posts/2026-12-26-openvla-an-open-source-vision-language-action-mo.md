@@ -11,7 +11,9 @@ description: "Prismatic-7B VLM을 로봇 시연 970k개로 미세조정해 행�
 related: [vision-language-action-models-a-life-cycle-surve, pi-0-7-a-steerable-generalist-robotic-foundation, dinov2-learning-robust-visual-features-without-s, llama-2-open-foundation-and-fine-tuned-chat-mode]
 paper:
   authors: "Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti, Ted Xiao, Ashwin Balakrishna, Suraj Nair, Rafael Rafailov, Ethan Foster, Pannag Sanketi, Quan Vuong, Thomas Kollar, Benjamin Burchfiel, Russ Tedrake, Dorsa Sadigh, Sergey Levine, Percy Liang, Chelsea Finn"
-  venue: "8th Conference on Robot Learning (CoRL 2024), Munich, Germany"
+  venue: "CoRL 2024"
+  institutions: ["Stanford University", "UC Berkeley", "Toyota Research Institute", "Google DeepMind", "Physical Intelligence", "MIT"]
+  notable_authors: ["Sergey Levine", "Chelsea Finn", "Russ Tedrake", "Percy Liang"]
   url: "https://openvla.github.io"
 ---
 

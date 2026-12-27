@@ -11,6 +11,8 @@ description: "Blackwell B200에서 텐서 코어 처리량만 두 배가 되고 
 related: [flashattention-fast-and-memory-efficient-exact-a, attention-is-all-you-need]
 paper:
   authors: "Ted Zadouri, Markus Hoehnerbach, Jay Shah, Vijay Thakkar, Tri Dao"
+  venue: "arXiv 2026"
+  institutions: ["Princeton University", "Together AI", "Meta", "Colfax Research", "Georgia Institute of Technology"]
   code: "https://github.com/Dao-AILab/flash-attention/tree/main/flash_attn/cute"
 ---
 

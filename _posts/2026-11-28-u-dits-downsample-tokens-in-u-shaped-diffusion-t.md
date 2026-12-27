@@ -11,7 +11,9 @@ description: "U-DiT는 U-Net형 확산 트랜스포머에서 토큰을 네 격�
 related: [dit, u-vit]
 paper:
   authors: "Yuchuan Tian, Zhijun Tu, Hanting Chen, Jie Hu, Chao Xu, Yunhe Wang"
-  venue: "38th Conference on Neural Information Processing Systems (NeurIPS 2024)"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["Peking University", "Huawei Noah's Ark Lab"]
   code: "https://github.com/YuchuanTian/U-DiT"
 ---
 

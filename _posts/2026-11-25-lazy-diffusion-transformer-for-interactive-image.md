@@ -11,6 +11,10 @@ description: "LazyDiffusion은 캔버스 전체의 문맥을 한 번 인코딩�
 related: [ldm, dit, pixart-alpha]
 paper:
   authors: "Yotam Nitzan, Zongze Wu, Richard Zhang, Eli Shechtman, Daniel Cohen-Or, Taesung Park, Michaël Gharbi"
+  venue: "ECCV 2024"
+  presentation: "Poster"
+  institutions: ["Adobe Research", "Tel Aviv University"]
+  notable_authors: ["Eli Shechtman", "Daniel Cohen-Or"]
   arxiv: "https://arxiv.org/abs/2404.12382v1"
 ---
 

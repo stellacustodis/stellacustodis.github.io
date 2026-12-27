@@ -11,7 +11,8 @@ description: "위치마다 달라지는 리만 계량을 학습하는 문제를 
 related: [metric-flow-matching-for-smooth-interpolations-o, geometry-aware-generative-autoencoders-for-warpe]
 paper:
   authors: "Samuel Gruffaz, Josua Sassen"
-  venue: "arXiv preprint, 2025"
+  venue: "arXiv 2025"
+  institutions: ["Université Paris-Saclay"]
   arxiv: "https://arxiv.org/abs/2503.05321"
 ---
 

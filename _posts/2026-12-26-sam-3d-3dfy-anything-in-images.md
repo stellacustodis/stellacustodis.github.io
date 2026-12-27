@@ -11,7 +11,9 @@ description: "이미지 한 장에서 물체의 형상·텍스처·배치를 생
 related: [structured-3d-latents-for-scalable-and-versatile, one-step-diffusion-via-shortcut-models, direct-preference-optimization-your-language-mod, rectified-flow, dinov2-learning-robust-visual-features-without-s]
 paper:
   authors: "SAM 3D Team, Xingyu Chen, Fu-Jen Chu, Pierre Gleize, Kevin J Liang, Alexander Sax, Hao Tang, Weiyao Wang, Michelle Guo, Thibaut Hardin, Xiang Li, Aohan Lin, Jiawei Liu, Ziqi Ma, Anushka Sagar, Bowen Song, Xiaodong Wang, Jianing Yang, Bowen Zhang, Piotr Dollár, Georgia Gkioxari, Matt Feiszli, Jitendra Malik"
-  venue: "arXiv:2511.16624v2, 2 Jun 2026"
+  venue: "CVPR 2026"
+  presentation: "Oral"
+  institutions: ["Meta Superintelligence Labs"]
   url: "https://ai.meta.com/sam3d"
   arxiv: "https://arxiv.org/abs/2511.16624"
   code: "https://github.com/facebookresearch/sam-3d-objects"

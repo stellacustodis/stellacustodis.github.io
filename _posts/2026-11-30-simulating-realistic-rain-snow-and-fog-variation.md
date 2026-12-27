@@ -11,7 +11,8 @@ description: "맑은 날의 라이다 점군에 비·눈·안개를 모사하는
 related: [lidar-snowfall-simulation-for-robust-3d-object-d, fog-simulation-ona-real-lidar-point-clouds-for-3, lidar-light-scattering-augmentation-lisa-physics, simulating-road-spray-effects-in-automotive-lida, weather-influence-and-classification-with-automo]
 paper:
   authors: "Sven Teufel, Georg Volk, Alexander von Bernuth and Oliver Bringmann"
-  venue: "2022 IEEE 95th Vehicular Technology Conference (VTC2022-Spring)"
+  venue: "IEEE VTC 2022-Spring"
+  institutions: ["University of Tübingen"]
   url: "https://doi.org/10.1109/VTC2022-Spring54318.2022.9860868"
 ---
 

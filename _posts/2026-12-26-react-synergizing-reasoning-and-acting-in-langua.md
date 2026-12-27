@@ -12,6 +12,8 @@ related: [chain-of-thought, self-consistency, palm-scaling-language-modeling-wit
 paper:
   authors: "Shunyu Yao, Jeffrey Zhao, Dian Yu, Nan Du, Izhak Shafran, Karthik Narasimhan, Yuan Cao"
   venue: "ICLR 2023"
+  presentation: "Oral"
+  institutions: ["Princeton University", "Google Research"]
   arxiv: "https://arxiv.org/abs/2210.03629"
   code: "https://react-lm.github.io/"
 ---

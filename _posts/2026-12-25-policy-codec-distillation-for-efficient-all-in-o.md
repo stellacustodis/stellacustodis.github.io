@@ -11,7 +11,8 @@ description: "H.264 코덱의 움직임 벡터와 잔차로 중복 조건 토큰
 related: [token-merging-for-fast-stable-diffusion, dit, flow-matching]
 paper:
   authors: "Boyang Wang, Kevin Blackburn-Matzen, Oindrila Saha, Matheus Gadelha, Zezhou Cheng"
-  venue: "arXiv preprint, 2026"
+  venue: "arXiv 2026"
+  institutions: ["Adobe Research", "University of Virginia"]
   url: "https://kiteretsu77.github.io/CodecOPSD_website"
   arxiv: "https://arxiv.org/abs/2611.31184"
 ---

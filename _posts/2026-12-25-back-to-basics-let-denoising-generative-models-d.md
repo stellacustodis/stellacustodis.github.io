@@ -11,7 +11,9 @@ description: "노이즈 대신 깨끗한 이미지를 직접 예측하는 x-pred
 related: [dit, ddpm, edm, flow-matching, rectified-flow, sd3, repa, simple-diffusion, ldm, image-is-worth-16x16-words-transformers-for-imag]
 paper:
   authors: "Tianhong Li, Kaiming He"
-  venue: "CVPR"
+  venue: "CVPR 2026"
+  institutions: ["MIT"]
+  notable_authors: ["Kaiming He"]
 ---
 
 현재 널리 쓰이는 확산 모델은 이름과 달리 깨끗한 이미지를 직접 출력하지 않는다. 대신 노이즈 $\epsilon$이나, 데이터와 노이즈를 섞은 속도 $v$를 예측한다. MIT의 Tianhong Li와 Kaiming He는 다양체 가정(manifold assumption)을 근거로, 두 예측 대상이 신경망에게 같은 과제가 아니라고 주장한다. 깨끗한 이미지는 고차원 픽셀 공간 속 저차원 다양체 위에 있지만, 노이즈 섞인 양은 공간 전체에 퍼져 있기 때문이다. 이 관점에 따라 논문은 망이 깨끗한 이미지를 직접 예측하게(x-prediction) 한다. 모델은 16×16·32×32 픽셀 패치를 그대로 받는 평범한 ViT인 JiT(Just image Transformers)이며, 토크나이저·사전학습·추가 손실을 쓰지 않는다. 이 모델로 ImageNet 256×256·512×512 클래스 조건부 생성에서 경쟁력 있는 FID를 보고한다.

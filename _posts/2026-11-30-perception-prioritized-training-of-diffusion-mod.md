@@ -11,7 +11,9 @@ description: "지각 우선 가중치(P2)는 높은 SNR에서의 노이즈 예�
 related: [ddpm, diffusion-models-beat-gans, ddim]
 paper:
   authors: "Jooyoung Choi, Jungbeom Lee, Chaehun Shin, Sungwon Kim, Hyunwoo Kim, Sungroh Yoon"
-  venue: "CVPR"
+  venue: "CVPR 2022"
+  presentation: "Poster"
+  institutions: ["Seoul National University", "LG AI Research"]
 ---
 
 ## 정방향 확산의 누적 신호 계수와 SNR

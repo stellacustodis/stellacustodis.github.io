@@ -11,7 +11,9 @@ description: "Llama 3.1에 SFT, 길이 정규화 DPO, 정답 검증 보상 강�
 related: [direct-preference-optimization-your-language-mod, training-language-models-to-follow-instructions, reinforcement-learning-from-human-preferences, deepseek-r1-incentivizes-reasoning-in-llms-throu]
 paper:
   authors: "Nathan Lambert, Jacob Morrison, Valentina Pyatkin, Shengyi Huang, Hamish Ivison, Faeze Brahman, Lester James V. Miranda, Alisa Liu, Nouha Dziri, Xinxi Lyu, Yuling Gu, Saumya Malik, Victoria Graf, Jena D. Hwang, Jiangjiang Yang, Ronan Le Bras, Oyvind Tafjord, Chris Wilhelm, Luca Soldaini, Noah A. Smith, Yizhong Wang, Pradeep Dasigi, Hannaneh Hajishirzi"
-  venue: "arXiv:2411.15124v5 [cs.CL], 14 Apr 2025"
+  venue: "COLM 2025"
+  institutions: ["Allen Institute for AI", "University of Washington"]
+  notable_authors: ["Noah A. Smith", "Hannaneh Hajishirzi"]
   arxiv: "https://arxiv.org/abs/2411.15124"
   code: "https://github.com/allenai/open-instruct"
 ---

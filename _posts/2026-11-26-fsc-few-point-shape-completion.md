@@ -11,7 +11,9 @@ description: "FSC는 이중 분기 인코더와 두 단계의 WGAN 보정으로 
 related: [comprehensive-review-of-deep-learning-based-3d-p, revisiting-point-cloud-completion-are-we-ready-f, pcdreamer-point-cloud-completion-through-multi-v, pointnet-deep-learning-on-point-sets-for-3d-clas]
 paper:
   authors: "Xianzu Wu, Xianfeng Wu, Tianyu Luan, Yajing Bai, Zhongyuan Lai, Junsong Yuan"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Jianghan University", "University at Buffalo", "Yangtze University"]
   code: "https://github.com/xianzuwu/FSC"
 ---
 

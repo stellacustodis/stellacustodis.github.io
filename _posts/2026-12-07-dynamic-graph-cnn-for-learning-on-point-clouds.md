@@ -11,7 +11,9 @@ description: "점마다 k-NN 그래프를 만들고 층마다 특징 공간에�
 related: [adaptive-graph-convolution-for-point-cloud-analy, point-transformer, learning-for-3d-point-clouds-a-survey]
 paper:
   authors: "Yue Wang, Yongbin Sun, Ziwei Liu, Sanjay E. Sarma, Michael M. Bronstein, Justin M. Solomon"
-  venue: "ACM Transactions on Graphics, Vol. 38, No. 5, 2019"
+  venue: "ACM TOG 2019"
+  institutions: ["MIT", "UC Berkeley", "Imperial College London"]
+  notable_authors: ["Ziwei Liu", "Michael M. Bronstein"]
   url: "https://doi.org/10.1145/3326362"
 ---
 

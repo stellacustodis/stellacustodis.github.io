@@ -12,6 +12,9 @@ related: [flow-matching, ddim, ddpm, score-sde, flow-matching-guide-and-code]
 paper:
   authors: "Peter Holderrieth, Uriel Singer, Tommi Jaakkola, Ricky T. Q. Chen, Yaron Lipman, Brian Karrer"
   venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["MIT", "Meta"]
+  notable_authors: ["Tommi Jaakkola"]
   arxiv: "https://arxiv.org/abs/2509.25170"
   code: "https://github.com/PeterHolderrieth/glass_flows_tutorial"
 ---

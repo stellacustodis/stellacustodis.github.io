@@ -11,7 +11,10 @@ description: "VideoPoet은 시각·오디오 토큰을 자기회귀적으로 생
 related: [language-models-are-few-shot-learners]
 paper:
   authors: "Dan Kondratyuk, Lijun Yu, Xiuye Gu, José Lezama, Jonathan Huang, Grant Schindler, Rachel Hornung, Vighnesh Birodkar, Jimmy Yan, Ming-Chang Chiu, Krishna Somandepalli, Hassan Akbari, Yair Alon, Yong Cheng, Josh Dillon, Agrim Gupta, Meera Hahn, Anja Hauth, David Hendon, Alonso Martinez, David Minnen, Mikhail Sirotenko, Kihyuk Sohn, Xuan Yang, Hartwig Adam, Ming-Hsuan Yang, Irfan Essa, Huisheng Wang, David A. Ross, Bryan Seybold, Lu Jiang"
-  venue: "ICML 2024 (PMLR 235)"
+  venue: "ICML 2024"
+  presentation: "Oral"
+  institutions: ["Google", "Carnegie Mellon University"]
+  notable_authors: ["Hartwig Adam", "Ming-Hsuan Yang"]
   url: "https://sites.research.google/videopoet/"
 ---
 

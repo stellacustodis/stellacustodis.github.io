@@ -11,7 +11,9 @@ description: "ProxEdit은 확산 모델의 노이즈 예측 차이에 임계값�
 related: [ddim, null-text-inversion, masactrl]
 paper:
   authors: "Ligong Han, Song Wen, Qi Chen, Zhixing Zhang, Kunpeng Song, Mengwei Ren, Ruijiang Gao, Anastasis Stathopoulos, Xiaoxiao He, Yuxiao Chen, Di Liu, Qilong Zhangli, Jindong Jiang, Zhaoyang Xia, Akash Srivastava, Dimitris Metaxas"
-  venue: "WACV"
+  venue: "WACV 2024"
+  institutions: ["Rutgers University", "Laval University", "New York University", "UT Austin", "MIT-IBM Watson AI Lab"]
+  notable_authors: ["Dimitris N. Metaxas"]
 ---
 
 실제 이미지를 확산 모델로 편집하려면 목표 프롬프트를 반영하면서 원본의 배경과 세부 묘사를 보존해야 한다. ProxEdit은 프롬프트 조건에 따른 노이즈 예측의 차이에 임계값을 적용해 편집 신호를 조절한다. ProxNPI는 원본과 목표 조건의 예측 차이를 처리하고, 재구성 오차를 줄이는 데 원본의 [DDIM](/posts/ddim/) 역전 궤적을 활용한다. ProxMasaCtrl은 목표 조건과 빈 프롬프트 조건의 예측 차이를 처리하고, 두 조건에서 원본의 이미지 특징을 조회한다.

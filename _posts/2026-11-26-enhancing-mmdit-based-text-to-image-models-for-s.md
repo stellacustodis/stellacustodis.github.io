@@ -11,6 +11,8 @@ description: "Stable Diffusion 3에서 유사 피사체가 누락되거나 섞�
 related: [rectified-flow, dit, ldm]
 paper:
   authors: "Tianyi Wei, Dongdong Chen, Yifan Zhou, Xingang Pan"
+  venue: "IEEE TPAMI 2026"
+  institutions: ["Nanyang Technological University", "Microsoft GenAI"]
   arxiv: "https://arxiv.org/abs/2411.18301v1"
   code: "https://github.com/wtybest/EnMMDiT"
 ---

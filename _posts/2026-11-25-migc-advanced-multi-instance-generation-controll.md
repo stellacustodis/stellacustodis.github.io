@@ -11,7 +11,8 @@ description: "MIGC++는 인스턴스별 어텐션을 분리하고, 박스·마�
 related: [ldm, multidiffusion]
 paper:
   authors: "Dewei Zhou, You Li, Fan Ma, Zongxin Yang, and Yi Yang"
-  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  venue: "IEEE TPAMI 2025"
+  institutions: ["Zhejiang University", "Harvard University"]
   arxiv: "https://arxiv.org/abs/2407.02329v3"
   code: "https://github.com/limuloo/MIGC"
 ---

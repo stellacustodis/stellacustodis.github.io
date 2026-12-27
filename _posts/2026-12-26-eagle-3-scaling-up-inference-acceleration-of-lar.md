@@ -11,7 +11,9 @@ description: "EAGLE-3는 드래프트 모델의 특징 예측 손실을 없애�
 related: [efficient-and-robust-drafting-with-multi-token-p, deepseek-r1-incentivizes-reasoning-in-llms-throu]
 paper:
   authors: "Yuhui Li, Fangyun Wei, Chao Zhang, Hongyang Zhang"
-  venue: "NeurIPS, 2025"
+  venue: "NeurIPS 2025"
+  presentation: "Poster"
+  institutions: ["University of Waterloo", "Peking University", "Microsoft Research", "Vector Institute"]
   code: "https://github.com/SafeAILab/EAGLE"
 ---
 

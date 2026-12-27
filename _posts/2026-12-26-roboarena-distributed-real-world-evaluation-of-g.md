@@ -11,7 +11,10 @@ description: "여러 기관의 평가자가 자유롭게 고른 과제에서 두
 related: [maniparena-comprehensive-real-world-evaluation-o, vision-language-action-models-a-life-cycle-surve, pi-0-7-a-steerable-generalist-robotic-foundation]
 paper:
   authors: "Pranav Atreya, Karl Pertsch, Tony Lee, Moo Jin Kim, Arhan Jain, Artur Kuramshin, Clemens Eppner, Cyrus Neary, Edward Hu, Fabio Ramos, Jonathan Tremblay, Kanav Arora, Kirsty Ellis, Luca Macesanu, Matthew Leonard, Meedeum Cho, Ozgur Aslan, Shivin Dass, Jie Wang, Xingfang Yuan, Xuning Yang, Abhishek Gupta, Dinesh Jayaraman, Glen Berseth, Kostas Daniilidis, Roberto Martin-Martin, Youngwoon Lee, Percy Liang, Chelsea Finn, Sergey Levine"
-  venue: "9th Conference on Robot Learning (CoRL 2025), Seoul, Korea"
+  venue: "CoRL 2025"
+  presentation: "Oral"
+  institutions: ["UC Berkeley", "Stanford University", "University of Washington", "Université de Montréal", "NVIDIA", "University of Pennsylvania", "UT Austin", "Yonsei University"]
+  notable_authors: ["Sergey Levine", "Chelsea Finn", "Percy Liang"]
   url: "https://robo-arena.github.io"
 ---
 

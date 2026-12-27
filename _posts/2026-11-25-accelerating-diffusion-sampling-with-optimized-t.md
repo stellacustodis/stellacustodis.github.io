@@ -11,6 +11,9 @@ description: "역방향 확산 ODE의 적분 가중치로 샘플링 시간 격�
 related: [dpm-solver, dit]
 paper:
   authors: "Shuchen Xue, Zhaoqiang Liu, Fei Chen, Shifeng Zhang, Tianyang Hu, Enze Xie, Zhenguo Li"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Chinese Academy of Sciences", "University of Electronic Science and Technology of China", "Huawei Noah's Ark Lab"]
   arxiv: "https://arxiv.org/abs/2402.17376"
   code: "https://github.com/scxue/DM-NonUniform"
 ---

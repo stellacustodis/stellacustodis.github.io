@@ -13,7 +13,10 @@ paper:
   url: "http://arxiv.org/abs/2005.14165"
   doi: "10.48550/arXiv.2005.14165"
   authors: "Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan, Prafulla Dhariwal, Arvind Neelakantan, Pranav Shyam, Girish Sastry, Amanda Askell, Sandhini Agarwal, Ariel Herbert-Voss, Gretchen Krueger, Tom Henighan, Rewon Child, Aditya Ramesh, Daniel M. Ziegler, Jeffrey Wu, Clemens Winter, Christopher Hesse, Mark Chen, Eric Sigler, Mateusz Litwin, Scott Gray, Benjamin Chess, Jack Clark, Christopher Berner, Sam McCandlish, Alec Radford, Ilya Sutskever, Dario Amodei"
-  venue: "arXiv:2005.14165v4 [cs.CL], 22 Jul 2020"
+  venue: "NeurIPS 2020"
+  presentation: "Oral"
+  institutions: ["OpenAI", "Johns Hopkins University"]
+  notable_authors: ["Ilya Sutskever", "Alec Radford", "Dario Amodei", "Jared Kaplan", "Sam McCandlish"]
   arxiv: "https://arxiv.org/abs/2005.14165v4"
 ---
 

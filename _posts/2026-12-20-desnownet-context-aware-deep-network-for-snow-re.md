@@ -11,7 +11,8 @@ description: "눈을 반투명도 마스크와 색수차 맵으로 나눠 추정
 related: [density-aware-single-image-de-raining-using-a-mu, allweathernet-unified-image-enhancement-for-auto, controllable-weather-synthesis-and-removal-with]
 paper:
   authors: "Yun-Fu Liu, Da-Wei Jaw, Shih-Chia Huang, Jenq-Neng Hwang"
-  venue: "arXiv preprint, 2017"
+  venue: "IEEE TIP 2018"
+  institutions: ["Viscovery", "National Taipei University of Technology", "University of Washington"]
   arxiv: "https://arxiv.org/abs/1708.04512"
 ---
 

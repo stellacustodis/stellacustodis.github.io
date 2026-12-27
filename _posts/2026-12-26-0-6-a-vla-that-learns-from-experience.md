@@ -11,7 +11,9 @@ description: "가치 함수로 추정한 어드밴티지를 이진 텍스트 조
 related: [pi-0-7-a-steerable-generalist-robotic-foundation, vision-language-action-models-a-life-cycle-surve, cfg, flow-matching]
 paper:
   authors: "Ali Amin, Raichelle Aniceto, Ashwin Balakrishna, Kevin Black, Ken Conley, Grace Connors, James Darpinian, Karan Dhabalia, Jared DiCarlo, Danny Driess, Michael Equi, Adnan Esmail, Yunhao Fang, Chelsea Finn, Catherine Glossop, Thomas Godden, Ivan Goryachev, Lachy Groom, Hunter Hancock, Karol Hausman, Gashon Hussein, Brian Ichter, Szymon Jakubczak, Rowan Jen, Tim Jones, Ben Katz, Liyiming Ke, Chandra Kuchi, Marinda Lamb, Devin LeBlanc, Sergey Levine, Adrian Li-Bell, Yao Lu, Vishnu Mano, Mohith Mothukuri, Suraj Nair, Karl Pertsch, Allen Z. Ren, Charvi Sharma, Lucy Xiaoyang Shi, Laura Smith, Jost Tobias Springenberg, Kyle Stachowicz, Will Stoeckle, Alexander Swerdlow, James Tanner, Marcel Torne, Quan Vuong, Anna Walling, Haohuan Wang, Blake Williams, Sukwon Yoo, Lili Yu, Ury Zhilinsky, Zhiyuan Zhou"
-  venue: "Robotics: Science and Systems (RSS), 2026"
+  venue: "RSS 2026"
+  institutions: ["Physical Intelligence"]
+  notable_authors: ["Sergey Levine", "Chelsea Finn"]
   url: "https://pi.website/blog/pistar06"
 ---
 

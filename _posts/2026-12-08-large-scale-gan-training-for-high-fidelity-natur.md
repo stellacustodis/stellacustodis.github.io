@@ -11,7 +11,10 @@ description: "BigGAN은 배치와 채널을 키운 SA-GAN에 공유 클래스 �
 related: [diffusion-models-beat-gans, assessing-generative-models-via-precision-and-re, gan-inversion-a-survey]
 paper:
   authors: "Andrew Brock, Jeff Donahue, Karen Simonyan"
-  venue: "ICLR, 2019"
+  venue: "ICLR 2019"
+  presentation: "Oral"
+  institutions: ["Heriot-Watt University", "DeepMind"]
+  notable_authors: ["Karen Simonyan", "Jeff Donahue"]
   code: "https://tfhub.dev/s?q=biggan"
 ---
 

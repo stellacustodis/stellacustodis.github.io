@@ -11,7 +11,9 @@ description: "기존 로봇 데이터셋 60개를 RLDS로 통합한 Open X-Embod
 related: [openvla-an-open-source-vision-language-action-mo, vision-language-action-models-a-life-cycle-surve, vint-a-foundation-model-for-visual-navigation]
 paper:
   authors: "Open X-Embodiment Collaboration"
-  venue: "arXiv preprint (v3), 2023"
+  venue: "ICRA 2024"
+  institutions: ["Arizona State University", "Carnegie Mellon University", "Columbia University", "ETH Zurich", "Flexiv Robotics", "German Aerospace Center", "Google DeepMind", "Google Research", "Imperial College London", "Intrinsic", "Istituto Italiano di Tecnologia", "KAIST", "Max Planck Institute", "New York University", "Queensland University of Technology", "RIKEN", "Shanghai Jiao Tong University", "Stanford University", "TU Darmstadt", "UT Austin", "University of Tokyo", "UC Berkeley", "UC San Diego", "University of Freiburg", "University of Illinois Urbana-Champaign", "University of Southern California", "University of Technology Nuremberg"]
+  notable_authors: ["Sergey Levine", "Bernhard Schölkopf", "Vincent Vanhoucke", "Chelsea Finn", "Wolfram Burgard"]
   url: "https://robotics-transformer-x.github.io"
   arxiv: "https://arxiv.org/abs/2310.08864"
 ---

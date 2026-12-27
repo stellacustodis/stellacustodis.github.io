@@ -11,6 +11,9 @@ description: "확산 모델의 역전이에서 조건별 보정량을 더하거�
 related: [reduce-reuse-recycle-compositional-generation-wi, tutorial-on-energy-based-learning, cfg, evaluating-and-improving-compositional-text-to-v, multidiffusion]
 paper:
   authors: "Nan Liu, Shuang Li, Yilun Du, Antonio Torralba, and Joshua B. Tenenbaum"
+  venue: "ECCV 2022"
+  institutions: ["University of Illinois Urbana-Champaign", "MIT"]
+  notable_authors: ["Antonio Torralba", "Joshua B. Tenenbaum"]
   url: "https://energy-based-model.github.io/Compositional-Visual-Generation-with-Composable-Diffusion-Models/"
 ---
 

@@ -11,6 +11,9 @@ description: "계층 구조 없는 원래 ViT를 그대로 검출 백본으로 �
 related: [beit-bert-pre-training-of-image-transformers, deep-residual-learning, bert-pre-training-of-deep-bidirectional-transfor]
 paper:
   authors: "Yanghao Li, Hanzi Mao, Ross Girshick, Kaiming He"
+  venue: "ECCV 2022"
+  institutions: ["Meta AI"]
+  notable_authors: ["Ross Girshick", "Kaiming He"]
   code: "https://github.com/facebookresearch/detectron2/tree/main/projects/ViTDet"
 ---
 

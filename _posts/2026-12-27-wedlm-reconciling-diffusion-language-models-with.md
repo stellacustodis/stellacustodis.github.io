@@ -11,7 +11,9 @@ description: "WeDLM은 관측 토큰을 물리적 앞자리로 옮겨 표준 인
 related: [llada, block-diffusion-interpolating-between-autoregres, fast-dllm-training-free-acceleration-of-diffusio, efficient-memory-management-for-large-language-m]
 paper:
   authors: "Aiwei Liu, Minghua He, Shaoxun Zeng, Sijun Zhang, Linhao Zhang, Chuhan Wu, Wei Jia, Yuan Liu, Xiao Zhou, Jie Zhou"
-  venue: "arXiv, 2025"
+  venue: "ICML 2026"
+  presentation: "Oral"
+  institutions: ["Tencent"]
   url: "https://wedlm.github.io"
   arxiv: "https://arxiv.org/abs/2512.22737"
   code: "https://github.com/tencent/WeDLM"

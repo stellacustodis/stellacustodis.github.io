@@ -11,7 +11,9 @@ description: "Attend-and-Excite는 대상 토큰의 교차 어텐션을 바탕�
 related: [ldm, ddpm]
 paper:
   authors: "Hila Chefer∗, Yuval Alaluf∗, Yael Vinker, Lior Wolf, and Daniel Cohen-Or"
-  venue: "ACM Trans. Graph. 42, 4, Article 1 (August 2023)"
+  venue: "SIGGRAPH 2023"
+  institutions: ["Tel Aviv University"]
+  notable_authors: ["Daniel Cohen-Or"]
   url: "https://doi.org/10.1145/3592116"
   arxiv: "https://arxiv.org/abs/2301.13826v2"
   code: "https://yuval-alaluf.github.io/Attend-and-Excite/"

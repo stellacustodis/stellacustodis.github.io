@@ -11,7 +11,9 @@ description: "사전학습된 비디오 월드 모델 하나를 IDM과 FDM으로
 related: [co-evolving-latent-action-world-models, nano-world-models, flow-matching, dit]
 paper:
   authors: "Qinyue Li, Weijie Qiao, Qingyi Tao, Zerui Gong, Zhe Yang, Quanzhou Li, Taolin Zhang, Jinglin He, Zhonghua Wu, Chen Change Loy"
-  venue: "arXiv preprint, 2026"
+  venue: "arXiv 2026"
+  institutions: ["SenseTime", "Nanyang Technological University", "ACE Robotics"]
+  notable_authors: ["Chen Change Loy"]
   url: "https://pawteam-eai.github.io/native-lam/"
   arxiv: "https://arxiv.org/abs/2611.30898"
 ---

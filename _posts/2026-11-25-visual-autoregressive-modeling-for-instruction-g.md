@@ -11,7 +11,10 @@ description: "VAREdit은 원본 이미지와 편집 지시를 조건으로 타�
 related: [visual-autoregressive-modeling, instructpix2pix, binary-spherical-quantization]
 paper:
   authors: "Qingyang Mao, Qi Cai, Yehao Li, Yingwei Pan, Mingyue Cheng, Ting Yao, Qi Liu, Tao Mei"
-  venue: "arXiv (2025)"
+  venue: "ICLR 2026"
+  presentation: "Poster"
+  institutions: ["University of Science and Technology of China", "HiDream.ai"]
+  notable_authors: ["Tao Mei"]
   arxiv: "https://arxiv.org/abs/2508.15772v1"
   code: "https://github.com/HiDream-ai/VAREdit"
 ---

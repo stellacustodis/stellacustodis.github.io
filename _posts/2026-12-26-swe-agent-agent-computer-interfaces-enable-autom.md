@@ -11,7 +11,9 @@ description: "SWE-agent는 언어 모델의 가중치를 바꾸지 않고 명령
 related: [swe-bench-can-language-models-resolve-real-world, react-synergizing-reasoning-and-acting-in-langua, lost-in-the-middle]
 paper:
   authors: "John Yang, Carlos E. Jimenez, Alexander Wettig, Kilian Lieret, Shunyu Yao, Karthik Narasimhan, Ofir Press"
-  venue: "NeurIPS, 2024"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["Princeton University"]
   code: "https://swe-agent.com"
 ---
 

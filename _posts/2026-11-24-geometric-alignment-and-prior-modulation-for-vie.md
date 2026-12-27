@@ -11,7 +11,9 @@ description: "GAPM은 기준 이미지의 깊이를 3차원으로 역투영하�
 related: [pcdreamer-point-cloud-completion-through-multi-v, genpc-zero-shot-point-cloud-completion-via-3d-ge, compc-completing-a-3d-point-cloud-with-2d-diffus, comprehensive-review-of-deep-learning-based-3d-p]
 paper:
   authors: "Jingqiao Xiu, Yicong Li, Na Zhao, Han Fang, Xiang Wang, Angela Yao"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["National University of Singapore", "Singapore University of Technology and Design", "University of Science and Technology of China"]
 ---
 
 ## 이미지의 외관과 물체의 국소 형상

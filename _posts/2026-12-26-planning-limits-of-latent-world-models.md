@@ -11,7 +11,8 @@ description: "5스텝을 상상하는 잠재 세계 모델이 행동을 안정�
 related: [nano-world-models, co-evolving-latent-action-world-models, world-models-as-native-latent-action-models, vision-language-action-models-a-life-cycle-surve, dinov2-learning-robust-visual-features-without-s]
 paper:
   authors: "Ali J. Alrasheed, Basim Azam, Naveed Akhtar"
-  venue: "arXiv preprint, 2026"
+  venue: "arXiv 2026"
+  institutions: ["University of Melbourne"]
   url: "https://arxiv.org/abs/2609.39235"
   arxiv: "https://arxiv.org/abs/2609.39235"
 ---

@@ -11,7 +11,8 @@ description: "EAGLE은 PointFlow의 두 단계 CNF에 자기 어텐션 인코더
 related: [auto-encoding-variational-bayes]
 paper:
   authors: "Linhao Wang, Qichang Zhang, Yifan Yang, Ye Su, Hao Wang"
-  venue: "arXiv"
+  venue: "arXiv 2025"
+  institutions: ["Shandong Normal University", "University of Macau", "Huazhong University of Science and Technology"]
   arxiv: "https://arxiv.org/abs/2503.13479v4"
 ---
 

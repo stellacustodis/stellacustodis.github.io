@@ -11,6 +11,8 @@ description: "SEED 토크나이저는 이미지를 32개의 이산 시각 코드
 related: [vqgan, ldm]
 paper:
   authors: "Yuying Ge, Yixiao Ge, Ziyun Zeng, Xintao Wang, Ying Shan"
+  venue: "arXiv 2023"
+  institutions: ["Tencent AI Lab", "ARC Lab, Tencent PCG"]
   arxiv: "https://arxiv.org/abs/2307.08041v2"
   code: "https://github.com/AILab-CVC/SEED"
 ---

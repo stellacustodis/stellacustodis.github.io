@@ -11,6 +11,8 @@ description: "비·안개·눈이 라이다 점군에 미치는 영향과 기상
 related: [realistic-rainy-weather-simulation-for-lidars-in, smart-degradation-a-dataset-for-lidar-degradatio, enhancing-robustness-of-lidar-based-perception-i]
 paper:
   authors: "Mariella Dreissig, Dominik Scheuble, Florian Piewak and Joschka Boedecker"
+  venue: "IEEE IV 2023"
+  institutions: ["Mercedes-Benz", "University of Freiburg"]
   arxiv: "https://arxiv.org/abs/2304.06312v2"
 ---
 

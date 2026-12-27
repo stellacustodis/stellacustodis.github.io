@@ -11,7 +11,9 @@ description: "SmartEdit은 LLaVA와 양방향 상호작용 모듈을 사용해 �
 related: [instructpix2pix, ldm]
 paper:
   authors: "Yuzhou Huang, Liangbin Xie, Xintao Wang, Ziyang Yuan, Xiaodong Cun, Yixiao Ge, Jiantao Zhou, Chao Dong, Rui Huang, Ruimao Zhang, Ying Shan"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["The Chinese University of Hong Kong, Shenzhen", "Tencent", "University of Macau", "Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences", "Shanghai AI Laboratory", "Tsinghua University"]
   code: "https://github.com/TencentARC/SmartEdit"
 ---
 

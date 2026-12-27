@@ -11,7 +11,9 @@ description: "저차원 매니폴드 위의 데이터에서 생기는 정규화 
 related: [neural-ordinary-differential-equations, auto-encoding-variational-bayes, discrete-point-flow-networks-for-efficient-point]
 paper:
   authors: "Hyeongju Kim, Hyeonseung Lee, Woo Hyun Kang, Joun Yeop Lee, Nam Soo Kim"
-  venue: "NeurIPS, 2020"
+  venue: "NeurIPS 2020"
+  presentation: "Poster"
+  institutions: ["Seoul National University"]
   code: "https://github.com/ANLGBOY/SoftFlow"
 ---
 

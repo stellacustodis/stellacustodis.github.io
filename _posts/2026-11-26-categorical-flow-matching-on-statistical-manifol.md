@@ -11,7 +11,9 @@ description: "범주형 분포의 피셔–라오 측지선을 구면에서 계�
 related: [flow-matching, introduction-to-flow-matching-and-diffusion-mode]
 paper:
   authors: "Chaoran Cheng, Jiahan Li, Jian Peng, Ge Liu"
-  venue: "38th Conference on Neural Information Processing Systems (NeurIPS 2024)"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["University of Illinois Urbana-Champaign", "Peking University"]
   code: "https://github.com/ccr-cheng/statistical-flow-matching"
 ---
 

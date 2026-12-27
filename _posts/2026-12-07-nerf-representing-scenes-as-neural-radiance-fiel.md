@@ -11,6 +11,9 @@ description: "NeRF는 위치와 시선 방향을 받아 밀도와 색을 내는 
 related: [3d-gaussian-splatting-for-real-time-radiance-fie, text2nerf-text-driven-3d-scene-generation-with-n]
 paper:
   authors: "Ben Mildenhall, Pratul P. Srinivasan, Matthew Tancik, Jonathan T. Barron, Ravi Ramamoorthi, Ren Ng"
+  venue: "ECCV 2020"
+  institutions: ["UC Berkeley", "Google Research", "UC San Diego"]
+  notable_authors: ["Jonathan T. Barron", "Ravi Ramamoorthi"]
 ---
 
 NeRF는 정적인 장면을 연속 5D 함수로 본다. 이 함수는 3차원 위치와 2차원 시선 방향을 받아 부피 밀도(volume density)와 방향별 색을 돌려준다. 논문은 이 함수를 합성곱층이 없는 완전연결 MLP로 근사한다. 새 시점의 픽셀 색은 카메라 광선 위의 점에서 MLP를 질의하고, 그 값을 고전적인 볼륨 렌더링(volume rendering) 적분으로 누적해 얻는다. 이 과정이 미분 가능하므로, 카메라 포즈를 아는 RGB 영상 집합으로 장면마다 네트워크를 경사하강법으로 최적화할 수 있다. 기본 구성은 충분히 높은 해상도로 수렴하지 못하고 광선당 샘플도 많이 요구한다. 논문은 두 가지로 이 문제를 보완해 신규 시점 합성(novel view synthesis) 품질을 높인다. 하나는 입력 좌표의 위치 인코딩(positional encoding)이고, 다른 하나는 coarse·fine 두 네트워크를 쓰는 계층적 볼륨 샘플링(hierarchical volume sampling)이다.

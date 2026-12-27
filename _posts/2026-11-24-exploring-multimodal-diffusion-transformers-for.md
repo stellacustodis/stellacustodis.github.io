@@ -11,6 +11,9 @@ description: "MM-DiT의 전체 어텐션을 네 블록으로 나누어 공간 �
 related: [sd3, rectified-flow, dit4edit-diffusion-transformer-for-image-editing]
 paper:
   authors: "Joonghyuk Shin, Alchan Hwang, Yujin Kim, Daneul Kim, Jaesik Park"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Seoul National University"]
   arxiv: "https://arxiv.org/abs/2508.07519v1"
 ---
 

@@ -11,6 +11,8 @@ description: "NÜWA는 이미지와 영상 프레임을 같은 코드북으로 �
 related: [vqgan]
 paper:
   authors: "Chenfei Wu, Jian Liang, Lei Ji, Fan Yang, Yuejian Fang, Daxin Jiang, Nan Duan"
+  venue: "ECCV 2022"
+  institutions: ["Microsoft Research Asia", "Peking University"]
 ---
 
 ## 이미지와 영상을 함께 학습하는 자기회귀 모델

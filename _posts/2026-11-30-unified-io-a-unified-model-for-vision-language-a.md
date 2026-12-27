@@ -12,6 +12,8 @@ related: [vqgan, unified-io-2-scaling-autoregressive-multimodal-m]
 paper:
   authors: "Jiasen Lu, Christopher Clark, Rowan Zellers, Roozbeh Mottaghi, Aniruddha Kembhavi"
   venue: "ICLR 2023"
+  presentation: "Spotlight"
+  institutions: ["Allen Institute for AI", "University of Washington"]
   code: "https://unified-io.allenai.org"
 ---
 

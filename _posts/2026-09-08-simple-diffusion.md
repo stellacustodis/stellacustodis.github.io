@@ -12,7 +12,10 @@ related: [the-importance-of-noise-scheduling-for-diffusion, u-vit, common-diffus
 paper:
   zotero_key: "NEUST8KB"
   authors: "Emiel Hoogeboom*, Jonathan Heek*, Tim Salimans (* Equal contribution)"
-  venue: "Proceedings of the 40th International Conference on Machine Learning (ICML 2023), PMLR 202, 2023"
+  venue: "ICML 2023"
+  presentation: "Poster"
+  institutions: ["Google Research"]
+  notable_authors: ["Tim Salimans"]
 ---
 
 이 논문은 캐스케이드(cascade), 잠재 공간, 노이즈 제거 전문가 앙상블 없이 하나의 확산 모델로 최대 $1024 \times 1024$ 이미지를 직접 생성하려 한다. 핵심은 해상도에 맞게 노이즈 스케줄을 시프트하고, 여러 해상도의 손실을 함께 계산하며, 연산을 저해상도 피처 맵과 $16 \times 16$ 블록에 집중하는 것이다. 단일 모델이라는 구조적 단순성을 얻는 대신 대규모 계산 자원, 가이던스 민감도, 고주파 생성 지연과 같은 비용을 지불한다.

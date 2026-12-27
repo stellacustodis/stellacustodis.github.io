@@ -11,7 +11,9 @@ description: "IV-VAE가 KTC, GCConv, TMPE를 통해 비디오의 공간·시간 
 related: [videovae-plus, ldm, binary-spherical-quantization, stable-video-diffusion-scaling-latent-video-diff]
 paper:
   authors: "Pingyu Wu, Kai Zhu, Yu Liu, Liming Zhao, Wei Zhai, Yang Cao, Zheng-Jun Zha"
-  venue: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["University of Science and Technology of China"]
   url: "https://openaccess.thecvf.com/content/CVPR2025/html/Wu_Improved_Video_VAE_for_Latent_Video_Diffusion_Model_CVPR_2025_paper.html"
 ---
 

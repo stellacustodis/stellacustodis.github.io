@@ -11,7 +11,9 @@ description: "평균장 손실이 충분히 빨리 줄면 유한 폭 2층 신경
 related: [scaling-laws-for-neural-language-models]
 paper:
   authors: "Margalit Glasgow, Joan Bruna"
-  venue: "arXiv preprint (v3), 2026"
+  venue: "NeurIPS 2026"
+  presentation: "Oral"
+  institutions: ["MIT", "New York University"]
   arxiv: "https://arxiv.org/abs/2605.22010"
 ---
 

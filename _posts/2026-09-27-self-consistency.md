@@ -12,6 +12,9 @@ related: [chain-of-thought, step-back-prompting, palm-scaling-language-modeling-
 paper:
   authors: "Xuezhi Wang, Jason Wei, Dale Schuurmans, Quoc Le, Ed H. Chi, Sharan Narang, Aakanksha Chowdhery, Denny Zhou"
   venue: "ICLR 2023"
+  presentation: "Poster"
+  institutions: ["Google Research"]
+  notable_authors: ["Quoc V. Le", "Ed H. Chi", "Denny Zhou", "Dale Schuurmans"]
   arxiv: "2203.11171"
 ---
 

@@ -11,7 +11,10 @@ description: "연속 이미지 토큰을 다음 토큰 예측으로 생성하는
 related: [fluid-scaling-autoregressive-text-to-image-gener, infinity-scaling-bitwise-autoregressive-modeling, emu3-next-token-prediction-is-all-you-need, transfusion-predict-the-next-token-and-diffuse-i, flow-matching, cfg]
 paper:
   authors: "NextStep-Team, StepFun"
-  venue: "arXiv, 2025"
+  venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["StepFun"]
+  notable_authors: ["Xiangyu Zhang"]
   url: "https://stepfun.ai/research/en/nextstep1"
   arxiv: "https://arxiv.org/abs/2508.10711"
   code: "https://github.com/stepfun-ai/NextStep-1"

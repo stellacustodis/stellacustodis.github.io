@@ -11,7 +11,8 @@ description: "G2PM은 그래프에서 뽑은 랜덤 워크를 부분구조 토�
 related: [generative-pretraining-from-pixels, dynamic-graph-cnn-for-learning-on-point-clouds, masked-autoencoders-are-scalable-vision-learners, bert-pre-training-of-deep-bidirectional-transfor]
 paper:
   authors: "Zehong Wang, Zheyuan Zhang, Tianyi Ma, Chuxu Zhang, Yanfang Ye"
-  venue: "arXiv"
+  venue: "NeurIPS 2025"
+  institutions: ["University of Notre Dame", "University of Connecticut"]
   arxiv: "https://arxiv.org/abs/2505.16130v1"
   code: "https://github.com/Zehong-Wang/G2PM"
 ---

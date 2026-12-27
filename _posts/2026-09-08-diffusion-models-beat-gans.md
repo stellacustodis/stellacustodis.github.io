@@ -12,7 +12,9 @@ related: [improved-ddpm, cfg, large-scale-gan-training-for-high-fidelity-natur, 
 paper:
   zotero_key: "5HRA97NU"
   authors: "Prafulla Dhariwal*, Alex Nichol* (* Equal contribution)"
-  venue: "35th Conference on Neural Information Processing Systems (NeurIPS 2021)"
+  venue: "NeurIPS 2021"
+  presentation: "Spotlight"
+  institutions: ["OpenAI"]
 ---
 
 이 논문은 확산 모델의 UNet 아키텍처를 체계적으로 개선한 ADM과, 노이즈 이미지 분류기의 입력 그래디언트로 생성 방향을 조절하는 분류기 가이던스(classifier guidance)를 제안한다.  

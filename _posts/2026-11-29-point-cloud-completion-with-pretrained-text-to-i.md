@@ -11,7 +11,9 @@ description: "SDS-Complete는 센서 관측을 제약으로 삼고, 사전 학�
 related: [compc-completing-a-3d-point-cloud-with-2d-diffus, genpc-zero-shot-point-cloud-completion-via-3d-ge]
 paper:
   authors: "Yoni Kasten, Ohad Rahamim, Gal Chechik"
-  venue: "37th Conference on Neural Information Processing Systems (NeurIPS 2023)"
+  venue: "NeurIPS 2023"
+  presentation: "Poster"
+  institutions: ["NVIDIA", "Bar-Ilan University"]
   url: "https://sds-complete.github.io/"
 ---
 

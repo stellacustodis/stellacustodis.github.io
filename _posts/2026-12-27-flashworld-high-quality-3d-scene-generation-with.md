@@ -11,7 +11,9 @@ description: "다중 뷰 생성 모드를 교사로, 3D 가우시안을 직접 �
 related: [bolt3d-generating-3d-scenes-in-seconds, one-step-diffusion-with-distribution-matching-di, improved-distribution-matching-distillation-for, 3d-gaussian-splatting-for-real-time-radiance-fie, wonderworld-interactive-3d-scene-generation-from, wonderjourney-going-from-anywhere-to-everywhere]
 paper:
   authors: "Xinyang Li, Tengfei Wang, Zixiao Gu, Shengchuan Zhang, Chunchao Guo, Liujuan Cao"
-  venue: "arXiv preprint, 2025"
+  venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["Xiamen University", "Tencent", "Fudan University"]
   url: "https://imlixinyang.github.io/FlashWorld-Project-Page/"
   arxiv: "https://arxiv.org/abs/2510.13678"
 ---

@@ -11,7 +11,9 @@ description: "KV 캐시를 고정 크기 블록으로 나눠 비연속 메모리
 related: [attention-is-all-you-need, flashattention-fast-and-memory-efficient-exact-a, sglang-efficient-execution-of-structured-languag]
 paper:
   authors: "Woosuk Kwon, Zhuohan Li, Siyuan Zhuang, Ying Sheng, Lianmin Zheng, Cody Hao Yu, Joseph E. Gonzalez, Hao Zhang, Ion Stoica"
-  venue: "SOSP, 2023"
+  venue: "SOSP 2023"
+  institutions: ["UC Berkeley", "Stanford University", "UC San Diego"]
+  notable_authors: ["Ion Stoica", "Joseph E. Gonzalez"]
   url: "https://doi.org/10.1145/3600006.3613165"
   arxiv: "https://arxiv.org/abs/2309.06180"
   code: "https://github.com/vllm-project/vllm"

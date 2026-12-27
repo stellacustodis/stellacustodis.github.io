@@ -11,7 +11,9 @@ description: "국소 매끄러움이 기울기 노름과 함께 커진다는 관
 related: [why-warmup-the-learning-rate-underlying-mechanis, decoupled-weight-decay-regularization]
 paper:
   authors: "Jingzhao Zhang, Tianxing He, Suvrit Sra, Ali Jadbabaie"
-  venue: "ICLR, 2020"
+  venue: "ICLR 2020"
+  presentation: "Oral"
+  institutions: ["MIT"]
   code: "https://github.com/JingzhaoZhang/why-clipping-accelerates"
 ---
 

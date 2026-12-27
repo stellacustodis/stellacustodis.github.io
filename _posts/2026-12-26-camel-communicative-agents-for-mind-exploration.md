@@ -11,7 +11,10 @@ description: "두 언어 모델에 사용자와 어시스턴트 역할을 주어
 related: [autogen-enabling-next-gen-llm-applications-via-m, generative-agents-interactive-simulacra-of-human, llama-open-and-efficient-foundation-language-mod]
 paper:
   authors: "Guohao Li, Hasan Abed Al Kader Hammoud, Hani Itani, Dmitrii Khizbullin, Bernard Ghanem"
-  venue: "NeurIPS, 2023"
+  venue: "NeurIPS 2023"
+  presentation: "Poster"
+  institutions: ["KAUST"]
+  notable_authors: ["Bernard Ghanem"]
   code: "https://github.com/camel-ai/camel"
 ---
 

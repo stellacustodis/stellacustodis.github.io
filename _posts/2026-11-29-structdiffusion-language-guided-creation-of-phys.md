@@ -11,7 +11,8 @@ description: "StructDiffusion은 언어 지시와 부분 점군을 조건으로 
 related: [ddpm]
 paper:
   authors: "Weiyu Liu, Yilun Du, Tucker Hermans, Sonia Chernova, Chris Paxton"
-  venue: "Robotics: Science and Systems 2023"
+  venue: "RSS 2023"
+  institutions: ["Georgia Institute of Technology", "MIT", "University of Utah", "NVIDIA", "Meta AI"]
   url: "https://structdiffusion.github.io/"
 ---
 

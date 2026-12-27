@@ -11,6 +11,8 @@ description: "TrigFlow 경로의 닫힌 형태 예측기를 해석적 flow match
 related: [pointflow-3d-point-cloud-generation-with-continu, lion-latent-point-diffusion-models-for-3d-shape, 3d-shape-generation-and-completion-through-point, fast-point-cloud-generation-with-straight-flows, flow-matching, point-voxel-cnn-for-efficient-3d-deep-learning]
 paper:
   authors: "Sebastian Eilermann, René Heesch, Oliver Niggemann"
+  venue: "3DV 2026"
+  institutions: ["Helmut Schmidt University"]
   code: "https://github.com/SEilermann/ConTiCoM_3D"
 ---
 

@@ -11,7 +11,10 @@ description: "Fast-dLLM은 블록 단위 근사 KV 캐시와 신뢰도 기반 �
 related: [llada]
 paper:
   authors: "Chengyue Wu, Hao Zhang, Shuchen Xue, Zhijian Liu, Shizhe Diao, Ligeng Zhu, Ping Luo, Song Han, Enze Xie"
-  venue: "ICLR, 2026"
+  venue: "ICLR 2026"
+  presentation: "Poster"
+  institutions: ["The University of Hong Kong", "NVIDIA", "MIT"]
+  notable_authors: ["Song Han"]
   url: "https://nvlabs.github.io/Fast-dLLM"
 ---
 

@@ -11,6 +11,9 @@ description: "ProxNPI와 ProxMasaCtrl은 확산 모델의 잡음 예측 차이�
 related: [ddim, null-text-inversion, masactrl]
 paper:
   authors: "Ligong Han, Song Wen, Qi Chen, Zhixing Zhang, Kunpeng Song, Mengwei Ren, Ruijiang Gao, Anastasis Stathopoulos, Xiaoxiao He, Yuxiao Chen, Di Liu, Qilong Zhangli, Jindong Jiang, Zhaoyang Xia, Akash Srivastava, Dimitris Metaxas"
+  venue: "WACV 2024"
+  institutions: ["Rutgers University", "Laval University", "New York University", "UT Austin", "MIT-IBM Watson AI Lab"]
+  notable_authors: ["Dimitris N. Metaxas"]
   arxiv: "https://arxiv.org/abs/2306.05414"
   code: "https://github.com/phymhan/prompt-to-prompt"
 ---

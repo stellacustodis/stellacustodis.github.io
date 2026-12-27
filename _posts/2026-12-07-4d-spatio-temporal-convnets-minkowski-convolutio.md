@@ -11,7 +11,10 @@ description: "입력·출력 좌표와 커널 모양을 분리한 일반화 희�
 related: [deep-residual-learning, point-cloud-based-scene-segmentation-a-survey, learning-for-3d-point-clouds-a-survey, point-transformer-v3-simpler-faster-stronger]
 paper:
   authors: "Christopher Choy, JunYoung Gwak, Silvio Savarese"
-  venue: "CVPR"
+  venue: "CVPR 2019"
+  presentation: "Poster"
+  institutions: ["Stanford University"]
+  notable_authors: ["Silvio Savarese"]
   code: "https://github.com/StanfordVL/MinkowskiEngine"
 ---
 

@@ -9,6 +9,11 @@ categories:
 tags: [paper-review, clip, zero-shot, vision-language, linear-probe]
 description: "CLIP 논문 부록을 따라 27개 데이터셋 linear probe 절차, 프롬프트 앙상블로 만드는 zero-shot 분류기, 학습 데이터 중복 검사, 분포 이동 강건성, 편향·감시 실험의 설정과 결과를 정리한다."
 related: [scaling-laws-for-neural-language-models, language-models-are-few-shot-learners]
+paper:
+  venue: "ICML 2021"
+  presentation: "Oral"
+  institutions: ["OpenAI"]
+  notable_authors: ["Ilya Sutskever", "Alec Radford"]
 ---
 
 CLIP은 웹에서 모은 (텍스트, 이미지) 쌍으로 이미지 인코더와 텍스트 인코더를 대조 학습(contrastive learning)시킨 모델이다. 분류할 클래스 이름을 문장으로 바꾸면 재학습 없이 분류기를 만들 수 있다. 논문은 고정된 단일 레이블로 학습하는 ImageNet식 사전학습보다 자연어 감독(natural language supervision)이 더 넓은 과제로 전이된다고 주장한다. 이 글은 그 주장을 받치는 부록 A~I의 평가 세부를 따라간다. 27개 데이터셋 linear probe, 30개가 넘는 데이터셋의 zero-shot 평가, 자연 분포 이동, 학습 데이터 중복 검사, 편향·감시 실험이 그 내용이다.

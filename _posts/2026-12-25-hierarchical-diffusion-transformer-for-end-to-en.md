@@ -11,7 +11,8 @@ description: "픽셀 공간 확산 Transformer에서 학습된 어피니티 라�
 related: [back-to-basics-let-denoising-generative-models-d, token-merging-your-vit-but-faster, token-merging-for-fast-stable-diffusion, repa, diffusion-transformers-with-representation-autoe]
 paper:
   authors: "Xiaoyu Wu, Yifei Wang, Weihang Guo, Chen Wei, Lydia E Kavraki, Niloofar Mireshghallah, Zhiwei Steven Wu"
-  venue: "arXiv, 2026"
+  venue: "arXiv 2026"
+  institutions: ["Carnegie Mellon University", "Rice University"]
   url: "https://nicholas0228.github.io/HiT-webpage/"
   arxiv: "https://arxiv.org/abs/2611.22962"
   code: "https://github.com/Nicholas0228/HiT-Released"

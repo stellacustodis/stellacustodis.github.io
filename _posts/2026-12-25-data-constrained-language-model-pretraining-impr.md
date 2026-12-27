@@ -11,7 +11,9 @@ description: "고유 데이터가 고정된 다중 에폭 사전학습에서, �
 related: [scaling-laws-for-neural-language-models, bert-pre-training-of-deep-bidirectional-transfor, llada]
 paper:
   authors: "Zhiwei Xu, Shihao Wu, Hanseul Cho, Wei Hu, Yixin Wang"
-  venue: "arXiv preprint, 2026"
+  venue: "NeurIPS 2026"
+  presentation: "Poster"
+  institutions: ["University of Michigan", "KAIST"]
   arxiv: "https://arxiv.org/abs/2606.06888"
   code: "https://github.com/yixinw-lab/dc_pretrain"
 ---

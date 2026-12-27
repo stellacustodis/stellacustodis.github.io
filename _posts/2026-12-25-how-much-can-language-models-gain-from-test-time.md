@@ -11,7 +11,8 @@ description: "SELF-POT은 수학·코드·에이전트 350개 봉인 과제에�
 related: [self-consistency]
 paper:
   authors: "Bangji Yang, Jingyuan Li, Jiajun Fan, Yi Evie Zhang, Ruihan Guo, Hongbo Ma, Neil He, Chumeng Liang, Qinglong Zheng, Zhanghan Ni, Ge Liu"
-  venue: "arXiv, 2026"
+  venue: "arXiv 2026"
+  institutions: ["University of Illinois Urbana-Champaign", "University of Washington", "Tsinghua University"]
   arxiv: "https://arxiv.org/abs/2610.01110"
 ---
 

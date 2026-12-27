@@ -11,7 +11,10 @@ description: "사전학습 가중치를 고정하고 변화량을 저랭크 행�
 related: [qlora-efficient-finetuning-of-quantized-llms, language-models-are-few-shot-learners, galore-memory-efficient-llm-training-by-gradient]
 paper:
   authors: "Edward Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean Wang, Lu Wang, Weizhu Chen"
-  venue: "arXiv:2106.09685v2, 2021"
+  venue: "ICLR 2022"
+  presentation: "Poster"
+  institutions: ["Microsoft"]
+  notable_authors: ["Weizhu Chen"]
   arxiv: "https://arxiv.org/abs/2106.09685"
   code: "https://github.com/microsoft/LoRA"
 ---

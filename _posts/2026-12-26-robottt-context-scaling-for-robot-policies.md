@@ -11,7 +11,8 @@ description: "이력을 토큰 대신 fast weight에 기록해 로봇 정책의 
 related: [fast-weight-programmers, diffusion-forcing-next-token-prediction-meets-fu, octo-an-open-source-generalist-robot-policy, openvla-an-open-source-vision-language-action-mo]
 paper:
   authors: "Yunfan Jiang, Yevgen Chebotar, Ruijie Zheng, Fengyuan Hu, Yunhao Ge, Jimmy Wu, Tianyuan Dai, Scott Reed, Li Fei-Fei, Yuke Zhu, Linxi “Jim” Fan"
-  venue: "arXiv:2607.15275v1 [cs.RO], 2026"
+  venue: "arXiv 2026"
+  institutions: ["NVIDIA", "Stanford University", "UT Austin"]
   url: "https://research.nvidia.com/labs/gear/robottt"
   arxiv: "https://arxiv.org/abs/2607.15275"
 ---

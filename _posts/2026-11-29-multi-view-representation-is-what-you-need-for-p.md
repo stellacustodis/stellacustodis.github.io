@@ -12,6 +12,8 @@ related: [harnessing-text-to-image-diffusion-models-for-po, unsupervised-point-c
 paper:
   authors: "Siming Yan, Chen Song, Youkang Kong, Qixing Huang"
   venue: "ICLR 2024"
+  presentation: "Poster"
+  institutions: ["UT Austin", "Microsoft Research Asia"]
 ---
 
 ## 두 RGB-D 뷰에 다시 펼치는 점별 특징장

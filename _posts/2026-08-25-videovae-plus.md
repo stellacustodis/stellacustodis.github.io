@@ -11,7 +11,9 @@ description: "VideoVAE+가 시간 인지 공간 압축과 별도의 시간 압�
 related: [auto-encoding-variational-bayes, ldm, improved-video-vae-for-latent-video-diffusion]
 paper:
   authors: "Yazhou Xing, Yang Fei, Yingqing He, Jingye Chen, Jiaxin Xie, Xiaowei Chi, Qifeng Chen"
-  venue: "Proceedings of the IEEE/CVF International Conference on Computer Vision"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["The Hong Kong University of Science and Technology"]
   url: "https://openaccess.thecvf.com/content/ICCV2025/html/Xing_VideoVAE_Large_Motion_Video_Autoencoding_with_Cross-modal_Video_VAE_ICCV_2025_paper.html"
 ---
 

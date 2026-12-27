@@ -11,7 +11,10 @@ description: "엔트로피가 유지되는 동안 추론이 입력과 무관해�
 related: [deepseek-r1-incentivizes-reasoning-in-llms-throu, demystifying-reinforcement-learning-post-trainin, react-synergizing-reasoning-and-acting-in-langua]
 paper:
   authors: "Zihan Wang, Chi Gui, Xing Jin, Qineng Wang, Licheng Liu, Kangrui Wang, Shiqi Chen, Linjie Li, Zhengyuan Yang, Pingyue Zhang, Yiping Lu, Jiajun Wu, Li Fei-Fei, Lijuan Wang, Yejin Choi, Manling Li"
-  venue: "arXiv preprint, 2026"
+  venue: "ICML 2026"
+  presentation: "Oral"
+  institutions: ["Northwestern University", "University of Illinois Urbana-Champaign", "Imperial College London", "University of Oxford", "University of Washington", "Microsoft", "Stanford University"]
+  notable_authors: ["Jiajun Wu"]
   url: "https://ragen-ai.github.io/v2/"
   arxiv: "https://arxiv.org/abs/2604.06268"
 ---

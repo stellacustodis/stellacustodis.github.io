@@ -11,7 +11,8 @@ description: "CoT를 한 문장씩 생성하고 그 문장을 다음 검색 질�
 related: [chain-of-thought, rag-survey, scaling-instruction-finetuned-language-models]
 paper:
   authors: "Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal"
-  venue: "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 2023"
+  venue: "ACL 2023"
+  institutions: ["Stony Brook University", "Allen Institute for AI"]
   code: "https://github.com/stonybrooknlp/ircot"
 ---
 

@@ -11,7 +11,8 @@ description: "Voyager는 한 장의 이미지와 카메라 궤적에서 RGB-D �
 related: [dit, improved-video-vae-for-latent-video-diffusion]
 paper:
   authors: "Tianyu Huang, Wangguandong Zheng, Tengfei Wang, Yuhao Liu, Zhenwei Wang, Junta Wu, Jie Jiang, Hui Li, Rynson W.H. Lau, Wangmeng Zuo, and Chunchao Guo"
-  venue: "ACM Transactions on Graphics (TOG), Volume 44, Issue 6 (December 2025)"
+  venue: "ACM TOG 2025"
+  institutions: ["Harbin Institute of Technology", "Tencent", "City University of Hong Kong"]
   url: "https://doi.org/10.1145/3763330"
   code: "https://github.com/Tencent-Hunyuan/HunyuanWorld-Voyager"
 ---

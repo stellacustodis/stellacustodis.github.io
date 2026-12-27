@@ -12,6 +12,8 @@ related: [dit, 3d-diffuser-actor-policy-diffusion-with-3d-scene]
 paper:
   authors: "Songming Liu, Lingxuan Wu, Bangguo Li, Hengkai Tan, Huayu Chen, Zhengyi Wang, Ke Xu, Hang Su, Jun Zhu"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["Tsinghua University"]
   arxiv: "https://arxiv.org/abs/2410.07864v2"
 ---
 

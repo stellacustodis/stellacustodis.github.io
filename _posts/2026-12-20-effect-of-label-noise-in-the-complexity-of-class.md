@@ -11,7 +11,8 @@ description: "53개 벤치마크 데이터셋에 레이블 노이즈를 단계�
 related: [extracting-clean-and-balanced-subset-for-noisy-l, with-imbalanced-noisy-data-by-preventing-bias-in]
 paper:
   authors: "Luís P.F. Garcia, André C.P.L.F. de Carvalho, Ana C. Lorena"
-  venue: "Neurocomputing 160, 2015"
+  venue: "Neurocomputing 2015"
+  institutions: ["University of São Paulo", "Federal University of São Paulo"]
   url: "http://dx.doi.org/10.1016/j.neucom.2014.10.085"
   code: "http://lpfgarcia.github.io/rcorr/"
 ---

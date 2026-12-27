@@ -11,7 +11,9 @@ description: "Lumina-mGPT가 Chameleon에서 출발해 여러 종횡비의 1K급
 related: [chameleon-mixed-modal-early-fusion-foundation-mo, autoregressive-model-beats-diffusion-llama-for-s, fluid-scaling-autoregressive-text-to-image-gener, emu3-next-token-prediction-is-all-you-need]
 paper:
   authors: "Dongyang Liu, Shitian Zhao, Le Zhuo, Weifeng Lin, Yu Qiao, Hongsheng Li, Peng Gao"
-  venue: "Technical Report"
+  venue: "arXiv 2024"
+  institutions: ["Shanghai AI Laboratory", "The Chinese University of Hong Kong"]
+  notable_authors: ["Hongsheng Li"]
   arxiv: "https://arxiv.org/abs/2408.02657v1"
   code: "https://github.com/Alpha-VLLM/Lumina-mGPT"
 ---

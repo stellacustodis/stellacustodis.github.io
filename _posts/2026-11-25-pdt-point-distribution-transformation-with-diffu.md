@@ -11,7 +11,8 @@ description: "PDT는 표면 참조점으로 역확산을 조건화해 메시 키
 related: [ddpm, dit]
 paper:
   authors: "Jionghao Wang, Cheng Lin, Yuan Liu, Rui Xu, Zhiyang Dou, Xiaoxiao Long, Haoxiang Guo, Taku Komura, Wenping Wang, and Xin Li"
-  venue: "SIGGRAPH Conference Papers ’25"
+  venue: "SIGGRAPH 2025"
+  institutions: ["Texas A&M University", "The University of Hong Kong", "The Hong Kong University of Science and Technology", "Nanjing University", "Skywork AI"]
   url: "https://doi.org/10.1145/3721238.3730717"
 ---
 

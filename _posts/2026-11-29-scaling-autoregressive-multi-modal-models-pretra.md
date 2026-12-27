@@ -11,7 +11,9 @@ description: "CM3Leon이 이미지와 텍스트를 하나의 토큰 시퀀스로
 related: [chameleon-mixed-modal-early-fusion-foundation-mo, scaling-autoregressive-models-for-content-rich-t, cfg, make-a-scene-scene-based-text-to-image-generatio, transfusion-predict-the-next-token-and-diffuse-i]
 paper:
   authors: "Lili Yu, Bowen Shi, Ramakanth Pasunuru, Benjamin Muller, Olga Golovneva, Tianlu Wang, Arun Babu, Binh Tang, Brian Karrer, Shelly Sheynin, Candace Ross, Adam Polyak, Russell Howes, Vasu Sharma, Puxin Xu, Hovhannes Tamoyan, Oron Ashual, Uriel Singer, Shang-Wen Li, Susan Zhang, Richard James, Gargi Ghosh, Yaniv Taigman, Maryam Fazel-Zarandi, Asli Celikyilmaz, Luke Zettlemoyer, Armen Aghajanyan"
-  venue: "arXiv preprint (2023)"
+  venue: "arXiv 2023"
+  institutions: ["Facebook AI Research", "YerevaNN"]
+  notable_authors: ["Luke Zettlemoyer"]
   arxiv: "https://arxiv.org/abs/2309.02591v1"
 ---
 

@@ -11,7 +11,8 @@ description: "라우터가 입력을 신경망 모듈과 기호 모듈로 나눠
 related: [toolformer-language-models-can-teach-themselves, react-synergizing-reasoning-and-acting-in-langua, gorilla-large-language-model-connected-with-mass, language-models-are-few-shot-learners]
 paper:
   authors: "Ehud Karpas, Omri Abend, Yonatan Belinkov, Barak Lenz, Opher Lieber, Nir Ratner, Yoav Shoham, Hofit Bata, Yoav Levine, Kevin Leyton-Brown, Dor Muhlgay, Noam Rozen, Erez Schwartz, Gal Shachaf, Shai Shalev-Shwartz, Amnon Shashua, Moshe Tenenholtz"
-  venue: "arXiv preprint, 2022"
+  venue: "arXiv 2022"
+  institutions: ["AI21 Labs"]
   arxiv: "https://arxiv.org/abs/2205.00445"
 ---
 

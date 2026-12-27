@@ -11,6 +11,10 @@ description: "맑은 날의 실측 라이다 점군에 눈송이의 가림과 �
 related: [survey-on-lidar-perception-in-adverse-weather-co, enhancing-robustness-of-lidar-based-perception-i, realistic-rainy-weather-simulation-for-lidars-in]
 paper:
   authors: "Martin Hahner, Christos Sakaridis, Mario Bijelic, Felix Heide, Fisher Yu, Dengxin Dai, Luc Van Gool"
+  venue: "CVPR 2022"
+  presentation: "Oral"
+  institutions: ["ETH Zurich", "Princeton University", "Max Planck Institute for Informatics", "KU Leuven"]
+  notable_authors: ["Luc Van Gool", "Fisher Yu"]
   code: "https://github.com/SysCV/LiDAR_snow_sim"
 ---
 

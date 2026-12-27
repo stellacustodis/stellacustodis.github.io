@@ -11,7 +11,9 @@ description: "점군의 결합확률을 z→y→x 좌표별 조건부 분포의 
 related: [3d-point-cloud-generation-via-autoregressive-up, autoregressive-models-in-vision-a-survey, point-transformer]
 paper:
   authors: "Yongbin Sun, Yue Wang, Ziwei Liu, Joshua E Siegel, Sanjay E Sarma"
-  venue: "WACV, 2020"
+  venue: "WACV 2020"
+  institutions: ["MIT", "The Chinese University of Hong Kong", "Michigan State University"]
+  notable_authors: ["Ziwei Liu"]
 ---
 
 PointGrow는 점군(point cloud)의 결합확률을 점 단위 조건부확률의 곱으로 분해하는 자기회귀(autoregressive) 생성 모델이다. 이미 생성된 점들을 조건으로 다음 점의 z, y, x 좌표를 차례로 샘플링한다. 좌표를 200개 값으로 양자화한 범주형 분포로 다루므로 Chamfer Distance나 Earth Mover's Distance 같은 집합 간 거리 손실 없이 교차 엔트로피(cross-entropy)로 학습한다. 앞선 점들의 정보는 두 가지 자기 어텐션(self-attention) 모듈로 모은다. 이 모듈들은 평균 풀링 대신 학습된 가중치로 특징을 누적한다. 논문은 이 구조를 무조건 생성과 형상 완성, 범주·이미지 조건 생성, 비지도 특징 학습으로 평가한다.

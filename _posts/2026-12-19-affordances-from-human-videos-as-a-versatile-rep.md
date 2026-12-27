@@ -11,7 +11,8 @@ description: "사람 상호작용 영상에서 접촉점과 접촉 후 궤적을
 related: [affordance-diffusion-synthesizing-hand-object-in, genaug-retargeting-behaviors-to-unseen-situation]
 paper:
   authors: "Shikhar Bahl, Russell Mendonca, Lili Chen, Unnat Jain, Deepak Pathak"
-  venue: "CVPR"
+  venue: "CVPR 2023"
+  institutions: ["Carnegie Mellon University", "Meta AI"]
   url: "https://vision-robotics-bridge.github.io/"
 ---
 

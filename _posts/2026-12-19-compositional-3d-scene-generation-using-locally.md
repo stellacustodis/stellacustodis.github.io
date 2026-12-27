@@ -11,7 +11,9 @@ description: "박스 렌더를 분할 마스크로 삼아 영역마다 다른 �
 related: [dreamfusion-text-to-3d-using-2d-diffusion, compositional-visual-generation-with-composable, multidiffusion]
 paper:
   authors: "Ryan Po, Gordon Wetzstein"
-  venue: "3DV, 2024"
+  venue: "3DV 2024"
+  institutions: ["Stanford University"]
+  notable_authors: ["Gordon Wetzstein"]
   url: "https://doi.org/10.1109/3DV62453.2024.00026"
 ---
 

@@ -11,7 +11,8 @@ description: "캡션에서 뽑은 관계 트리플을 다중 인스턴스 학습
 related: [deep-residual-learning]
 paper:
   authors: "Zhan Shi, Xu Zhou, Xipeng Qiu, Xiaodan Zhu"
-  venue: "ACL, 2020"
+  venue: "ACL 2020"
+  institutions: ["Queen's University", "Fudan University"]
   code: "https://github.com/Gitsamshi/WeakVRD-Captioning"
 ---
 

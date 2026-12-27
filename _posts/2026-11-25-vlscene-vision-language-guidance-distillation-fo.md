@@ -11,7 +11,8 @@ description: "VLScene은 스테레오 영상의 2D 의미 특징에 시각언어
 related: [sdformer-vision-based-3d-semantic-scene-completi, soap-vision-centric-3d-semantic-scene-completion]
 paper:
   authors: "Meng Wang, Huilong Pi*, Ruihui Li, Yunchuan Qin, Zhuo Tang*, Kenli Li"
-  venue: "The Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI-25)"
+  venue: "AAAI 2025"
+  institutions: ["Hunan University"]
   code: "https://github.com/willemeng/VLScene"
 ---
 

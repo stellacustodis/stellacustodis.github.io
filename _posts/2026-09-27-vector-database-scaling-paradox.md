@@ -11,6 +11,8 @@ description: "Qdrant, Milvus, Weaviate를 HPC 환경에서 평가한 연구를 �
 related: [comprehensive-survey-vector-database, tigervector, llms-meet-vector-databases, photonic-cxl-memory-appliance]
 paper:
   authors: "Seth Ockerman, Song Young Oh, Amal Gueroudji, Rochana Chaturvedi, Philip Carns, Nicholas Chia, Matthieu Dorier, Robert Latham, Tanwi Mallick, Swan Perarnau, Robert Underwood, Kyle Chard, Ian Foster, Robert Ross, Shivaram Venkataraman"
+  venue: "arXiv 2026"
+  institutions: ["University of Wisconsin–Madison", "University of Chicago", "Argonne National Laboratory"]
   arxiv: "2606.08950"
   code: "https://github.com/OckermanSethGVSU/VECHINI"
 ---

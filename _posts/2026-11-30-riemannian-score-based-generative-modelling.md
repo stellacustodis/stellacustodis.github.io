@@ -11,7 +11,10 @@ description: "리만 다양체 위의 확산을 시간 반전하는 생성 모�
 related: [score-sde, sliced-score-matching]
 paper:
   authors: "Valentin De Bortoli, Émile Mathieu, Michael Hutchinson, James Thornton, Yee Whye Teh, Arnaud Doucet"
-  venue: "36th Conference on Neural Information Processing Systems (NeurIPS 2022)"
+  venue: "NeurIPS 2022"
+  presentation: "Poster"
+  institutions: ["PSL University", "University of Oxford"]
+  notable_authors: ["Arnaud Doucet", "Yee Whye Teh"]
 ---
 
 ## 다양체에서 랑주뱅 확산을 되감는 조건

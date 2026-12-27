@@ -11,7 +11,8 @@ description: "DRET는 차량 물보라와 LiDAR 반사점 손실을 모사하고
 related: [realistic-rainy-weather-simulation-for-lidars-in]
 paper:
   authors: "Xun Huang, Hai Wu, Xin Li, Xiaoliang Fan, Chenglu Wen, Cheng Wang"
-  venue: "The Thirty-Eighth AAAI Conference on Artificial Intelligence (AAAI-24)"
+  venue: "AAAI 2024"
+  institutions: ["Xiamen University", "Texas A&M University"]
 ---
 
 ## 물보라와 점 손실이 차량 검출에 만드는 오류

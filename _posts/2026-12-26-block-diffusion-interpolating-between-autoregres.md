@@ -12,6 +12,8 @@ related: [structured-denoising-diffusion-models-in-discret, llada, fast-dllm-tra
 paper:
   authors: "Marianne Arriola, Aaron Kerem Gokaslan, Justin T. Chiu, Zhihan Yang, Zhixuan Qi, Jiaqi Han, Subham Sekhar Sahoo, Volodymyr Kuleshov"
   venue: "ICLR 2025"
+  presentation: "Oral"
+  institutions: ["Cornell Tech", "Stanford University", "Cohere"]
   url: "https://m-arriola.com/bd3lms"
   code: "https://github.com/kuleshov-group/bd3lms"
 ---

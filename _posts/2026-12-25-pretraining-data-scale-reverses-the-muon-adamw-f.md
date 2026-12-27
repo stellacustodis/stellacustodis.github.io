@@ -11,7 +11,8 @@ description: "Muon과 AdamW로 사전학습한 30M–600M 언어 모델을 미�
 related: [scaling-laws-for-neural-language-models]
 paper:
   authors: "Catherine Li, Jingchu Gai, Andrej Risteski, Jacob Mitchell Springer, Aditi Raghunathan"
-  venue: "arXiv preprint, 2026"
+  venue: "arXiv 2026"
+  institutions: ["Carnegie Mellon University"]
   arxiv: "https://arxiv.org/abs/2611.03633"
 ---
 

@@ -11,7 +11,9 @@ description: "3D CAD 모델을 WordNet synset 계층 아래에 정리하고 정�
 related: [pointnet-deep-learning-on-point-sets-for-3d-clas, pointflow-3d-point-cloud-generation-with-continu, lion-latent-point-diffusion-models-for-3d-shape]
 paper:
   authors: "Angel X. Chang, Thomas Funkhouser, Leonidas Guibas, Pat Hanrahan, Qixing Huang, Zimo Li, Silvio Savarese, Manolis Savva, Shuran Song, Hao Su, Jianxiong Xiao, Li Yi, Fisher Yu"
-  venue: "arXiv technical report, 2015"
+  venue: "arXiv 2015"
+  institutions: ["Stanford University", "Princeton University", "Toyota Technological Institute at Chicago"]
+  notable_authors: ["Leonidas J. Guibas", "Hao Su", "Silvio Savarese", "Thomas Funkhouser", "Fisher Yu"]
   url: "http://www.shapenet.org"
   arxiv: "https://arxiv.org/abs/1512.03012"
 ---

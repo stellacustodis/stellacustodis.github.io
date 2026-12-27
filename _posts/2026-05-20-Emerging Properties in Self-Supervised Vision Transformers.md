@@ -13,6 +13,8 @@ related: [ddpm, Self-Flow, visual-autoregressive-modeling]
 paper:
   authors: "Mathilde Caron, Hugo Touvron, Ishan Misra, Hervé Jégou, Julien Mairal, Piotr Bojanowski, Armand Joulin (Facebook AI Research, Inria)"
   venue: "ICCV 2021"
+  institutions: ["Facebook AI Research", "Inria", "Sorbonne University"]
+  notable_authors: ["Armand Joulin", "Hervé Jégou", "Piotr Bojanowski", "Ishan Misra", "Julien Mairal"]
   url: "https://openaccess.thecvf.com/content/ICCV2021/html/Caron_Emerging_Properties_in_Self-Supervised_Vision_Transformers_ICCV_2021_paper"
   arxiv: "https://arxiv.org/abs/2104.14294"
   code: "https://github.com/facebookresearch/dino"

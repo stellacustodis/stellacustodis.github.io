@@ -11,7 +11,9 @@ description: "학습률 웜업의 주된 이득이 샤프니스를 낮춰 더 �
 related: [attention-is-all-you-need, deep-residual-learning]
 paper:
   authors: "Dayal Singh Kalra, Maissam Barkeshli"
-  venue: "NeurIPS, 2024"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["University of Maryland"]
   code: "https://github.com/dayal-kalra/why-warmup"
 ---
 

@@ -11,7 +11,9 @@ description: "여섯 자유도를 차례로 움직인 짧은 캘리브레이션 
 related: [cosmos-world-foundation-model-platform-for-physi, world-in-world-world-models-in-a-closed-loop-wor, genie-generative-interactive-environments, dream-to-control-learning-behaviors-by-latent-im]
 paper:
   authors: "Yuncong Yang, Zhengtao Han, Furkan Ozyurt, Zeyuan Yang, Han Yang, Junyi Cao, Haoyu Zhen, Yilun Du, Chuang Gan"
-  venue: "Preprint (arXiv:2609.09155v2, 7 Dec 2026)"
+  venue: "NeurIPS 2026"
+  presentation: "Oral"
+  institutions: ["University of Massachusetts Amherst", "UC Berkeley", "New York University", "Harvard University"]
   url: "https://umass-embodied-agi.github.io/SyncWorld/"
   arxiv: "https://arxiv.org/abs/2609.09155"
 ---

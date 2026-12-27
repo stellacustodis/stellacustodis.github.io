@@ -11,7 +11,9 @@ description: "ViT의 여러 층 토큰을 네 해상도의 특징 맵으로 재�
 related: [robust-monocular-depth-estimation-mixing-dataset, deep-residual-learning, swin-transformer-hierarchical-vision-transformer, exploring-plain-vision-transformer-backbones-for]
 paper:
   authors: "René Ranftl, Alexey Bochkovskiy, Vladlen Koltun"
-  venue: "ICCV"
+  venue: "ICCV 2021"
+  institutions: ["Intel Labs"]
+  notable_authors: ["Vladlen Koltun"]
   code: "https://github.com/intel-isl/DPT"
 ---
 

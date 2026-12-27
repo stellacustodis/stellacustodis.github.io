@@ -12,6 +12,8 @@ related: [auto-encoding-variational-bayes]
 paper:
   authors: "Chenliang Zhou, Fangcheng Zhong, Weihao Xia, Albert Miao, Canberk Baykal, Cengiz Oztireli"
   venue: "ICLR 2026"
+  presentation: "Poster"
+  institutions: ["University of Cambridge"]
 ---
 
 ## 전역 형상 하나를 공유하는 네 확산 모델

@@ -11,7 +11,9 @@ description: "BERT는 마스크드 언어모델과 다음 문장 예측으로 Tr
 related: [paper-review-transformer, paper-review-nlp-foundations, beit-bert-pre-training-of-image-transformers, language-models-are-few-shot-learners]
 paper:
   authors: "Jacob Devlin, Ming-Wei Chang, Kenton Lee, Kristina Toutanova"
-  venue: "arXiv:1810.04805v2 [cs.CL], 2019"
+  venue: "NAACL 2019"
+  institutions: ["Google"]
+  notable_authors: ["Kenton Lee", "Kristina Toutanova", "Ming-Wei Chang"]
   arxiv: "https://arxiv.org/abs/1810.04805"
   code: "https://github.com/google-research/bert"
 ---

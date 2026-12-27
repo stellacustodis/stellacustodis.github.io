@@ -11,7 +11,10 @@ description: "사전학습 표현 인코더를 고정하고 ViT 디코더만 학
 related: [dit, repa, ldm, sd3, dinov2-learning-robust-visual-features-without-s, masked-autoencoders-are-scalable-vision-learners, flow-matching]
 paper:
   authors: "Boyang Zheng, Nanye Ma, Shengbang Tong, Saining Xie"
-  venue: "ICLR, 2026"
+  venue: "ICLR 2026"
+  presentation: "Poster"
+  institutions: ["New York University"]
+  notable_authors: ["Saining Xie"]
 ---
 
 Diffusion Transformers with Representation Autoencoders는 잠재 확산(latent diffusion)에서 거의 바뀌지 않던 오토인코더를 교체한다. 새 오토인코더는 표현 오토인코더(Representation Autoencoder, RAE)다. [DINOv2](/posts/dinov2-learning-robust-visual-features-without-s/)·SigLIP2·[MAE](/posts/masked-autoencoders-are-scalable-vision-learners/) 같은 사전학습 표현 인코더를 고정하고 ViT 디코더만 학습하며, 그 결과 잠재 토큰은 384~1024차원이 된다. 논문은 이 고차원 잠재에서 표준 [DiT](/posts/dit/)가 제대로 학습되지 않는 원인을 모델 폭, 노이즈 스케줄, 디코더 강건성으로 나눠 처방한다. 얕고 넓은 헤드를 붙인 $\text{DiT}^{\text{DH}}$는 보조 정렬 손실 없이 ImageNet 256×256에서 가이던스 없이 FID 1.51을 기록한다. AutoGuidance를 쓰면 256×256과 512×512 모두 1.13이다.

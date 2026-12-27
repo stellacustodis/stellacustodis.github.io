@@ -11,7 +11,9 @@ description: "TIGER는 3D 점군의 역확산 시점마다 트랜스포머의 �
 related: [tfdm-time-variant-frequency-based-point-cloud-di]
 paper:
   authors: "Zhiyuan Ren, Minchul Kim, Feng Liu, Xiaoming Liu"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Michigan State University"]
   code: "https://github.com/Zhiyuan-R/Tiger-Diffusion"
 ---
 

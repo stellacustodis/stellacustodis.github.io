@@ -11,6 +11,8 @@ description: "RAG의 발전 과정을 Naive·Advanced·Modular 패러다임으�
 related: [modular-rag, self-rag, agentic-rag-survey, llms-meet-vector-databases, lost-in-the-middle]
 paper:
   authors: "Yunfan Gao, Yun Xiong, Xinyu Gao, Kangxiang Jia, Jinliu Pan, Yuxi Bi, Yi Dai, Jiawei Sun, Meng Wang, and Haofen Wang"
+  venue: "arXiv 2023"
+  institutions: ["Tongji University", "Fudan University"]
   arxiv: "2312.10997v5"
   code: "https://github.com/Tongji-KGLLM/RAG-Survey"
 ---

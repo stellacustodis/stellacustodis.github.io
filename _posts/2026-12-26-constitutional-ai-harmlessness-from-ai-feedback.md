@@ -11,7 +11,9 @@ description: "무해성에 대한 사람의 선호 레이블을 자연어 원칙
 related: [chain-of-thought]
 paper:
   authors: "Yuntao Bai, Saurav Kadavath, Sandipan Kundu, Amanda Askell, Jackson Kernion, Andy Jones, Anna Chen, Anna Goldie, Azalia Mirhoseini, Cameron McKinnon, Carol Chen, Catherine Olsson, Christopher Olah, Danny Hernandez, Dawn Drain, Deep Ganguli, Dustin Li, Eli Tran-Johnson, Ethan Perez, Jamie Kerr, Jared Mueller, Jeffrey Ladish, Joshua Landau, Kamal Ndousse, Kamile Lukosuite, Liane Lovitt, Michael Sellitto, Nelson Elhage, Nicholas Schiefer, Noemi Mercado, Nova DasSarma, Robert Lasenby, Robin Larson, Sam Ringer, Scott Johnston, Shauna Kravec, Sheer El Showk, Stanislav Fort, Tamera Lanham, Timothy Telleen-Lawton, Tom Conerly, Tom Henighan, Tristan Hume, Samuel R. Bowman, Zac Hatfield-Dodds, Ben Mann, Dario Amodei, Nicholas Joseph, Sam McCandlish, Tom Brown, Jared Kaplan"
-  venue: "arXiv:2212.08073v1 [cs.CL], 15 Dec 2022"
+  venue: "arXiv 2022"
+  institutions: ["Anthropic"]
+  notable_authors: ["Dario Amodei", "Jared Kaplan", "Sam McCandlish"]
   arxiv: "https://arxiv.org/abs/2212.08073"
   code: "https://github.com/anthropics/ConstitutionalHarmlessnessPaper"
 ---

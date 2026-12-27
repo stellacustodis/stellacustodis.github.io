@@ -11,6 +11,8 @@ description: "Point·E는 GLIDE가 만든 합성 뷰 한 장을 조건으로 RGB
 related: [ddpm, improved-ddpm, dreamfusion-text-to-3d-using-2d-diffusion]
 paper:
   authors: "Alex Nichol, Heewoo Jun, Prafulla Dhariwal, Pamela Mishkin, Mark Chen"
+  venue: "arXiv 2022"
+  institutions: ["OpenAI"]
   arxiv: "https://arxiv.org/abs/2212.08751v1"
   code: "https://github.com/openai/point-e"
 ---

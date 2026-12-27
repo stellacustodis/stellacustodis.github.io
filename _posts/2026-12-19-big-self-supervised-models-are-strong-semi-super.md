@@ -11,7 +11,10 @@ description: "SimCLRv2로 큰 ResNet을 자기 지도 사전학습하고, 적은
 related: [deep-residual-learning, batch-normalization-accelerating-deep-network-tr, bert-pre-training-of-deep-bidirectional-transfor]
 paper:
   authors: "Ting Chen, Simon Kornblith, Kevin Swersky, Mohammad Norouzi, Geoffrey Hinton"
-  venue: "NeurIPS, 2020"
+  venue: "NeurIPS 2020"
+  presentation: "Poster"
+  institutions: ["Google Research"]
+  notable_authors: ["Geoffrey E. Hinton", "Mohammad Norouzi"]
   code: "https://github.com/google-research/simclr"
 ---
 

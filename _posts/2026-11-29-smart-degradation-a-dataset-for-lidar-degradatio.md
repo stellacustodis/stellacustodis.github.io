@@ -11,7 +11,9 @@ description: "실제 강우에서 수집한 라이다 스캔을 같은 위치의
 related: [canadian-adverse-driving-conditions-dataset, realistic-rainy-weather-simulation-for-lidars-in, weather-influence-and-classification-with-automo, libre-the-multiple-3d-lidar-dataset, robust-3d-object-detection-in-rainy-conditions]
 paper:
   authors: "Chen Zhang, Zefan Huang, Beatrix Xue Lin Tung, Marcelo H. Ang Jr. and Daniela Rus"
-  venue: "2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)"
+  venue: "IROS 2023"
+  institutions: ["National University of Singapore", "MIT"]
+  notable_authors: ["Daniela Rus"]
   url: "https://doi.org/10.1109/IROS55552.2023.10342323"
 ---
 

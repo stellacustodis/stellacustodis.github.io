@@ -12,6 +12,9 @@ related: [autoregressive-models-in-vision-a-survey, visual-autoregressive-modeli
 paper:
   authors: "Lijie Fan, Tianhong Li, Siyang Qin, Yuanzhen Li, Chen Sun, Michael Rubinstein, Deqing Sun, Kaiming He, Yonglong Tian"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["Google DeepMind", "MIT"]
+  notable_authors: ["Kaiming He"]
 ---
 
 ## 언어 모델의 검증 손실과 이미지 생성 지표

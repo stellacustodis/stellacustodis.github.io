@@ -11,7 +11,9 @@ description: "잠재 공간에서 확산을 수행하고 좌표별 RGB를 디코
 related: [ldm, ddim]
 paper:
   authors: "Jinseok Kim, Tae-Kyun Kim"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["KAIST", "Imperial College London", "LG Electronics"]
 ---
 
 ## 연속 해상도 디코딩을 확산 반복 밖으로 옮기기

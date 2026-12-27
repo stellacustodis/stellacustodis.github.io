@@ -11,7 +11,9 @@ description: "추론 시점 계산을 문제 난이도에 따라 탐색과 반�
 related: [how-much-can-language-models-gain-from-test-time, self-consistency, deepseek-r1-incentivizes-reasoning-in-llms-throu]
 paper:
   authors: "Charlie Snell, Jaehoon Lee, Kelvin Xu, Aviral Kumar"
-  venue: "ICLR, 2025"
+  venue: "ICLR 2025"
+  presentation: "Oral"
+  institutions: ["UC Berkeley", "Google DeepMind", "Carnegie Mellon University"]
 ---
 
 추론 시점 계산(test-time compute)을 더 쓸 수 있을 때, 그 계산을 어디에 배분해야 정답률이 가장 많이 오르는가. 이 논문은 MATH 벤치마크와 PaLM 2-S\*로 이 질문을 다루며, 검증기(verifier)를 이용한 탐색과 답안의 반복 수정이 문제 난이도에 따라 서로 다르게 작동한다는 것을 보인다. 이 관찰에서 난이도 구간마다 전략을 바꾸는 compute-optimal 배분이 나온다.

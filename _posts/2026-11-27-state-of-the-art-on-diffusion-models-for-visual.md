@@ -11,6 +11,9 @@ description: "확산 모델의 역시간 샘플링과 Stable Diffusion의 잠재
 related: [score-sde, edm, ldm, ddim]
 paper:
   authors: "R. Po, W. Yifan, V. Golyanik, K. Aberman, J. T. Barron, A. Bermano, E. Chan, T. Dekel, A. Holynski, A. Kanazawa, C. K. Liu, L. Liu, B. Mildenhall, M. Nießner, B. Ommer, C. Theobalt, P. Wonka, G. Wetzstein"
+  venue: "Computer Graphics Forum 2024"
+  institutions: ["Stanford University", "Max Planck Institute for Informatics", "Snap Inc.", "Google Research", "Tel Aviv University", "Weizmann Institute of Science", "UC Berkeley", "University of Pennsylvania", "Technical University of Munich", "LMU Munich", "KAUST"]
+  notable_authors: ["Jonathan T. Barron", "Christian Theobalt", "Matthias Nießner", "Gordon Wetzstein"]
   arxiv: "https://arxiv.org/abs/2310.07204v1"
 ---
 

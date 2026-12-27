@@ -11,7 +11,9 @@ description: "CDFormer는 블라인드 이미지 초해상도에서 콘텐츠와
 related: [ddpm]
 paper:
   authors: "Qingguo Liu, Chenyi Zhuang, Pan Gao, Jie Qin"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Nanjing University of Aeronautics and Astronautics"]
   code: "https://github.com/I2-Multimedia-Lab/CDFormer"
 ---
 

@@ -11,7 +11,9 @@ description: "비디오 DiT가 스스로 낸 예측 오차를 모아 학습 입�
 related: [self-forcing-bridging-the-train-test-gap-in-auto, from-slow-bidirectional-to-fast-autoregressive-v, diffusion-forcing-next-token-prediction-meets-fu, survey-on-long-video-generation-challenges-metho]
 paper:
   authors: "Wuyang Li, Wentao Pan, Po-Chien Luan, Yang Gao, Alexandre Alahi"
-  venue: "arXiv preprint, 2025"
+  venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["EPFL"]
   url: "https://stable-video-infinity.github.io/homepage/"
   arxiv: "https://arxiv.org/abs/2510.09212"
 ---

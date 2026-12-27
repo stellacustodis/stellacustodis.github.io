@@ -11,6 +11,9 @@ description: "SwapAnything은 확산 모델의 잠재 특징과 어텐션 변수
 related: [ldm, dreambooth, ddim, null-text-inversion]
 paper:
   authors: "Jing Gu, Nanxuan Zhao, Wei Xiong, Qing Liu, Zhifei Zhang, He Zhang, Jianming Zhang, HyunJoon Jung, Yilin Wang, Xin Eric Wang"
+  venue: "ECCV 2024"
+  presentation: "Poster"
+  institutions: ["UC Santa Cruz", "Adobe"]
   url: "https://swap-anything.github.io/"
 ---
 

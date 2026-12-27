@@ -11,7 +11,9 @@ description: "CycleDiffusion은 확률적 확산 경로의 초기 상태와 단�
 related: [ddpm, ddim, image-inversion-a-survey-from-gans-to-diffusion]
 paper:
   authors: "Chen Henry Wu, Fernando De la Torre"
-  venue: "ICCV"
+  venue: "ICCV 2023"
+  presentation: "Poster"
+  institutions: ["Carnegie Mellon University"]
 ---
 
 ## DPM-Encoder의 잠재 코드와 경로 재구성

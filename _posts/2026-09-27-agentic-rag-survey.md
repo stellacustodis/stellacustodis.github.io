@@ -11,6 +11,9 @@ description: "에이전틱 RAG의 제어 구조와 주요 아키텍처를 정리
 related: [rag-survey, self-rag, modular-rag, tigervector]
 paper:
   authors: "Aditi Singh, Abul Ehtesham, Saket Kumar, Tala Talaei Khoei, Athanasios V. Vasilakos"
+  venue: "arXiv 2025"
+  institutions: ["Cleveland State University", "Kent State University", "Northeastern University", "University of Agder"]
+  notable_authors: ["Athanasios V. Vasilakos"]
   arxiv: "2501.09136"
   code: "https://github.com/asinghcsu/AgenticRAG-Survey"
 ---

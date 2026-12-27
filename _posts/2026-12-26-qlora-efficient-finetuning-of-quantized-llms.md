@@ -11,7 +11,10 @@ description: "4비트 NF4로 고정한 기반 모델 위에서 16비트 LoRA 어
 related: [llama-open-and-efficient-foundation-language-mod, scaling-instruction-finetuned-language-models, qserve-w4a8kv4-quantization-and-system-co-design]
 paper:
   authors: "Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, Luke Zettlemoyer"
-  venue: "NeurIPS, 2023"
+  venue: "NeurIPS 2023"
+  presentation: "Oral"
+  institutions: ["University of Washington"]
+  notable_authors: ["Luke Zettlemoyer"]
   code: "https://github.com/artidoro/qlora"
 ---
 

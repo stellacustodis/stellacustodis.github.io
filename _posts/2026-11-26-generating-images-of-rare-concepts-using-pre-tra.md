@@ -11,7 +11,8 @@ description: "SeedSelect는 참조 이미지로 Stable Diffusion의 초기 노�
 related: [ldm, ddpm]
 paper:
   authors: "Dvir Samuel, Rami Ben-Ari, Simon Raviv, Nir Darshan, Gal Chechik"
-  venue: "The Thirty-Eighth AAAI Conference on Artificial Intelligence (AAAI-24)"
+  venue: "AAAI 2024"
+  institutions: ["Bar-Ilan University", "OriginAI", "NVIDIA"]
 ---
 
 ## LAION2B 빈도 하위 25%에서 떨어지는 클래스 일치도

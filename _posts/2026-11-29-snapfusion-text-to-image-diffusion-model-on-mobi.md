@@ -12,6 +12,8 @@ related: [ldm, ddim, cfg]
 paper:
   authors: "Yanyu Li, Huan Wang, Qing Jin, Ju Hu, Pavlo Chemerys, Yun Fu, Yanzhi Wang, Sergey Tulyakov, Jian Ren"
   venue: "NeurIPS 2023"
+  presentation: "Poster"
+  institutions: ["Snap Inc.", "Northeastern University"]
   url: "https://snap-research.github.io/SnapFusion"
 ---
 

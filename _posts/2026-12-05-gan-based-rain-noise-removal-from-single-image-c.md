@@ -11,7 +11,8 @@ description: "비 잔차를 출력하는 UNet 생성자와 비 이미지를 함�
 related: [deep-residual-learning, controllable-weather-synthesis-and-removal-with]
 paper:
   authors: "Takuro Matsui, Masaaki Ikehara"
-  venue: "IEEE Access, vol. 8, 2020"
+  venue: "IEEE Access 2020"
+  institutions: ["Keio University"]
   url: "https://doi.org/10.1109/ACCESS.2020.2976761"
 ---
 

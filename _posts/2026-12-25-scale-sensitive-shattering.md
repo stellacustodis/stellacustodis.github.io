@@ -11,7 +11,9 @@ description: "실수값 함수 클래스의 균등 수렴과 학습 가능성이
 related: [in-implicit-generative-models, assessing-generative-models-via-precision-and-re, tree-wasserstein-distance-for-high-dimensional-d]
 paper:
   authors: "Shashaank Aiyer, Yishay Mansour, Shay Moran, Han Shao, Tom Waknine"
-  venue: "40th Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  venue: "NeurIPS 2026"
+  presentation: "Oral"
+  institutions: ["University of Maryland", "Tel Aviv University", "Google Research", "Technion"]
   url: "https://openreview.net/forum?id=qoanAQUemS"
   arxiv: "https://arxiv.org/abs/2605.13684"
 ---

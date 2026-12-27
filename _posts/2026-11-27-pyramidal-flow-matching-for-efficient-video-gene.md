@@ -12,6 +12,8 @@ related: [flow-matching, dit]
 paper:
   authors: "Yang Jin, Zhicheng Sun, Ningyuan Li, Kun Xu, Kun Xu, Hao Jiang, Nan Zhuang, Quzhe Huang, Yang Song, Yadong Mu, Zhouchen Lin"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["Peking University", "Kuaishou", "Beijing University of Posts and Telecommunications", "Pazhou Lab"]
   code: "https://pyramid-flow.github.io"
 ---
 

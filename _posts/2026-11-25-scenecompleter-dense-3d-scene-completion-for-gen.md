@@ -11,7 +11,8 @@ description: "SceneCompleter는 목표 시점에 투영한 부분 RGB와 깊이�
 related: [difix3d-improving-3d-reconstructions-with-single, rgb2point-3d-point-cloud-generation-from-single]
 paper:
   authors: "Weiliang Chen, Jiayi Bi, Yuanhui Huang, Wenzhao Zheng, Yueqi Duan"
-  venue: "arXiv"
+  venue: "arXiv 2025"
+  institutions: ["Tsinghua University"]
   arxiv: "https://arxiv.org/abs/2506.10981v1"
 ---
 

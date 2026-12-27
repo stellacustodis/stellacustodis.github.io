@@ -11,7 +11,9 @@ description: "잠재 확산 모델의 오토인코더로 이미지를 한 번 �
 related: [ldm, ddim, auto-encoding-variational-bayes, neural-discrete-representation-learning, diffusion-models-beat-gans]
 paper:
   authors: "Jonas Ricker, Denis Lukovnikov, Asja Fischer"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Ruhr University Bochum"]
   code: "https://github.com/jonasricker/aeroblade"
 ---
 

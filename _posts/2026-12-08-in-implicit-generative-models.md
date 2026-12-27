@@ -11,7 +11,8 @@ description: "GAN 학습을 암묵적 생성 모델의 우도 없는 추론으�
 related: [nips-2016-tutorial-generative-adversarial-networ, unrolled-generative-adversarial-networks]
 paper:
   authors: "Shakir Mohamed, Balaji Lakshminarayanan"
-  venue: "ICLR 2017 (under review)"
+  venue: "arXiv 2016"
+  institutions: ["Google DeepMind"]
 ---
 
 생성적 적대 신경망(generative adversarial network, GAN)은 우도(likelihood) 함수를 지정하지 않고, 표본을 만드는 절차만으로 생성 모델을 학습한다. Mohamed와 Lakshminarayanan(DeepMind)은 이 학습 방식을 암묵적 생성 모델(implicit generative model)의 우도 없는 추론(likelihood-free inference)이라는 더 넓은 틀에 놓는다. 이 틀에서 학습 원리는 가설검정이다. 실제 데이터와 생성 데이터가 같은 분포인지 묻고, 검정의 중심 양은 밀도비(density ratio)다. 논문은 밀도비를 추정하는 네 가지 방법을 차례로 다루면서 GAN 목적함수를 유도하고, f-GAN·비율 정합·MMD 계열 목적함수가 서로 어떻게 연결되는지를 정리한다. 수치 실험 없이 유도와 문헌 간 대응으로 구성된 논문이다.

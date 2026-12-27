@@ -12,6 +12,9 @@ related: [bench-a-benchmark-for-tool-agent-user-interactio, 2-bench-evaluating-c
 paper:
   authors: "Shuyan Zhou, Frank F. Xu, Hao Zhu, Xuhui Zhou, Robert Lo, Abishek Sridhar, Xianyi Cheng, Tianyue Ou, Yonatan Bisk, Daniel Fried, Uri Alon, Graham Neubig"
   venue: "ICLR 2024"
+  presentation: "Poster"
+  institutions: ["Carnegie Mellon University"]
+  notable_authors: ["Graham Neubig"]
   code: "https://webarena.dev/"
 ---
 

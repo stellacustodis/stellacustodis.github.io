@@ -11,7 +11,10 @@ description: "GPT-3를 시연 데이터로 지도 미세조정하고, 선호 순
 related: [language-models-are-few-shot-learners, constitutional-ai-harmlessness-from-ai-feedback, direct-preference-optimization-your-language-mod, scaling-instruction-finetuned-language-models]
 paper:
   authors: "Long Ouyang, Jeff Wu, Xu Jiang, Diogo Almeida, Carroll L. Wainwright, Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray, John Schulman, Jacob Hilton, Fraser Kelton, Luke Miller, Maddie Simens, Amanda Askell, Peter Welinder, Paul Christiano, Jan Leike, Ryan Lowe"
-  venue: "NeurIPS, 2022"
+  venue: "NeurIPS 2022"
+  presentation: "Poster"
+  institutions: ["OpenAI"]
+  notable_authors: ["John Schulman", "Jan Leike"]
 ---
 
 InstructGPT는 GPT-3를 사람이 쓴 시연으로 지도 미세조정한 뒤, 모델 출력에 매긴 선호 순위로 보상 모델을 학습하고 그 보상을 PPO로 최대화해 만든 언어 모델이다. API 프롬프트 분포의 사람 평가에서 1.3B InstructGPT의 출력은 파라미터가 100배 이상 많은 175B GPT-3의 출력보다 선호되었다. 반면 편향 벤치마크에서는 유의한 개선이 없었고, 일부 공개 NLP 과제에서는 GPT-3보다 낮은 성능이 남았다.

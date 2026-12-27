@@ -12,6 +12,8 @@ related: [rectified-flow, edm, flow-matching]
 paper:
   authors: "Sangyun Lee, Zinan Lin, Giulia Fanti"
   venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["Carnegie Mellon University", "Microsoft Research"]
   arxiv: "https://arxiv.org/abs/2405.20320v2"
   code: "https://github.com/sangyun884/rfpp"
 ---

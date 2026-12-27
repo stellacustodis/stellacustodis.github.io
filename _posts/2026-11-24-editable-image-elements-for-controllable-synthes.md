@@ -11,6 +11,10 @@ description: "이미지 패치의 외형과 공간 속성을 분리해 이동·�
 related: [ldm, ddim, instructpix2pix]
 paper:
   authors: "Jiteng Mu, Michaël Gharbi, Richard Zhang, Eli Shechtman, Nuno Vasconcelos, Xiaolong Wang, Taesung Park"
+  venue: "ECCV 2024"
+  presentation: "Poster"
+  institutions: ["UC San Diego", "Adobe Research"]
+  notable_authors: ["Eli Shechtman"]
   url: "https://jitengmu.github.io/Editable_Image_Elements/"
 ---
 

@@ -11,6 +11,9 @@ description: "엔트로피 정규화로 최적수송 해를 diag(u) K diag(v) �
 related: [tree-wasserstein-distance-for-high-dimensional-d, expected-batch-optimal-transport-plans-and-conse]
 paper:
   authors: "Marco Cuturi"
+  venue: "NeurIPS 2013"
+  presentation: "Spotlight"
+  institutions: ["Kyoto University"]
 ---
 
 최적수송(optimal transport, OT) 거리는 히스토그램의 빈(bin) 사이 거리까지 반영해 두 분포를 비교하지만, 값 하나를 얻으려면 선형계획을 풀어야 한다. 이 논문은 수송 문제에 엔트로피 항을 더해 해의 꼴을 `diag(u) K diag(v)`로 고정하고, Sinkhorn의 행렬 스케일링 반복으로 $u, v$를 구한다. 논문은 이 방식이 기존 수송 솔버보다 몇 자릿수(several orders of magnitude) 빠르고, MNIST 분류에서는 고전 OT 거리보다 오류가 낮았다고 보고한다.

@@ -12,7 +12,8 @@ related: [dynamic-graph-cnn-for-learning-on-point-clouds, seeing-through-fog-wit
 paper:
   doi: "10.1145/3394171.3413827"
   authors: "Wentao Bao, Qi Yu, and Yu Kong"
-  venue: "Proceedings of the 28th ACM International Conference on Multimedia (MM ’20)"
+  venue: "ACM MM 2020"
+  institutions: ["Rochester Institute of Technology"]
   url: "https://doi.org/10.1145/3394171.3413827"
   arxiv: "https://arxiv.org/abs/2008.00334v1"
   code: "https://github.com/Cogito2012/UString"

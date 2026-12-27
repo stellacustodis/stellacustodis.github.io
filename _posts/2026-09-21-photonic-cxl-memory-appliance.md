@@ -11,7 +11,8 @@ description: "패시브 광 섬유 셔플과 CXL을 결합해 32 TB 공유 메�
 related: [rdkv, flashattention-fast-and-memory-efficient-exact-a, vector-database-scaling-paradox]
 paper:
   authors: "Jing Ding, Yash Nishant, Chandrish Ambati, Jyothsna Kamati, Trung Diep"
-  venue: "Preprint, 2026"
+  venue: "arXiv 2026"
+  institutions: ["Marvell Technology"]
   arxiv: "https://arxiv.org/abs/2607.27187"
 ---
 

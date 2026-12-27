@@ -11,7 +11,9 @@ description: "잠재 행동을 VLA 학습에 넣는 네 가지 감독 전략을 
 related: [openvla-an-open-source-vision-language-action-mo, neural-discrete-representation-learning, world-models-as-native-latent-action-models, co-evolving-latent-action-world-models]
 paper:
   authors: "Yihan Lin, Haoyang Li, Yang Li, Haitao Shen, Yihan Zhao, Chao Shao, Jing Zhang"
-  venue: "Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 2026"
+  venue: "ICML 2026"
+  presentation: "Oral"
+  institutions: ["Renmin University of China"]
   arxiv: "https://arxiv.org/abs/2605.04678"
 ---
 

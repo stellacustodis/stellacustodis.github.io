@@ -11,7 +11,9 @@ description: "미니배치 통계로 층 입력을 차원별 표준화하고 학
 related: [deep-residual-learning, transformers-without-normalization]
 paper:
   authors: "Sergey Ioffe, Christian Szegedy"
-  venue: "ICML, 2015"
+  venue: "ICML 2015"
+  institutions: ["Google"]
+  notable_authors: ["Christian Szegedy"]
 ---
 
 배치 정규화(Batch Normalization, BN)는 신경망 내부의 활성값을 차원별로 미니배치 평균과 분산을 써서 표준화한 뒤, 학습 가능한 스케일 $\gamma$와 이동 $\beta$를 다시 적용하는 층이다. 저자들은 학습 중 하위 층 파라미터가 바뀌면서 상위 층 입력 분포가 움직이는 현상을 내부 공변량 이동(internal covariate shift)이라 부른다. 이 논문은 정규화를 모델 구조 안에 넣어, 경사가 정규화 통계까지 거쳐 흐르게 하는 방식으로 이 문제를 다룬다. ImageNet에서 BN과 학습 설정 변경을 함께 적용한 Inception 변형은 원래 모델의 최고 검증 정확도 72.2%에 $2.1\cdot10^6$ 단계 만에 도달했다. 원래 모델은 같은 정확도에 $31.0\cdot10^6$ 단계가 걸렸다. BN 네트워크 6개로 만든 앙상블은 테스트 서버에서 top-5 오류 4.82%를 기록했다.

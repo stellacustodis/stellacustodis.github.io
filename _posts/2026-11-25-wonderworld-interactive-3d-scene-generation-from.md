@@ -11,7 +11,10 @@ description: "WonderWorld는 이미지 한 장에서 시작해 카메라 이동�
 related: [ldm]
 paper:
   authors: "Hong-Xing Yu, Haoyi Duan, Charles Herrmann, William T. Freeman, Jiajun Wu"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Highlight"
+  institutions: ["Stanford University", "MIT"]
+  notable_authors: ["William T. Freeman", "Jiajun Wu"]
   code: "https://kovenyu.com/WonderWorld/"
 ---
 

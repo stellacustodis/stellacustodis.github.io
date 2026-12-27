@@ -11,7 +11,9 @@ description: "그래디언트를 저랭크 공간으로 투영해 그 안에서 
 related: [coat-compressing-optimizer-states-and-activation, llama-open-and-efficient-foundation-language-mod]
 paper:
   authors: "Jiawei Zhao, Zhenyu Zhang, Beidi Chen, Zhangyang Wang, Anima Anandkumar, Yuandong Tian"
-  venue: "Proceedings of the 41st International Conference on Machine Learning (PMLR 235), 2024"
+  venue: "ICML 2024"
+  presentation: "Oral"
+  institutions: ["Caltech", "Meta AI", "UT Austin", "Carnegie Mellon University"]
 ---
 
 GaLore(Gradient Low-Rank Projection)는 층별 그래디언트를 저랭크 공간으로 투영해 그 안에서 Adam 같은 옵티마이저를 돌리고, 나온 갱신량을 원래 크기로 되돌려 가중치에 더하는 학습 방법이다. 가중치는 풀랭크로 두고 옵티마이저 통계만 작게 저장하므로, LoRA처럼 파라미터 탐색 공간을 저랭크로 제한하지 않는다. 논문은 LLaMA 7B까지의 C4 사전학습과 RoBERTa 파인튜닝에서 풀랭크 학습에 가까운 성능을 보고한다. 8-bit Adam과 층별 갱신을 함께 쓰고 GPU당 배치를 작게 잡으면 7B 학습이 24GB 메모리에 들어간다는 측정도 제시한다.

@@ -11,7 +11,10 @@ description: "이미지로 학습한 세계 모델의 잠재 공간에서 궤적
 related: [mastering-atari-with-discrete-world-models, mastering-diverse-control-tasks-through-world-mo, training-agents-inside-of-scalable-world-models, td-mpc2-scalable-robust-world-models-for-continu]
 paper:
   authors: "Danijar Hafner, Timothy Lillicrap, Jimmy Ba, Mohammad Norouzi"
-  venue: "ICLR, 2020"
+  venue: "ICLR 2020"
+  presentation: "Spotlight"
+  institutions: ["University of Toronto", "Google Brain", "DeepMind"]
+  notable_authors: ["Jimmy Ba", "Timothy Lillicrap", "Mohammad Norouzi"]
   arxiv: "https://arxiv.org/abs/1912.01603"
   code: "https://danijar.com/dreamer"
 ---

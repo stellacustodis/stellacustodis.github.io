@@ -11,7 +11,8 @@ description: "RGB2Point는 단일 RGB 이미지에서 사전학습된 ViT로 특
 related: [3d-point-cloud-generation-via-autoregressive-up]
 paper:
   authors: "Jae Joong Lee and Bedrich Benes"
-  venue: "2025 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+  venue: "WACV 2025"
+  institutions: ["Purdue University"]
   url: "https://doi.org/10.1109/WACV61041.2025.00292"
 ---
 

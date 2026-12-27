@@ -11,6 +11,9 @@ description: "DiffusionCLIP은 결정론적 DDIM 경로와 directional CLIP loss
 related: [ddim, transferable-visual-models-from-natural-language, diffusion-models-beat-gans, latent-space-of-stochastic-diffusion-models-for, diffusion-based-image-translation-using-disentan]
 paper:
   authors: "Gwanghyun Kim, Taesung Kwon, Jong Chul Ye"
+  venue: "CVPR 2022"
+  presentation: "Poster"
+  institutions: ["KAIST"]
   code: "https://github.com/gwang-kim/DiffusionCLIP.git"
 ---
 

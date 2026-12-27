@@ -11,7 +11,9 @@ description: "NoMaD는 목표 토큰을 어텐션에서 선택적으로 가리�
 related: [vint-a-foundation-model-for-visual-navigation, planning-with-diffusion-for-flexible-behavior-sy, 3d-diffuser-actor-policy-diffusion-with-3d-scene, ddpm]
 paper:
   authors: "Ajay Sridhar, Dhruv Shah, Catherine Glossop, Sergey Levine"
-  venue: "arXiv (2023)"
+  venue: "ICRA 2024"
+  institutions: ["UC Berkeley"]
+  notable_authors: ["Sergey Levine"]
   arxiv: "https://arxiv.org/abs/2310.07896v1"
   code: "https://general-navigation-models.github.io/"
 ---

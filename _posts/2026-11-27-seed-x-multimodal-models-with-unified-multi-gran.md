@@ -11,7 +11,8 @@ description: "SEED-X는 전체 이미지와 격자 조각을 함께 읽고, ViT�
 related: [instructpix2pix]
 paper:
   authors: "Yuying Ge, Sijie Zhao, Jinguo Zhu, Yixiao Ge, Kun Yi, Lin Song, Chen Li, Xiaohan Ding, Ying Shan"
-  venue: "arXiv"
+  venue: "arXiv 2024"
+  institutions: ["Tencent AI Lab", "ARC Lab, Tencent PCG"]
   arxiv: "https://arxiv.org/abs/2404.14396v1"
   code: "https://github.com/AILab-CVC/SEED-X"
 ---

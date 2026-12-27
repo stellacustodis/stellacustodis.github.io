@@ -11,7 +11,8 @@ description: "EMILIE는 사전 학습된 InstructPix2Pix에서 편집 잠재를 
 related: [instructpix2pix, ldm, multidiffusion, diffusion-model-based-image-editing-a-survey]
 paper:
   authors: "K J Joseph, Prateksha Udhayanan, Tripti Shukla, Aishwarya Agarwal, Srikrishna Karanam, Koustava Goswami, Balaji Vasan Srinivasan"
-  venue: "WACV"
+  venue: "WACV 2024"
+  institutions: ["Adobe Research"]
 ---
 
 ## 배경 변경부터 위치를 지정한 객체 추가까지

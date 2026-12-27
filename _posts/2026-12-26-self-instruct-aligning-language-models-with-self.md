@@ -11,7 +11,9 @@ description: "시드 태스크 175개로 GPT3가 지시문 52,445개를 만들�
 related: [training-language-models-to-follow-instructions, language-models-are-few-shot-learners, scaling-instruction-finetuned-language-models]
 paper:
   authors: "Yizhong Wang, Yeganeh Kordi, Swaroop Mishra, Alisa Liu, Noah A. Smith, Daniel Khashabi, Hannaneh Hajishirzi"
-  venue: "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 2023, pp. 13484–13508"
+  venue: "ACL 2023"
+  institutions: ["University of Washington", "Tehran Polytechnic", "Arizona State University", "Allen Institute for AI", "Johns Hopkins University"]
+  notable_authors: ["Noah A. Smith", "Hannaneh Hajishirzi"]
   code: "https://github.com/yizhongw/self-instruct"
 ---
 

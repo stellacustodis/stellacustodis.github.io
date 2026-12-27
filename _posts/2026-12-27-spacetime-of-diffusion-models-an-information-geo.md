@@ -12,6 +12,8 @@ related: [score-sde, understanding-the-latent-space-of-diffusion-mode, analyzing
 paper:
   authors: "Rafał Karczewski, Markus Heinonen, Alison Pouplin, Søren Hauberg, Vikas Garg"
   venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["Aalto University", "Technical University of Denmark", "YaiYai Ltd"]
   arxiv: "https://arxiv.org/abs/2505.17517"
   code: "https://github.com/rafalkarczewski/spacetime-geometry"
 ---

@@ -12,6 +12,9 @@ related: [paper-review-transformer]
 paper:
   authors: "Daniel Bolya, Cheng-Yang Fu, Xiaoliang Dai, Peizhao Zhang, Christoph Feichtenhofer, Judy Hoffman"
   venue: "ICLR 2023"
+  presentation: "Oral"
+  institutions: ["Georgia Institute of Technology", "Meta AI"]
+  notable_authors: ["Christoph Feichtenhofer"]
   arxiv: "https://arxiv.org/abs/2210.09461v3"
   code: "http://github.com/facebookresearch/ToMe"
 ---

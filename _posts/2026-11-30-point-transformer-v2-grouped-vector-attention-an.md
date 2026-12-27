@@ -12,6 +12,8 @@ related: [point-transformer-v3-simpler-faster-stronger]
 paper:
   authors: "Xiaoyang Wu, Yixing Lao, Li Jiang, Xihui Liu, Hengshuang Zhao"
   venue: "NeurIPS 2022"
+  presentation: "Poster"
+  institutions: ["The University of Hong Kong", "Intel Labs", "Max Planck Institute"]
   arxiv: "https://arxiv.org/abs/2210.05666v2"
   code: "https://github.com/Gofinge/PointTransformerV2"
 ---

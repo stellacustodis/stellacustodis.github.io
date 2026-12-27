@@ -10,7 +10,8 @@ tags: [paper-review, optimal-transport, sinkhorn, annealing, mirror-descent]
 description: "어닐링 Sinkhorn에서 온도가 바뀔 때 이중 퍼텐셜을 유지하는 방식(PAS)의 수렴 이론을 정리한다. 역온도 역수 합의 발산이 부분수열 수렴의 날카로운 조건이고, 상대 증분의 제곱합 조건을 더하면 선형 스케줄에서도 전체 수열이 최대 엔트로피 OT 계획으로 수렴한다."
 paper:
   authors: "Dawid Lipinski, Maciej Buze"
-  venue: "arXiv preprint (math.OC), 2026"
+  venue: "arXiv 2026"
+  institutions: ["Lancaster University"]
   arxiv: "https://arxiv.org/abs/2611.30984"
 ---
 

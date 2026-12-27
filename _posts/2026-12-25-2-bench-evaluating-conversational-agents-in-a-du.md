@@ -11,7 +11,10 @@ description: "사용자 시뮬레이터에게도 도구를 주는 이중 제어 
 related: [masbench-benchmarking-llm-based-multi-agent-coll, beyond-prompts-measuring-and-optimizing-llm-tool]
 paper:
   authors: "Victor Barres, Honghua Dong, Soham Ray, Xujie Si, Karthik Narasimhan"
-  venue: "Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 2026"
+  venue: "ICML 2026"
+  presentation: "Oral"
+  institutions: ["Sierra", "University of Toronto", "Vector Institute", "Princeton University", "Princeton Language and Intelligence"]
+  notable_authors: ["Karthik Narasimhan"]
   code: "https://taubench.com"
 ---
 

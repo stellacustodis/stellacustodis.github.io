@@ -11,7 +11,9 @@ description: "CommonCanvas는 크리에이티브 커먼즈 이미지에 BLIP-2 �
 related: [ldm]
 paper:
   authors: "Aaron Gokaslan, A. Feder Cooper, Jasmine Collins, Landan Seguin, Austin Jacobson, Mihir Patel, Jonathan Frankle, Cory Stephenson, Volodymyr Kuleshov"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Cornell University", "The GenLaw Center", "Mosaic Research Databricks"]
   code: "https://github.com/mosaicml/diffusion/blob/main/assets/common-canvas.md"
 ---
 

@@ -14,6 +14,8 @@ related: [Self-Flow, dl-foundational-roadmap]
 paper:
   authors: "Ricky T. Q. Chen, Yulia Rubanova, Jesse Bettencourt, David Duvenaud"
   venue: "NeurIPS 2018"
+  presentation: "Oral"
+  institutions: ["University of Toronto", "Vector Institute"]
   url: "https://proceedings.neurips.cc/paper_files/paper/2018/hash/69386f6bb1dfed68692a24c8686939b9-Abstract.html"
 ---
 

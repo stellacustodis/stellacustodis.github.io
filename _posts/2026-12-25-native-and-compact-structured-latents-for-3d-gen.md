@@ -11,7 +11,8 @@ description: "3D 자산의 형상과 PBR 재질을 희소 복셀 표현 O-Voxel�
 related: [xcube-large-scale-3d-generative-modeling-using-s, dit, flow-matching, ldm, pixart-alpha, 3d-gaussian-splatting-for-real-time-radiance-fie]
 paper:
   authors: "Jianfeng Xiang, Xiaoxue Chen, Sicheng Xu, Ruicheng Wang, Zelong Lv, Yu Deng, Hongyuan Zhu, Yue Dong, Hao Zhao, Nicholas Jing Yuan, Jiaolong Yang"
-  venue: "CVPR"
+  venue: "CVPR 2026"
+  institutions: ["Tsinghua University", "Microsoft Research", "University of Science and Technology of China", "Microsoft AI"]
 ---
 
 이 논문은 3D 자산의 형상과 PBR(physically-based rendering) 재질을 하나의 희소 복셀(sparse voxel) 구조에 담는 O-Voxel을 정의한다. 이 구조를 축마다 16배 줄이는 Sparse Compression VAE(SC-VAE)로 잠재 공간을 만들고, 그 위에서 플로 매칭(flow matching)으로 학습한 DiT가 이미지를 조건으로 3D 자산을 생성한다. O-Voxel은 SDF 같은 필드를 거치지 않고 메시 표면에서 직접 만들어진다. 논문은 이 덕분에 열린 면, 비다양체(non-manifold) 면, 완전히 갇힌 내부 구조가 손실을 주는 전처리 없이 유지된다고 설명한다. 형상 재구성 비교에서 1024³ 설정은 9.6K 토큰으로 두 평가셋의 모든 형상 품질 지표에서 비교 대상 중 가장 좋은 값을 기록한다.

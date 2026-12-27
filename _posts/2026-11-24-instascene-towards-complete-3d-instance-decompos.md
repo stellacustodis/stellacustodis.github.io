@@ -11,7 +11,9 @@ description: "InstaScene은 가우시안 래스터화를 추적해 복잡한 장
 related: [difix3d-improving-3d-reconstructions-with-single, genpc-zero-shot-point-cloud-completion-via-3d-ge]
 paper:
   authors: "Zesong Yang, Bangbang Yang, Wenqi Dong, Chenxuan Cao, Liyuan Cui, Yuewen Ma, Zhaopeng Cui, Hujun Bao"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Zhejiang University", "ByteDance"]
   url: "https://zju3dv.github.io/instascene/"
 ---
 

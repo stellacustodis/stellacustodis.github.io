@@ -12,6 +12,8 @@ related: [rectified-flow, flow-matching, ddim]
 paper:
   authors: "Litu Rout, Yujia Chen, Nataniel Ruiz, Constantine Caramanis, Sanjay Shakkottai, Wen-Sheng Chu"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["Google", "UT Austin"]
   code: "https://rf-inversion.github.io/"
 ---
 

@@ -12,6 +12,8 @@ related: [rectified-flow, score-sde, ddim]
 paper:
   authors: "Yaron Lipman, Ricky T. Q. Chen, Heli Ben-Hamu, Maximilian Nickel, Matt Le"
   venue: "ICLR 2023"
+  presentation: "Spotlight"
+  institutions: ["Meta AI", "Weizmann Institute of Science"]
   url: "https://openreview.net/forum?id=PqvMRDCJT9t"
 ---
 

@@ -11,6 +11,9 @@ description: "ACT-Diffusion은 이웃 잡음 시점의 출력을 맞추는 일�
 related: [ddpm]
 paper:
   authors: "Fei Kong, Jinhao Duan, Lichao Sun, Hao Cheng, Renjing Xu, Hengtao Shen, Xiaofeng Zhu, Xiaoshuang Shi, Kaidi Xu"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["University of Electronic Science and Technology of China", "Drexel University", "Lehigh University", "The Hong Kong University of Science and Technology (Guangzhou)"]
   arxiv: "https://arxiv.org/abs/2311.14097v3"
   code: "https://github.com/kong13661/ACT"
 ---

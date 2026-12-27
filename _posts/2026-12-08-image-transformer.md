@@ -11,7 +11,10 @@ description: "Transformer의 셀프 어텐션을 쿼리·메모리 블록 단위
 related: [paper-review-transformer, generative-pretraining-from-pixels, autoregressive-models-in-vision-a-survey]
 paper:
   authors: "Niki Parmar, Ashish Vaswani, Jakob Uszkoreit, Łukasz Kaiser, Noam Shazeer, Alexander Ku, Dustin Tran"
-  venue: "ICML (PMLR 80), 2018"
+  venue: "ICML 2018"
+  presentation: "Oral"
+  institutions: ["Google Brain", "UC Berkeley", "Google AI"]
+  notable_authors: ["Jakob Uszkoreit", "Łukasz Kaiser", "Noam Shazeer"]
 ---
 
 Image Transformer는 문장 모델링에 쓰이던 [Transformer](/posts/attention-is-all-you-need/)를 픽셀 단위 자기회귀(autoregressive) 이미지 생성에 적용한 모델이다. 이미지의 결합 분포를 픽셀 채널별 조건부 분포의 곱으로 분해해 로그 가능도(log-likelihood)를 직접 최대화한다. 셀프 어텐션(self-attention)이 참조하는 위치는 국소 블록으로 제한해, 전체 어텐션을 적용하기 어려운 32×32 이미지의 3072개 위치를 처리한다.

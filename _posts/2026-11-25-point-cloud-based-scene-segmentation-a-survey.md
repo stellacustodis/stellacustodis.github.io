@@ -11,6 +11,7 @@ description: "자율주행 LiDAR 점군의 의미 분할에서 투영·복셀·�
 related: [diffssc-semantic-lidar-scan-completion-using-den]
 paper:
   authors: "Niklas Eisl, Dan Halperin"
+  venue: "arXiv 2025"
   arxiv: "https://arxiv.org/abs/2503.12595v1"
 ---
 

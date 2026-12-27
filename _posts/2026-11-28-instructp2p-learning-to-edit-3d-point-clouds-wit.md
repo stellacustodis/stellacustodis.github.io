@@ -11,7 +11,8 @@ description: "InstructP2P는 Point-E에 원본 점군을 조건으로 추가해 
 related: [instructpix2pix, ddim]
 paper:
   authors: "Jiale Xu, Xintao Wang, Yan-Pei Cao, Weihao Cheng, Ying Shan, Shenghua Gao"
-  venue: "arXiv preprint (2023)"
+  venue: "arXiv 2023"
+  institutions: ["Tencent", "ShanghaiTech University", "Shanghai Engineering Research Center of Intelligent Vision and Imaging", "Shanghai Engineering Research Center of Energy Efficient and Custom AI IC"]
   arxiv: "https://arxiv.org/abs/2306.07154v1"
 ---
 

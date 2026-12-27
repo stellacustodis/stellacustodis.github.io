@@ -11,7 +11,10 @@ description: "위치 임베딩 대신 쿼리–키 거리에 비례하는 고정
 related: [paper-review-transformer, paper-review-transformer-variants, rotary-position-embedding-for-vision-transformer]
 paper:
   authors: "Ofir Press, Noah A. Smith, Mike Lewis"
-  venue: "ICLR, 2022"
+  venue: "ICLR 2022"
+  presentation: "Poster"
+  institutions: ["University of Washington", "Facebook AI Research", "Allen Institute for AI"]
+  notable_authors: ["Mike Lewis", "Noah A. Smith"]
   code: "https://github.com/ofirpress/attention_with_linear_biases"
 ---
 

@@ -11,7 +11,9 @@ description: "StyleDrop은 기준 이미지의 시각적 특징을 Muse의 어�
 related: [dreambooth, vqgan]
 paper:
   authors: "Kihyuk Sohn, Nataniel Ruiz, Kimin Lee, Daniel Castro Chin, Irina Blok, Huiwen Chang, Jarred Barber, Lu Jiang, Glenn Entis, Yuanzhen Li, Yuan Hao, Irfan Essa, Michael Rubinstein, Dilip Krishnan"
-  venue: "37th Conference on Neural Information Processing Systems (NeurIPS 2023)"
+  venue: "NeurIPS 2023"
+  presentation: "Poster"
+  institutions: ["Google Research"]
   url: "https://styledrop.github.io/"
 ---
 

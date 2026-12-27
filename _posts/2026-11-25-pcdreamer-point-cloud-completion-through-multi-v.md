@@ -11,7 +11,9 @@ description: "PCDreamer는 단일 시점의 깊이 관측에서 다중 시점 �
 related: [genpc-zero-shot-point-cloud-completion-via-3d-ge]
 paper:
   authors: "Guangshun Wei, Yuan Feng, Long Ma, Chen Wang, Yuanfeng Zhou, Changjian Li"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["Shandong University", "University of Edinburgh"]
   url: "https://gsw-d.github.io/PCDreamer/"
 ---
 

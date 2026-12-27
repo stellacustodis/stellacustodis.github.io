@@ -11,7 +11,10 @@ description: "KL 제약 보상 최대화의 최적해를 보상에 대해 뒤집
 related: [scaling-instruction-finetuned-language-models, llama-2-open-foundation-and-fine-tuned-chat-mode, deepseek-r1-incentivizes-reasoning-in-llms-throu]
 paper:
   authors: "Rafael Rafailov, Archit Sharma, Eric Mitchell, Stefano Ermon, Christopher D. Manning, Chelsea Finn"
-  venue: "NeurIPS, 2023"
+  venue: "NeurIPS 2023"
+  presentation: "Oral"
+  institutions: ["Stanford University", "CZ Biohub"]
+  notable_authors: ["Christopher D. Manning", "Chelsea Finn", "Stefano Ermon"]
 ---
 
 인간 피드백 기반 강화학습(RLHF)은 선호 데이터로 보상 모델을 학습하고, 그 보상을 최대화하도록 언어모델을 강화학습으로 다시 학습한다. Direct Preference Optimization(DPO)은 KL 제약이 있는 보상 최대화 문제의 해를 보상에 대해 뒤집어, 보상을 정책과 기준 모델의 로그비로 표현한다. 이 식을 선호 모델에 대입하면 계산하기 어려운 분배함수가 소거되고, 선호쌍에 대한 이진 분류 손실 하나로 정책을 직접 학습할 수 있다.

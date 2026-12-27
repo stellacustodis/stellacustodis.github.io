@@ -11,7 +11,9 @@ description: "프레임마다 시그모이드 공간 맵으로 8~16개 토큰을
 related: [token-merging-your-vit-but-faster, dynamicvit-efficient-vision-transformers-with-dy, evit-expediting-vision-transformers-via-token-re]
 paper:
   authors: "Michael S. Ryoo, AJ Piergiovanni, Anurag Arnab, Mostafa Dehghani, Anelia Angelova"
-  venue: "NeurIPS, 2021"
+  venue: "NeurIPS 2021"
+  presentation: "Poster"
+  institutions: ["Google Research", "Stony Brook University"]
   code: "https://github.com/google-research/scenic/tree/main/scenic/projects/token_learner"
 ---
 

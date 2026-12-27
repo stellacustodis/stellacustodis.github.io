@@ -11,7 +11,9 @@ description: "실제 철도 스캔으로 구축한 RealPC에서 기존 점군 �
 related: [parametric-point-cloud-completion-for-polygonal, pcdreamer-point-cloud-completion-through-multi-v]
 paper:
   authors: "Stuti Pathak, Prashant Kumar, Dheeraj Baiju, Nicholus Mboga, Gunther Steenackers, Rudi Penne"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["University of Antwerp", "IIT Delhi", "BITS Pilani", "GIM"]
   code: "https://github.com/stutipathak5/Point-Cloud-Completion"
 ---
 

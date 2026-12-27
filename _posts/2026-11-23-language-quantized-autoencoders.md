@@ -12,7 +12,10 @@ related: [vqgan, binary-spherical-quantization]
 paper:
   url: "https://proceedings.neurips.cc/paper_files/paper/2023/hash/0df1738319f8c6e15b58cb16ea3cfa57-Abstract-Conference.html"
   authors: "Hao Liu, Wilson Yan, Pieter Abbeel"
-  venue: "37th Conference on Neural Information Processing Systems (NeurIPS 2023)"
+  venue: "NeurIPS 2023"
+  presentation: "Poster"
+  institutions: ["UC Berkeley"]
+  notable_authors: ["Pieter Abbeel"]
   code: "https://github.com/lhao499/language-quantized-autoencoders"
 ---
 

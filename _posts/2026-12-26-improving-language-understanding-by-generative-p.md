@@ -11,7 +11,9 @@ description: "레이블 없는 책 말뭉치로 사전학습한 12층 트랜스�
 related: [attention-is-all-you-need, bert-pre-training-of-deep-bidirectional-transfor, language-models-are-few-shot-learners]
 paper:
   authors: "Alec Radford, Karthik Narasimhan, Tim Salimans, Ilya Sutskever"
-  venue: "Preprint. Work in progress."
+  venue: "OpenAI Technical Report 2018"
+  institutions: ["OpenAI"]
+  notable_authors: ["Alec Radford", "Karthik Narasimhan"]
 ---
 
 이 논문은 레이블 없는 책 말뭉치로 트랜스포머(Transformer) 디코더를 언어모델로 사전학습하고, 같은 가중치를 자연어 추론·질의응답·문장 유사도·분류에 미세조정(fine-tuning)한다. 과제마다 별도 구조를 얹는 대신, 구조가 있는 입력을 하나의 토큰열로 펴서 사전학습 모델에 그대로 넣는다.

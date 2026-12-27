@@ -12,6 +12,8 @@ related: [ddim]
 paper:
   authors: "Hyungjin Chung∗, Jeongsol Kim∗, Geon Yeong Park∗, Hyelin Nam∗, Jong Chul Ye"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["KAIST"]
   url: "https://cfgpp-diffusion.github.io"
 ---
 

@@ -11,7 +11,8 @@ description: "PointRWKV는 다중 스케일 점군의 전역 문맥을 양방향
 related: [point-transformer-v3-simpler-faster-stronger, mamba, dynamic-graph-cnn-for-learning-on-point-clouds, masked-autoencoders-are-scalable-vision-learners]
 paper:
   authors: "Qingdong He, Jiangning Zhang, Jinlong Peng, Haoyang He, Xiangtai Li, Yabiao Wang, Chengjie Wang"
-  venue: "The Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI-25)"
+  venue: "AAAI 2025"
+  institutions: ["Tencent", "Zhejiang University", "Nanyang Technological University"]
   code: "https://hithqd.github.io/projects/PointRWKV/"
 ---
 

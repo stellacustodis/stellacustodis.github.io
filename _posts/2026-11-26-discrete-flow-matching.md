@@ -11,7 +11,10 @@ description: "Discrete Flow Matching은 이산 토큰의 확률 경로를 설계
 related: [flow-matching, structured-denoising-diffusion-models-in-discret, categorical-flow-matching-on-statistical-manifol, maskgit-masked-generative-image-transformer, generator-matching-generative-modeling-with-arbi]
 paper:
   authors: "Itai Gat, Tal Remez, Neta Shaul, Felix Kreuk, Ricky T. Q. Chen, Gabriel Synnaeve, Yossi Adi, Yaron Lipman"
-  venue: "38th Conference on Neural Information Processing Systems (NeurIPS 2024)"
+  venue: "NeurIPS 2024"
+  presentation: "Spotlight"
+  institutions: ["Meta", "Weizmann Institute of Science"]
+  notable_authors: ["Gabriel Synnaeve"]
 ---
 
 ## 시작점과 끝점을 토큰별로 섞는 확률 경로

@@ -11,7 +11,8 @@ description: "3D Diffuser Actor는 RGB-D 장면과 언어 지시를 바탕으로
 related: [ddpm, common-diffusion-noise-schedules]
 paper:
   authors: "Tsung-Wei Ke, Nikolaos Gkanatsios, Katerina Fragkiadaki"
-  venue: "8th Conference on Robot Learning (CoRL 2024), Munich, Germany"
+  venue: "CoRL 2024"
+  institutions: ["Carnegie Mellon University"]
   code: "https://3d-diffuser-actor.github.io/"
 ---
 

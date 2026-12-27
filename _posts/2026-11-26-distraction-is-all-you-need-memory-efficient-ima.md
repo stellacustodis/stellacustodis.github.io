@@ -11,7 +11,9 @@ description: "확산 모델의 교차 어텐션을 약화하는 입력 교란으
 related: [diffusion-model-based-image-editing-a-survey, image-inversion-a-survey-from-gans-to-diffusion]
 paper:
   authors: "Ling Lo, Cheng Yu Yeo, Hong-Han Shuai, Wen-Huang Cheng"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["National Yang Ming Chiao Tung University", "National Taiwan University"]
 ---
 
 ## 확산 편집에서 단어와 이미지 위치를 잇는 교차 어텐션

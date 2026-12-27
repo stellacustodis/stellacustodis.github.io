@@ -11,7 +11,10 @@ description: "DynamicViT는 트랜스포머 블록 사이에 넣은 가벼운 �
 related: [token-merging-your-vit-but-faster, dynamic-diffusion-transformer]
 paper:
   authors: "Yongming Rao, Wenliang Zhao, Benlin Liu, Jiwen Lu, Jie Zhou, Cho-Jui Hsieh"
-  venue: "NeurIPS, 2021"
+  venue: "NeurIPS 2021"
+  presentation: "Poster"
+  institutions: ["Tsinghua University", "UCLA"]
+  notable_authors: ["Cho-Jui Hsieh", "Jiwen Lu"]
   code: "https://github.com/raoyongming/DynamicViT"
 ---
 

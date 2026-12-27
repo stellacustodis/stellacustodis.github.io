@@ -11,7 +11,10 @@ description: "연속 정규화 흐름의 야코비안 트레이스를 Hutchinson
 related: [neural-ordinary-differential-equations, auto-encoding-variational-bayes]
 paper:
   authors: "Will Grathwohl, Ricky T. Q. Chen, Jesse Bettencourt, Ilya Sutskever, David Duvenaud"
-  venue: "arXiv preprint, 2018 (ICLR 2019 심사 중 판본)"
+  venue: "ICLR 2019"
+  presentation: "Oral"
+  institutions: ["University of Toronto", "Vector Institute", "OpenAI"]
+  notable_authors: ["Ilya Sutskever"]
   arxiv: "https://arxiv.org/abs/1810.01367"
 ---
 

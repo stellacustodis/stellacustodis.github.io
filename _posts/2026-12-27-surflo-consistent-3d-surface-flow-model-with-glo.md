@@ -11,7 +11,9 @@ description: "포즈를 모르는 여러 장의 RGB 이미지를 고정 크기 �
 related: [flow-matching, 3d-gaussian-splatting-for-real-time-radiance-fie, 2d-gaussian-splatting-for-geometrically-accurate, efficiently-reconstructing-dynamic-scenes-one-d4]
 paper:
   authors: "Antoine Guédon, Shu Nakamura, Nicolas Dufour, Jiahui Lei, Ko Nishino, Angjoo Kanazawa"
-  venue: "arXiv preprint, 2026"
+  venue: "NeurIPS 2026"
+  presentation: "Oral"
+  institutions: ["École Polytechnique", "Kyoto University", "Kyutai", "UC Berkeley", "École des Ponts ParisTech"]
   url: "https://anttwo.github.io/surflo"
   arxiv: "https://arxiv.org/abs/2606.13644"
 ---

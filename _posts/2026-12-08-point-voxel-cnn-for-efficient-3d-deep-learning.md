@@ -11,7 +11,10 @@ description: "데이터는 점으로 두고 이웃 집계만 저해상도 복셀
 related: [dynamic-graph-cnn-for-learning-on-point-clouds, pv-rcnn-point-voxel-feature-set-abstraction-with]
 paper:
   authors: "Zhijian Liu, Haotian Tang, Yujun Lin, Song Han"
-  venue: "NeurIPS, 2019"
+  venue: "NeurIPS 2019"
+  presentation: "Spotlight"
+  institutions: ["MIT", "Shanghai Jiao Tong University"]
+  notable_authors: ["Song Han"]
 ---
 
 3D 점군(point cloud)을 처리하는 신경망은 크게 두 계열로 나뉜다. 하나는 점을 격자에 담아 3D 컨볼루션을 쓰는 복셀(voxel) 기반 모델이고, 다른 하나는 점을 그대로 다루는 점(point) 기반 모델이다. Point-Voxel CNN(PVCNN) 논문은 두 계열의 병목을 하드웨어 관점에서 분석한다. 복셀 기반 모델은 메모리 사용량이 크고, 점 기반 모델은 메모리 접근이 불규칙해서 느려진다. 이 분석을 바탕으로 논문은 연산 단위 PVConv를 제안한다. PVConv는 데이터를 점으로 저장하고, 이웃 집계용 컨볼루션만 저해상도 복셀 격자에서 수행한다. 복셀화 과정에서 뭉개지는 세부는 점별 MLP 가지가 보충한다. 논문은 물체 부품 분할, 실내 장면 분할, 3D 객체 검출에서 정확도와 함께 실측 지연 시간과 GPU 메모리를 비교하고, 그 결과를 복셀 기준선 대비 10배 낮은 메모리 사용량과 최신 점 기반 모델 대비 평균 7배의 실측 속도 향상으로 요약한다.

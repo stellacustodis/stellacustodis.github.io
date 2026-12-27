@@ -11,7 +11,9 @@ description: "Point Transformer V3가 공간 채움 곡선으로 점군을 직�
 related: [point-transformer, point-transformer-v2-grouped-vector-attention-an, pointrwkv-efficient-rwkv-like-model-for-hierarch, scatterformer-efficient-voxel-transformer-with-s, 4d-spatio-temporal-convnets-minkowski-convolutio]
 paper:
   authors: "Xiaoyang Wu, Li Jiang, Peng-Shuai Wang, Zhijian Liu, Xihui Liu, Yu Qiao, Wanli Ouyang, Tong He, Hengshuang Zhao"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Oral"
+  institutions: ["The University of Hong Kong", "Shanghai AI Laboratory", "The Chinese University of Hong Kong, Shenzhen", "Peking University", "MIT"]
   code: "https://github.com/Pointcept/PointTransformerV3"
 ---
 

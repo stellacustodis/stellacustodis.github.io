@@ -11,7 +11,10 @@ description: "YOLO가 객체 검출을 격자 위의 단일 회귀 문제로 바
 related: [end-to-end-object-detection-with-transformers]
 paper:
   authors: "Joseph Redmon, Santosh Divvala, Ross Girshick, Ali Farhadi"
-  venue: "CVPR"
+  venue: "CVPR 2016"
+  presentation: "Oral"
+  institutions: ["University of Washington", "Allen Institute for AI", "Facebook AI Research"]
+  notable_authors: ["Ross Girshick", "Ali Farhadi"]
   code: "http://pjreddie.com/yolo/"
 ---
 

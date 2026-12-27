@@ -12,6 +12,8 @@ related: [ddpm, ddim]
 paper:
   authors: "Jan-Hendrik Bastek, WaiChing Sun, Dennis M. Kochmann"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["ETH Zurich", "Columbia University"]
   code: "https://github.com/jhbastek/PhysicsInformedDiffusionModels"
 ---
 

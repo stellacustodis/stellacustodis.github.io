@@ -11,7 +11,9 @@ description: "태스크 수(1,836개), 모델 크기(최대 540B), 사고 사슬
 related: [chain-of-thought, self-consistency, palm-scaling-language-modeling-with-pathways, language-models-are-few-shot-learners, llama-2-open-foundation-and-fine-tuned-chat-mode]
 paper:
   authors: "Hyung Won Chung, Le Hou, Shayne Longpre, Jason Wei, et al."
-  venue: "Journal of Machine Learning Research, 2024"
+  venue: "JMLR 2024"
+  institutions: ["Google", "MIT Media Lab"]
+  notable_authors: ["Quoc V. Le", "Jeff Dean", "Barret Zoph", "Ed H. Chi", "Adam Roberts"]
   url: "http://jmlr.org/papers/v25/23-0870.html"
   code: "https://github.com/google-research/t5x/blob/main/docs/models.md#flan-t5-checkpoints"
 ---

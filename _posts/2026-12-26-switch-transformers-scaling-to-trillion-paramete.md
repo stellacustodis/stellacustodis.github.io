@@ -11,7 +11,9 @@ description: "토큰마다 전문가 하나만 실행하는 k=1 라우팅으로 
 related: [scaling-laws-for-neural-language-models, attention-is-all-you-need, megatron-lm-training-multi-billion-parameter-lan, zero-memory-optimizations-toward-training-trilli]
 paper:
   authors: "William Fedus, Barret Zoph, Noam Shazeer"
-  venue: "Journal of Machine Learning Research 23 (2022) 1-39"
+  venue: "JMLR 2022"
+  institutions: ["Google"]
+  notable_authors: ["Noam Shazeer", "Barret Zoph"]
   url: "http://jmlr.org/papers/v23/21-0998.html"
   code: "https://github.com/tensorflow/mesh/blob/master/mesh_tensorflow/transformer/moe.py"
 ---

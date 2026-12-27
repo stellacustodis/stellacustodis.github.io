@@ -11,7 +11,9 @@ description: "SCEdit는 사전학습된 확산 U-Net의 스킵 특징을 편집�
 related: [ddpm, ldm]
 paper:
   authors: "Zeyinzi Jiang, Chaojie Mao, Yulin Pan, Zhen Han, Jingfeng Zhang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["Alibaba Group"]
   url: "https://scedit.github.io/"
 ---
 

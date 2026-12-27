@@ -12,6 +12,8 @@ related: [ncsn, ncsnv2, score-sde, ddpm]
 paper:
   authors: "Yang Song, Sahaj Garg, Jiaxin Shi, Stefano Ermon (Stanford University, Tsinghua University)"
   venue: "UAI 2019"
+  institutions: ["Stanford University", "Tsinghua University"]
+  notable_authors: ["Stefano Ermon"]
   arxiv: "https://arxiv.org/abs/1905.07088"
 ---
 

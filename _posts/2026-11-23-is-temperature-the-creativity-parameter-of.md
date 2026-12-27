@@ -11,6 +11,8 @@ description: "Llama 2-Chat 70B에 같은 이야기 쓰기 지시를 주었을 �
 related: [effect-of-sampling-temperature-on-problem, language-models-are-few-shot-learners, paper-review-efficiency-eval, self-consistency]
 paper:
   authors: "Max Peeperkorn, Tom Kouwenhoven, Dan Brown, and Anna Jordanous"
+  venue: "ICCC 2024"
+  institutions: ["University of Kent", "Leiden University", "University of Waterloo"]
   code: "https://github.com/maxpeeperkorn/creativity-parameter"
 ---
 

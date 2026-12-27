@@ -11,7 +11,10 @@ description: "Real NVP는 아핀 커플링 층으로 삼각 야코비안을 만�
 related: [glow-generative-flow-with-invertible-1x1-convolu, auto-encoding-variational-bayes, flow-improving-flow-based-generative-models-with, neural-spline-flows]
 paper:
   authors: "Laurent Dinh, Jascha Sohl-Dickstein, Samy Bengio"
-  venue: "ICLR, 2017"
+  venue: "ICLR 2017"
+  presentation: "Poster"
+  institutions: ["Mila", "Université de Montréal", "Google Brain"]
+  notable_authors: ["Samy Bengio", "Jascha Sohl-Dickstein"]
   arxiv: "https://arxiv.org/abs/1605.08803"
 ---
 

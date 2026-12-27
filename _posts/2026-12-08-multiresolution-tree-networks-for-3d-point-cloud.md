@@ -11,6 +11,8 @@ description: "kd-tree로 정렬한 1D 점 리스트를 세 해상도로 유지�
 related: [auto-encoding-variational-bayes, learning-for-3d-point-clouds-a-survey]
 paper:
   authors: "Matheus Gadelha, Rui Wang, Subhransu Maji"
+  venue: "ECCV 2018"
+  institutions: ["University of Massachusetts Amherst"]
 ---
 
 MRTNet(multiresolution tree network)은 3D 점 구름(point cloud)을 kd-tree 같은 공간 분할 트리(space-partitioning tree)로 정렬해 1D 리스트로 바꾸고, 이 리스트를 세 해상도로 동시에 유지하면서 1D 컨볼루션으로 처리한다. 1D 순서는 3D 구조를 왜곡하므로, MRTNet은 인접한 해상도끼리 풀링과 업샘플링으로 정보를 주고받는 멀티그리드(multigrid) 구조로 이 문제를 완화한다. 다중 해상도 블록을 쌓아 인코더를 만들고, 그 블록의 전치 컨볼루션 버전을 쌓아 디코더를 만든다. 그래서 ModelNet40 형상 분류, ShapeNet 단일 이미지 3D 복원, VAE 형태의 비지도 형상 학습에 하나의 구조를 적용한다.

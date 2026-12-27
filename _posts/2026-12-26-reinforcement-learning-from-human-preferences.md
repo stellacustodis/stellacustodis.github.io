@@ -11,7 +11,10 @@ description: "짧은 궤적 클립 두 개를 비교한 사람의 선호로 보�
 related: [training-language-models-to-follow-instructions, direct-preference-optimization-your-language-mod, constitutional-ai-harmlessness-from-ai-feedback]
 paper:
   authors: "Paul F Christiano, Jan Leike, Tom B Brown, Miljan Martic, Shane Legg, Dario Amodei"
-  venue: "31st Conference on Neural Information Processing Systems (NIPS 2017)"
+  venue: "NeurIPS 2017"
+  presentation: "Poster"
+  institutions: ["OpenAI", "DeepMind", "Google Brain"]
+  notable_authors: ["Dario Amodei", "Jan Leike", "Shane Legg"]
 ---
 
 이 논문은 보상 함수를 코드로 적기 어려운 강화학습(reinforcement learning, RL) 과제를 다룬다. 사람에게 1~2초짜리 궤적 클립 두 개를 보여주고 어느 쪽이 나은지 물은 뒤, 그 비교를 설명하는 보상 함수를 신경망으로 학습하고 정책은 그 예측 보상을 최대화한다. 에이전트가 겪는 상호작용의 1% 미만에만 피드백을 주고도 MuJoCo 로봇 과제에서는 실제 보상을 쓴 RL에 거의 근접했고, Atari에서는 게임에 따라 결과가 갈렸다. 보상 함수가 아예 없는 백플립 같은 행동도 1시간이 안 되는 사람 시간으로 학습했다.

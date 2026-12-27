@@ -11,7 +11,9 @@ description: "ImageBART는 이산 이미지 토큰에 다항 확산을 적용해
 related: [vqgan, ddpm, score-sde, diffusion-models-beat-gans]
 paper:
   authors: "Patrick Esser, Robin Rombach, Andreas Blattmann, Björn Ommer"
-  venue: "NeurIPS, 2021"
+  venue: "NeurIPS 2021"
+  presentation: "Poster"
+  institutions: ["LMU Munich"]
   url: "https://compvis.github.io/imagebart/"
 ---
 

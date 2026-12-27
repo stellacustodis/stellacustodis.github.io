@@ -11,7 +11,8 @@ description: "Stable Video Diffusion은 이미지 확산 모델에 시간축 연
 related: [ldm, edm]
 paper:
   authors: "Andreas Blattmann, Tim Dockhorn, Sumith Kulal, Daniel Mendelevitch, Maciej Kilian, Dominik Lorenz, Yam Levi, Zion English, Vikram Voleti, Adam Letts, Varun Jampani, Robin Rombach"
-  venue: "arXiv (2023)"
+  venue: "arXiv 2023"
+  institutions: ["Stability AI"]
   arxiv: "https://arxiv.org/abs/2311.15127v1"
   code: "https://github.com/Stability-AI/generative-models"
 ---

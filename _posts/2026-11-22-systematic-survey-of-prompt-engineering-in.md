@@ -11,7 +11,8 @@ description: "프롬프트 기법을 풀이 경로의 선택, 외부 근거의 �
 related: [language-models-are-few-shot-learners, chain-of-thought]
 paper:
   authors: "Pranab Sahoo, Ayush Kumar Singh, Sriparna Saha, Vinija Jain, Samrat Mondal and Aman Chadha"
-  venue: "arXiv"
+  venue: "arXiv 2024"
+  institutions: ["Indian Institute of Technology Patna", "Stanford University", "Amazon AI"]
   arxiv: "https://arxiv.org/abs/2402.07927v2"
   doi: "10.48550/arXiv.2402.07927"
   url: "http://arxiv.org/abs/2402.07927"

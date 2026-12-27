@@ -11,7 +11,10 @@ description: "Stable Diffusion의 디노이징 중간에 대리 토큰을 사용
 related: [ldm]
 paper:
   authors: "Or Patashnik, Daniel Garibi, Idan Azuri, Hadar Averbuch-Elor, Daniel Cohen-Or"
-  venue: "ICCV"
+  venue: "ICCV 2023"
+  presentation: "Poster"
+  institutions: ["Tel Aviv University"]
+  notable_authors: ["Daniel Cohen-Or"]
   url: "https://orpatashnik.github.io/local-prompt-mixing/"
 ---
 

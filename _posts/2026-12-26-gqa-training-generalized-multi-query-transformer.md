@@ -11,7 +11,8 @@ description: "MHA 체크포인트의 키·값 헤드를 그룹별로 평균 내�
 related: [attention-is-all-you-need, palm-scaling-language-modeling-with-pathways, llama-open-and-efficient-foundation-language-mod]
 paper:
   authors: "Joshua Ainslie, James Lee-Thorp, Michiel de Jong, Yury Zemlyanskiy, Federico Lebrón, Sumit Sanghai"
-  venue: "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, pages 4895–4901"
+  venue: "EMNLP 2023"
+  institutions: ["Google Research", "University of Southern California"]
 ---
 
 멀티쿼리 어텐션(multi-query attention, MQA)은 키·값 헤드를 하나만 남겨 디코더 추론을 빠르게 하지만, 품질이 떨어지고 학습이 불안정해질 수 있다. 이 논문은 쿼리 헤드를 여러 그룹으로 나누고 그룹마다 키·값 헤드를 하나씩 두는 그룹 쿼리 어텐션(grouped-query attention, GQA)을 제안한다. 또한 멀티헤드 어텐션(multi-head attention, MHA) 체크포인트의 키·값 헤드를 평균으로 합친 뒤 원래 사전학습 스텝의 5%만 더 학습해 MQA나 GQA 모델로 바꾸는 절차를 제시한다. T5-XXL 실험에서 GQA는 MHA에 가까운 품질과 MQA에 가까운 속도를 보였다.

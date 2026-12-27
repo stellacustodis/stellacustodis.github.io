@@ -11,7 +11,8 @@ description: "DDPM, NCSN, 역시간 SDE가 학습하는 양과 샘플링 갱신�
 related: [ddpm, improved-ddpm, ddim, score-sde, ldm]
 paper:
   authors: "Florinel-Alin Croitoru, Vlad Hondru, Radu Tudor Ionescu, Mubarak Shah"
-  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  venue: "IEEE TPAMI 2023"
+  institutions: ["University of Bucharest", "University of Central Florida"]
   arxiv: "https://arxiv.org/abs/2209.04747v6"
 ---
 

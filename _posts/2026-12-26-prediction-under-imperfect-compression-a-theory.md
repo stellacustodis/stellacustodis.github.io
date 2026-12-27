@@ -10,7 +10,9 @@ tags: [paper-review, mdl, learning-theory, kolmogorov-complexity, sequential-pre
 description: "MDL 목적함수를 근사로만 최소화할 때 순차 예측의 누적 오차 보장이 언제 남는지를 가른 이론 논문. 고정된 덧셈 오차는 λ ≥ 1에서 견디지만, λ < 1이거나 곱셈 오차를 허용하면 보편 모델 클래스에서 보장이 사라진다."
 paper:
   authors: "Qian Li, Xinyu Mao, Shang-Hua Teng, Guangxu Yang"
-  venue: "arXiv preprint (v3, 2026-12-16)"
+  venue: "NeurIPS 2026"
+  presentation: "Oral"
+  institutions: ["Shenzhen Research Institute of Big Data", "University of Southern California"]
   arxiv: "https://arxiv.org/abs/2606.04834"
 ---
 

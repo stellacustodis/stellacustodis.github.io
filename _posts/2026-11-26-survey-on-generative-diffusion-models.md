@@ -11,7 +11,9 @@ description: "DDPM의 잡음 예측과 스코어 SDE의 역과정을 설명하�
 related: [ddpm, score-sde, edm, ldm, improved-ddpm]
 paper:
   authors: "Hanqun Cao, Cheng Tan, Zhangyang Gao, Yilun Xu, Guangyong Chen, Pheng-Ann Heng, Stan Z. Li"
-  venue: "IEEE Transactions on Knowledge and Data Engineering, Vol. 36, No. 7, July 2024"
+  venue: "IEEE TKDE 2024"
+  institutions: ["The Chinese University of Hong Kong", "Zhejiang Lab", "Westlake University", "MIT"]
+  notable_authors: ["Pheng-Ann Heng"]
   url: "https://doi.org/10.1109/TKDE.2024.3361474"
 ---
 

@@ -11,7 +11,9 @@ description: "STSL이 Tweedie 공분산의 곡률 정보를 스코어의 무작�
 related: [diffusion-posterior-sampling]
 paper:
   authors: "Litu Rout, Yujia Chen, Abhishek Kumar, Constantine Caramanis, Sanjay Shakkottai, Wen-Sheng Chu"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Google", "UT Austin", "Google DeepMind"]
 ---
 
 ## 잠재 평균에 관측 우도를 대입할 때 생기는 오차

@@ -11,6 +11,8 @@ description: "Chain of Density는 요약 길이를 유지하면서 빠진 핵심
 related: [chain-of-thought, systematic-survey-of-prompt-engineering-in, semscore, exploring-prompt-engineering]
 paper:
   authors: "Griffin Adams, Alexander R. Fabbri, Faisal Ladhak, Eric Lehman, Noémie Elhadad"
+  venue: "NewSum 2023 (EMNLP Workshop)"
+  institutions: ["Columbia University", "Salesforce Research", "MIT"]
   arxiv: "https://arxiv.org/abs/2309.04269v1"
 ---
 

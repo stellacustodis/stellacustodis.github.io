@@ -11,7 +11,8 @@ description: "고정된 Stable Diffusion의 공간 특성과 셀프 어텐션을
 related: [ddim, masactrl, prompt-to-prompt-image-editing-with-cross-attent, zero-shot-image-to-image-translation, ldm]
 paper:
   authors: "Narek Tumanyan*, Michal Geyer*, Shai Bagon, Tali Dekel (* Equal contribution)"
-  venue: "CVPR paper"
+  venue: "CVPR 2023"
+  institutions: ["Weizmann Institute of Science"]
   url: "https://pnp-diffusion.github.io"
 ---
 

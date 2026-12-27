@@ -11,7 +11,10 @@ description: "DeqIR은 영상 복원의 역확산 경로를 하나의 고정점 
 related: [ddpm, ddim]
 paper:
   authors: "Jiezhang Cao, Yue Shi, Kai Zhang, Yulun Zhang, Radu Timofte, Luc Van Gool"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["ETH Zurich", "Shanghai Jiao Tong University", "Nanjing University", "University of Würzburg", "KU Leuven"]
+  notable_authors: ["Luc Van Gool", "Radu Timofte"]
   code: "https://github.com/caojiezhang/DeqIR"
 ---
 

@@ -11,7 +11,9 @@ description: "실제 GitHub 이슈 2,294건을 저장소 테스트로 채점하�
 related: [lost-in-the-middle, webarena-a-realistic-web-environment-for-buildin, bench-a-benchmark-for-tool-agent-user-interactio]
 paper:
   authors: "Carlos E. Jimenez, John Yang, Alexander Wettig, Shunyu Yao, Kexin Pei, Ofir Press, Karthik Narasimhan"
-  venue: "ICLR, 2024"
+  venue: "ICLR 2024"
+  presentation: "Oral"
+  institutions: ["Princeton University", "University of Chicago"]
   code: "https://swebench.com"
 ---
 

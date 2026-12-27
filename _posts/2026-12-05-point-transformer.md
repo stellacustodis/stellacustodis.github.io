@@ -11,7 +11,9 @@ description: "3D 점군의 kNN 이웃 안에서 채널별 벡터 어텐션과 �
 related: [point-transformer-v2-grouped-vector-attention-an, point-transformer-v3-simpler-faster-stronger]
 paper:
   authors: "Hengshuang Zhao, Li Jiang, Jiaya Jia, Philip Torr, Vladlen Koltun"
-  venue: "ICCV"
+  venue: "ICCV 2021"
+  institutions: ["University of Oxford", "The University of Hong Kong", "The Chinese University of Hong Kong", "Intel Labs"]
+  notable_authors: ["Philip H. S. Torr", "Vladlen Koltun", "Jiaya Jia"]
 ---
 
 Point Transformer는 3D 점군(point cloud)을 3D 좌표가 붙은 특징 벡터의 집합으로 다룬다. 각 점의 k-최근접 이웃(k nearest neighbors, kNN) 안에서 자기 어텐션(self-attention)을 계산하는 층을 설계하고, 어텐션 가중치는 채널마다 따로 만드는 벡터 어텐션(vector attention) 방식으로 만든다. 두 점의 좌표 차는 학습형 MLP로 인코딩해, 가중치를 만드는 갈래와 집계되는 특징 갈래 양쪽에 더한다. 논문은 이 층과 점별 변환·풀링으로 합성곱 없는 분할·분류 백본을 구성하고, S3DIS Area 5 의미 분할(semantic segmentation)에서 mIoU 70.4%, ModelNet40 형상 분류에서 OA 93.7%, ShapeNetPart 부품 분할에서 instance mIoU 86.6%를 보고한다.

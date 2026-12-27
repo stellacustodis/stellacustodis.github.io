@@ -11,7 +11,10 @@ description: "FlashAttention은 타일링과 재계산으로 GPU HBM 읽기·쓰
 related: [paper-review-transformer, mamba]
 paper:
   authors: "Tri Dao, Daniel Y. Fu, Stefano Ermon, Atri Rudra, Christopher Ré"
-  venue: "NeurIPS, 2022"
+  venue: "NeurIPS 2022"
+  presentation: "Poster"
+  institutions: ["Stanford University", "University at Buffalo"]
+  notable_authors: ["Stefano Ermon"]
   code: "https://github.com/HazyResearch/flash-attention"
 ---
 

@@ -11,7 +11,9 @@ description: "반복 미니배치 OT가 만드는 결합을 기대 배치 OT 계
 related: [flow-matching, rectified-flow, flow-matching-guide-and-code, exploring-straighter-trajectories-of-flow-matchi]
 paper:
   authors: "Samuel Boïté, Julie Delon, Kimia Nadjahi"
-  venue: "NeurIPS, 2026"
+  venue: "NeurIPS 2026"
+  presentation: "Poster"
+  institutions: ["École Normale Supérieure", "Université Paris Cité", "CNRS"]
   arxiv: "https://arxiv.org/abs/2605.12174"
   code: "https://github.com/samuelbx/expected-batch-ot"
 ---

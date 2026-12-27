@@ -11,7 +11,9 @@ description: "LISA는 Mie 이론으로 계산한 평균 감쇠와 빔 안에 무
 related: [fog-simulation-ona-real-lidar-point-clouds-for-3, lidar-snowfall-simulation-for-robust-3d-object-d, realistic-rainy-weather-simulation-for-lidars-in, survey-on-lidar-perception-in-adverse-weather-co]
 paper:
   authors: "Velat Kilic, Deepti Hegde, Vishwanath Sindagi, A. Brinton Cooper, Mark A. Foster, Vishal M. Patel"
-  venue: "arXiv preprint, 2021"
+  venue: "ICASSP 2025"
+  institutions: ["Johns Hopkins University"]
+  notable_authors: ["Vishal M. Patel"]
   arxiv: "https://arxiv.org/abs/2107.07004"
 ---
 

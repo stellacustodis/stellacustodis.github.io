@@ -11,7 +11,10 @@ description: "점군을 복셀이나 렌더링 이미지로 바꾸지 않고 점
 related: [pointnet-deep-hierarchical-feature-learning-on-p, dynamic-graph-cnn-for-learning-on-point-clouds, kpconv-flexible-and-deformable-convolution-for-p, point-transformer]
 paper:
   authors: "Charles R. Qi, Hao Su, Kaichun Mo, Leonidas J. Guibas"
-  venue: "CVPR"
+  venue: "CVPR 2017"
+  presentation: "Oral"
+  institutions: ["Stanford University"]
+  notable_authors: ["Leonidas J. Guibas", "Hao Su"]
 ---
 
 PointNet은 3D 점군(point cloud)을 복셀 격자나 렌더링 이미지로 바꾸지 않고, 순서 없는 점 집합 그대로 입력받는 신경망이다. 각 점에 같은 MLP를 독립적으로 적용한 뒤 점 축으로 max pooling을 해서 입력 순서에 대한 불변성을 구조적으로 확보한다. 같은 골격으로 물체 분류, 부품 분할(part segmentation), 실내 장면의 의미 분할(semantic segmentation)을 수행한다. 저자들은 max pooling 층의 차원이 충분히 크면 이 구조가 하우스도르프 거리에 대해 연속인 집합 함수를 임의의 정확도로 근사할 수 있음을 보이고, max pooling의 출력이 $K$개 이하의 임계점(critical point)만으로 결정된다는 성질로 입력 교란에 대한 견고함을 설명한다.

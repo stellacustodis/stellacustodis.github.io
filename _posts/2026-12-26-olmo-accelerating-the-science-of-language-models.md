@@ -11,7 +11,9 @@ description: "가중치와 함께 사전학습 데이터, 학습·평가 코드,
 related: [llama-open-and-efficient-foundation-language-mod, llama-2-open-foundation-and-fine-tuned-chat-mode, palm-scaling-language-modeling-with-pathways]
 paper:
   authors: "Dirk Groeneveld, Iz Beltagy, Pete Walsh, Akshita Bhagia, Rodney Kinney, Oyvind Tafjord, Ananya Harsh Jha, Hamish Ivison, Ian Magnusson, Yizhong Wang, Shane Arora, David Atkinson, Russell Authur, Khyathi Raghavi Chandu, Arman Cohan, Jennifer Dumas, Yanai Elazar, Yuling Gu, Jack Hessel, Tushar Khot, William Merrill, Jacob Morrison, Niklas Muennighoff, Aakanksha Naik, Crystal Nam, Matthew E. Peters, Valentina Pyatkin, Abhilasha Ravichander, Dustin Schwenk, Saurabh Shah, Will Smith, Emma Strubell, Nishant Subramani, Mitchell Wortsman, Pradeep Dasigi, Nathan Lambert, Kyle Richardson, Luke Zettlemoyer, Jesse Dodge, Kyle Lo, Luca Soldaini, Noah A. Smith, Hannaneh Hajishirzi"
-  venue: "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), 2024"
+  venue: "ACL 2024"
+  institutions: ["Allen Institute for AI", "University of Washington", "Yale University", "New York University", "Carnegie Mellon University"]
+  notable_authors: ["Noah A. Smith", "Hannaneh Hajishirzi"]
 ---
 
 OLMo는 가중치와 함께 사전학습 데이터, 학습·평가 코드, 중간 체크포인트, 학습 로그를 공개한 1B·7B 디코더 전용 언어 모델이다. 학습 데이터와 설계 선택이 모델의 능력·편향·위험에 어떤 영향을 주는지 외부 연구자가 직접 검증할 수 있게 하는 것이 목적이다. 7B 모델은 8개 제로샷 태스크 평균 69.3으로 LLaMA 7B의 69.6, Llama 2 7B의 70.5와 가까운 구간에 있다.

@@ -11,7 +11,10 @@ description: "메시의 알베도 텍스처를 UV 이미지 대신 표면 위의
 related: [3d-gaussian-splatting-for-real-time-radiance-fie, 2d-gaussian-splatting-for-geometrically-accurate]
 paper:
   authors: "Simone Foti, Caner Korkmaz, Stefanos Zafeiriou, Tolga Birdal"
-  venue: "arXiv preprint, 2026"
+  venue: "ECCV 2026"
+  presentation: "Oral"
+  institutions: ["Imperial College London"]
+  notable_authors: ["Stefanos Zafeiriou"]
   arxiv: "https://arxiv.org/abs/2609.07557"
 ---
 

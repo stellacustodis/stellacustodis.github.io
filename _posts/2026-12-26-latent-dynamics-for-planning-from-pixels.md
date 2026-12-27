@@ -11,7 +11,10 @@ description: "이미지로 학습한 잠재 동역학 모델 안에서 CEM으로
 related: [mastering-atari-with-discrete-world-models, mastering-diverse-control-tasks-through-world-mo, td-mpc2-scalable-robust-world-models-for-continu, auto-encoding-variational-bayes]
 paper:
   authors: "Danijar Hafner, Timothy Lillicrap, Ian Fischer, Ruben Villegas, David Ha, Honglak Lee, James Davidson"
-  venue: "ICML, 2019 (PMLR 97)"
+  venue: "ICML 2019"
+  presentation: "Oral"
+  institutions: ["Google Research", "University of Toronto", "DeepMind", "University of Michigan"]
+  notable_authors: ["Timothy Lillicrap", "Honglak Lee"]
   code: "https://danijar.com/planet"
 ---
 

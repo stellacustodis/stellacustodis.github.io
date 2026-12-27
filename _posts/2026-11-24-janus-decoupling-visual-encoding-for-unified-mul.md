@@ -11,7 +11,9 @@ description: "Janus는 이미지 이해에 SigLIP 특징을, 이미지 생성에
 related: [chameleon-mixed-modal-early-fusion-foundation-mo]
 paper:
   authors: "Chengyue Wu, Xiaokang Chen, Zhiyu Wu, Yiyang Ma, Xingchao Liu, Zizheng Pan, Wen Liu, Zhenda Xie, Xingkai Yu, Chong Ruan, Ping Luo"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["DeepSeek", "The University of Hong Kong", "Peking University", "HKU Shanghai Intelligent Computing Research Center"]
   code: "https://github.com/deepseek-ai/Janus"
 ---
 

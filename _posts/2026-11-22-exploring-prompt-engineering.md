@@ -13,7 +13,7 @@ paper:
   url: "http://arxiv.org/abs/2410.12843"
   doi: "10.48550/arXiv.2410.12843"
   authors: "Aditi Singh, Abul Ehtesham, Gaurav Kumar Gupta, Nikhil Kumar Chatta, Saket Kumar, Tala Talaei Khoei"
-  venue: "arXiv"
+  venue: "arXiv 2024"
   arxiv: "https://arxiv.org/abs/2410.12843v1"
 ---
 

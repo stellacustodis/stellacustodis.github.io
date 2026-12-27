@@ -11,7 +11,10 @@ description: "BYOL은 음성 쌍 없이, 온라인 네트워크가 자기 가중
 related: [dinov2-learning-robust-visual-features-without-s, masked-autoencoders-are-scalable-vision-learners, batch-normalization-accelerating-deep-network-tr, deep-residual-learning]
 paper:
   authors: "Jean-Bastien Grill, Florian Strub, Florent Altché, Corentin Tallec, Pierre H. Richemond, Elena Buchatskaya, Carl Doersch, Bernardo Avila Pires, Zhaohan Daniel Guo, Mohammad Gheshlaghi Azar, Bilal Piot, Koray Kavukcuoglu, Rémi Munos, Michal Valko"
-  venue: "NeurIPS, 2020"
+  venue: "NeurIPS 2020"
+  presentation: "Oral"
+  institutions: ["DeepMind", "Imperial College London"]
+  notable_authors: ["Koray Kavukcuoglu"]
   code: "https://github.com/deepmind/deepmind-research/tree/master/byol"
 ---
 

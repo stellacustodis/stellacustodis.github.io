@@ -11,7 +11,9 @@ description: "Diff-Plugin은 작업별 시각 가이드와 공간 특징을 사�
 related: [ddim]
 paper:
   authors: "Yuhao Liu, Zhanghan Ke, Fang Liu, Nanxuan Zhao, Rynson W.H. Lau"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["City University of Hong Kong", "Adobe Research"]
   url: "https://yuhaoliu7456.github.io/Diff-Plugin"
 ---
 

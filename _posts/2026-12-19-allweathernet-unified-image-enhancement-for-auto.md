@@ -11,7 +11,8 @@ description: "눈·비·안개·야간 주행 영상을 하나의 생성 모델�
 related: [contrastive-learning-for-unpaired-image-to-image, generative-adversarial-nets, controllable-weather-synthesis-and-removal-with]
 paper:
   authors: "Chenghao Qian, Mahdi Rezaei, Saeed Anwar, Wenjing Li, Tanveer Hussain, Mohsen Azarmi, Wei Wang"
-  venue: "arXiv, 2024"
+  venue: "ICPR 2024"
+  institutions: ["University of Leeds", "Australian National University", "Edge Hill University", "Sun Yat-sen University"]
   arxiv: "https://arxiv.org/abs/2409.02045"
   code: "https://github.com/Jumponthemoon/AllWeatherNet"
 ---

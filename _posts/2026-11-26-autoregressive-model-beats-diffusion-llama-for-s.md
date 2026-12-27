@@ -11,7 +11,8 @@ description: "LlamaGen은 이산 이미지 코드를 래스터 순서로 생성�
 related: [vqgan, visual-autoregressive-modeling, dit]
 paper:
   authors: "Peize Sun, Yi Jiang, Shoufa Chen, Shilong Zhang, Bingyue Peng, Ping Luo, Zehuan Yuan"
-  venue: "arXiv"
+  venue: "arXiv 2024"
+  institutions: ["The University of Hong Kong", "ByteDance"]
   arxiv: "https://arxiv.org/abs/2406.06525v1"
   code: "https://github.com/FoundationVision/LlamaGen"
 ---

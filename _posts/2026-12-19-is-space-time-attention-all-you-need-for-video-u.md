@@ -11,7 +11,9 @@ description: "TimeSformer(ICML 2021) 보충자료를 정리한다. 학습·추�
 related: [videomamba-state-space-model-for-efficient-video, tokenlearner-adaptive-space-time-tokenization-fo]
 paper:
   authors: "Gedas Bertasius, Heng Wang, Lorenzo Torresani"
-  venue: "ICML, 2021"
+  venue: "ICML 2021"
+  presentation: "Spotlight"
+  institutions: ["Facebook AI", "Dartmouth College"]
 ---
 
 TimeSformer는 ViT 블록 안에서 시간 어텐션(temporal attention)과 공간 어텐션(spatial attention)을 차례로 적용해 영상을 분류하는 모델이다. 저자들은 이 구성을 분리형 시공간 어텐션(Divided Space-Time Attention)이라고 부른다. 이 글은 ICML 2021 논문 본문이 아니라 보충자료(Supplementary Materials)를 다룬다. 보충자료는 구현 세부(Implementation Details), 추가 소거 실험(Additional Ablations), 추가 정성 결과(Additional Qualitative Results)의 세 부분으로 이루어져 있고, 모델 수식과 주 결과표는 담고 있지 않다. 따라서 아래 내용은 재현에 필요한 학습·추론 조건과, 기본 구성을 기준으로 한 변형 실험의 서술 수치에 한정된다.

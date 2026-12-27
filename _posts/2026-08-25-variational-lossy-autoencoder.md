@@ -11,7 +11,10 @@ description: "제한된 수용 영역의 자기회귀 디코더와 AF 사전분�
 related: [auto-encoding-variational-bayes, conditional-image-generation-with-pixelcnn-decod, pixelcnn-improving-the-pixelcnn-with-discretized, neural-discrete-representation-learning, variational-inference-with-normalizing-flows]
 paper:
   authors: "Xi Chen, Diederik P. Kingma, Tim Salimans, Yan Duan, Prafulla Dhariwal, John Schulman, Ilya Sutskever, Pieter Abbeel"
-  venue: "International Conference on Learning Representations"
+  venue: "ICLR 2017"
+  presentation: "Poster"
+  institutions: ["UC Berkeley", "OpenAI"]
+  notable_authors: ["Ilya Sutskever", "Diederik P. Kingma", "Pieter Abbeel", "John Schulman", "Xi Chen"]
   url: "https://openreview.net/forum?id=BysvGP5ee"
 ---
 

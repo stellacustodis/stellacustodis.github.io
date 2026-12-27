@@ -11,7 +11,9 @@ description: "확산 모델의 가중치를 고정하고 U-Net 병목에서 배�
 related: [ddim, diffusion-models-beat-gans]
 paper:
   authors: "Rishubh Parihar, Abhijnya Bhat, Abhipsa Basu, Saswat Mallick, Jogendra Nath Kundu, R. Venkatesh Babu"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Indian Institute of Science", "Meta"]
 ---
 
 ## 개별 얼굴의 결정 경계와 배치의 목표 비율

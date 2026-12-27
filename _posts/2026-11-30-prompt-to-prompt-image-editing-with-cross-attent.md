@@ -12,6 +12,9 @@ related: [ddim, attend-and-excite-attention-based-semantic-guida, edit-friendly-
 paper:
   authors: "Amir Hertz, Ron Mokady, Jay Tenenbaum, Kfir Aberman, Yael Pritch, and Daniel Cohen-Or"
   venue: "ICLR 2023"
+  presentation: "Spotlight"
+  institutions: ["Google Research", "Tel Aviv University"]
+  notable_authors: ["Daniel Cohen-Or"]
 ---
 
 ## 같은 시드에서 레몬 케이크의 구도가 달라지는 이유

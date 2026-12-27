@@ -11,7 +11,9 @@ description: "DREAM은 첫 잡음 예측의 잔차를 두 번째 학습 입력�
 related: [ddpm, common-diffusion-noise-schedules]
 paper:
   authors: "Jinxin Zhou, Tianyu Ding, Tianyi Chen, Jiachen Jiang, Ilya Zharkov, Zhihui Zhu, Luming Liang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Ohio State University", "Microsoft"]
 ---
 
 ## 조건부 DDPM의 학습 입력과 샘플링 상태

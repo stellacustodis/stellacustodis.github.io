@@ -11,7 +11,9 @@ description: "유일 하드 어텐션 트랜스포머(UHAT)가 LTL·RNN보다 �
 related: [attention-is-all-you-need, mamba]
 paper:
   authors: "Pascal Bergsträßer, Ryan Cotterell, Anthony W. Lin"
-  venue: "arXiv:2510.19315v3 [cs.FL], 15 May 2026"
+  venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["RPTU Kaiserslautern-Landau", "ETH Zurich", "Max Planck Institute for Software Systems"]
   arxiv: "https://arxiv.org/abs/2510.19315"
 ---
 

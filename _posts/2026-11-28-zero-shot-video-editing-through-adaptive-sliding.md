@@ -11,6 +11,8 @@ description: "ASSD는 영상 확산 모델을 고정한 채 원본 영상의 잠
 related: [ldm]
 paper:
   authors: "Lianghan Zhu, Yanqi Bao, Jing Huo, Jing Wu, Yu-Kun Lai, Wenbin Li, Yang Gao"
+  venue: "Pattern Recognition 2027"
+  institutions: ["Nanjing University", "Cardiff University"]
   arxiv: "https://arxiv.org/abs/2406.04888v2"
 ---
 

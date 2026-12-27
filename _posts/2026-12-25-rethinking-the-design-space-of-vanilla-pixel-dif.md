@@ -11,7 +11,8 @@ description: "MFlow는 데이터 PCA 방향마다 x0 예측과 속도 예측의 
 related: [back-to-basics-let-denoising-generative-models-d, edm, dit, flow-matching, rectified-flow, simple-diffusion]
 paper:
   authors: "Soumik Mukhopadhyay, Long Mai, Abhinav Shrivastava, Aniruddha Mahapatra"
-  venue: "arXiv preprint, 2026"
+  venue: "arXiv 2026"
+  institutions: ["University of Maryland", "Adobe Research"]
   arxiv: "https://arxiv.org/abs/2610.23854"
 ---
 

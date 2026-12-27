@@ -11,7 +11,9 @@ description: "2D Gaussian Splatting은 3차원 장면을 평면 가우시안 원
 related: [difix3d-improving-3d-reconstructions-with-single]
 paper:
   authors: "Binbin Huang, Zehao Yu, Anpei Chen, Andreas Geiger, and Shenghua Gao"
-  venue: "SIGGRAPH Conference Papers ’24"
+  venue: "SIGGRAPH 2024"
+  institutions: ["ShanghaiTech University", "University of Tübingen"]
+  notable_authors: ["Andreas Geiger"]
   url: "https://doi.org/10.1145/3641519.3657428"
 ---
 

@@ -11,7 +11,10 @@ description: "숫자 하나로 요약되던 생성모델 평가를 precision과 
 related: [auto-encoding-variational-bayes]
 paper:
   authors: "Mehdi S. M. Sajjadi, Olivier Bachem, Mario Lucic, Olivier Bousquet, Sylvain Gelly"
-  venue: "NeurIPS, 2018"
+  venue: "NeurIPS 2018"
+  presentation: "Poster"
+  institutions: ["Max Planck Institute for Intelligent Systems", "Google Brain"]
+  notable_authors: ["Sylvain Gelly"]
   code: "https://github.com/msmsajjadi/precision-recall-distributions"
 ---
 

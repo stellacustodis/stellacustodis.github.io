@@ -12,6 +12,8 @@ related: [flow-matching, score-sde, ddim]
 paper:
   authors: "Xingchao Liu, Chengyue Gong, Qiang Liu"
   venue: "ICLR 2023"
+  presentation: "Spotlight"
+  institutions: ["UT Austin"]
   url: "https://openreview.net/forum?id=XVjTT1nw5z"
   code: "https://github.com/gnobitab/RectifiedFlow"
 ---

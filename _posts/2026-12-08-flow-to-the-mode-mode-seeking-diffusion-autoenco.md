@@ -11,7 +11,10 @@ description: "FlowMo는 MMDiT 기반 확산 오토인코더로 이미지를 1차
 related: [image-is-worth-32-tokens-for-reconstruction-and, language-model-beats-diffusion-tokenizer-is-key, autoregressive-model-beats-diffusion-llama-for-s, maskgit-masked-generative-image-transformer, analyzing-and-improving-the-training-dynamics-of]
 paper:
   authors: "Kyle Sargent, Kyle Hsu, Justin Johnson, Li Fei-Fei, Jiajun Wu"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Stanford University", "University of Michigan"]
+  notable_authors: ["Jiajun Wu"]
   code: "https://kylesargent.github.io/flowmo"
 ---
 

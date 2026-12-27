@@ -12,6 +12,9 @@ related: [react-synergizing-reasoning-and-acting-in-langua, gorilla-large-langua
 paper:
   authors: "Timo Schick, Jane Dwivedi-Yu, Roberto Dessì, Roberta Raileanu, Maria Lomeli, Eric Hambro, Luke Zettlemoyer, Nicola Cancedda, Thomas Scialom"
   venue: "NeurIPS 2023"
+  presentation: "Oral"
+  institutions: ["Meta AI", "Universitat Pompeu Fabra"]
+  notable_authors: ["Luke Zettlemoyer"]
 ---
 
 Toolformer는 언어모델이 계산기·검색 엔진·번역기 같은 외부 도구를 언제, 어떤 인자로 호출할지 스스로 학습하게 하는 방법이다. 사람이 쓴 소수의 예시로 모델이 말뭉치에 API 호출을 직접 달게 하고, 그 호출 결과가 뒤따르는 토큰의 예측 손실을 실제로 낮춘 경우만 남겨 같은 모델을 미세조정(finetuning)한다. 6.7B 파라미터의 GPT-J에 적용했을 때 LAMA와 수학 벤치마크에서는 GPT-3(175B)보다 높은 제로샷(zero-shot) 점수를 냈다. 반면 질의응답 데이터셋에서는 GPT-3에 미치지 못했고, 다국어 질의응답에서는 일부 언어의 점수가 원래 GPT-J보다도 낮았다.

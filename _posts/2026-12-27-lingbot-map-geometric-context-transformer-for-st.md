@@ -11,7 +11,8 @@ description: "스트리밍 3D 재구성에서 과거 프레임을 앵커, 지역
 related: [slam3r-real-time-dense-scene-reconstruction-from, dinov2-learning-robust-visual-features-without-s, flashinfer-efficient-and-customizable-attention, efficient-memory-management-for-large-language-m]
 paper:
   authors: "Lin-Zhuo Chen, Jian Gao, Shangzhan Zhang, Yihang Chen, Ka Leong Cheng, Yipengjing Sun, Liangxiao Hu, Nan Xue, Xing Zhu, Yujun Shen, Yao Yao, Yinghao Xu"
-  venue: "arXiv:2604.14141v3, 2026"
+  venue: "ECCV 2026"
+  presentation: "Oral"
   url: "https://technology.robbyant.com/lingbot-map"
   arxiv: "https://arxiv.org/abs/2604.14141"
   code: "https://github.com/robbyant/lingbot-map"

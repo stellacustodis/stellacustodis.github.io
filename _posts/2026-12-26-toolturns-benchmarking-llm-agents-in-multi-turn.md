@@ -11,7 +11,8 @@ description: "모호한 첫 요청과 후속 요청 두 개를 도구로 해결�
 related: [2-bench-evaluating-conversational-agents-in-a-du, beyond-prompts-measuring-and-optimizing-llm-tool]
 paper:
   authors: "Milad Gholami, Brendan King, Jeffrey Flanigan"
-  venue: "arXiv preprint, 2026"
+  venue: "arXiv 2026"
+  institutions: ["UC Santa Cruz"]
   url: "https://arxiv.org/abs/2611.14925"
   arxiv: "https://arxiv.org/abs/2611.14925"
   code: "https://github.com/milad621/ToolTurns"

@@ -11,7 +11,9 @@ description: "DiffuSSM은 잠재 격자의 전체 길이에서 양방향 상태 
 related: [ddpm, dit, ldm, u-vit]
 paper:
   authors: "Jing Nathan Yan, Jiatao Gu, Alexander M. Rush"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Cornell University", "Apple"]
 ---
 
 ## 패치 크기가 정하는 어텐션의 입력 길이

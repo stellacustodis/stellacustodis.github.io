@@ -12,6 +12,9 @@ related: [vqgan]
 paper:
   authors: "Amir Bar, Yossi Gandelsman, Trevor Darrell, Amir Globerson, Alexei A. Efros"
   venue: "NeurIPS 2022"
+  presentation: "Poster"
+  institutions: ["UC Berkeley", "Tel Aviv University", "Google Research"]
+  notable_authors: ["Trevor Darrell", "Alexei A. Efros"]
 ---
 
 ## 입력과 출력의 관계를 격자의 빈칸으로 옮기기

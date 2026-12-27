@@ -11,7 +11,8 @@ description: "SAC의 그래디언트 업데이트를 줄이고 큰 배치·모�
 related: [td-mpc2-scalable-robust-world-models-for-continu, scaling-laws-for-neural-language-models, batch-normalization-accelerating-deep-network-tr]
 paper:
   authors: "Donghu Kim, Youngdo Lee, Minho Park, Kinam Kim, I Made Aswin Nahendra, Takuma Seno, Sehee Min, Daniel Palenicek, Florian Vogt, Danica Kragic, Jan Peters, Jaegul Choo, Hojoon Lee"
-  venue: "arXiv:2604.04539v2, 2026"
+  venue: "RSS 2026"
+  institutions: ["Holiday Robotics", "KAIST", "KRAFTON", "Turing Inc", "TU Darmstadt", "hessian.AI", "KTH Royal Institute of Technology", "DFKI", "Robotics Institute Germany"]
   url: "https://holiday-robot.github.io/FlashSAC"
   arxiv: "https://arxiv.org/abs/2604.04539"
 ---

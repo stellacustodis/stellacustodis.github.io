@@ -11,7 +11,10 @@ description: "CoDi는 사전학습한 잠재 확산 모델에 이미지 조건�
 related: [dpm-solver, instructpix2pix]
 paper:
   authors: "Kangfu Mei, Mauricio Delbracio, Hossein Talebi, Zhengzhong Tu, Vishal M. Patel, Peyman Milanfar"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Google Research", "Johns Hopkins University"]
+  notable_authors: ["Vishal M. Patel"]
   url: "https://fast-codi.github.io"
 ---
 

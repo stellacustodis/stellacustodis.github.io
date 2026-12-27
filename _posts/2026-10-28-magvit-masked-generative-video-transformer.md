@@ -11,7 +11,10 @@ description: "MAGVIT은 3D 벡터 양자화로 영상을 토큰화하고, COMMIT
 related: [vqgan, survey-on-video-diffusion-models]
 paper:
   authors: "Lijun Yu, Yong Cheng, Kihyuk Sohn, José Lezama, Han Zhang, Huiwen Chang, Alexander G. Hauptmann, Ming-Hsuan Yang, Yuan Hao, Irfan Essa, and Lu Jiang"
-  venue: "CVPR"
+  venue: "CVPR 2023"
+  presentation: "Highlight"
+  institutions: ["Carnegie Mellon University", "Google Research", "Georgia Institute of Technology"]
+  notable_authors: ["Ming-Hsuan Yang"]
   code: "https://magvit.cs.cmu.edu"
 ---
 

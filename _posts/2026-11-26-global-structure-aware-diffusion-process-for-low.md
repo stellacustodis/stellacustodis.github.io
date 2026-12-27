@@ -12,6 +12,8 @@ related: [ddpm]
 paper:
   authors: "Jinhui Hou, Zhiyu Zhu, Junhui Hou, Hui Liu, Huanqiang Zeng, and Hui Yuan"
   venue: "NeurIPS 2023"
+  presentation: "Poster"
+  institutions: ["City University of Hong Kong", "Caritas Institute of Higher Education", "Huaqiao University", "Shandong University"]
   code: "https://github.com/jinnh/GSAD"
 ---
 

@@ -11,7 +11,9 @@ description: "SLAM3R는 단안 RGB 영상의 짧은 윈도에서 픽셀별 3D �
 related: [bolt3d-generating-3d-scenes-in-seconds, ipod-implicit-field-learning-with-point-diffusio, scenecompleter-dense-3d-scene-completion-for-gen, tapir-tracking-any-point-with-per-frame-initiali]
 paper:
   authors: "Yuzheng Liu, Siyan Dong, Shuzhe Wang, Yingda Yin, Yanchao Yang, Qingnan Fan, Baoquan Chen"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Highlight"
+  institutions: ["Peking University", "The University of Hong Kong", "Aalto University", "VIVO"]
   code: "https://github.com/PKU-VCL-3DV/SLAM3R"
 ---
 

@@ -12,6 +12,8 @@ related: [ddim, null-text-inversion]
 paper:
   authors: "Xuan Ju, Ailing Zeng, Yuxuan Bian, Shaoteng Liu, Qiang Xu"
   venue: "ICLR 2024"
+  presentation: "Poster"
+  institutions: ["The Chinese University of Hong Kong", "International Digital Economy Academy"]
   code: "https://github.com/cure-lab/PnPInversion"
 ---
 

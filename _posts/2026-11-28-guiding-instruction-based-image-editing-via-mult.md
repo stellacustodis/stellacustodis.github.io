@@ -12,6 +12,8 @@ related: [instructpix2pix]
 paper:
   authors: "Tsu-Jui Fu, Wenze Hu, Xianzhi Du, William Yang Wang, Yinfei Yang, Zhe Gan"
   venue: "ICLR 2024"
+  presentation: "Spotlight"
+  institutions: ["UC Santa Barbara", "Apple"]
   url: "https://mllm-ie.github.io"
   arxiv: "https://arxiv.org/abs/2309.17102v2"
 ---

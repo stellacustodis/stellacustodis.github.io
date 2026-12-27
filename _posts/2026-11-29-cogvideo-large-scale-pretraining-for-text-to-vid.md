@@ -11,7 +11,9 @@ description: "CogVideo는 프레임률로 조건화한 키 프레임 생성과 �
 related: [videopoet-a-large-language-model-for-zero-shot-v, magvit-masked-generative-video-transformer]
 paper:
   authors: "Wenyi Hong, Ming Ding, Wendi Zheng, Xinghan Liu, Jie Tang"
-  venue: "Preprint. Under review."
+  venue: "ICLR 2023"
+  presentation: "Poster"
+  institutions: ["Tsinghua University"]
   arxiv: "https://arxiv.org/abs/2205.15868v1"
   code: "https://github.com/THUDM/CogVideo"
 ---

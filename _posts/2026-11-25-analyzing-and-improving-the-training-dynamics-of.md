@@ -11,7 +11,10 @@ description: "EDM2가 ADM U-Net의 활성값과 가중치 크기를 제어하는
 related: [diffusion-models-beat-gans, edm, dit, u-vit]
 paper:
   authors: "Tero Karras, Miika Aittala, Jaakko Lehtinen, Janne Hellsten, Timo Aila, Samuli Laine"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Oral"
+  institutions: ["NVIDIA", "Aalto University"]
+  notable_authors: ["Timo Aila", "Samuli Laine"]
   code: "https://github.com/NVlabs/edm2"
 ---
 

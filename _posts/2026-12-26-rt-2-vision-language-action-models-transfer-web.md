@@ -11,7 +11,10 @@ description: "사전학습된 비전-언어 모델이 로봇 행동을 텍스트
 related: [openvla-an-open-source-vision-language-action-mo, open-x-embodiment-robotic-learning-datasets-and, octo-an-open-source-generalist-robot-policy, vision-language-action-models-a-life-cycle-surve]
 paper:
   authors: "Anthony Brohan, Noah Brown, Justice Carbajal, Yevgen Chebotar, Xi Chen, Krzysztof Choromanski, Tianli Ding, Danny Driess, Avinava Dubey, Chelsea Finn, Pete Florence, Chuyuan Fu, Montse Gonzalez Arenas, Keerthana Gopalakrishnan, Kehang Han, Karol Hausman, Alexander Herzog, Jasmine Hsu, Brian Ichter, Alex Irpan, Nikhil Joshi, Ryan Julian, Dmitry Kalashnikov, Yuheng Kuang, Isabel Leal, Lisa Lee, Tsang-Wei Edward Lee, Sergey Levine, Yao Lu, Henryk Michalewski, Igor Mordatch, Karl Pertsch, Kanishka Rao, Krista Reymann, Michael Ryoo, Grecia Salazar, Pannag Sanketi, Pierre Sermanet, Jaspiar Singh, Anikait Singh, Radu Soricut, Huong Tran, Vincent Vanhoucke, Quan Vuong, Ayzaan Wahid, Stefan Welker, Paul Wohlhart, Jialin Wu, Fei Xia, Ted Xiao, Peng Xu, Sichun Xu, Tianhe Yu, Brianna Zitkovich"
-  venue: "7th Conference on Robot Learning (CoRL 2023), Atlanta, USA"
+  venue: "CoRL 2023"
+  presentation: "Poster"
+  institutions: ["Google DeepMind"]
+  notable_authors: ["Sergey Levine", "Vincent Vanhoucke", "Chelsea Finn", "Pierre Sermanet"]
 ---
 
 RT-2는 인터넷 규모 데이터로 사전학습한 비전-언어 모델(vision-language model, VLM)이 카메라 이미지와 지시문을 받아 로봇의 저수준 행동까지 직접 출력하게 만든 모델이다. 행동을 텍스트 토큰으로 바꿔 쓰므로 행동 전용 층을 새로 붙이지 않으며, 로봇 데이터와 웹의 시각 질의응답(VQA) 데이터를 함께 써서 파인튜닝한다. 학습한 작업의 성공률은 선행 모델 RT-1과 비슷했고, 처음 보는 물체·배경·환경의 평균 성공률은 62%로 RT-1의 32%보다 높았다.

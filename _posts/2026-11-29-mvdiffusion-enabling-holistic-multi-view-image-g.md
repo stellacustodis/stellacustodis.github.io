@@ -11,7 +11,9 @@ description: "MVDiffusion은 카메라 기하로 얻은 픽셀 대응을 이용�
 related: [ldm, multidiffusion, ddim]
 paper:
   authors: "Shitao Tang, Fuyang Zhang, Jiacheng Chen, Peng Wang, Yasutaka Furukawa"
-  venue: "37th Conference on Neural Information Processing Systems (NeurIPS 2023)"
+  venue: "NeurIPS 2023"
+  presentation: "Spotlight"
+  institutions: ["Simon Fraser University", "ByteDance"]
   url: "https://mvdiffusion.github.io/"
 ---
 

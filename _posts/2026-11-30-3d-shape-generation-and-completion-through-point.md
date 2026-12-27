@@ -11,7 +11,9 @@ description: "Point-Voxel Diffusion은 3D 점군 좌표의 잡음을 제거해 �
 related: [ddpm, lion-latent-point-diffusion-models-for-3d-shape]
 paper:
   authors: "Linqi Zhou, Yilun Du, Jiajun Wu"
-  venue: "ICCV"
+  venue: "ICCV 2021"
+  institutions: ["Stanford University", "MIT"]
+  notable_authors: ["Jiajun Wu"]
 ---
 
 ## 단일 깊이 관측에서 가능한 의자 형상

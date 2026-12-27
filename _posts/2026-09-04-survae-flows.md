@@ -11,7 +11,9 @@ description: "SurVAE Flows가 전단사, 확률적 변환, 전사 변환을 하�
 related: [variational-inference-with-normalizing-flows, flow-improving-flow-based-generative-models-with, density-estimation-using-real-nvp, auto-encoding-variational-bayes, diffusion-normalizing-flow]
 paper:
   authors: "Didrik Nielsen, Priyank Jaini, Emiel Hoogeboom, Ole Winther, Max Welling"
-  venue: "Advances in Neural Information Processing Systems"
+  venue: "NeurIPS 2020"
+  presentation: "Oral"
+  institutions: ["Technical University of Denmark", "University of Amsterdam"]
   url: "https://proceedings.neurips.cc/paper/2020/hash/9578a63fbe545bd82cc5bbe749636af1-Abstract.html"
   code: "https://github.com/didriknielsen/survae_flows"
 ---

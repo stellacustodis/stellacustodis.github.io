@@ -11,7 +11,9 @@ description: "Velodyne·Hesai·Ouster·RoboSense의 기계식 3D LiDAR 10종을 
 related: [canadian-adverse-driving-conditions-dataset, survey-on-lidar-perception-in-adverse-weather-co, smart-degradation-a-dataset-for-lidar-degradatio, fog-simulation-ona-real-lidar-point-clouds-for-3]
 paper:
   authors: "Alexander Carballo, Jacob Lambert, Abraham Monrroy Cano, David Robert Wong, Patiphon Narksri, Yuki Kitsukawa, Eijiro Takeuchi, Shinpei Kato, Kazuya Takeda"
-  venue: "arXiv preprint (cs.RO), 2020"
+  venue: "IEEE IV 2020"
+  presentation: "Oral"
+  institutions: ["Nagoya University", "Tier IV", "University of Tokyo"]
   url: "https://arxiv.org/abs/2003.06129"
   arxiv: "https://arxiv.org/abs/2003.06129"
 ---

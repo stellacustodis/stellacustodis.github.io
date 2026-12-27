@@ -12,7 +12,8 @@ related: [image-is-worth-one-word-personalizing-text-to-im, multi-concept-custom
 paper:
   zotero_key: "ULPQ7Z5W"
   authors: "Nataniel Ruiz, Yuanzhen Li, Varun Jampani, Yael Pritch, Michael Rubinstein, Kfir Aberman"
-  venue: "CVPR (Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, pp. 22500–22510)"
+  venue: "CVPR 2023"
+  institutions: ["Google Research", "Boston University"]
   url: "https://dreambooth.github.io/"
 ---
 

@@ -12,6 +12,9 @@ related: [visual-autoregressive-modeling]
 paper:
   authors: "Haotian Tang, Yecheng Wu, Shang Yang, Enze Xie, Junsong Chen, Junyu Chen, Zhuoyang Zhang, Han Cai, Yao Lu, Song Han"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["MIT", "NVIDIA", "Tsinghua University"]
+  notable_authors: ["Song Han"]
   url: "https://hanlab.mit.edu/projects/hart"
   code: "https://github.com/mit-han-lab/hart"
 ---

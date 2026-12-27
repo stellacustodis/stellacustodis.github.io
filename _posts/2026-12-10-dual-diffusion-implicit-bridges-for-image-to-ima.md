@@ -12,6 +12,9 @@ related: [ddim, score-sde, diffusion-models-beat-gans]
 paper:
   authors: "Xuan Su, Jiaming Song, Chenlin Meng, Stefano Ermon"
   venue: "ICLR 2023"
+  presentation: "Poster"
+  institutions: ["Stanford University", "NVIDIA", "CZ Biohub"]
+  notable_authors: ["Stefano Ermon"]
   arxiv: "https://arxiv.org/abs/2203.08382v4"
   code: "https://github.com/suxuann/ddib/"
 ---

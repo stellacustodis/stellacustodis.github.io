@@ -11,7 +11,8 @@ description: "Click2Mask는 한 번의 클릭과 텍스트 프롬프트로 편�
 related: [auto-encoding-variational-bayes]
 paper:
   authors: "Omer Regev, Omri Avrahami, Dani Lischinski"
-  venue: "The Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI-25)"
+  venue: "AAAI 2025"
+  institutions: ["The Hebrew University of Jerusalem"]
   arxiv: "https://arxiv.org/abs/2409.08272"
   code: "https://omeregev.github.io/click2mask"
 ---

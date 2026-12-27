@@ -11,7 +11,9 @@ description: "Unified-IO 2가 이미지·텍스트·오디오·행동을 하나�
 related: [vqgan]
 paper:
   authors: "Jiasen Lu, Christopher Clark, Sangho Lee, Zichen Zhang, Savya Khosla, Ryan Marten, Derek Hoiem, Aniruddha Kembhavi"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["Allen Institute for AI", "University of Illinois Urbana-Champaign", "University of Washington"]
 ---
 
 ## 이미지·언어·오디오·행동을 다루는 공유 트랜스포머

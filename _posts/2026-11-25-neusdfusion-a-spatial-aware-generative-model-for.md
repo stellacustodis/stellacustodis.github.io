@@ -11,6 +11,9 @@ description: "NeuSDFusion은 세 직교 평면으로 3D 형상의 부호 거리 
 related: [ddpm, auto-encoding-variational-bayes]
 paper:
   authors: "Ruikai Cui, Weizhe Liu, Weixuan Sun, Senbo Wang, Taizhang Shang, Yang Li, Xibin Song, Han Yan, Zhennan Wu, Shenzhou Chen, Hongdong Li, and Pan Ji"
+  venue: "ECCV 2024"
+  presentation: "Poster"
+  institutions: ["Australian National University", "Tencent", "Shanghai Jiao Tong University", "University of Tokyo"]
   url: "https://weizheliu.github.io/NeuSDFusion/"
 ---
 

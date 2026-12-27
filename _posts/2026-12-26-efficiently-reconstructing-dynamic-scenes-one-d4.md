@@ -11,7 +11,9 @@ description: "비디오를 한 번 인코딩한 뒤 점 단위 질의로 포인�
 related: [tapir-tracking-any-point-with-per-frame-initiali, vision-transformers-for-dense-prediction, slam3r-real-time-dense-scene-reconstruction-from]
 paper:
   authors: "Chuhan Zhang, Guillaume Le Moing, Skanda Koppula, Ignacio Rocco, Liliane Momeni, Junyu Xie, Shuyang Sun, Rahul Sukthankar, Joëlle K. Barral, Raia Hadsell, Zoubin Ghahramani, Andrew Zisserman, Junlin Zhang, Mehdi S. M. Sajjadi"
-  venue: "arXiv preprint, 2025"
+  venue: "CVPR 2026"
+  institutions: ["Google DeepMind", "University College London", "University of Oxford"]
+  notable_authors: ["Raia Hadsell", "Andrew Zisserman"]
   url: "https://d4rt-paper.github.io/"
   arxiv: "https://arxiv.org/abs/2512.08924"
 ---

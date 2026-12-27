@@ -11,7 +11,10 @@ description: "Diffuser는 상태와 행동의 궤적 전체를 복원하며, 샘
 related: [ddpm, improved-ddpm, diffusion-models-beat-gans]
 paper:
   authors: "Michael Janner, Yilun Du, Joshua B. Tenenbaum, Sergey Levine"
-  venue: "Proceedings of the 39th International Conference on Machine Learning, Baltimore, Maryland, USA, PMLR 162, 2022"
+  venue: "ICML 2022"
+  presentation: "Oral"
+  institutions: ["UC Berkeley", "MIT"]
+  notable_authors: ["Sergey Levine", "Joshua B. Tenenbaum"]
   code: "https://diffusion-planning.github.io/"
 ---
 

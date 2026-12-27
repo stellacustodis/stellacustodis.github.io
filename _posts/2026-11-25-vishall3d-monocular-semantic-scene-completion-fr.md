@@ -12,6 +12,8 @@ related: [disentangling-instance-and-scene-contexts-for-3d, vlscene-vision-langu
 paper:
   authors: "Haoang Lu, Yuanqi Su*, Xiaoning Zhang, Longjun Gao, Yu Xue, Le Wang"
   venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Xi'an Jiaotong University"]
   code: "https://github.com/luang321/vishall3d"
 ---
 

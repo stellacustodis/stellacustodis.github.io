@@ -11,6 +11,8 @@ description: "같은 의자 점군을 옮기거나 표면에 잡음을 더하면
 related: [dit, ddpm]
 paper:
   authors: "Matteo Bastico, David Ryckelynck, Laurent Corté, Yannick Tillier, Etienne Decencière"
+  venue: "3DV 2026"
+  institutions: ["Mines Paris"]
   code: "https://github.com/matteo-bastico/DiffusionPointTransformer"
 ---
 

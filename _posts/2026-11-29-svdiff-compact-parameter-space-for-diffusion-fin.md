@@ -11,7 +11,10 @@ description: "SVDiff는 사전학습 가중치의 특이벡터를 고정하고 �
 related: [dreambooth, ddim]
 paper:
   authors: "Ligong Han, Yinxiao Li, Han Zhang, Peyman Milanfar, Dimitris Metaxas, Feng Yang"
-  venue: "ICCV"
+  venue: "ICCV 2023"
+  presentation: "Poster"
+  institutions: ["Rutgers University", "Google Research"]
+  notable_authors: ["Dimitris N. Metaxas"]
 ---
 
 ## 특잇값 이동으로 제한하는 가중치 업데이트

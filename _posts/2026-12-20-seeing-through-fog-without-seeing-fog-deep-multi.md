@@ -11,7 +11,9 @@ description: "안개·눈·비에서 센서가 비대칭적으로 열화하는 �
 related: [survey-on-lidar-perception-in-adverse-weather-co, fog-simulation-ona-real-lidar-point-clouds-for-3, lidar-snowfall-simulation-for-robust-3d-object-d, canadian-adverse-driving-conditions-dataset]
 paper:
   authors: "Mario Bijelic, Tobias Gruber, Fahim Mannan, Florian Kraus, Werner Ritter, Klaus Dietmayer, Felix Heide"
-  venue: "CVPR, 2020"
+  venue: "CVPR 2020"
+  presentation: "Poster"
+  institutions: ["Mercedes-Benz", "Algolux", "Ulm University", "Princeton University"]
   code: "https://github.com/princeton-computational-imaging/SeeingThroughFog"
 ---
 

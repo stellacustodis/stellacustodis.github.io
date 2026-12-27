@@ -11,7 +11,8 @@ description: "레이블 없는 점군에서 학습 신호를 만드는 네 가�
 related: [learning-for-3d-point-clouds-a-survey, harnessing-text-to-image-diffusion-models-for-po, multi-view-representation-is-what-you-need-for-p, masked-autoencoders-are-scalable-vision-learners]
 paper:
   authors: "Aoran Xiao, Jiaxing Huang, Dayan Guan, Xiaoqin Zhang, Shijian Lu, and Ling Shao"
-  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  venue: "IEEE TPAMI 2023"
+  institutions: ["Nanyang Technological University", "MBZUAI", "Wenzhou University", "UCAS"]
   arxiv: "https://arxiv.org/abs/2202.13589v3"
   code: "https://github.com/xiaoaoran/3d_url_survey"
 ---

@@ -11,7 +11,9 @@ description: "SCDM은 이미지 역과정의 각 스텝에 확률적으로 마�
 related: [ldm, improved-ddpm]
 paper:
   authors: "Juyeon Ko, Inho Kong, Dogyun Park, Hyunwoo J. Kim"
-  venue: "Proceedings of the 41st International Conference on Machine Learning, Vienna, Austria. PMLR 235, 2024"
+  venue: "ICML 2024"
+  presentation: "Poster"
+  institutions: ["Korea University"]
   code: "https://github.com/mlvlab/SCDM"
 ---
 

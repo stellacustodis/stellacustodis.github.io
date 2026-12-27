@@ -11,7 +11,9 @@ description: "Atlantis는 육상 깊이 맵을 조건으로 수중 영상을 합
 related: [ldm]
 paper:
   authors: "Fan Zhang, Shaodi You, Yu Li, Ying Fu"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["Beijing Institute of Technology", "University of Amsterdam", "International Digital Economy Academy"]
   code: "https://github.com/zkawfanx/Atlantis"
 ---
 

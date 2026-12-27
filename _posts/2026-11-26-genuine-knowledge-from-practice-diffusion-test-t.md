@@ -11,7 +11,9 @@ description: "Diff-TTA는 프레임 간 상관을 갖는 노이즈를 학습하�
 related: [ddpm, ddim]
 paper:
   authors: "Yijun Yang, Hongtao Wu, Angelica I. Aviles-Rivero, Yulun Zhang, Jing Qin, Lei Zhu"
-  venue: "arXiv:2403.07684v1 [cs.CV] 12 Mar 2024"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["The Hong Kong University of Science and Technology (Guangzhou)", "University of Cambridge", "ETH Zurich", "The Hong Kong Polytechnic University", "The Hong Kong University of Science and Technology"]
   arxiv: "https://arxiv.org/abs/2403.07684v1"
   code: "https://github.com/scott-yjyang/DiffTTA"
 ---

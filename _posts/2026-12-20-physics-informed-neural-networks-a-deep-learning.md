@@ -11,7 +11,9 @@ description: "신경망을 입력 좌표에 대해 자동미분해 PDE 잔차를
 related: [physics-informed-diffusion-models, neural-ordinary-differential-equations]
 paper:
   authors: "M. Raissi, P. Perdikaris, G.E. Karniadakis"
-  venue: "Journal of Computational Physics, 2019"
+  venue: "Journal of Computational Physics 2019"
+  institutions: ["Brown University", "University of Pennsylvania"]
+  notable_authors: ["George Em Karniadakis", "Paris Perdikaris"]
   url: "https://doi.org/10.1016/j.jcp.2018.10.045"
   code: "https://github.com/maziarraissi/PINNs"
 ---

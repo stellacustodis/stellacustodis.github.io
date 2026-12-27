@@ -11,7 +11,8 @@ description: "Kimi Delta Attention의 채널별 망각과 KDA·MLA 하이브리�
 related: [deltanet, mamba, fast-weight-programmers, flashattention-fast-and-memory-efficient-exact-a, paper-review-transformer-variants]
 paper:
   authors: "Kimi Team"
-  venue: "Technical Report"
+  venue: "arXiv 2025"
+  institutions: ["Moonshot AI"]
   arxiv: "2510.26692v2"
   code: "https://github.com/MoonshotAI/Kimi-Linear"
 ---

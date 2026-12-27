@@ -11,7 +11,9 @@ description: "이산 오토인코더와 자기회귀 Transformer로 만든 월�
 related: [vqgan, neural-discrete-representation-learning, diffusion-for-world-modeling-visual-details-matt, mastering-diverse-control-tasks-through-world-mo]
 paper:
   authors: "Vincent Micheli, Eloi Alonso, François Fleuret"
-  venue: "ICLR, 2023"
+  venue: "ICLR 2023"
+  presentation: "Oral"
+  institutions: ["University of Geneva"]
   arxiv: "https://arxiv.org/abs/2209.00588"
   code: "https://github.com/eloialonso/iris"
 ---

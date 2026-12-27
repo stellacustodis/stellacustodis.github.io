@@ -12,6 +12,8 @@ related: [maskgit-masked-generative-image-transformer]
 paper:
   authors: "Ming Ding, Wendi Zheng, Wenyi Hong, Jie Tang"
   venue: "NeurIPS 2022"
+  presentation: "Poster"
+  institutions: ["Tsinghua University", "BAAI"]
   code: "https://github.com/THUDM/CogView2"
 ---
 

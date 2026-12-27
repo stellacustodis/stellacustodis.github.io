@@ -12,6 +12,8 @@ related: [ddpm, diffusionclip, diffusion-models-beat-gans]
 paper:
   authors: "Gihyun Kwon, Jong Chul Ye"
   venue: "ICLR 2023"
+  presentation: "Poster"
+  institutions: ["KAIST"]
   arxiv: "https://arxiv.org/abs/2209.15264v2"
   code: "https://github.com/anon294384/DiffuseIT"
 ---

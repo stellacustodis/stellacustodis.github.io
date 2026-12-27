@@ -11,7 +11,9 @@ description: "FG-DM은 이미지와 시각 조건의 결합분포를 팩터로 �
 related: [attend-and-excite-attention-based-semantic-guida, evaluating-and-improving-compositional-text-to-v, prompt-to-prompt-image-editing-with-cross-attent, compositional-visual-generation-with-composable, cfg]
 paper:
   authors: "Deepak Sridhar, Abhishek Peri, Rohith Rachala, Nuno Vasconcelos"
-  venue: "38th Conference on Neural Information Processing Systems (NeurIPS 2024)"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["UC San Diego"]
 ---
 
 ## 시각 조건까지 생성하는 결합분포

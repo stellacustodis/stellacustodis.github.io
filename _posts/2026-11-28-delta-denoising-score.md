@@ -11,7 +11,10 @@ description: "Delta Denoising Score가 목표와 참조 이미지의 노이즈 �
 related: [diffedit, instructpix2pix, dreambooth]
 paper:
   authors: "Amir Hertz, Kfir Aberman, Daniel Cohen-Or"
-  venue: "ICCV"
+  venue: "ICCV 2023"
+  presentation: "Poster"
+  institutions: ["Google Research", "Tel Aviv University"]
+  notable_authors: ["Daniel Cohen-Or"]
 ---
 
 ## 원본 프롬프트에서도 이미지를 흐리는 SDS

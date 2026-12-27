@@ -11,7 +11,8 @@ description: "로봇 행동을 'move forward 5 cm' 같은 자연어 문장으로
 related: [rdt-1b-a-diffusion-foundation-model-for-bimanual, vint-a-foundation-model-for-visual-navigation, flow-matching, pi-0-7-a-steerable-generalist-robotic-foundation]
 paper:
   authors: "Lihan Zha, Asher J. Hancock, Mingtong Zhang, Tenny Yin, Yixuan Huang, Dhruv Shah, Allen Z. Ren, Anirudha Majumdar"
-  venue: "Robotics: Science and Systems, 2026"
+  venue: "RSS 2026"
+  institutions: ["Princeton University", "Physical Intelligence"]
   url: "https://lap-vla.github.io"
 ---
 

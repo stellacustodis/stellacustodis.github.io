@@ -11,7 +11,8 @@ description: "CompoDiff는 참조 이미지와 변경 지시를 CLIP 시각 공�
 related: [instructpix2pix, ddim]
 paper:
   authors: "Geonmo Gu, Sanghyuk Chun, Wonjae Kim, HeeJae Jun, Yoohoon Kang, Sangdoo Yun"
-  venue: "Transactions on Machine Learning Research (07/2024)"
+  venue: "TMLR 2024"
+  institutions: ["NAVER"]
   url: "https://openreview.net/forum?id=mKtlzW0bWc"
   code: "https://github.com/navervision/CompoDiff"
 ---

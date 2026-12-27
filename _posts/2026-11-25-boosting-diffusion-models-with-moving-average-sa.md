@@ -11,7 +11,10 @@ description: "MASF는 깨끗한 이미지 추정치를 Haar 웨이블릿 대역�
 related: [ddim, ddpm, dpm-solver, u-vit]
 paper:
   authors: "Yurui Qian, Qi Cai, Yingwei Pan, Yehao Li, Ting Yao, Qibin Sun, and Tao Mei"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["University of Science and Technology of China", "HiDream.ai"]
+  notable_authors: ["Tao Mei"]
 ---
 
 ## 역방향 궤적의 진동과 깨끗한 이미지 추정치

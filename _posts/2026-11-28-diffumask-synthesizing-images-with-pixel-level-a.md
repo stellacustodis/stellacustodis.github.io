@@ -11,7 +11,10 @@ description: "DiffuMask는 Stable Diffusion의 교차 어텐션에서 합성 이
 related: [ldm]
 paper:
   authors: "Weijia Wu, Yuzhong Zhao, Mike Zheng Shou, Hong Zhou, Chunhua Shen"
-  venue: "ICCV"
+  venue: "ICCV 2023"
+  presentation: "Poster"
+  institutions: ["Zhejiang University", "University of Chinese Academy of Sciences", "National University of Singapore", "Ant Group"]
+  notable_authors: ["Chunhua Shen"]
 ---
 
 ## 생성 어텐션을 합성 이미지의 픽셀 주석으로 쓰기

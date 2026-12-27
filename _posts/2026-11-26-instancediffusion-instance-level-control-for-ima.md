@@ -11,7 +11,10 @@ description: "InstanceDiffusion은 점, 스크리블, 상자, 마스크를 객�
 related: [migc-multi-instance-generation-controller-for-te, migc-advanced-multi-instance-generation-controll, ldm, ms-diffusion-multi-subject-zero-shot-image-perso, multidiffusion]
 paper:
   authors: "Xudong Wang, Trevor Darrell, Sai Saketh Rambhatla, Rohit Girdhar, Ishan Misra"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Meta", "UC Berkeley"]
+  notable_authors: ["Trevor Darrell", "Ishan Misra"]
   code: "https://github.com/frank-xwang/InstanceDiffusion/"
 ---
 

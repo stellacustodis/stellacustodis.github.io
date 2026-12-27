@@ -11,7 +11,8 @@ description: "1-step T2I 모델에서 드리프트 차이 편집이 무너지는
 related: [flowedit-inversion-free-text-based-editing-using, inversion-free-image-editing, turboedit-text-based-image-editing-using-few-ste, pnp-inversion-boosting-diffusion-based-editing-w]
 paper:
   authors: "Liangsi Lu, Xuhang Chen, Minzhe Guo, Shichu Li, Jingchao Wang, Yang Shi"
-  venue: "arXiv preprint, 2026"
+  venue: "CVPR 2026"
+  institutions: ["Guangdong University of Technology", "Huizhou University", "Shenzhen University", "Peking University"]
   url: "https://chordedit.github.io"
   arxiv: "https://arxiv.org/abs/2602.19083"
 ---

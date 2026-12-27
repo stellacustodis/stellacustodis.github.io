@@ -11,7 +11,8 @@ description: "RMARN이 전역 코사인 유사도와 리만 기하에 기반한 
 related: [pointcloud-text-matching-benchmark-dataset-and-b]
 paper:
   authors: "Wenrui Li, Wei Han, Yandu Chen, Yeyu Chai, Yidan Lu, Xingtao Wang, Xiaopeng Fan"
-  venue: "The Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI-25)"
+  venue: "AAAI 2025"
+  institutions: ["Harbin Institute of Technology", "Harbin Institute of Technology Suzhou Research Institute", "Peng Cheng Laboratory"]
   code: "https://github.com/liwrui/RMARN"
 ---
 

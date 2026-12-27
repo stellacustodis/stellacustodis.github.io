@@ -12,6 +12,9 @@ related: [ddim]
 paper:
   authors: "Zhen Yang, Ganggui Ding, Wen Wang, Hao Chen, Bohan Zhuang, Chunhua Shen"
   venue: "ICLR 2024"
+  presentation: "Poster"
+  institutions: ["Zhejiang University", "Monash University"]
+  notable_authors: ["Chunhua Shen"]
 ---
 
 ## 앵무새와 나뭇가지에 같은 역전 스텝을 쓰면

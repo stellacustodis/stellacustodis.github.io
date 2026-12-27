@@ -11,7 +11,8 @@ description: "TopoDiT-3D는 복셀 패치와 지속성 이미지에서 얻은 �
 related: [DiT-3D, revisiting-point-cloud-completion-are-we-ready-f, fast-training-of-diffusion-transformer-with-extr, tiger-time-varying-denoising-model-for-3d-point]
 paper:
   authors: "Zechao Guan, Feng Yan, Shuai Du, Lin Ma, Qingshan Liu"
-  venue: "Preprint. Under review."
+  venue: "BMVC 2025"
+  institutions: ["Southeast University", "Meituan"]
   arxiv: "https://arxiv.org/abs/2505.09140v1"
   code: "https://github.com/Zechao-Guan/TopoDiT-3D"
 ---

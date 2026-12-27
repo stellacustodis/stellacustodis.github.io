@@ -11,7 +11,8 @@ description: "Parti는 이미지를 이산 토큰으로 표현하고, 텍스트�
 related: [vqgan, visual-autoregressive-modeling]
 paper:
   authors: "Jiahui Yu, Yuanzhong Xu, Jing Yu Koh, Thang Luong, Gunjan Baid, Zirui Wang, Vijay Vasudevan, Alexander Ku, Yinfei Yang, Burcu Karagol Ayan, Ben Hutchinson, Wei Han, Zarana Parekh, Xin Li, Han Zhang, Jason Baldridge, Yonghui Wu"
-  venue: "Transactions on Machine Learning Research (11/2022)"
+  venue: "TMLR 2022"
+  institutions: ["Google Research"]
   url: "https://openreview.net/forum?id=AFDcYJKhND"
 ---
 

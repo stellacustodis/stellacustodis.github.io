@@ -11,7 +11,8 @@ description: "장편 영상 생성의 두 전략인 분할 정복과 시간적 �
 related: [survey-on-video-diffusion-models, nuwa-xl-diffusion-over-diffusion-for-extremely-l, stable-video-diffusion-scaling-latent-video-diff, videopoet-a-large-language-model-for-zero-shot-v]
 paper:
   authors: "Chengxuan Li, Di Huang, Zeyu Lu, Yang Xiao, Qingqi Pei, Lei Bai"
-  venue: "arXiv"
+  venue: "arXiv 2024"
+  institutions: ["Xidian University", "Shanghai AI Laboratory", "The University of Sydney", "Shanghai Jiao Tong University"]
   arxiv: "https://arxiv.org/abs/2403.16407v1"
 ---
 

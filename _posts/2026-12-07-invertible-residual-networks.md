@@ -9,6 +9,10 @@ categories:
 tags: [paper-review, invertible-network, normalizing-flow, spectral-normalization, lipschitz]
 description: "잔차 함수의 립시츠 상수를 1 미만으로 묶어 ResNet 블록을 고정점 반복으로 되돌리는 i-ResNet의 부록 증명과 실험 세부를 정리한다. 역변환 조건, 로그 행렬식의 범위, 거듭제곱 급수 절단의 편향·기울기 오차 상한과 역변환·학습 시간을 다룬다."
 related: [deep-residual-learning, neural-ordinary-differential-equations]
+paper:
+  venue: "ICML 2019"
+  presentation: "Oral"
+  institutions: ["University of Bremen", "Vector Institute", "University of Toronto"]
 ---
 
 Invertible Residual Networks는 잔차 블록 $F=I+g$에서 잔차 함수 $g$의 립시츠 상수(Lipschitz constant)를 1 미만으로 묶는다. 이 조건으로 ResNet 블록을 고정점 반복(fixed-point iteration)으로 되돌릴 수 있게 만든 모델이 i-ResNet이다. 같은 조건은 야코비안 행렬식의 부호와 크기를 제한하고, 로그 행렬식을 거듭제곱 급수(power series)로 잘라 추정할 때 생기는 편향과 기울기 오차에도 상한을 준다.

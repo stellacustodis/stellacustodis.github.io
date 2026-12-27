@@ -11,7 +11,9 @@ description: "픽셀 시퀀스를 예측하는 GPT-2 규모 트랜스포머(iGPT
 related: [autoregressive-models-in-vision-a-survey, beit-bert-pre-training-of-image-transformers, vqgan]
 paper:
   authors: "Mark Chen, Alec Radford, Rewon Child, Jeff Wu, Heewoo Jun, David Luan, Ilya Sutskever"
-  venue: "ICML (PMLR 119), 2020"
+  venue: "ICML 2020"
+  institutions: ["OpenAI"]
+  notable_authors: ["Ilya Sutskever", "Alec Radford"]
 ---
 
 Generative Pretraining from Pixels는 언어 모델에서 자리 잡은 생성적 사전학습(generative pre-training)이 이미지에서도 쓸 만한 표현을 만드는지 다시 묻는다. 저해상도로 줄인 ImageNet 이미지를 1차원 토큰열로 펴서 GPT-2 형식의 트랜스포머([Transformer](/posts/attention-is-all-you-need/))에 넣고, 레이블 없이 사전학습한다. 시퀀스 트랜스포머 자체에는 2D 입력 구조에 대한 지식을 넣지 않는다. 목적은 둘 중 하나를 고른다. 하나는 다음 픽셀 예측(자기회귀, auto-regressive)이고, 다른 하나는 가려진 픽셀 예측([BERT](/posts/bert-pre-training-of-deep-bidirectional-transfor/) 목적)이다. 가장 큰 모델 iGPT-L은 CIFAR-10에서 선형 프로브(linear probe) 96.3%, 전체 파인튜닝(fine-tuning) 99.0%를 기록한다. ImageNet 선형 프로브에서는 픽셀 대신 합성곱 [VQ-VAE](/posts/neural-discrete-representation-learning/)의 코드를 입력으로 썼을 때 top-1 69.0%에 이르러, 자기지도 방법들과 경쟁하는 수준이 된다.

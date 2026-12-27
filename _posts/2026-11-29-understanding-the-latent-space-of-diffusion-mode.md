@@ -11,7 +11,9 @@ description: "U-Net 병목 특징의 야코비안에서 확산 모델의 국소 
 related: [ddim, latent-space-of-stochastic-diffusion-models-for]
 paper:
   authors: "Yong-Hyun Park, Mingi Kwon, Jaewoong Choi, Junghyo Jo, Youngjung Uh"
-  venue: "37th Conference on Neural Information Processing Systems (NeurIPS 2023)"
+  venue: "NeurIPS 2023"
+  presentation: "Poster"
+  institutions: ["Seoul National University", "Yonsei University", "Korea Institute for Advanced Study"]
   code: "https://github.com/enkeejunior1/Diffusion-Pullback"
 ---
 

@@ -11,6 +11,8 @@ description: "물방울 크기 분포를 반영한 라이다 안개 합성과 �
 related: [fog-simulation-ona-real-lidar-point-clouds-for-3, parallel-lidars-meet-the-foggy-weather, lidar-light-scattering-augmentation-lisa-physics, benchmark-for-lidar-sensors-in-fog-is-detection, pv-rcnn-point-voxel-feature-set-abstraction-with]
 paper:
   authors: "Ajinkya Shinde, Gaurav Sharma, Manisha Pattanaik, Sri Niwas Singh"
+  venue: "arXiv 2024"
+  institutions: ["Atal Bihari Vajpayee-Indian Institute of Information Technology and Management, Gwalior"]
   arxiv: "https://arxiv.org/abs/2408.01085v1"
 ---
 

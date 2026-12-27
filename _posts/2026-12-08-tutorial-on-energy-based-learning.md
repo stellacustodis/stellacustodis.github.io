@@ -11,7 +11,9 @@ description: "변수 조합마다 스칼라 에너지를 매기는 에너지 기
 related: [sliced-score-matching, ncsn]
 paper:
   authors: "Yann LeCun, Sumit Chopra, Raia Hadsell, Marc'Aurelio Ranzato, Fu Jie Huang"
-  venue: "Predicting Structured Data, MIT Press, 2006"
+  venue: "Predicting Structured Data (MIT Press) 2006"
+  institutions: ["New York University"]
+  notable_authors: ["Yann LeCun", "Raia Hadsell"]
 ---
 
 「A Tutorial on Energy-Based Learning」(LeCun, Chopra, Hadsell, Ranzato, Huang, 2006)은 변수 조합마다 스칼라 에너지를 매기는 에너지 기반 모델을 다룬다. 관측 변수를 고정하고 나머지 변수에 대해 에너지를 최소화하는 것이 추론이다. 정답 조합의 에너지가 다른 조합보다 낮아지도록 에너지 함수를 고르는 것이 학습이다. 분배함수로 정규화할 필요가 없어서 확률 모델보다 아키텍처와 학습 기준을 자유롭게 설계할 수 있다. 튜토리얼은 이 틀로 회귀·분류부터 CRF·max-margin Markov network·그래프 트랜스포머 네트워크까지를 "어떤 에너지 구조에 어떤 손실을 붙였는가"라는 질문으로 다시 정리한다. 중심 논지는 아키텍처와 손실의 조합 중 일부만 제대로 학습된다는 것이다. 정답 에너지만 내리는 손실은 아키텍처에 따라 에너지 표면을 평평하게 붕괴시킬 수 있으며, 튜토리얼은 좋은 손실을 판정하는 충분조건(조건 3)을 제시한다.

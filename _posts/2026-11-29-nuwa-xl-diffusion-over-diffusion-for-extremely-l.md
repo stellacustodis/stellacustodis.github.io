@@ -11,7 +11,9 @@ description: "NUWA-XL은 전역 확산으로 키프레임을 만들고 같은 �
 related: [ldm, improved-video-vae-for-latent-video-diffusion, survey-on-video-diffusion-models]
 paper:
   authors: "Shengming Yin, Chenfei Wu, Huan Yang, Jianfeng Wang, Xiaodong Wang, Minheng Ni, Zhengyuan Yang, Linjie Li, Shuguang Liu, Fan Yang, Jianlong Fu, Gong Ming, Lijuan Wang, Zicheng Liu, Houqiang Li, Nan Duan"
-  venue: "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics, Volume 1: Long Papers (2023)"
+  venue: "ACL 2023"
+  institutions: ["University of Science and Technology of China", "Microsoft Research Asia", "Microsoft Azure AI"]
+  notable_authors: ["Houqiang Li"]
 ---
 
 ## 전역 키프레임과 로컬 확산의 시간 계층

@@ -11,7 +11,8 @@ description: "쿼리와 키를 위치에 비례하는 각도로 회전시켜 내
 related: [attention-is-all-you-need, bert-pre-training-of-deep-bidirectional-transfor, rotary-position-embedding-for-vision-transformer, rethinking-and-improving-relative-position-encod, train-short-test-long-attention-with-linear-bias]
 paper:
   authors: "Jianlin Su, Yu Lu, Shengfeng Pan, Ahmed Murtadha, Bo Wen, Yunfeng Liu"
-  venue: "arXiv:2104.09864v5 [cs.CL], 2023"
+  venue: "Neurocomputing 2024"
+  institutions: ["Zhuiyi Technology"]
   arxiv: "https://arxiv.org/abs/2104.09864"
   code: "https://github.com/ZhuiyiTechnology/roformer"
 ---

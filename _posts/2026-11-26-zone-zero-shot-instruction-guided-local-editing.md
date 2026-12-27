@@ -11,7 +11,9 @@ description: "ZONE은 교차 어텐션으로 편집 위치를 추정하고, SAM 
 related: [instructpix2pix, diffedit]
 paper:
   authors: "Shanglin Li, Bohan Zeng, Yutang Feng, Sicheng Gao, Xiuhui Liu, Jiaming Liu, Lin Li, Xu Tang, Yao Hu, Jianzhuang Liu, Baochang Zhang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Beihang University", "Xiaohongshu", "Nanchang Institute of Technology", "Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences", "Zhongguancun Laboratory"]
   code: "https://github.com/lsl001006/ZONE"
 ---
 

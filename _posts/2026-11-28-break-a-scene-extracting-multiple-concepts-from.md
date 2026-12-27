@@ -11,7 +11,9 @@ description: "사진 한 장과 개념별 마스크에서 전용 토큰을 학�
 related: [dreambooth]
 paper:
   authors: "Omri Avrahami, Kfir Aberman, Ohad Fried, Daniel Cohen-Or, and Dani Lischinski"
-  venue: "SIGGRAPH Asia 2023 Conference Papers (SA Conference Papers ’23)"
+  venue: "SIGGRAPH Asia 2023"
+  institutions: ["The Hebrew University of Jerusalem", "Google Research", "Reichman University", "Tel Aviv University"]
+  notable_authors: ["Daniel Cohen-Or"]
   url: "https://doi.org/10.1145/3610548.3618154"
 ---
 

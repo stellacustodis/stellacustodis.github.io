@@ -11,7 +11,10 @@ description: "양방향 모션 제어 교사를 어텐션 싱크와 롤링 KV �
 related: [self-forcing-bridging-the-train-test-gap-in-auto, from-slow-bidirectional-to-fast-autoregressive-v, one-step-diffusion-with-distribution-matching-di, improved-distribution-matching-distillation-for, cfg]
 paper:
   authors: "Joonghyuk Shin, Zhengqi Li, Richard Zhang, Jun-Yan Zhu, Jaesik Park, Eli Shechtman, Xun Huang"
-  venue: "ICLR, 2026"
+  venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["Seoul National University", "Adobe Research", "Carnegie Mellon University", "Morpheus AI"]
+  notable_authors: ["Eli Shechtman", "Jun-Yan Zhu"]
   arxiv: "https://arxiv.org/abs/2511.01266"
 ---
 

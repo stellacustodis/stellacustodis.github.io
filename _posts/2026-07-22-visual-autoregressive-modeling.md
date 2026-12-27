@@ -12,6 +12,8 @@ related: [vqgan, dit, ldm]
 paper:
   authors: "Keyu Tian, Yi Jiang, Zehuan Yuan, Bingyue Peng, Liwei Wang"
   venue: "NeurIPS 2024"
+  presentation: "Oral"
+  institutions: ["Peking University", "ByteDance"]
   url: "https://proceedings.neurips.cc/paper_files/paper/2024/hash/9a24e284b187f662681440ba15c416fb-Abstract-Conference.html"
   code: "https://github.com/FoundationVision/VAR"
 ---

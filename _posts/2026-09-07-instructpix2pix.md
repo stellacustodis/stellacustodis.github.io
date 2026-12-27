@@ -11,7 +11,10 @@ description: "InstructPix2Pix는 합성한 대규모 이미지 편집 데이터�
 related: [prompt-to-prompt-image-editing-with-cross-attent, cfg, focus-on-your-instruction-fine-grained-and-multi, zone-zero-shot-instruction-guided-local-editing, guiding-instruction-based-image-editing-via-mult]
 paper:
   authors: "Tim Brooks*, Aleksander Holynski*, Alexei A. Efros (*Denotes equal contribution)"
-  venue: "CVPR"
+  venue: "CVPR 2023"
+  presentation: "Highlight"
+  institutions: ["UC Berkeley"]
+  notable_authors: ["Alexei A. Efros"]
   code: "timothybrooks.com/instruct-pix2pix"
 ---
 

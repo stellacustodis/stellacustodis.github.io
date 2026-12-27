@@ -11,7 +11,8 @@ description: "라플라스 연산자로 만든 거친 눈 마스크를 Laplace-V
 related: [neural-discrete-representation-learning, auto-encoding-variational-bayes]
 paper:
   authors: "Junhong Lin, Nanfeng Jiang, Zhentao Zhang, Weiling Chen, Tiesong Zhao"
-  venue: "arXiv preprint, 2023"
+  venue: "IEEE TCSVT 2023"
+  institutions: ["Fuzhou University", "Peng Cheng Laboratory"]
   url: "https://arxiv.org/abs/2210.04787"
   arxiv: "https://arxiv.org/abs/2210.04787"
   code: "https://github.com/StephenLinn/LMQFormer"

@@ -11,6 +11,10 @@ description: "잔차 학습이 깊은 신경망의 퇴화 문제를 어떻게 �
 related: [batch-normalization-accelerating-deep-network-tr, alexnet, end-to-end-object-detection-with-transformers, invertible-residual-networks, swin-transformer-hierarchical-vision-transformer]
 paper:
   authors: "Kaiming He, Xiangyu Zhang, Shaoqing Ren, Jian Sun"
+  venue: "CVPR 2016"
+  presentation: "Oral"
+  institutions: ["Microsoft Research"]
+  notable_authors: ["Kaiming He", "Jian Sun", "Xiangyu Zhang"]
   arxiv: "1512.03385"
 ---
 

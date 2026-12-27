@@ -11,7 +11,8 @@ description: "고정된 text-to-image 확산 모델의 생성 오차를 대조�
 related: [repa, sd3, ldm, ddim]
 paper:
   authors: "Jaa-Yeon Lee, ByungHee Cha, Jeongsol Kim, Jong Chul Ye"
-  venue: "The Thirty-ninth Annual Conference on Neural Information Processing Systems"
+  venue: "NeurIPS 2025"
+  presentation: "Poster"
   url: "https://openreview.net/forum?id=ToMjBgXwhw"
   code: "https://github.com/softrepa/SoftREPA"
 ---

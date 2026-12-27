@@ -11,7 +11,8 @@ description: "MaskDiT는 가시 패치만 처리하는 DiT 인코더와 전체 �
 related: [dit, ldm, edm]
 paper:
   authors: "Hongkai Zheng, Weili Nie, Arash Vahdat, Anima Anandkumar"
-  venue: "Transactions on Machine Learning Research (March/2024)"
+  venue: "TMLR 2024"
+  institutions: ["Caltech", "NVIDIA"]
   url: "https://openreview.net/forum?id=vTBjBtGioE"
   code: "https://github.com/Anima-Lab/MaskDiT"
 ---

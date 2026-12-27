@@ -11,7 +11,9 @@ description: "3D-GCN은 점 구름 합성곱 커널의 방향과 가중치를 �
 related: [adaptive-graph-convolution-for-point-cloud-analy, learning-for-3d-point-clouds-a-survey, point-transformer]
 paper:
   authors: "Zhi-Hao Lin, Sheng-Yu Huang, Yu-Chiang Frank Wang"
-  venue: "CVPR, 2020"
+  venue: "CVPR 2020"
+  presentation: "Poster"
+  institutions: ["National Taiwan University", "ASUS Intelligent Cloud Services"]
   code: "https://github.com/j1a0m0e4sNTU/3dgcn"
 ---
 

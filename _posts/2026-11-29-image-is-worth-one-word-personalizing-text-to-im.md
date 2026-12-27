@@ -11,7 +11,10 @@ description: "텍스추얼 인버전은 사전 학습된 생성 모델을 고정
 related: [ldm, ddim]
 paper:
   authors: "Rinon Gal, Yuval Alaluf, Yuval Atzmon, Or Patashnik, Amit H. Bermano, Gal Chechik, Daniel Cohen-Or"
-  venue: "Preprint. Under review."
+  venue: "ICLR 2023"
+  presentation: "Spotlight"
+  institutions: ["Tel Aviv University", "NVIDIA"]
+  notable_authors: ["Daniel Cohen-Or"]
   arxiv: "https://arxiv.org/abs/2208.01618v1"
   code: "https://textual-inversion.github.io"
 ---

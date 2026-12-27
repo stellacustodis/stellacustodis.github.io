@@ -11,7 +11,8 @@ description: "Velodyne HDL64-S2·S3D와 Ibeo LUX·LUX HD를 CEREMA 안개 챔버
 related: [survey-on-lidar-perception-in-adverse-weather-co, fog-simulation-ona-real-lidar-point-clouds-for-3, effect-of-fog-particle-size-distribution-on-3d-o, parallel-lidars-meet-the-foggy-weather]
 paper:
   authors: "Mario Bijelic, Tobias Gruber, Werner Ritter"
-  venue: "arXiv, 2019"
+  venue: "IEEE IV 2018"
+  institutions: ["Daimler"]
   arxiv: "https://arxiv.org/abs/1912.03251"
 ---
 

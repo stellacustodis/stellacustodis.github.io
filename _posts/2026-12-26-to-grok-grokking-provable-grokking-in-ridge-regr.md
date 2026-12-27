@@ -11,7 +11,9 @@ description: "과매개변수화된 릿지 회귀에서 그로킹을 증명하�
 related: [decoupled-weight-decay-regularization]
 paper:
   authors: "Mingyue Xu, Gal Vardi, Itay Safran"
-  venue: "Proceedings of the 43rd International Conference on Machine Learning (ICML), PMLR 306, 2026"
+  venue: "ICML 2026"
+  presentation: "Oral"
+  institutions: ["Purdue University", "Weizmann Institute of Science", "Ben-Gurion University of the Negev"]
   arxiv: "https://arxiv.org/abs/2601.19791"
 ---
 

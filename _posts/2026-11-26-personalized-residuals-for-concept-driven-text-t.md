@@ -11,7 +11,9 @@ description: "Stable Diffusion의 출력 투영에 저랭크 잔차를 학습해
 related: [ldm, dreambooth, ddim]
 paper:
   authors: "Cusuh Ham, Matthew Fisher, James Hays, Nicholas Kolkin, Yuchen Liu, Richard Zhang, Tobias Hinz"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Georgia Institute of Technology", "Adobe Research"]
 ---
 
 ## 피사체별 잔차와 사전학습 가중치의 분리

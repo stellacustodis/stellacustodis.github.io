@@ -11,6 +11,9 @@ description: "쿼리를 공간 풀링해 만든 중계 토큰으로 확산 트�
 related: [dit, u-vit]
 paper:
   authors: "Yifan Pu, Zhuofan Xia, Jiayi Guo, Dongchen Han, Qixiu Li, Duo Li, Yuhui Yuan, Ji Li, Yizeng Han, Shiji Song, Gao Huang, Xiu Li"
+  venue: "ECCV 2024"
+  presentation: "Poster"
+  institutions: ["Tsinghua University", "Microsoft Research Asia"]
   code: "https://github.com/LeapLabTHU/Attention-Mediators"
 ---
 

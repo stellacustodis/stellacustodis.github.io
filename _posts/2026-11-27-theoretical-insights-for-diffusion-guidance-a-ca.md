@@ -11,7 +11,9 @@ description: "공유 공분산을 가진 가우시안 혼합에서 확산 가이
 related: [ddpm, ddim]
 paper:
   authors: "Yuchen Wu, Minshuo Chen, Zihao Li, Mengdi Wang, Yuting Wei"
-  venue: "Proceedings of the 41st International Conference on Machine Learning, Vienna, Austria. PMLR 235, 2024."
+  venue: "ICML 2024"
+  presentation: "Poster"
+  institutions: ["University of Pennsylvania", "Princeton University"]
 ---
 
 확산 가이던스(diffusion guidance)는 생성 표본을 목표 클래스에 더 잘 맞추고 클래스 안의 다양성을 줄일 수 있다. 이 논문은 공분산을 공유하는 가우시안 혼합 모델(Gaussian mixture model, GMM)에서 정확한 스코어와 사후확률을 계산해 두 효과를 분석한다. 성분 평균의 배치는 가이던스 경로와 기준 경로의 신뢰도를 비교할 수 있는 조건을 정한다. 이산 DDIM에서는 한 단계의 보정량이 지나치게 커지면 가운데 성분을 향하던 표본이 양쪽으로 갈라질 수 있다.

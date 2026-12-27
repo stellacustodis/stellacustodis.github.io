@@ -12,6 +12,8 @@ related: [deltanet, paper-review-transformer-variants, paper-review-transformer]
 paper:
   authors: "Imanol Schlag, Kazuki Irie, Jürgen Schmidhuber"
   venue: "ICML 2021"
+  presentation: "Spotlight"
+  institutions: ["IDSIA"]
   url: "https://proceedings.mlr.press/v139/schlag21a.html"
   arxiv: "https://arxiv.org/abs/2102.11174"
   code: "https://github.com/ischlag/fast-weight-transformers"

@@ -11,7 +11,9 @@ description: "MIGC는 Stable Diffusion의 교차 어텐션에서 객체별 잔�
 related: [migc-advanced-multi-instance-generation-controll, instancediffusion-instance-level-control-for-ima, ldm, attend-and-excite-attention-based-semantic-guida, enhancing-mmdit-based-text-to-image-models-for-s]
 paper:
   authors: "Dewei Zhou, You Li, Fan Ma, Xiaoting Zhang, Yi Yang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["Zhejiang University", "Huawei"]
   code: "https://migcproject.github.io/"
 ---
 

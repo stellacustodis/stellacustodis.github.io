@@ -11,7 +11,8 @@ description: "DiffSSC는 단일 LiDAR 스캔을 조건으로 점의 좌표와 �
 related: [ddpm, common-diffusion-noise-schedules]
 paper:
   authors: "Helin Cao and Sven Behnke"
-  venue: "2025 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2025)"
+  venue: "IROS 2025"
+  institutions: ["University of Bonn"]
   url: "https://doi.org/10.1109/IROS60139.2025.11246951"
 ---
 

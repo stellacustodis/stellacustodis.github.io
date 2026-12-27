@@ -11,7 +11,10 @@ description: "DreamFusion은 사전학습된 Imagen의 노이즈 예측을 이�
 related: [ddpm, text2nerf-text-driven-3d-scene-generation-with-n]
 paper:
   authors: "Ben Poole, Ajay Jain, Jonathan T. Barron, Ben Mildenhall"
-  venue: "arXiv"
+  venue: "ICLR 2023"
+  presentation: "Oral"
+  institutions: ["Google Research", "UC Berkeley"]
+  notable_authors: ["Jonathan T. Barron"]
   arxiv: "https://arxiv.org/abs/2209.14988v1"
 ---
 

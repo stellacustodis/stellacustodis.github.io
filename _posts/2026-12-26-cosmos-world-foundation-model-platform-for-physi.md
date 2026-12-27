@@ -11,7 +11,9 @@ description: "NVIDIA의 Physical AI용 비디오 세계 모델 플랫폼 Cosmos�
 related: [interactive-world-simulation-with-cosmos-for-phy, genie-generative-interactive-environments, edm, dit]
 paper:
   authors: "NVIDIA"
-  venue: "Technical Report, 2025"
+  venue: "NVIDIA Technical Report 2025"
+  institutions: ["NVIDIA"]
+  notable_authors: ["Dieter Fox", "Sanja Fidler"]
   code: "https://github.com/NVIDIA/Cosmos-Tokenizer"
 ---
 

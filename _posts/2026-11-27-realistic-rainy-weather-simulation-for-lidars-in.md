@@ -11,6 +11,8 @@ description: "CARLA에서 타이어 물보라를 생성하고, 기상 조건을 
 related: [lidar-light-scattering-augmentation-lisa-physics, simulating-road-spray-effects-in-automotive-lida, robust-3d-object-detection-in-rainy-conditions, fog-simulation-ona-real-lidar-point-clouds-for-3, smart-degradation-a-dataset-for-lidar-degradatio]
 paper:
   authors: "Donglin Yang, Zhenfeng Liu, Wentao Jiang, Guohang Yan, Xing Gao, Botian Shi, Si Liu, Xinyu Cai"
+  venue: "IROS 2024"
+  institutions: ["Shanghai AI Laboratory", "Nankai University", "Beihang University"]
   arxiv: "https://arxiv.org/abs/2312.12772v1"
   code: "https://github.com/PJLab-ADG/PCSim#rainypcsim"
 ---

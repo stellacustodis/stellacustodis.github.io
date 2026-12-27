@@ -11,7 +11,9 @@ description: "SeaLion은 잠재점의 잡음과 파트 분할을 함께 예측�
 related: [auto-encoding-variational-bayes]
 paper:
   authors: "Dekai Zhu, Yan Di, Stefan Gavranovic, Slobodan Ilic"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["Technical University of Munich", "Siemens AG"]
 ---
 
 ## 파트별 조립과 SeaLion의 잠재점 공동 생성

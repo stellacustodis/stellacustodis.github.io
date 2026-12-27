@@ -11,7 +11,9 @@ description: "IPoD는 단일 RGB-D 이미지로 물체를 복원할 때 역확�
 related: [ddpm]
 paper:
   authors: "Yushuang Wu, Luyue Shi, Junhao Cai, Weihao Yuan, Lingteng Qiu, Zilong Dong, Liefeng Bo, Shuguang Cui, Xiaoguang Han"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["The Chinese University of Hong Kong, Shenzhen", "Alibaba Group", "The Hong Kong University of Science and Technology"]
 ---
 
 ## 점 확산으로 질의 위치를 표면 주변에 모은다

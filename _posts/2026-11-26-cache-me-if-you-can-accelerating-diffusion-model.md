@@ -11,7 +11,10 @@ description: "확산 모델의 공간 트랜스포머에서 단계 간 변화가
 related: [ddim, dpm-solver]
 paper:
   authors: "Felix Wimbauer, Bichen Wu, Edgar Schoenfeld, Xiaoliang Dai, Ji Hou, Zijian He, Artsiom Sanakoyeu, Peizhao Zhang, Sam Tsai, Jonas Kohler, Christian Rupprecht, Daniel Cremers, Peter Vajda, Jialiang Wang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Meta GenAI", "Technical University of Munich", "University of Oxford"]
+  notable_authors: ["Daniel Cremers"]
   url: "https://fwmb.github.io/blockcaching"
 ---
 

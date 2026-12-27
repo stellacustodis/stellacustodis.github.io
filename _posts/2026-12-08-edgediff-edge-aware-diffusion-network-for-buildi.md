@@ -11,7 +11,9 @@ description: "EdgeDiff는 건물 와이어프레임을 중점·오프셋 6차원
 related: [ddim, improved-ddpm, point-transformer]
 paper:
   authors: "Yujun Liu, Ruisheng Wang, Shangfeng Huang, Guorong Cai"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Poster"
+  institutions: ["Shenzhen University", "University of Calgary", "Jimei University"]
 ---
 
 EdgeDiff는 건물 점군(point cloud)에서 3D 와이어프레임(wireframe)을 복원하는 방법으로, 이 문제를 엣지 집합에 대한 조건부 확산(conditional diffusion) 생성 문제로 다시 정의한다. 각 엣지는 중점과 오프셋으로 이루어진 6차원 벡터로 표현한다. 학습에서는 정답(ground truth, GT) 엣지 집합에 가우시안 노이즈를 주입한다. 추론에서는 무작위 엣지 집합에서 출발해, 점군 특징을 조건으로 DDIM(denoising diffusion implicit model) 방식에 따라 반복해서 정제한다. 여기에 edge attention 모듈을 더한다. 이 모듈은 점마다 와이어프레임까지의 거리와 엣지 위 투영 위치를 반영한 가중치를 예측하고, 디노이저가 참조하는 점 특징에 그 가중치를 준다. 논문은 Building3D의 두 subset에서 기존 엣지 회귀 방법 PBWR [14]과 같거나 더 높은 지표를 보고한다.

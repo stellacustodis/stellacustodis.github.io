@@ -11,7 +11,9 @@ description: "Binary Spherical Quantization이 코드북 없이 이미지와 비
 related: [vqgan, rq-vae, improved-video-vae-for-latent-video-diffusion]
 paper:
   authors: "Yue Zhao, Yuanjun Xiong, Philipp Kraehenbuehl"
-  venue: "The Thirteenth International Conference on Learning Representations"
+  venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["UT Austin", "MThreads AI"]
   url: "https://openreview.net/forum?id=yGnsH3gQ6U"
   code: "https://github.com/zhaoyue-zephyrus/bsq-vit"
 ---

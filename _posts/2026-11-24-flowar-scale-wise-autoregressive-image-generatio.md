@@ -11,7 +11,9 @@ description: "FlowAR는 자기회귀 트랜스포머로 스케일별 조건을 �
 related: [visual-autoregressive-modeling, auto-encoding-variational-bayes, flow-matching]
 paper:
   authors: "Sucheng Ren, Qihang Yu, Ju He, Xiaohui Shen, Alan Yuille, Liang-Chieh Chen"
-  venue: "Proceedings of the 42nd International Conference on Machine Learning, Vancouver, Canada. PMLR 267, 2025."
+  venue: "ICML 2025"
+  presentation: "Poster"
+  institutions: ["Johns Hopkins University", "ByteDance"]
   code: "https://github.com/OliverRensu/FlowAR"
 ---
 

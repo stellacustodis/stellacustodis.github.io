@@ -11,7 +11,9 @@ description: "시차의 배율과 오프셋을 정렬해 서로 다른 깊이 �
 related: [vision-transformers-for-dense-prediction, atlantis-enabling-underwater-depth-estimation-wi, geometric-alignment-and-prior-modulation-for-vie, text2nerf-text-driven-3d-scene-generation-with-n]
 paper:
   authors: "René Ranftl, Katrin Lasinger, David Hafner, Konrad Schindler, Vladlen Koltun"
-  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence, Vol. 44, No. 3, March 2022"
+  venue: "IEEE TPAMI 2022"
+  institutions: ["Intel Labs"]
+  notable_authors: ["Vladlen Koltun", "Konrad Schindler"]
   url: "https://doi.org/10.1109/TPAMI.2020.3019967"
   code: "https://github.com/intel-isl/MiDaS"
 ---

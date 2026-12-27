@@ -11,7 +11,8 @@ description: "퓨샷 학습(FSL) 서베이를 오차 분해 관점에서 정리�
 related: [auto-encoding-variational-bayes, generative-adversarial-nets, conditional-image-generation-with-pixelcnn-decod]
 paper:
   authors: "Yaqing Wang, Quanming Yao, James T. Kwok, Lionel M. Ni"
-  venue: "ACM Computing Surveys, 2020"
+  venue: "ACM Computing Surveys 2020"
+  institutions: ["The Hong Kong University of Science and Technology", "Baidu Research", "4Paradigm"]
   url: "https://doi.org/10.1145/3386252"
 ---
 

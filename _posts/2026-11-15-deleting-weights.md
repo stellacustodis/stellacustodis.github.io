@@ -11,6 +11,9 @@ description: "Deletion Tuning의 연속 마스크 학습과 이진 마스크 배
 related: [flexibility-trap, llama-2-open-foundation-and-fine-tuned-chat-mode, paper-review-alignment-scaling, svdiff-compact-parameter-space-for-diffusion-fin]
 paper:
   authors: "Jack Lu, Zhenbang Yang, Mike Lasby, Tejas Pote, Yani Ioannou, Mengye Ren"
+  venue: "NeurIPS 2026"
+  presentation: "Poster"
+  institutions: ["New York University", "University of Calgary"]
   url: "https://agenticlearning.ai/deleting-weights/"
 ---
 

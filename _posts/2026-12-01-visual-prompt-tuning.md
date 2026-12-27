@@ -11,6 +11,8 @@ description: "동결된 비전 트랜스포머에 학습 가능한 프롬프트�
 related: [image-is-worth-16x16-words-transformers-for-imag, difffit-unlocking-transferability-of-large-diffu, diffusion-model-patching-via-mixture-of-prompts, visual-prompting-via-image-inpainting]
 paper:
   authors: "Menglin Jia, Luming Tang, Bor-Chun Chen, Claire Cardie, Serge Belongie, Bharath Hariharan, and Ser-Nam Lim"
+  venue: "ECCV 2022"
+  institutions: ["Cornell University", "Meta AI", "University of Copenhagen"]
   code: "https://github.com/kmnp/vpt"
 ---
 

@@ -11,6 +11,8 @@ description: "오토인코더의 기본 원리부터 희소·잡음 제거·수�
 related: [auto-encoding-variational-bayes, neural-discrete-representation-learning, variational-lossy-autoencoder, masked-autoencoders-are-scalable-vision-learners]
 paper:
   authors: "Dor Bank, Noam Koenigstein, Raja Giryes"
+  venue: "arXiv 2020"
+  institutions: ["Tel Aviv University"]
   url: "https://arxiv.org/abs/2003.05991v2"
   arxiv: "2003.05991"
 ---

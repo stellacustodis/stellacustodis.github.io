@@ -11,7 +11,9 @@ description: "ConsistDreamer는 장면 표면에 고정한 노이즈와 여러 �
 related: [instructpix2pix]
 paper:
   authors: "Jun-Kun Chen, Samuel Rota Bulò, Norman Müller, Lorenzo Porzi, Peter Kontschieder, Yu-Xiong Wang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["University of Illinois Urbana-Champaign", "Meta"]
 ---
 
 ## 시점마다 어긋난 무늬가 NeRF에서 흐려지는 이유

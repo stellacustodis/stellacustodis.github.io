@@ -11,7 +11,8 @@ description: "Chameleon이 이미지와 텍스트를 하나의 토큰 시퀀스�
 related: [emu3-next-token-prediction-is-all-you-need, show-o-one-single-transformer-to-unify-multimoda, transfusion-predict-the-next-token-and-diffuse-i, lumina-mgpt-illuminate-flexible-photorealistic-t, scaling-autoregressive-multi-modal-models-pretra]
 paper:
   authors: "Chameleon Team"
-  venue: "arXiv"
+  venue: "arXiv 2024"
+  institutions: ["Meta"]
   arxiv: "https://arxiv.org/abs/2405.09818v2"
 ---
 

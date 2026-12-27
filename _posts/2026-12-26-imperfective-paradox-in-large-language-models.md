@@ -11,7 +11,8 @@ description: "진행형 문장에서 완료를 추론해도 되는지를 동사 
 related: [chain-of-thought, bert-pre-training-of-deep-bidirectional-transfor]
 paper:
   authors: "Bolei Ma, Yusuke Miyao"
-  venue: "arXiv:2601.09373v3 [cs.CL], 2026"
+  venue: "ACL 2026"
+  institutions: ["LMU Munich", "Munich Center for Machine Learning", "University of Tokyo"]
   arxiv: "https://arxiv.org/abs/2601.09373"
   code: "https://github.com/boleima/ImperfectiveParadox"
 ---

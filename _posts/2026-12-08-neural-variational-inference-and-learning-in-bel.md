@@ -11,7 +11,8 @@ description: "피드포워드 추론 네트워크와 분산을 줄인 REINFORCE�
 related: [auto-encoding-variational-bayes]
 paper:
   authors: "Andriy Mnih, Karol Gregor"
-  venue: "ICML, 2014"
+  venue: "ICML 2014"
+  institutions: ["Google DeepMind"]
 ---
 
 시그모이드 빌리프 네트워크(sigmoid belief network, SBN) 같은 방향성(directed) 잠재변수 모델은 표현력이 높다. 그러나 정확한 추론이 계산 불가능하고, 여기에 적용되던 근사 추론법은 큰 데이터셋으로 확장되지 않았다. 이 논문은 관측 $x$를 받아 변분 사후분포 $Q_\phi(h|x)$에서 순전파 한 번으로 정확한(exact) 샘플을 뽑는 피드포워드 추론 네트워크(inference network)를 둔다. 모델과 추론 네트워크는 로그우도의 변분 하한 하나로 함께 학습한다. 저자들은 이 방법을 NVIL(Neural Variational Inference and Learning)이라 부른다.

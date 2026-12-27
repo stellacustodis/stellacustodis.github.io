@@ -11,6 +11,8 @@ description: "DPF-Net은 잠재 형상에 조건부인 아핀 결합층 정규�
 related: [auto-encoding-variational-bayes, neural-ordinary-differential-equations, variational-lossy-autoencoder, setvae, lion-latent-point-diffusion-models-for-3d-shape]
 paper:
   authors: "Roman Klokov, Edmond Boyer, Jakob Verbeek"
+  venue: "ECCV 2020"
+  institutions: ["Inria", "Facebook AI Research"]
   code: "https://github.com/Regenerator/dpf-nets"
 ---
 

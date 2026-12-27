@@ -11,7 +11,10 @@ description: "DINO의 어텐션으로 편집 후보 위치를 찾고, CLIP 기�
 related: [diffedit, masactrl, instructpix2pix]
 paper:
   authors: "Yuanze Lin, Yi-Wen Chen, Yi-Hsuan Tsai, Lu Jiang, Ming-Hsuan Yang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["University of Oxford", "UC Merced", "Google"]
+  notable_authors: ["Ming-Hsuan Yang"]
   url: "https://yuanze-lin.me/LearnableRegions_page"
 ---
 

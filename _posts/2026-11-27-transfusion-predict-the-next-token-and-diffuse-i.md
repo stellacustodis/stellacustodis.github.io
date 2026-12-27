@@ -12,6 +12,8 @@ related: [chameleon-mixed-modal-early-fusion-foundation-mo, ddpm, ldm, auto-enco
 paper:
   authors: "Chunting Zhou, Lili Yu, Arun Babu, Kushal Tirumala, Michihiro Yasunaga, Leonid Shamis, Jacob Kahn, Xuezhe Ma, Luke Zettlemoyer, Omer Levy"
   venue: "ICLR 2025"
+  presentation: "Oral"
+  institutions: ["Meta", "University of Southern California"]
 ---
 
 Transfusion은 하나의 트랜스포머에서 텍스트의 다음 토큰과 이미지에 섞인 노이즈를 예측한다. 텍스트 토큰과 연속적인 이미지 패치를 한 시퀀스에 배치하고, 모달리티마다 다른 목적함수로 공유 파라미터를 학습한다. 이미지 패치는 한 장 단위로 함께 처리하며, 텍스트와 이미지가 섞인 시퀀스의 생성 순서는 유지한다.

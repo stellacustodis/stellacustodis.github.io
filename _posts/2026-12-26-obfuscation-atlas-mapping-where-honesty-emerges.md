@@ -11,7 +11,9 @@ description: "기만 탐지 프로브의 점수를 강화학습 보상에서 빼
 related: [deepseek-r1-incentivizes-reasoning-in-llms-throu, reinforcement-learning-from-human-preferences, lora-low-rank-adaptation-of-large-language-model]
 paper:
   authors: "Mohammad Taufeeque, Stefan Heimersheim, Adam Gleave, Chris Cundy"
-  venue: "Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 2026"
+  venue: "ICML 2026"
+  presentation: "Oral"
+  institutions: ["FAR.AI"]
   arxiv: "https://arxiv.org/abs/2602.15515"
 ---
 

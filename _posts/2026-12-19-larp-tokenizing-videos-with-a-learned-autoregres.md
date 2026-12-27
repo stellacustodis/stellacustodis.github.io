@@ -11,7 +11,9 @@ description: "학습되는 holistic query로 패치와 무관한 이산 토큰�
 related: [neural-discrete-representation-learning, vqgan, magvit-masked-generative-video-transformer, language-model-beats-diffusion-tokenizer-is-key, image-is-worth-32-tokens-for-reconstruction-and, autoregressive-model-beats-diffusion-llama-for-s]
 paper:
   authors: "Hanyu Wang, Saksham Suri, Yixuan Ren, Hao Chen, Abhinav Shrivastava"
-  venue: "ICLR, 2025"
+  venue: "ICLR 2025"
+  presentation: "Oral"
+  institutions: ["University of Maryland"]
   url: "https://hywang66.github.io/larp/"
 ---
 

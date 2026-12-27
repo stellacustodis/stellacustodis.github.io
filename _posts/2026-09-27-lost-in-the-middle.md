@@ -11,7 +11,9 @@ description: "긴 문맥 언어 모델이 관련 정보의 위치에 따라 성�
 related: [rag-survey, self-rag, train-short-test-long-attention-with-linear-bias, llama-2-open-foundation-and-fine-tuned-chat-mode]
 paper:
   authors: "Nelson F. Liu, Kevin Lin, John Hewitt, Ashwin Paranjape, Michele Bevilacqua, Fabio Petroni, Percy Liang"
-  venue: "TACL"
+  venue: "TACL 2024"
+  institutions: ["Stanford University", "UC Berkeley", "Samaya AI"]
+  notable_authors: ["Percy Liang"]
   arxiv: "2307.03172"
   code: "https://nelsonliu.me/papers/lost-in-the-middle"
 ---

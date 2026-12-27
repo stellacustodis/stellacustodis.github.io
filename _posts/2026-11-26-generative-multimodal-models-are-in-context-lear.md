@@ -11,7 +11,9 @@ description: "Emu2가 텍스트 토큰과 시각 임베딩을 한 시퀀스에�
 related: [emu3-next-token-prediction-is-all-you-need, dreambooth]
 paper:
   authors: "Quan Sun, Yufeng Cui, Xiaosong Zhang, Fan Zhang, Qiying Yu, Yueze Wang, Yongming Rao, Jingjing Liu, Tiejun Huang, Xinlong Wang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["BAAI", "Tsinghua University", "Peking University"]
   code: "https://github.com/baaivision/Emu"
 ---
 

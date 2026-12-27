@@ -11,7 +11,9 @@ description: "U-ViT의 초반 표현과 이미지·텍스트 토큰 사이의 �
 related: [flow-matching, ldm]
 paper:
   authors: "Vincent Tao Hu, Wei Zhang, Meng Tang, Pascal Mettes, Deli Zhao, Cees Snoek"
-  venue: "The Thirty-Eighth AAAI Conference on Artificial Intelligence (AAAI-24)"
+  venue: "AAAI 2024"
+  institutions: ["University of Amsterdam", "UC Merced", "Alibaba Group"]
+  notable_authors: ["Cees G. M. Snoek"]
   code: "https://taohu.me/lfm/"
 ---
 

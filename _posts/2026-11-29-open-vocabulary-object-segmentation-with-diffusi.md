@@ -11,7 +11,9 @@ description: "Stable Diffusion의 중간 특징과 범주별 텍스트 임베딩
 related: [ldm, plug-and-play-diffusion-features]
 paper:
   authors: "Ziyi Li, Qinye Zhou, Xiaoyun Zhang, Ya Zhang, Yanfeng Wang, Weidi Xie"
-  venue: "ICCV"
+  venue: "ICCV 2023"
+  presentation: "Poster"
+  institutions: ["Shanghai Jiao Tong University", "Shanghai AI Laboratory"]
   url: "https://lipurple.github.io/Grounded_Diffusion/"
 ---
 

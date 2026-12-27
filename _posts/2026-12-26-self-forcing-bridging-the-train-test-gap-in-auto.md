@@ -11,7 +11,10 @@ description: "학습 중에도 추론처럼 KV 캐시로 프레임을 차례로 
 related: [diffusion-forcing-next-token-prediction-meets-fu, pyramidal-flow-matching-for-efficient-video-gene, flow-matching, generative-adversarial-nets]
 paper:
   authors: "Xun Huang, Zhengqi Li, Guande He, Mingyuan Zhou, Eli Shechtman"
-  venue: "NeurIPS, 2025"
+  venue: "NeurIPS 2025"
+  presentation: "Spotlight"
+  institutions: ["Adobe Research", "UT Austin"]
+  notable_authors: ["Eli Shechtman"]
   url: "https://self-forcing.github.io/"
 ---
 

@@ -12,6 +12,8 @@ related: [survey-on-video-diffusion-models, improved-video-vae-for-latent-video-
 paper:
   authors: "Ivan Skorokhodov, Willi Menapace, Aliaksandr Siarohin, Sergey Tulyakov"
   venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Snap Inc.", "KAUST", "University of Trento"]
 ---
 
 ## 같은 크기의 패치로 서로 다른 범위를 복원한다

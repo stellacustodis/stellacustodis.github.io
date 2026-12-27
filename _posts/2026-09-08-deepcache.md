@@ -12,7 +12,9 @@ related: [cache-me-if-you-can-accelerating-diffusion-model, to-cache-acceleratin
 paper:
   zotero_key: "3BQ8KSFN"
   authors: "Xinyin Ma, Gongfan Fang, Xinchao Wang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["National University of Singapore"]
   code: "https://github.com/horseee/DeepCache"
 ---
 

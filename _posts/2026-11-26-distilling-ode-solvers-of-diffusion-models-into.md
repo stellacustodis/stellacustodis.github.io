@@ -11,7 +11,10 @@ description: "D-ODE는 사전 학습한 잡음 제거 신경망을 고정한 채
 related: [ddim, dpm-solver, edm, score-sde]
 paper:
   authors: "Sanghwan Kim, Hao Tang, Fisher Yu"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["ETH Zurich", "Carnegie Mellon University"]
+  notable_authors: ["Fisher Yu"]
 ---
 
 ## 확률 흐름 ODE의 상태 갱신과 스코어 추정

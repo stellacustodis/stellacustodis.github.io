@@ -11,7 +11,8 @@ description: "3D 포인트 클라우드의 형상 분류, 객체 검출·추적,
 related: [point-cloud-based-scene-segmentation-a-survey, point-transformer-v3-simpler-faster-stronger, pv-rcnn-point-voxel-feature-set-abstraction-with]
 paper:
   authors: "Yulan Guo, Hanyun Wang, Qingyong Hu, Hao Liu, Li Liu, and Mohammed Bennamoun"
-  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  venue: "IEEE TPAMI 2021"
+  institutions: ["Sun Yat-sen University", "Information Engineering University", "University of Oxford", "National University of Defense Technology", "University of Oulu", "University of Western Australia"]
   arxiv: "https://arxiv.org/abs/1912.12033v2"
 ---
 

@@ -11,6 +11,8 @@ description: "가우시안 경로의 조건부 속도로 주변 벡터장을 학
 related: [flow-matching, ddpm, auto-encoding-variational-bayes]
 paper:
   authors: "Peter Holderrieth and Ezra Erives"
+  venue: "arXiv 2025"
+  institutions: ["MIT"]
   url: "https://diffusion.csail.mit.edu/"
   arxiv: "https://arxiv.org/abs/2506.02070v3"
 ---

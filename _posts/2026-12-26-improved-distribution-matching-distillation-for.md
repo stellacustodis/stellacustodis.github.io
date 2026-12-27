@@ -12,6 +12,9 @@ related: [one-step-diffusion-with-distribution-matching-di, sdxl-improving-laten
 paper:
   authors: "Tianwei Yin, Michaël Gharbi, Taesung Park, Richard Zhang, Eli Shechtman, Frédo Durand, William T. Freeman"
   venue: "NeurIPS 2024"
+  presentation: "Oral"
+  institutions: ["MIT", "Adobe Research"]
+  notable_authors: ["Eli Shechtman", "Frédo Durand"]
   url: "https://tianweiy.github.io/dmd2/"
 ---
 

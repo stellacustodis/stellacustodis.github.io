@@ -11,7 +11,8 @@ description: "Rezende와 Mohamed(ICML 2015)는 가역 변환을 연달아 적용
 related: [auto-encoding-variational-bayes, nice-non-linear-independent-components-estimatio, density-estimation-using-real-nvp, glow-generative-flow-with-invertible-1x1-convolu]
 paper:
   authors: "Danilo Jimenez Rezende, Shakir Mohamed"
-  venue: "ICML, 2015"
+  venue: "ICML 2015"
+  institutions: ["Google DeepMind"]
 ---
 
 변분 추론(variational inference)에서 도달할 수 있는 최선의 근사는 근사 사후분포(approximate posterior)를 고르는 분포족이 정한다. 이 논문은 단순한 초기 밀도에 가역 변환을 연달아 적용하는 정규화 흐름(normalizing flow)으로 근사 사후분포를 정의한다. 로그 야코비안 행렬식을 잠재 차원에 선형인 시간에 계산하는 평면 흐름(planar flow)과 방사 흐름(radial flow)을 제안하고, 이를 추론망(inference network) 기반의 상각 변분 추론(amortized variational inference)에 붙인다. 실험에서는 흐름 길이를 늘릴수록 이진화 MNIST와 CIFAR-10 패치의 결과가 좋아짐을 보이고, NICE와 Hamiltonian 변분 근사를 같은 흐름의 틀로 정리한다.

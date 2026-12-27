@@ -11,7 +11,9 @@ description: "D⁴M은 범주별 잠재 원형으로 합성 이미지를 만들�
 related: [ldm, ddpm]
 paper:
   authors: "Duo Su, Junjie Hou, Weizhi Gao, Yingjie Tian, Bowen Tang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["University of Chinese Academy of Sciences", "North Carolina State University", "Chinese Academy of Sciences"]
   url: "https://junjie31.github.io/D4M/"
 ---
 

@@ -11,7 +11,10 @@ description: "3D 가우시안 장면을 양자화된 위치·특징 토큰열로
 related: [3d-gaussian-splatting-for-real-time-radiance-fie, language-model-beats-diffusion-tokenizer-is-key, roformer-enhanced-transformer-with-rotary-positi, point-transformer-v3-simpler-faster-stronger, native-and-compact-structured-latents-for-3d-gen]
 paper:
   authors: "Nicolas von Lützow, Barbara Rössle, Katharina Schmid, Matthias Nießner"
-  venue: "arXiv preprint, 2026"
+  venue: "ECCV 2026"
+  presentation: "Oral"
+  institutions: ["Technical University of Munich"]
+  notable_authors: ["Matthias Nießner"]
   arxiv: "https://arxiv.org/abs/2603.26661"
 ---
 

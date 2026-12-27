@@ -11,6 +11,10 @@ description: "RealmDreamer는 초기 점군을 조건으로 새 시점의 RGB와
 related: [ddim]
 paper:
   authors: "Jaidev Shriram, Alex Trevithick, Lingjie Liu, Ravi Ramamoorthi"
+  venue: "3DV 2025"
+  presentation: "Poster"
+  institutions: ["UC San Diego", "University of Pennsylvania"]
+  notable_authors: ["Ravi Ramamoorthi"]
   url: "https://realmdreamer.github.io"
 ---
 

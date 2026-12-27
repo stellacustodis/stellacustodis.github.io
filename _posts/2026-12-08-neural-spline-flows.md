@@ -11,7 +11,9 @@ description: "커플링·자기회귀 흐름의 원소별 아핀 변환을 단�
 related: [flow-improving-flow-based-generative-models-with, auto-encoding-variational-bayes, neural-ordinary-differential-equations]
 paper:
   authors: "Conor Durkan, Artur Bekasov, Iain Murray, George Papamakarios"
-  venue: "NeurIPS, 2019"
+  venue: "NeurIPS 2019"
+  presentation: "Poster"
+  institutions: ["University of Edinburgh"]
   code: "https://github.com/bayesiains/nsf"
 ---
 

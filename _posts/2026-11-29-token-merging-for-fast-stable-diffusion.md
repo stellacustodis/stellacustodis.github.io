@@ -11,7 +11,8 @@ description: "ToMe for Stable Diffusion은 셀프 어텐션 전에 유사한 토
 related: [sdxl-improving-latent-diffusion-models-for-high]
 paper:
   authors: "Daniel Bolya, Judy Hoffman"
-  venue: "CVPR workshop"
+  venue: "CVPR 2023 Workshop"
+  institutions: ["Georgia Institute of Technology"]
   code: "https://github.com/dbolya/tomesd"
 ---
 

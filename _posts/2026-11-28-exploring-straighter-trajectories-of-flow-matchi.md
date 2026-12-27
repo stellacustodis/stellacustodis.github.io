@@ -11,6 +11,8 @@ description: "StraightFM은 사전학습된 확산 모델이 짝지은 노이즈
 related: [flow-matching, rectified-flow, edm, ldm, ddim]
 paper:
   authors: "Siyu Xing, Jie Cao, Huaibo Huang, Haichao Shi, and Xiao-Yu Zhang"
+  venue: "PRCV 2025"
+  institutions: ["Chinese Academy of Sciences", "University of Chinese Academy of Sciences"]
   arxiv: "https://arxiv.org/abs/2311.16507v2"
 ---
 

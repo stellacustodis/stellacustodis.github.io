@@ -11,7 +11,8 @@ description: "고정 정밀도 트랜스포머의 전역·로컬·하이브리�
 related: [transformers-are-inherently-succinct, attention-is-all-you-need, roformer-enhanced-transformer-with-rotary-positi]
 paper:
   authors: "Jiaoda Li, Ryan Cotterell"
-  venue: "arXiv:2605.00768v3 [cs.CL], 26 Jun 2026"
+  venue: "ACL 2026"
+  institutions: ["ETH Zurich"]
   arxiv: "https://arxiv.org/abs/2605.00768"
 ---
 

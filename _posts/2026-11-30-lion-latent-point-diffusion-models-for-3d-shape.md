@@ -11,7 +11,10 @@ description: "LION은 3D 점군의 전역 형상과 잠재 점을 계층형 VAE�
 related: [auto-encoding-variational-bayes, sealion-semantic-part-aware-latent-point-diffusi]
 paper:
   authors: "Xiaohui Zeng, Arash Vahdat, Francis Williams, Zan Gojcic, Or Litany, Sanja Fidler, Karsten Kreis"
-  venue: "36th Conference on Neural Information Processing Systems (NeurIPS 2022)"
+  venue: "NeurIPS 2022"
+  presentation: "Poster"
+  institutions: ["NVIDIA", "University of Toronto", "Vector Institute"]
+  notable_authors: ["Sanja Fidler"]
   code: "https://nv-tlabs.github.io/LION"
 ---
 

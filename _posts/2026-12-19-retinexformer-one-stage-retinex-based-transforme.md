@@ -11,7 +11,10 @@ description: "Retinex 식에 섭동 항을 넣어 조도 추정과 손상 복원
 related: [global-structure-aware-diffusion-process-for-low, diffusion-models-for-image-restoration-and-enhan]
 paper:
   authors: "Yuanhao Cai, Hao Bian, Jing Lin, Haoqian Wang, Radu Timofte, Yulun Zhang"
-  venue: "ICCV"
+  venue: "ICCV 2023"
+  presentation: "Poster"
+  institutions: ["Tsinghua University", "ETH Zurich"]
+  notable_authors: ["Radu Timofte"]
   code: "https://github.com/caiyuanhao1998/Retinexformer"
 ---
 

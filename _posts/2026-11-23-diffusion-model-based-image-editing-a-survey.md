@@ -11,7 +11,8 @@ description: "확산 모델 기반 이미지 편집을 학습 전략, 입력 조
 related: [diffusionclip, diffedit, plug-and-play-diffusion-features, diffusion-posterior-sampling]
 paper:
   authors: "Yi Huang, Jiancheng Huang, Yifan Liu, Mingfu Yan, Jiaxi Lv, Jianzhuang Liu, Wei Xiong, He Zhang, Liangliang Cao, and Shifeng Chen"
-  venue: "IEEE Transactions on Pattern Analysis and Machine Intelligence"
+  venue: "IEEE TPAMI 2025"
+  institutions: ["Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences", "University of Chinese Academy of Sciences", "Southern University of Science and Technology", "NVIDIA", "Adobe", "Apple"]
   arxiv: "https://arxiv.org/abs/2402.17525v4"
   code: "https://github.com/SiatMMLab/Awesome-Diffusion-Model-Based-Image-Editing-Methods"
 ---

@@ -11,7 +11,8 @@ description: "VLA 연구 89편을 모델 설계·학습·배포의 일곱 축으
 related: [pi-0-7-a-steerable-generalist-robotic-foundation, rdt-1b-a-diffusion-foundation-model-for-bimanual, vint-a-foundation-model-for-visual-navigation, nomad-goal-masked-diffusion-policies-for-navigat]
 paper:
   authors: "Suvarna Kadam, Soran Parsa"
-  venue: "arXiv:2611.18372v2 [cs.RO], 19 Nov 2026"
+  venue: "arXiv 2026"
+  institutions: ["Witsense AI", "University of Huddersfield"]
   arxiv: "https://arxiv.org/abs/2611.18372"
 ---
 

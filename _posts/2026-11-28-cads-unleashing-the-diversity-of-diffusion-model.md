@@ -12,6 +12,8 @@ related: [cfg, ddpm, dit, ddim]
 paper:
   authors: "Seyedmorteza Sadat, Jakob Buhmann, Derek Bradley, Otmar Hilliges, Romann M. Weber"
   venue: "ICLR 2024"
+  presentation: "Spotlight"
+  institutions: ["ETH Zurich", "Disney Research Studios"]
 ---
 
 ## 높은 CFG와 작은 데이터셋에서 반복되는 출력

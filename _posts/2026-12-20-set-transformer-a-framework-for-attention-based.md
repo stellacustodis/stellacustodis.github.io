@@ -11,7 +11,10 @@ description: "Set Transformer는 자기 어텐션 기반 SAB·ISAB 인코더와 
 related: [pointnet-deep-learning-on-point-sets-for-3d-clas, setvae, paper-review-transformer]
 paper:
   authors: "Juho Lee, Yoonho Lee, Jungtaek Kim, Adam R. Kosiorek, Seungjin Choi, Yee Whye Teh"
-  venue: "ICML, 2019"
+  venue: "ICML 2019"
+  presentation: "Oral"
+  institutions: ["University of Oxford", "AITRICS", "Kakao Corporation", "POSTECH", "Oxford Robotics Institute"]
+  notable_authors: ["Yee Whye Teh"]
 ---
 
 Set Transformer는 원소 순서와 무관한 답을 내야 하는 집합 입력 문제를 위한 신경망으로, 인코더와 디코더를 모두 어텐션(attention)으로 구성한다. 기존 집합 풀링 구조는 원소를 하나씩 독립적으로 임베딩한 뒤 평균·합·최댓값으로 모으기 때문에, 원소 사이의 상호작용 정보 일부를 인코딩 단계에서 버리게 된다. 논문은 이 상호작용을 자기 어텐션(self-attention)으로 인코딩한다. 그 비용은 희소 가우시안 과정(sparse Gaussian process)의 inducing point에서 착안한 블록으로 줄이는데, 집합 크기 $n$에 대한 이차에서 선형으로 낮아진다. 집계 단계도 학습되는 seed 벡터를 질의로 쓰는 다중 헤드 어텐션으로 바꾼다.

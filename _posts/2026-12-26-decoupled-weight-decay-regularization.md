@@ -12,6 +12,9 @@ related: [pretraining-data-scale-reverses-the-muon-adamw-f, road-less-scheduled,
 paper:
   authors: "Ilya Loshchilov, Frank Hutter"
   venue: "ICLR 2019"
+  presentation: "Poster"
+  institutions: ["University of Freiburg"]
+  notable_authors: ["Frank Hutter"]
   arxiv: "https://arxiv.org/abs/1711.05101"
   code: "https://github.com/loshchil/AdamW-and-SGDW"
 ---

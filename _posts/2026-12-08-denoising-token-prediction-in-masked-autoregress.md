@@ -11,7 +11,10 @@ description: "연속값 토큰 MAR 위에 학습 입력 잡음 주입·디노이
 related: [ddpm, dit, pixart-alpha, vqgan, autoregressive-model-beats-diffusion-llama-for-s, visual-autoregressive-modeling, maskgit-masked-generative-image-transformer]
 paper:
   authors: "Ting Yao, Yehao Li, Yingwei Pan, Zhaofan Qiu, Tao Mei"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["HiDream.ai"]
+  notable_authors: ["Tao Mei"]
 ---
 
 De-MAR(token Denoising in Masked Autoregressive models)는 연속값 토큰을 쓰는 마스크 자기회귀(masked autoregressive, MAR) 이미지 생성기에서 토큰 예측의 두 부분을 확산(diffusion) 절차로 다시 설계한다. 첫째, 학습 때 마스크되지 않은 정답 토큰에 DDPM식 잡음을 섞어 MAR Transformer에 넣고, 이 잡음을 걷어내는 디노이징 헤드(denoising head)를 새로 붙인다. 추론 때는 이 헤드가 이전 단계에서 예측한 토큰을 단계마다 다시 다듬는다. 둘째, masked 토큰을 샘플링하던 MAR의 MLP 디퓨전 헤드(diffusion head)를 Transformer 디퓨전 헤드로 바꾼다. 새 헤드는 모든 위치의 조건 토큰을 교차 어텐션(cross-attention)으로 참조한다. 논문은 ImageNet 256×256 클래스 조건 생성에서 FID 1.47(De-MAR-H, classifier-free guidance(CFG) 사용), MS-COCO 256×256 텍스트 조건 생성에서 FID 5.27을 보고한다.

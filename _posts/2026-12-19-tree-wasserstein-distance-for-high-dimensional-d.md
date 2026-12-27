@@ -11,7 +11,9 @@ description: "고차원 데이터의 특징을 확산 기하로 다중 스케일
 related: [metric-flow-matching-for-smooth-interpolations-o]
 paper:
   authors: "Ya-Wei Eileen Lin, Ronald R. Coifman, Gal Mishne, Ronen Talmon"
-  venue: "ICLR, 2025"
+  venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["Technion", "Yale University", "UC San Diego"]
   code: "https://github.com/ya-wei-eileen-lin/TWDwithLatentFeatureHierarchy"
 ---
 

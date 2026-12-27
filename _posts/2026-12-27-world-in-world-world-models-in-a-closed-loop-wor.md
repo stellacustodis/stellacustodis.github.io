@@ -12,6 +12,9 @@ related: [3d-diffuser-actor-policy-diffusion-with-3d-scene, stable-video-diffusi
 paper:
   authors: "Jiahan Zhang, Muqing Jiang, Nanru Dai, Taiming Lu, Arda Uzunoglu, Shunchi Zhang, Yana Wei, Jiahao Wang, Vishal M. Patel, Paul Pu Liang, Daniel Khashabi, Cheng Peng, Rama Chellappa, Tianmin Shu, Alan Yuille, Yilun Du, Jieneng Chen"
   venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["Johns Hopkins University", "Peking University", "Princeton University", "MIT", "Harvard University"]
+  notable_authors: ["Vishal M. Patel"]
   url: "https://world-in-world.github.io"
   arxiv: "https://arxiv.org/abs/2510.18135"
   code: "https://github.com/World-In-World"

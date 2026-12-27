@@ -11,7 +11,9 @@ description: "AdaGrad의 좌표별 보폭이 후회 경계의 기울기 항을 �
 related: [adam-a-method-for-stochastic-optimization, stochastic-approximation-method]
 paper:
   authors: "John Duchi, Elad Hazan, Yoram Singer"
-  venue: "Journal of Machine Learning Research 12 (2011) 2121-2159"
+  venue: "JMLR 2011"
+  institutions: ["UC Berkeley", "Technion", "Google"]
+  notable_authors: ["Yoram Singer"]
 ---
 
 AdaGrad는 좌표마다 지금까지 관측한 서브그래디언트(subgradient)의 제곱을 누적하고, 그 제곱근으로 보폭을 나누는 볼록 최적화 알고리즘이다. 이 논문은 이 규칙을 “후회(regret) 경계의 기울기 항을 가장 작게 만드는 근접 함수(proximal function)는 무엇인가”라는 최적화 문제에서 유도한다. 분석은 합성 미러 디센트(composite mirror descent)와 쌍대 평균(dual averaging) 양쪽에 적용되며, $\ell_1$ 같은 정규화 항과 영역 제약을 갱신식 안에 그대로 둔다.

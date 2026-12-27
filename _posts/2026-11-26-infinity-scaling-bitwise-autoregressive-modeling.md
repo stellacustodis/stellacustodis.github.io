@@ -11,7 +11,9 @@ description: "Infinity는 해상도별 잔차를 비트로 예측하고, 앞 스
 related: [visual-autoregressive-modeling, vqgan, hart-efficient-visual-generation-with-hybrid-aut]
 paper:
   authors: "Jian Han, Jinlai Liu, Yi Jiang, Bin Yan, Yuqi Zhang, Zehuan Yuan, Bingyue Peng, Xiaobing Liu"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Oral"
+  institutions: ["ByteDance"]
   code: "https://github.com/FoundationVision/Infinity"
 ---
 

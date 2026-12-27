@@ -11,6 +11,9 @@ description: "TurboEdit은 SDXL-Turbo의 역방향 시점을 이동해 노이즈
 related: [ddpm, ddim, edit-friendly-ddpm-noise-space-inversion-and-man]
 paper:
   authors: "Gilad Deutch, Rinon Gal, Daniel Garibi, Or Patashnik, and Daniel Cohen-Or"
+  venue: "SIGGRAPH Asia 2024"
+  institutions: ["Tel Aviv University", "NVIDIA"]
+  notable_authors: ["Daniel Cohen-Or"]
   arxiv: "https://arxiv.org/abs/2408.00735v1"
 ---
 

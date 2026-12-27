@@ -11,7 +11,9 @@ description: "시점별로 독립 표본을 뽑아 DDPM의 보조 궤적을 만�
 related: [ddpm, ddim, ldm]
 paper:
   authors: "Inbar Huberman-Spiegelglas, Vladimir Kulikov, Tomer Michaeli (Technion – Israel Institute of Technology)"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Technion"]
 ---
 
 ## 프롬프트 편집에 쓰는 DDPM 노이즈 코드

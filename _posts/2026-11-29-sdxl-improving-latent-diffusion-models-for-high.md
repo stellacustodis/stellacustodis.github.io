@@ -12,6 +12,8 @@ related: [ldm, simple-diffusion, dit, edm]
 paper:
   authors: "Dustin Podell, Zion English, Kyle Lacey, Andreas Blattmann, Tim Dockhorn, Jonas Müller, Joe Penna, Robin Rombach"
   venue: "ICLR 2024"
+  presentation: "Spotlight"
+  institutions: ["Stability AI"]
 ---
 
 ## 고해상도 합성을 위한 잠재 확산과 이미지 조건

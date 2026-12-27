@@ -11,7 +11,9 @@ description: "사후분포를 인식 모델로 근사하고 재매개변수화�
 related: [ldm, vqgan, ddpm]
 paper:
   authors: "Diederik P. Kingma, Max Welling"
-  venue: "ICLR 2014 (읽은 판본은 arXiv 1312.6114v11, 2022 개정)"
+  venue: "ICLR 2014"
+  institutions: ["University of Amsterdam"]
+  notable_authors: ["Diederik P. Kingma", "Max Welling"]
   arxiv: "https://arxiv.org/abs/1312.6114"
 ---
 

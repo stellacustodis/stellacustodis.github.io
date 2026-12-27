@@ -11,7 +11,8 @@ description: "초장문 맥락에서 희소 어텐션 비용을 지배하는 인
 related: [flashattention-fast-and-memory-efficient-exact-a, attention-is-all-you-need]
 paper:
   authors: "Ales Kubicek, Andrea Caciolai, Liangzu Peng, Sukrit Sumant, Benjamin Hoover, Fraser Greenlee, Ruairidh M. Battleday, Radim Urban, Torsten Hoefler, James C.R. Whittington"
-  venue: "Preprint (arXiv), 2026"
+  venue: "arXiv 2026"
+  institutions: ["Prefrontal AI", "ETH Zurich"]
   arxiv: "https://arxiv.org/abs/2610.42147"
   code: "https://github.com/Prefrontal-AI/latent-sparse-attention"
 ---

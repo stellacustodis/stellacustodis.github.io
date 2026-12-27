@@ -11,7 +11,8 @@ description: "Whang과 Lee의 PVLDB 2020 튜토리얼 개요를 정리한다. �
 related: [data-management-for-production-quality-deep-lear]
 paper:
   authors: "Steven Euijong Whang, Jae-Gil Lee"
-  venue: "PVLDB 13(12), 2020"
+  venue: "PVLDB 2020"
+  institutions: ["KAIST"]
   url: "https://doi.org/10.14778/3415478.3415562"
 ---
 

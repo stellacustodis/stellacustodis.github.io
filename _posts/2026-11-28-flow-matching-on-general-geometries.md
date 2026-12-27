@@ -12,6 +12,8 @@ related: [flow-matching, neural-ordinary-differential-equations]
 paper:
   authors: "Ricky T. Q. Chen, Yaron Lipman"
   venue: "ICLR 2024"
+  presentation: "Oral"
+  institutions: ["Meta AI", "Weizmann Institute of Science"]
   code: "https://github.com/facebookresearch/riemannian-fm"
 ---
 

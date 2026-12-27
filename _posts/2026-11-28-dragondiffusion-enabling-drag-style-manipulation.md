@@ -11,6 +11,9 @@ description: "DragonDiffusion은 사전학습된 확산 모델의 이미지 특�
 related: [ddim, drag-your-gan-interactive-point-based-manipulati]
 paper:
   authors: "Chong Mou, Xintao Wang, Jiechong Song, Ying Shan, Jian Zhang"
+  venue: "ICLR 2024"
+  presentation: "Spotlight"
+  institutions: ["Peking University", "Tencent"]
   arxiv: "https://arxiv.org/abs/2307.02421v2"
 ---
 

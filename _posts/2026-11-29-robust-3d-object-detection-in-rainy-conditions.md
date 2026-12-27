@@ -11,6 +11,8 @@ description: "젖은 노면에서 발생한 물보라가 라이다 3D 객체 검
 related: [simulating-road-spray-effects-in-automotive-lida, survey-on-lidar-perception-in-adverse-weather-co]
 paper:
   authors: "Aldi Piroli, Vinzenz Dallabetta, Johannes Kopp, Marc Walessa, Daniel Meissner, and Klaus Dietmayer"
+  venue: "IEEE ITSC 2023"
+  institutions: ["Ulm University", "BMW"]
   arxiv: "https://arxiv.org/abs/2310.00944v2"
 ---
 

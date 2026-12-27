@@ -11,6 +11,9 @@ description: "맑은 날 라이다 점군에 신호 감쇠와 물방울 후방�
 related: [lidar-snowfall-simulation-for-robust-3d-object-d, lidar-light-scattering-augmentation-lisa-physics, seeing-through-fog-without-seeing-fog-deep-multi, effect-of-fog-particle-size-distribution-on-3d-o, simulating-realistic-rain-snow-and-fog-variation]
 paper:
   authors: "Martin Hahner, Christos Sakaridis, Dengxin Dai, Luc Van Gool"
+  venue: "ICCV 2021"
+  institutions: ["ETH Zurich", "Max Planck Institute for Informatics", "KU Leuven"]
+  notable_authors: ["Luc Van Gool"]
   code: "www.trace.ethz.ch/lidar_fog_simulation"
 ---
 

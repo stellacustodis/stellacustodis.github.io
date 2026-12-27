@@ -11,7 +11,9 @@ description: "텍스트·이미지·비디오를 하나의 토큰 시퀀스로 �
 related: [instructpix2pix, flow-matching, roformer-enhanced-transformer-with-rotary-positi, transfusion-predict-the-next-token-and-diffuse-i]
 paper:
   authors: "Xuan Ju, Tianyu Wang, Yuqian Zhou, He Zhang, Qing Liu, Nanxuan Zhao, Zhifei Zhang, Yijun Li, Yuanhao Cai, Shaoteng Liu, Daniil Pakhomov, Zhe Lin, Soo Ye Kim, Qiang Xu"
-  venue: "arXiv:2509.20360v3"
+  venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["Adobe Research", "The Chinese University of Hong Kong", "Johns Hopkins University", "Shenzhen Loop Area Institute"]
   arxiv: "https://arxiv.org/abs/2509.20360"
 ---
 

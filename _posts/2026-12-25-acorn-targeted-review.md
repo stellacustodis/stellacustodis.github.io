@@ -11,7 +11,9 @@ description: "분류기 점수를 불확실한 증거로 쓰는 점유 모형과
 related: [data-collection-and-quality-challenges-for-deep, data-management-for-production-quality-deep-lear, with-imbalanced-noisy-data-by-preventing-bias-in]
 paper:
   authors: "Timm Haucke, Lauren Harrell, Justin Kay, Mary Clapp, Sara Beery"
-  venue: "40th Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  venue: "NeurIPS 2026"
+  presentation: "Oral"
+  institutions: ["MIT", "Google Research", "The Institute for Bird Populations"]
   url: "https://openreview.net/forum?id=5ZEdikiayy"
   arxiv: "https://arxiv.org/abs/2609.25657"
   code: "https://github.com/timmh/acorn"

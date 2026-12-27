@@ -11,7 +11,10 @@ description: "다른 로봇의 데이터, 하위 과제 예측, 웹 데이터, �
 related: [0-6-a-vla-that-learns-from-experience, pi-0-7-a-steerable-generalist-robotic-foundation, vision-language-action-models-a-life-cycle-surve, flow-matching]
 paper:
   authors: "Kevin Black, Noah Brown, James Darpinian, Karan Dhabalia, Danny Driess, Adnan Esmail, Michael Equi, Chelsea Finn, Niccolo Fusai, Manuel Y. Galliker, Dibya Ghosh, Lachy Groom, Karol Hausman, Brian Ichter, Szymon Jakubczak, Tim Jones, Liyiming Ke, Devin LeBlanc, Sergey Levine, Adrian Li-Bell, Mohith Mothukuri, Suraj Nair, Karl Pertsch, Allen Z. Ren, Lucy Xiaoyang Shi, Laura Smith, Jost Tobias Springenberg, Kyle Stachowicz, James Tanner, Quan Vuong, Homer Walke, Anna Walling, Haohuan Wang, Lili Yu, Ury Zhilinsky"
-  venue: "9th Conference on Robot Learning (CoRL 2025), Seoul, Korea"
+  venue: "CoRL 2025"
+  presentation: "Oral"
+  institutions: ["Physical Intelligence"]
+  notable_authors: ["Sergey Levine", "Chelsea Finn"]
   url: "https://www.pi.website/blog/pi05"
 ---
 

@@ -11,7 +11,9 @@ description: "데이터 분포의 구조를 작은 확산 단계로 지우는 �
 related: [ddpm, improved-ddpm, score-sde, variational-diffusion-models, auto-encoding-variational-bayes]
 paper:
   authors: "Jascha Sohl-Dickstein, Eric A. Weiss, Niru Maheswaranathan, Surya Ganguli"
-  venue: "ICML, 2015"
+  venue: "ICML 2015"
+  institutions: ["Stanford University", "UC Berkeley"]
+  notable_authors: ["Jascha Sohl-Dickstein"]
   code: "https://github.com/Sohl-Dickstein/Diffusion-Probabilistic-Models"
 ---
 

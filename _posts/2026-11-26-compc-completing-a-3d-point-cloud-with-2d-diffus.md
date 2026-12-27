@@ -12,6 +12,8 @@ related: [genpc-zero-shot-point-cloud-completion-via-3d-ge, pcdreamer-point-clou
 paper:
   authors: "Tianxin Huang, Zhiwen Yan, Yuyang Zhao, Gim Hee Lee"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["National University of Singapore"]
   url: "https://tianxinhuang.github.io/projects/ComPC/"
 ---
 

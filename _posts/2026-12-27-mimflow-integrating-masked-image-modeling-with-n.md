@@ -11,7 +11,9 @@ description: "MIMFlow는 가린 이미지를 입력으로 받는 VAE와 정규�
 related: [density-estimation-using-real-nvp, glow-generative-flow-with-invertible-1x1-convolu, variational-inference-with-normalizing-flows, masked-autoencoders-are-scalable-vision-learners, diffusion-transformers-with-representation-autoe]
 paper:
   authors: "Yang Chen, Xiaowei Xu, Shuai Wang, Xinwen Zhang, Qiushi Guo, Tiezheng Ge, Limin Wang"
-  venue: "arXiv:2606.26016v3 [cs.CV], 2026"
+  venue: "ECCV 2026"
+  presentation: "Oral"
+  institutions: ["Nanjing University", "Alibaba Group", "Shanghai AI Laboratory"]
   arxiv: "https://arxiv.org/abs/2606.26016"
   code: "https://github.com/MCG-NJU/MIMFlow"
 ---

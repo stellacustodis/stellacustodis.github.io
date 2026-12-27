@@ -11,7 +11,10 @@ description: "DistriFusion은 직전 디노이징 스텝의 활성값을 재사�
 related: [ldm, ddim, dpm-solver]
 paper:
   authors: "Muyang Li, Tianle Cai, Jiaxin Cao, Qinsheng Zhang, Han Cai, Junjie Bai, Yangqing Jia, Kai Li, Song Han"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["MIT", "Princeton University", "Lepton AI", "NVIDIA"]
+  notable_authors: ["Song Han"]
   code: "https://github.com/mit-han-lab/distrifuser"
 ---
 

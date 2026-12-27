@@ -11,7 +11,9 @@ description: "Dreamer 4는 숏컷 포싱으로 학습한 2B 월드 모델 안에
 related: [diffusion-forcing-next-token-prediction-meets-fu, flow-matching, masked-autoencoders-are-scalable-vision-learners, nano-world-models]
 paper:
   authors: "Danijar Hafner, Wilson Yan, Timothy Lillicrap"
-  venue: "arXiv preprint, 2025"
+  venue: "arXiv 2025"
+  institutions: ["Google DeepMind"]
+  notable_authors: ["Timothy Lillicrap"]
   url: "https://danijar.com/dreamer4"
   arxiv: "https://arxiv.org/abs/2509.24527"
 ---

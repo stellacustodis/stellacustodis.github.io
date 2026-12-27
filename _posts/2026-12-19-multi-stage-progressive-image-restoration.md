@@ -11,7 +11,9 @@ description: "MPRNet은 인코더-디코더 두 단계와 원해상도 단계를
 related: [diffusion-models-for-image-restoration-and-enhan, gan-based-rain-noise-removal-from-single-image-c, retinexformer-one-stage-retinex-based-transforme]
 paper:
   authors: "Syed Waqas Zamir, Aditya Arora, Salman Khan, Munawar Hayat, Fahad Shahbaz Khan, Ming-Hsuan Yang, Ling Shao"
-  venue: "CVPR, 2021"
+  venue: "CVPR 2021"
+  institutions: ["Inception Institute of AI", "MBZUAI", "Monash University", "UC Merced", "Yonsei University", "Google Research"]
+  notable_authors: ["Ming-Hsuan Yang", "Ling Shao", "Fahad Shahbaz Khan"]
   code: "https://github.com/swz30/MPRNet"
 ---
 

@@ -11,7 +11,8 @@ description: "로봇의 시각운동 정책을 관측에 조건을 건 행동 �
 related: [planning-with-diffusion-for-flexible-behavior-sy, ddpm, ddim, 3d-diffuser-actor-policy-diffusion-with-3d-scene]
 paper:
   authors: "Cheng Chi, Zhenjia Xu, Siyuan Feng, Eric Cousineau, Yilun Du, Benjamin Burchfiel, Russ Tedrake, Shuran Song"
-  venue: "Robotics: Science and Systems (RSS) 2023 논문의 확장판"
+  venue: "RSS 2023"
+  institutions: ["Columbia University", "UC Berkeley"]
   code: "https://diffusion-policy.cs.columbia.edu"
 ---
 

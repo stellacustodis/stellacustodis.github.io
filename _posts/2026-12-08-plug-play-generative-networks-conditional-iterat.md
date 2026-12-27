@@ -11,7 +11,10 @@ description: "DGN-AM의 잠재 코드 최적화에 DAE로 학습한 사전분포
 related: [alexnet, ncsn, auto-encoding-variational-bayes, conditional-image-generation-with-pixelcnn-decod]
 paper:
   authors: "Anh Nguyen, Jeff Clune, Yoshua Bengio, Alexey Dosovitskiy, Jason Yosinski"
-  venue: "CVPR"
+  venue: "CVPR 2017"
+  presentation: "Spotlight"
+  institutions: ["University of Wyoming", "Uber AI Labs", "Mila", "University of Freiburg"]
+  notable_authors: ["Alexey Dosovitskiy", "Yoshua Bengio"]
   code: "http://EvolvingAI.org/ppgn"
 ---
 

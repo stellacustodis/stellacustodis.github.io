@@ -11,7 +11,9 @@ description: "DiffAssemble은 2D 이미지 패치와 3D 파편을 그래프로 �
 related: [structdiffusion-language-guided-creation-of-phys, ddpm, ddim, dynamic-graph-cnn-for-learning-on-point-clouds, sets]
 paper:
   authors: "Gianluca Scarpellini, Stefano Fiorini, Francesco Giuliari, Pietro Morerio, Alessio Del Bue"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Istituto Italiano di Tecnologia"]
   code: "https://github.com/IIT-PAVIS/DiffAssemble"
 ---
 

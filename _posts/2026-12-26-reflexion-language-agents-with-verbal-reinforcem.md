@@ -11,7 +11,10 @@ description: "실패한 시도를 언어로 반성해 메모리에 쌓고 다음
 related: [react-synergizing-reasoning-and-acting-in-langua, toolformer-language-models-can-teach-themselves, chain-of-thought, generative-agents-interactive-simulacra-of-human]
 paper:
   authors: "Noah Shinn, Federico Cassano, Ashwin Gopinath, Karthik Narasimhan, Shunyu Yao"
-  venue: "NeurIPS, 2023"
+  venue: "NeurIPS 2023"
+  presentation: "Poster"
+  institutions: ["Northeastern University", "MIT", "Princeton University"]
+  notable_authors: ["Karthik Narasimhan"]
   code: "https://github.com/noahshinn024/reflexion"
 ---
 

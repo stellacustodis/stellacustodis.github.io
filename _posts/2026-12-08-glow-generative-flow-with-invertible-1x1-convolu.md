@@ -11,7 +11,9 @@ description: "Glow는 NICE·RealNVP의 고정 채널 치환을 학습 가능한 
 related: [flow-improving-flow-based-generative-models-with, invertible-residual-networks, residual-flows-for-invertible-generative-modelin, survae-flows]
 paper:
   authors: "Diederik P. Kingma, Prafulla Dhariwal"
-  venue: "NeurIPS, 2018"
+  venue: "NeurIPS 2018"
+  presentation: "Poster"
+  institutions: ["OpenAI", "Google AI"]
   code: "https://github.com/openai/glow"
 ---
 

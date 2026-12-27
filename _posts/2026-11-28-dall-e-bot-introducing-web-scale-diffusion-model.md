@@ -11,7 +11,8 @@ description: "DALL-E-Bot은 사전학습된 DALL-E 2로 탁상 위 목표 배치
 related: [structdiffusion-language-guided-creation-of-phys, hierarchical-text-conditional-image-generation-w, genaug-retargeting-behaviors-to-unseen-situation, cacti-a-framework-for-scalable-multi-task-multi, foundation-models-in-robotics-applications-chall]
 paper:
   authors: "Ivan Kapelyukh, Vitalis Vosylius, Edward Johns"
-  venue: "IEEE Robotics and Automation Letters, Vol. 8, No. 7, July 2023"
+  venue: "IEEE RA-L 2023"
+  institutions: ["Imperial College London"]
   url: "https://doi.org/10.1109/LRA.2023.3272516"
 ---
 

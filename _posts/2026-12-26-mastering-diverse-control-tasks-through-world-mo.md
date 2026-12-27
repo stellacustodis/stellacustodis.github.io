@@ -11,7 +11,9 @@ description: "DreamerV3는 세계 모델 안에서 상상한 궤적으로 액터
 related: [nano-world-models, world-models-as-native-latent-action-models, auto-encoding-variational-bayes]
 paper:
   authors: "Danijar Hafner, Jurgis Pasukonis, Jimmy Ba, Timothy Lillicrap"
-  venue: "Nature, Vol 640, 17 April 2025"
+  venue: "Nature 2025"
+  institutions: ["Google DeepMind", "University of Toronto"]
+  notable_authors: ["Jimmy Ba", "Timothy Lillicrap"]
   url: "https://doi.org/10.1038/s41586-025-08744-2"
   code: "https://github.com/danijar/dreamerv3"
 ---

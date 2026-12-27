@@ -11,7 +11,9 @@ description: "활성 복셀에 국소 잠재를 붙인 SLAT 표현과 2단계 �
 related: [native-and-compact-structured-latents-for-3d-gen, 3d-gaussian-splatting-for-real-time-radiance-fie, rectified-flow, flow-matching, dinov2-learning-robust-visual-features-without-s, dit, xcube-large-scale-3d-generative-modeling-using-s]
 paper:
   authors: "Jianfeng Xiang, Zelong Lv, Sicheng Xu, Yu Deng, Ruicheng Wang, Bowen Zhang, Dong Chen, Xin Tong, Jiaolong Yang"
-  venue: "CVPR"
+  venue: "CVPR 2025"
+  presentation: "Highlight"
+  institutions: ["Tsinghua University", "University of Science and Technology of China", "Microsoft Research"]
   url: "https://trellis3d.github.io"
 ---
 

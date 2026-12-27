@@ -12,6 +12,8 @@ related: [auto-encoding-variational-bayes, density-estimation-using-real-nvp, gl
 paper:
   authors: "Laurent Dinh, David Krueger, Yoshua Bengio"
   venue: "ICLR 2015 Workshop"
+  institutions: ["Université de Montréal"]
+  notable_authors: ["Yoshua Bengio"]
   arxiv: "https://arxiv.org/abs/1410.8516"
 ---
 

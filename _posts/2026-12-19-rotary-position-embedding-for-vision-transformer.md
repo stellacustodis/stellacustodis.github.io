@@ -11,6 +11,9 @@ description: "RoPE를 ViT의 2D 패치 격자로 옮기는 RoPE-Axial과 학습�
 related: [unified-io-2-scaling-autoregressive-multimodal-m, llama-2-open-foundation-and-fine-tuned-chat-mode]
 paper:
   authors: "Byeongho Heo, Song Park, Dongyoon Han, Sangdoo Yun"
+  venue: "ECCV 2024"
+  presentation: "Poster"
+  institutions: ["NAVER AI Lab"]
   code: "https://github.com/naver-ai/rope-vit"
 ---
 

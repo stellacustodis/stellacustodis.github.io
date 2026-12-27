@@ -11,7 +11,9 @@ description: "InfEdit은 명시적 역전 과정 없이 DDCM 기반 가상 역�
 related: [null-text-inversion, masactrl, prompt-to-prompt-image-editing-with-cross-attent, pnp-inversion-boosting-diffusion-based-editing-w, turboedit-text-based-image-editing-using-few-ste]
 paper:
   authors: "Sihan Xu, Yidong Huang, Jiayi Pan, Ziqiao Ma, Joyce Chai"
-  venue: "CVPR Open Access version (pp. 9452–9461)"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["University of Michigan", "UC Berkeley"]
   code: "https://sled-group.github.io/InfEdit/"
 ---
 

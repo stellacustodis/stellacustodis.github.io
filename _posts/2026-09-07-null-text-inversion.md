@@ -11,7 +11,9 @@ description: "사전학습 확산 모델의 가중치를 고정한 채 타임스
 related: [ddim, prompt-to-prompt-image-editing-with-cross-attent, cfg, edict, improving-tuning-free-real-image-editing-with-pr]
 paper:
   authors: "Ron Mokady* 1,2, Amir Hertz* 1,2, Kfir Aberman 1, Yael Pritch 1, Daniel Cohen-Or† 1,2 (* Equal contribution, † Performed this work while working at Google)"
-  venue: "CVPR"
+  venue: "CVPR 2023"
+  institutions: ["Google Research", "Tel Aviv University"]
+  notable_authors: ["Daniel Cohen-Or"]
 ---
 
 이 논문은 사전학습된 텍스트 가이드 확산 모델의 가중치를 수정하지 않고 실제 이미지를 확산 모델의 잠재 공간으로 인버전(inversion)하는 방법을 제안한다.

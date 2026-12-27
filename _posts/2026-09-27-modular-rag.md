@@ -11,6 +11,8 @@ description: "RAG 시스템을 모듈·하위 모듈·연산자로 분해하고,
 related: [rag-survey, self-rag, agentic-rag-survey, llms-meet-vector-databases]
 paper:
   authors: "Yunfan Gao, Yun Xiong, Meng Wang, Haofen Wang"
+  venue: "ACM TOIS 2026"
+  institutions: ["Tongji University", "Fudan University"]
   arxiv: "https://arxiv.org/abs/2407.21059"
 ---
 

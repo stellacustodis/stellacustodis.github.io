@@ -11,7 +11,9 @@ description: "Custom Diffusion은 소수의 이미지로 교차 어텐션의 키
 related: [dreambooth, ldm]
 paper:
   authors: "Nupur Kumari, Bingliang Zhang, Richard Zhang, Eli Shechtman, Jun-Yan Zhu"
-  venue: "CVPR"
+  venue: "CVPR 2023"
+  institutions: ["Carnegie Mellon University", "Tsinghua University", "Adobe Research"]
+  notable_authors: ["Eli Shechtman", "Jun-Yan Zhu"]
   arxiv: "https://arxiv.org/abs/2212.04488"
 ---
 

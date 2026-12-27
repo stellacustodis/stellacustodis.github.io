@@ -12,6 +12,8 @@ related: [score-sde, compositional-visual-generation-with-composable]
 paper:
   authors: "Weili Nie, Arash Vahdat, Anima Anandkumar"
   venue: "NeurIPS 2021"
+  presentation: "Poster"
+  institutions: ["NVIDIA", "Caltech"]
 ---
 
 ## 생성기의 주변분포를 유지하는 결합 모델

@@ -11,7 +11,9 @@ description: "SDFormer는 스테레오 깊이와 SAM 형상 단서로 기하 복
 related: [soap-vision-centric-3d-semantic-scene-completion, vlscene-vision-language-guidance-distillation-fo, disentangling-instance-and-scene-contexts-for-3d, vishall3d-monocular-semantic-scene-completion-fr]
 paper:
   authors: "Yujie Xue, Huilong Pi, Jiapeng Zhang, Yunchuan Qin, Zhuo Tang, Kenli Li, Ruihui Li"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Hunan University"]
 ---
 
 ## 가려진 깊이에 같은 영상 특징이 전달되는 문제

@@ -11,7 +11,9 @@ description: "RLHF, 지시 이행, 수학, 코드, SWE를 한 도메인씩 차�
 related: [flexibility-trap, llama-2-open-foundation-and-fine-tuned-chat-mode, paper-review-alignment-scaling, scaling-instruction-finetuned-language-models]
 paper:
   authors: "Boxin Wang, Chankyu Lee, Nayeon Lee, Sheng-Chieh Lin, Wenliang Dai, Yang Chen, Yangyi Chen, Zhuolin Yang, Zihan Liu, Mohammad Shoeybi, Bryan Catanzaro, Wei Ping"
-  venue: "40th Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  venue: "NeurIPS 2026"
+  presentation: "Oral"
+  institutions: ["NVIDIA"]
   url: "https://openreview.net/forum?id=96v36aMNTx"
   arxiv: "https://arxiv.org/abs/2512.13607"
 ---

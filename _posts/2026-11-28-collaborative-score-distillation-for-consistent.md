@@ -11,7 +11,9 @@ description: "여러 이미지의 증류 갱신을 커널로 연결하는 CSD와
 related: [ldm]
 paper:
   authors: "Subin Kim, Kyungmin Lee, June Suk Choi, Jongheon Jeong, Kihyuk Sohn, Jinwoo Shin"
-  venue: "arXiv preprint (2023)"
+  venue: "NeurIPS 2023"
+  presentation: "Poster"
+  institutions: ["KAIST", "Google Research"]
   url: "https://subin-kim-cv.github.io/CSD"
   arxiv: "https://arxiv.org/abs/2307.04787v1"
 ---

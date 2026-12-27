@@ -12,7 +12,8 @@ related: [the-importance-of-noise-scheduling-for-diffusion, ddim, cfg, sdxl-impr
 paper:
   zotero_key: "TQM9I3K9"
   authors: "Shanchuan Lin, Bingchen Liu, Jiashi Li, Xiao Yang"
-  venue: "WACV"
+  venue: "WACV 2024"
+  institutions: ["ByteDance"]
 ---
 
 널리 쓰이는 확산 모델은 마지막 학습 타임스텝에도 원본 신호를 조금 남겨 두면서, 추론은 신호가 전혀 없는 Gaussian 노이즈에서 시작하는 학습-추론 불일치를 갖는다. 이 논문은 마지막 신호 대 잡음비(signal-to-noise ratio, SNR)를 정확히 0으로 만들고, 이에 맞춰 $v$ 예측·trailing 타임스텝·[Classifier-Free Guidance](/posts/cfg/) 재스케일링을 함께 적용한다. Stable Diffusion 2.1-base를 파인튜닝한 실험에서 이 수정 조합은 극단적인 밝기의 이미지 생성 범위를 넓히면서 FID를 22.96에서 21.66으로 낮추고 IS를 34.11에서 36.16으로 높였다.

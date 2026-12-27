@@ -11,7 +11,8 @@ description: "GPT-4가 과제를 정하고 코드를 작성·검증해 스킬로
 related: [generative-agents-interactive-simulacra-of-human, chain-of-thought]
 paper:
   authors: "Guanzhi Wang, Yuqi Xie, Yunfan Jiang, Ajay Mandlekar, Chaowei Xiao, Yuke Zhu, Linxi 'Jim' Fan, Anima Anandkumar"
-  venue: "arXiv preprint, 2023"
+  venue: "TMLR 2024"
+  institutions: ["NVIDIA", "Caltech", "UT Austin", "Stanford University", "University of Wisconsin–Madison"]
   url: "https://voyager.minedojo.org"
   arxiv: "https://arxiv.org/abs/2305.16291"
 ---

@@ -11,7 +11,10 @@ description: "JeDi는 같은 피사체의 이미지들을 함께 디노이징하
 related: [dreambooth, image-is-worth-one-word-personalizing-text-to-im, ms-diffusion-multi-subject-zero-shot-image-perso, personalized-residuals-for-concept-driven-text-t]
 paper:
   authors: "Yu Zeng, Vishal M. Patel, Haochen Wang, Xun Huang, Ting-Chun Wang, Ming-Yu Liu, Yogesh Balaji"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Johns Hopkins University", "Toyota Technological Institute at Chicago", "NVIDIA"]
+  notable_authors: ["Vishal M. Patel"]
 ---
 
 ## 참조 사진이 확산 모델에 들어가는 세 가지 경로

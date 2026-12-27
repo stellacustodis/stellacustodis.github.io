@@ -11,7 +11,9 @@ description: "CONFORM은 객체와 속성 토큰의 교차 어텐션 지도에 �
 related: [attend-and-excite-attention-based-semantic-guida, enhancing-mmdit-based-text-to-image-models-for-s, prompt-to-prompt-image-editing-with-cross-attent, generating-images-of-rare-concepts-using-pre-tra]
 paper:
   authors: "Tuna Han Salih Meral, Enis Simsar, Federico Tombari, Pinar Yanardag"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Virginia Tech", "ETH Zurich", "Technical University of Munich", "Google"]
   url: "https://conform-diffusion.github.io"
 ---
 

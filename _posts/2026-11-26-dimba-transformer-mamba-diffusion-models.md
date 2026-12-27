@@ -11,7 +11,8 @@ description: "Dimba는 잠재 확산 백본에서 셀프 어텐션과 양방향 
 related: [mamba, dit, pixart-alpha]
 paper:
   authors: "Zhengcong Fei, Mingyuan Fan, Changqian Yu, Debang Li, Youqiang Zhang, Junshi Huang"
-  venue: "Preprint. Under review."
+  venue: "arXiv 2024"
+  institutions: ["Kunlun Inc."]
   arxiv: "https://arxiv.org/abs/2406.01159v1"
 ---
 

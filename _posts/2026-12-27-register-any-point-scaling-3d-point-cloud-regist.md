@@ -11,7 +11,10 @@ description: "다중 뷰 포인트 클라우드 정합을 조건부 흐름 정�
 related: [flow-matching, rectified-flow, improving-the-training-of-rectified-flows, dit]
 paper:
   authors: "Yue Pan, Tao Sun, Liyuan Zhu, Lucas Nunes, Iro Armeni, Jens Behley, Cyrill Stachniss"
-  venue: "arXiv:2512.01850v2, 2026"
+  venue: "ECCV 2026"
+  presentation: "Oral"
+  institutions: ["University of Bonn", "Stanford University", "RWTH Aachen University"]
+  notable_authors: ["Cyrill Stachniss"]
   arxiv: "https://arxiv.org/abs/2512.01850"
   code: "https://github.com/PRBonn/RAP"
 ---

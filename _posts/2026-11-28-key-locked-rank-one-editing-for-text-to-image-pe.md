@@ -12,6 +12,7 @@ related: [ldm, dreambooth]
 paper:
   authors: "Yoad Tewel, Rinon Gal, Gal Chechik, and Yuval Atzmon"
   venue: "SIGGRAPH 2023"
+  institutions: ["NVIDIA", "Tel Aviv University", "Bar-Ilan University"]
   arxiv: "https://arxiv.org/abs/2305.01644v2"
 ---
 

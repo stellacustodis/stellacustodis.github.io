@@ -11,7 +11,8 @@ description: "DiT4Edit은 사전 학습된 PixArt-α에서 DPM-Solver++ 역변�
 related: [pixart-alpha, dit, ddim, dpm-solver]
 paper:
   authors: "Kunyu Feng, Yue Ma, Bingyuan Wang, Chenyang Qi, Haozhe Chen, Qifeng Chen, Zeyu Wang"
-  venue: "The Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI-25)"
+  venue: "AAAI 2025"
+  institutions: ["Peking University", "The Hong Kong University of Science and Technology", "The Hong Kong University of Science and Technology (Guangzhou)"]
   code: "https://github.com/fkyyyy/DiT4Edit"
 ---
 

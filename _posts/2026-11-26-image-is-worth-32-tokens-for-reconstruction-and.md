@@ -11,7 +11,10 @@ description: "TiTok은 이미지 패치 격자에서 잠재 시퀀스의 길이�
 related: [vqgan, dit]
 paper:
   authors: "Qihang Yu, Mark Weber, Xueqing Deng, Xiaohui Shen, Daniel Cremers, Liang-Chieh Chen"
-  venue: "38th Conference on Neural Information Processing Systems (NeurIPS 2024)"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["ByteDance", "Technical University of Munich"]
+  notable_authors: ["Daniel Cremers"]
   url: "https://yucornetto.github.io/projects/titok.html"
   code: "https://github.com/bytedance/1d-tokenizer"
 ---

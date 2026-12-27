@@ -11,6 +11,8 @@ description: "맑은 날의 라이다 포인트 클라우드를 증강해 Voxel 
 related: [realistic-rainy-weather-simulation-for-lidars-in]
 paper:
   authors: "Sven Teufel, Jörg Gamerdinger, Georg Volk, Christoph Gerum and Oliver Bringmann"
+  venue: "IEEE IV 2023"
+  institutions: ["University of Tübingen"]
 ---
 
 ## 맑은 STF 기록으로 학습하고 실제 악천후에서 설정을 고른다

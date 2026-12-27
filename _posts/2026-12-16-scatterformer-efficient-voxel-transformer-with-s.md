@@ -11,7 +11,9 @@ description: "ScatterFormer는 복셀 수가 다른 윈도를 패딩 없이 처�
 related: [center-based-3d-object-detection-and-tracking, pv-rcnn-point-voxel-feature-set-abstraction-with, point-transformer-v3-simpler-faster-stronger, swin-transformer-hierarchical-vision-transformer, fast-weight-programmers]
 paper:
   authors: "Chenhang He, Ruihuang Li, Guowen Zhang, and Lei Zhang"
-  venue: "ECCV 2024, LNCS 15087, pp. 74–92, 2025"
+  venue: "ECCV 2024"
+  presentation: "Poster"
+  institutions: ["The Hong Kong Polytechnic University", "OPPO Research"]
   url: "https://doi.org/10.1007/978-3-031-73397-0_5"
   code: "https://github.com/skyhehe123/ScatterFormer"
 ---

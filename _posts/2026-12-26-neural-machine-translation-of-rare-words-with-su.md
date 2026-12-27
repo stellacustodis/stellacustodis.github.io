@@ -11,7 +11,8 @@ description: "희귀 단어와 미등록 단어를 BPE 서브워드로 분절해
 related: [sentencepiece-a-simple-and-language-independent, attention-is-all-you-need]
 paper:
   authors: "Rico Sennrich, Barry Haddow, Alexandra Birch"
-  venue: "Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (ACL), 2016"
+  venue: "ACL 2016"
+  institutions: ["University of Edinburgh"]
   code: "https://github.com/rsennrich/subword-nmt"
 ---
 

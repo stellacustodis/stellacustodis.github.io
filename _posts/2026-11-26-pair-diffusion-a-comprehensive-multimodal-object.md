@@ -11,7 +11,10 @@ description: "PAIR Diffusion은 객체의 범주와 마스크를 구조 조건�
 related: [ldm, ddim]
 paper:
   authors: "Vidit Goel, Elia Peruzzo, Yifan Jiang, Dejia Xu, Xingqian Xu, Nicu Sebe, Trevor Darrell, Zhangyang Wang, Humphrey Shi"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Picsart AI Research", "Georgia Institute of Technology", "University of Illinois Urbana-Champaign", "University of Trento", "UT Austin", "UC Berkeley"]
+  notable_authors: ["Trevor Darrell"]
   code: "https://github.com/Picsart-AI-Research/PAIR-Diffusion"
 ---
 

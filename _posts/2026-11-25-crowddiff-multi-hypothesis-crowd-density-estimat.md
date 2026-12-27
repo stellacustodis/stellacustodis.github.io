@@ -11,7 +11,10 @@ description: "CrowdDiff는 군중 이미지에 조건화한 확산 모델로 좁
 related: [ddpm, ddim]
 paper:
   authors: "Yasiru Ranasinghe, Nithin Gopalakrishnan Nair, Wele Gedara Chaminda Bandara, and Vishal M. Patel"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Johns Hopkins University"]
+  notable_authors: ["Vishal M. Patel"]
 ---
 
 ## 좁은 가우시안 커널로 밀도 맵에서 머리 위치를 검출한다

@@ -11,7 +11,10 @@ description: "확산 모델의 디노이징 중간에 생성 경로를 재표본
 related: [edm, ldm]
 paper:
   authors: "Yujian Liu, Yang Zhang, Tommi Jaakkola, Shiyu Chang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["UC Santa Barbara", "MIT-IBM Watson AI Lab", "MIT"]
+  notable_authors: ["Tommi Jaakkola"]
   code: "https://github.com/UCSB-NLP-Chang/diffusion_resampling.git"
 ---
 

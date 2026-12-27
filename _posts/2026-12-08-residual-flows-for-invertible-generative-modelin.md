@@ -11,7 +11,9 @@ description: "Residual Flows는 i-ResNet의 log-determinant 급수를 러시안 
 related: [invertible-residual-networks, neural-ordinary-differential-equations, flow-improving-flow-based-generative-models-with, deep-residual-learning]
 paper:
   authors: "Ricky T. Q. Chen, Jens Behrmann, David Duvenaud, Jörn-Henrik Jacobsen"
-  venue: "NeurIPS, 2019"
+  venue: "NeurIPS 2019"
+  presentation: "Spotlight"
+  institutions: ["University of Toronto", "Vector Institute", "University of Bremen"]
 ---
 
 Residual Flows는 invertible residual network(i-ResNet)를 편향 없이 최대우도로 학습하는 흐름 기반 생성모델로 바꾼 연구다. i-ResNet은 잔차 블록 $f(x) = x + g(x)$에 립시츠(Lipschitz) 조건만 걸어 가역성을 얻는다. Residual Flows는 변수 변환 공식에 필요한 log-determinant를 무한 거듭제곱 급수로 쓰고, 이 급수를 무작위로 정한 개수의 항에서 자르는 러시안 룰렛(Russian roulette) 추정량으로 비편향 추정한다. 여기에 기울기 계산의 메모리를 줄이는 두 기법과 도함수 포화를 피하는 LipSwish 활성화 함수를 더한다. 논문은 이 구성을 밀도 추정과 샘플 품질에서 다른 흐름 모델과 비교하고, 생성과 분류를 함께 학습하는 하이브리드 모델링에서 coupling 블록과 비교한다.

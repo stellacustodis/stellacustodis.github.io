@@ -11,7 +11,9 @@ description: "GenAI-Bench의 사람 평점을 바탕으로 이미지·영상의 
 related: [aligning-text-to-image-in-diffusion-models-is, adapting-diffusion-models-for-improved-prompt-co]
 paper:
   authors: "Baiqi Li, Zhiqiu Lin, Deepak Pathak, Jiayao Li, Yixin Fei, Kewen Wu, Xide Xia, Pengchuan Zhang, Graham Neubig, Deva Ramanan"
-  venue: "CVPR Workshop"
+  venue: "CVPR 2024 Workshop"
+  institutions: ["Carnegie Mellon University", "Meta"]
+  notable_authors: ["Deva Ramanan"]
 ---
 
 ## 파란 호수 위를 날아가는 갈매기에서 무엇을 세는가

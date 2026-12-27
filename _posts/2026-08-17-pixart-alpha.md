@@ -12,6 +12,8 @@ related: [dit, ldm, sd3]
 paper:
   authors: "Junsong Chen, Jincheng Yu, Chongjian Ge, Lewei Yao, Enze Xie, Yue Wu, Zhongdao Wang, James Kwok, Ping Luo, Huchuan Lu, Zhenguo Li"
   venue: "ICLR 2024"
+  presentation: "Spotlight"
+  institutions: ["Huawei Noah's Ark Lab", "Dalian University of Technology", "The University of Hong Kong", "The Hong Kong University of Science and Technology"]
   url: "https://openreview.net/forum?id=eAKmQPe3m1"
 ---
 

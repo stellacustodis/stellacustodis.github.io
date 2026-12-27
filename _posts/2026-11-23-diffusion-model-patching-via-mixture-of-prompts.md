@@ -11,7 +11,8 @@ description: "Diffusion Model Patching은 수렴한 확산 모델의 백본을 �
 related: [dit]
 paper:
   authors: "Seokil Ham, Sangmin Woo, Jin-Young Kim, Hyojun Go, Byeongjun Park, Changick Kim"
-  venue: "The Thirty-Ninth AAAI Conference on Artificial Intelligence (AAAI-25)"
+  venue: "AAAI 2025"
+  institutions: ["KAIST", "Twelve Labs"]
   arxiv: "https://arxiv.org/abs/2405.17825"
 ---
 

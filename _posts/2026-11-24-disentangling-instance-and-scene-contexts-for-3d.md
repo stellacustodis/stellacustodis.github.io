@@ -11,7 +11,9 @@ description: "DISC는 조감도에서 개체 후보점과 장면 패치를 별�
 related: [sgformer-satellite-ground-fusion-for-3d-semantic, vlscene-vision-language-guidance-distillation-fo, soap-vision-centric-3d-semantic-scene-completion, vishall3d-monocular-semantic-scene-completion-fr, sdformer-vision-based-3d-semantic-scene-completi]
 paper:
   authors: "Enyu Liu, En Yu, Sijia Chen, Wenbing Tao"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Huazhong University of Science and Technology"]
   code: "https://github.com/Enyu-Liu/DISC"
 ---
 

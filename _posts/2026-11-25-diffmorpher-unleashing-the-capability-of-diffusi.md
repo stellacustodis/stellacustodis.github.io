@@ -11,7 +11,9 @@ description: "DiffMorpher는 이미지별 LoRA 잔차와 DDIM 시작 잡음을 �
 related: [ddim, ldm, auto-encoding-variational-bayes]
 paper:
   authors: "Kaiwen Zhang, Yifan Zhou, Xudong Xu, Bo Dai, Xingang Pan"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Tsinghua University", "Shanghai AI Laboratory", "Nanyang Technological University"]
   url: "https://kevin-thu.github.io/DiffMorpher_page/"
 ---
 

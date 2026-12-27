@@ -11,7 +11,9 @@ description: "VAE와 MDN-RNN으로 환경을 비지도 학습하고 작은 선�
 related: [latent-dynamics-for-planning-from-pixels, mastering-atari-with-discrete-world-models, diffusion-for-world-modeling-visual-details-matt, auto-encoding-variational-bayes]
 paper:
   authors: "David Ha, Jürgen Schmidhuber"
-  venue: "NeurIPS, 2018"
+  venue: "NeurIPS 2018"
+  presentation: "Oral"
+  institutions: ["Google Brain", "NNAISENSE"]
   url: "https://worldmodels.github.io"
 ---
 

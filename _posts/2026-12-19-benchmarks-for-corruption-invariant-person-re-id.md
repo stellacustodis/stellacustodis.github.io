@@ -11,7 +11,9 @@ description: "Market-1501·CUHK03·MSMT17·RegDB·SYSU-MM01 테스트 집합에 
 related: [batch-normalization-accelerating-deep-network-tr, deep-residual-learning]
 paper:
   authors: "Minghui Chen, Zhiqiang Wang, Feng Zheng"
-  venue: "NeurIPS Datasets and Benchmarks Track, 2021"
+  venue: "NeurIPS 2021"
+  presentation: "Poster"
+  institutions: ["Southern University of Science and Technology"]
   arxiv: "https://arxiv.org/abs/2111.00880"
   code: "https://github.com/MinghuiChen43/CIL-ReID"
 ---

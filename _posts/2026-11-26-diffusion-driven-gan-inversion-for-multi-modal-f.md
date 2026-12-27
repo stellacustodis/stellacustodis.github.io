@@ -11,7 +11,9 @@ description: "ControlNet이 텍스트와 시각 조건에서 얻은 특징을 St
 related: [gan-inversion-a-survey, image-inversion-a-survey-from-gans-to-diffusion, drag-your-gan-interactive-point-based-manipulati, ldm]
 paper:
   authors: "Jihyun Kim, Changjae Oh, Hoseok Do, Soohyun Kim, Kwanghoon Sohn"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Yonsei University", "LG Electronics", "Queen Mary University of London", "Korea Institute of Science and Technology (KIST)"]
   code: "https://github.com/1211sh/Diffusion-driven_GAN-Inversion/"
 ---
 

@@ -11,6 +11,9 @@ description: "언어 모델의 인컨텍스트 학습이 사전학습에서 얻�
 related: [rethinking-the-role-of-demonstrations, language-models-are-few-shot-learners, scaling-instruction-finetuned-language-models, palm-scaling-language-modeling-with-pathways]
 paper:
   authors: "Jerry Wei, Jason Wei, Yi Tay, Dustin Tran, Albert Webson, Yifeng Lu, Xinyun Chen, Hanxiao Liu, Da Huang, Denny Zhou, Tengyu Ma"
+  venue: "arXiv 2023"
+  institutions: ["Google Research", "Stanford University", "Brown University"]
+  notable_authors: ["Denny Zhou"]
   url: "https://arxiv.org/abs/2303.03846"
   arxiv: "2303.03846"
 ---

@@ -11,7 +11,10 @@ description: "WonderJourney는 이미지 한 장이나 텍스트 설명에서 �
 related: [ldm]
 paper:
   authors: "Hong-Xing Yu, Haoyi Duan, Junhwa Hur, Kyle Sargent, Michael Rubinstein, William T. Freeman, Forrester Cole, Deqing Sun, Noah Snavely, Jiajun Wu, Charles Herrmann"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Stanford University", "Google Research"]
+  notable_authors: ["William T. Freeman", "Jiajun Wu"]
 ---
 
 ## 하나의 카메라 궤적으로 서로 다른 3D 장소 잇기

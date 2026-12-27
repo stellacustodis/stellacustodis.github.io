@@ -12,6 +12,9 @@ related: [vqgan, binary-spherical-quantization, autoregressive-model-beats-diffu
 paper:
   authors: "Lijun Yu, José Lezama, Nitesh B. Gundavarapu, Luca Versari, Kihyuk Sohn, David Minnen, Yong Cheng, Vighnesh Birodkar, Agrim Gupta, Xiuye Gu, Alexander G. Hauptmann, Boqing Gong, Ming-Hsuan Yang, Irfan Essa, David A. Ross, Lu Jiang"
   venue: "ICLR 2024"
+  presentation: "Poster"
+  institutions: ["Google Research"]
+  notable_authors: ["Ming-Hsuan Yang"]
   arxiv: "https://arxiv.org/abs/2310.05737v3"
 ---
 

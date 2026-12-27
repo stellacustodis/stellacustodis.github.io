@@ -11,7 +11,8 @@ description: "롱테일 분포와 레이블 노이즈가 함께 있는 학습 �
 related: [with-imbalanced-noisy-data-by-preventing-bias-in, effect-of-label-noise-in-the-complexity-of-class, mitigating-spurious-correlations-via-disagreemen, data-collection-and-quality-challenges-for-deep]
 paper:
   authors: "Zhuo Li, He Zhao, Zhen Li, Tongliang Liu, Dandan Guo, Xiang Wan"
-  venue: "arXiv preprint, 2024"
+  venue: "arXiv 2024"
+  institutions: ["Shenzhen Research Institute of Big Data", "The Chinese University of Hong Kong, Shenzhen", "CSIRO", "The University of Sydney", "Jilin University"]
   arxiv: "https://arxiv.org/abs/2404.06795"
 ---
 

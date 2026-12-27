@@ -11,7 +11,10 @@ description: "KPConv는 반지름 이웃 안의 점 특징을 커널점과의 �
 related: [dynamic-graph-cnn-for-learning-on-point-clouds, convolution-in-the-cloud-learning-deformable-ker, learning-for-3d-point-clouds-a-survey]
 paper:
   authors: "Hugues Thomas, Charles R. Qi, Jean-Emmanuel Deschaud, Beatriz Marcotegui, François Goulette, Leonidas J. Guibas"
-  venue: "ICCV"
+  venue: "ICCV 2019"
+  presentation: "Poster"
+  institutions: ["Mines Paris", "Facebook AI Research", "Stanford University"]
+  notable_authors: ["Leonidas J. Guibas"]
   code: "https://github.com/HuguesTHOMAS/KPConv"
 ---
 

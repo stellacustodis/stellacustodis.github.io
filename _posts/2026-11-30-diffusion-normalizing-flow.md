@@ -12,6 +12,8 @@ related: [ddpm, ddim]
 paper:
   authors: "Qinsheng Zhang, Yongxin Chen"
   venue: "NeurIPS 2021"
+  presentation: "Poster"
+  institutions: ["Georgia Institute of Technology"]
 ---
 
 ## 정방향 드리프트를 학습하는 두 확률 미분방정식

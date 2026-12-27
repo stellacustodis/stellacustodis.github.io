@@ -11,7 +11,9 @@ description: "base 모델의 시퀀스 확률을 거듭제곱한 분포를 목�
 related: [deepseek-r1-incentivizes-reasoning-in-llms-throu, scaling-llm-test-time-compute-optimally-can-be-m, effect-of-sampling-temperature-on-problem]
 paper:
   authors: "Aayush Karan, Yilun Du"
-  venue: "arXiv preprint, 2025"
+  venue: "ICLR 2026"
+  presentation: "Oral"
+  institutions: ["Harvard University"]
   arxiv: "https://arxiv.org/abs/2510.14901"
 ---
 

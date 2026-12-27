@@ -11,7 +11,8 @@ description: "라이다 점구름의 3D 객체를 맵뷰 위의 중심점으로 
 related: [pv-rcnn-point-voxel-feature-set-abstraction-with]
 paper:
   authors: "Tianwei Yin, Xingyi Zhou, Philipp Krähenbühl"
-  venue: "CVPR, 2021"
+  venue: "CVPR 2021"
+  institutions: ["UT Austin"]
   code: "https://github.com/tianweiy/CenterPoint"
 ---
 

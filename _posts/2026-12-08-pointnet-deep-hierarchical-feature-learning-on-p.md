@@ -11,7 +11,10 @@ description: "PointNet++는 FPS와 ball query로 만든 겹치는 지역에 Poin
 related: [point-transformer, dynamic-graph-cnn-for-learning-on-point-clouds, kpconv-flexible-and-deformable-convolution-for-p, pv-rcnn-point-voxel-feature-set-abstraction-with, learning-for-3d-point-clouds-a-survey]
 paper:
   authors: "Charles R. Qi, Li Yi, Hao Su, Leonidas J. Guibas"
-  venue: "NIPS, 2017"
+  venue: "NeurIPS 2017"
+  presentation: "Poster"
+  institutions: ["Stanford University"]
+  notable_authors: ["Leonidas J. Guibas", "Hao Su"]
 ---
 
 PointNet++는 점들이 놓인 거리 공간(metric space)의 거리를 기준으로 점 집합을 서로 겹치는 지역들로 나눈다. 이렇게 만든 중첩 분할 위에서 각 지역에 PointNet을 재귀적으로 적용해, 점점 넓은 문맥의 특징을 학습하는 계층형 네트워크다. 실제 스캔처럼 영역마다 샘플링 밀도가 다른 입력에서는 작은 이웃이 불안정해진다. 논문은 이 문제를 다루기 위해 여러 스케일의 특징을 결합하는 두 가지 층과, 학습 중 점을 무작위로 버리는 입력 드롭아웃을 함께 제안한다. 평가는 2D 점으로 바꾼 MNIST, ModelNet40 형상 분류, 측지 거리를 쓰는 SHREC15 비강체 형상 분류, ScanNet 실내 장면 라벨링에서 이뤄진다.

@@ -12,6 +12,8 @@ related: [ddim, flow-matching, image-inversion-a-survey-from-gans-to-diffusion, 
 paper:
   authors: "Dvir Samuel, Barak Meiri, Haggai Maron, Yoad Tewel, Nir Darshan, Shai Avidan, Gal Chechik, Rami Ben-Ari"
   venue: "ICLR 2025"
+  presentation: "Poster"
+  institutions: ["OriginAI", "NVIDIA", "Tel Aviv University", "Bar-Ilan University", "Technion"]
   arxiv: "https://arxiv.org/abs/2312.12540v5"
 ---
 

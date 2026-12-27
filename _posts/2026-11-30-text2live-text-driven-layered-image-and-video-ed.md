@@ -11,6 +11,8 @@ description: "Text2LIVE는 입력 하나에서 학습한 RGBA 레이어로 이�
 related: [transferable-visual-models-from-natural-language, prompt-to-prompt-image-editing-with-cross-attent, text-driven-image-editing-via-learnable-regions, diffusionclip]
 paper:
   authors: "Omer Bar-Tal, Dolev Ofri-Amar, Rafail Fridman, Yoni Kasten, and Tali Dekel"
+  venue: "ECCV 2022"
+  institutions: ["Weizmann Institute of Science", "NVIDIA"]
   url: "https://text2live.github.io/"
 ---
 

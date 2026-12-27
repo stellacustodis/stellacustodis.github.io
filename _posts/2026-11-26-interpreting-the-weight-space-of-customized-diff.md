@@ -11,7 +11,10 @@ description: "신원별로 학습한 LoRA 인자에 PCA를 적용해 확산 모�
 related: [ldm, ddim, dreambooth]
 paper:
   authors: "Amil Dravid, Yossi Gandelsman, Kuan-Chieh Wang, Rameen Abdal, Gordon Wetzstein, Alexei A. Efros, Kfir Aberman"
-  venue: "38th Conference on Neural Information Processing Systems (NeurIPS 2024)"
+  venue: "NeurIPS 2024"
+  presentation: "Poster"
+  institutions: ["UC Berkeley", "Snap Inc.", "Stanford University"]
+  notable_authors: ["Alexei A. Efros", "Gordon Wetzstein"]
   url: "https://snap-research.github.io/weights2weights"
   code: "https://github.com/snap-research/weights2weights"
 ---

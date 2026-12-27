@@ -11,7 +11,9 @@ description: "이미지 6장과 자연어 지시를 48개 토큰으로 압축해
 related: [tokenlearner-adaptive-space-time-tokenization-fo, open-x-embodiment-robotic-learning-datasets-and, octo-an-open-source-generalist-robot-policy, openvla-an-open-source-vision-language-action-mo]
 paper:
   authors: "Anthony Brohan, Noah Brown, Justice Carbajal, Yevgen Chebotar, Joseph Dabis, Chelsea Finn, Keerthana Gopalakrishnan, Karol Hausman, Alex Herzog, Jasmine Hsu, Julian Ibarz, Brian Ichter, Alex Irpan, Tomas Jackson, Sally Jesmonth, Nikhil J Joshi, Ryan Julian, Dmitry Kalashnikov, Yuheng Kuang, Isabel Leal, Kuang-Huei Lee, Sergey Levine, Yao Lu, Utsav Malla, Deeksha Manjunath, Igor Mordatch, Ofir Nachum, Carolina Parada, Jodilyn Peralta, Emily Perez, Karl Pertsch, Jornell Quiambao, Kanishka Rao, Michael Ryoo, Grecia Salazar, Pannag Sanketi, Kevin Sayed, Jaspiar Singh, Sumedh Sontakke, Austin Stone, Clayton Tan, Huong Tran, Vincent Vanhoucke, Steve Vega, Quan Vuong, Fei Xia, Ted Xiao, Peng Xu, Sichun Xu, Tianhe Yu, Brianna Zitkovich"
-  venue: "Robotics: Science and Systems 2023"
+  venue: "RSS 2023"
+  institutions: ["Google", "Everyday Robots", "Google Research"]
+  notable_authors: ["Sergey Levine", "Vincent Vanhoucke", "Chelsea Finn"]
   url: "https://robotics-transformer.github.io"
   code: "https://github.com/google-research/robotics_transformer"
 ---

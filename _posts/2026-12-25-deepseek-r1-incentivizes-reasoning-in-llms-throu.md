@@ -11,7 +11,8 @@ description: "DeepSeek-V3 Base에 SFT 없이 GRPO를 적용한 DeepSeek-R1-Zero�
 related: [chain-of-thought, self-consistency, demystifying-reinforcement-learning-post-trainin]
 paper:
   authors: "Daya Guo, Dejian Yang, Haowei Zhang, Junxiao Song, Peiyi Wang et al. (DeepSeek-AI Team)"
-  venue: "Nature, Vol 645, 2025"
+  venue: "Nature 2025"
+  institutions: ["DeepSeek"]
   url: "https://doi.org/10.1038/s41586-025-09422-z"
   code: "https://github.com/deepseek-ai/DeepSeek-R1"
 ---

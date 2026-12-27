@@ -11,7 +11,9 @@ description: "DINOv2가 LVD-142M 자동 큐레이션, DINO·iBOT 손실과 KoLeo
 related: ["Emerging Properties in Self-Supervised Vision Transformers", beit-bert-pre-training-of-image-transformers]
 paper:
   authors: "Maxime Oquab, Timothée Darcet, Théo Moutakanni, Huy V. Vo, Marc Szafraniec, Vasil Khalidov, Pierre Fernandez, Daniel Haziza, Francisco Massa, Alaaeldin El-Nouby, Mahmoud Assran, Nicolas Ballas, Wojciech Galuba, Russell Howes, Po-Yao Huang, Shang-Wen Li, Ishan Misra, Michael Rabbat, Vasu Sharma, Gabriel Synnaeve, Hu Xu, Hervé Jegou, Julien Mairal, Patrick Labatut, Armand Joulin, Piotr Bojanowski"
-  venue: "Transactions on Machine Learning Research, 01/2024"
+  venue: "TMLR 2024"
+  institutions: ["Meta", "Inria"]
+  notable_authors: ["Armand Joulin", "Hervé Jégou", "Gabriel Synnaeve", "Piotr Bojanowski", "Ishan Misra"]
   url: "https://openreview.net/forum?id=a68SUt6zFt"
   code: "https://github.com/facebookresearch/dinov2"
 ---

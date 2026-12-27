@@ -11,7 +11,8 @@ description: "LoMOE는 마스크별 프롬프트로 여러 객체를 하나의 �
 related: [multidiffusion, ddim]
 paper:
   authors: "Anonymous Authors"
-  venue: "ACM MM, 2024, Melbourne, Australia (미출판 초안 표기)"
+  venue: "ACM MM 2024"
+  institutions: ["TCS Research", "Indian Institute of Science", "IIT Delhi"]
 ---
 
 ## 마스크마다 편집 프롬프트를 지정하는 이유

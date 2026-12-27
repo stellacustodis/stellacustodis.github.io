@@ -11,7 +11,9 @@ description: "픽셀, 잠재 토큰, 해상도별 토큰 맵을 예측 단위로
 related: [visual-autoregressive-modeling, vqgan, dit]
 paper:
   authors: "Jing Xiong, Gongye Liu, Lun Huang, Chengyue Wu, Taiqiang Wu, Yao Mu, Yuan Yao, Hui Shen, Zhongwei Wan, Jinfa Huang, Chaofan Tao, Shen Yan, Huaxiu Yao, Lingpeng Kong, Hongxia Yang, Mi Zhang, Guillermo Sapiro, Jiebo Luo, Ping Luo, Ngai Wong"
-  venue: "Transactions on Machine Learning Research (03/2025)"
+  venue: "TMLR 2025"
+  institutions: ["The University of Hong Kong", "Tsinghua University", "Duke University", "University of Rochester", "Ohio State University", "ByteDance", "The University of North Carolina at Chapel Hill", "Apple", "The Hong Kong Polytechnic University", "Princeton University"]
+  notable_authors: ["Guillermo Sapiro"]
   url: "https://openreview.net/forum?id=1BqXkjNEGP"
   code: "https://github.com/ChaofanTao/Autoregressive-Models-in-Vision-Survey"
 ---

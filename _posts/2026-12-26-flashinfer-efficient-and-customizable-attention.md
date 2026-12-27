@@ -11,7 +11,9 @@ description: "LLM 서빙용 GPU 어텐션 엔진 FlashInfer가 블록 희소 KV 
 related: [flashattention-fast-and-memory-efficient-exact-a, flashattention-4-algorithm-and-kernel-pipelining]
 paper:
   authors: "Zihao Ye, Lequn Chen, Ruihang Lai, Wuwei Lin, Yineng Zhang, Stephanie Wang, Tianqi Chen, Baris Kasikci, Vinod Grover, Arvind Krishnamurthy, Luis Ceze"
-  venue: "Proceedings of the 8th MLSys Conference, 2025"
+  venue: "MLSys 2025"
+  institutions: ["University of Washington", "NVIDIA", "Perplexity AI", "Carnegie Mellon University"]
+  notable_authors: ["Arvind Krishnamurthy"]
   code: "https://github.com/flashinfer-ai/flashinfer"
 ---
 

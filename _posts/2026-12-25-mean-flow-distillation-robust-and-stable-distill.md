@@ -11,7 +11,9 @@ description: "사전학습된 플로우 매칭 모델을 1스텝·소수 스텝 
 related: [flow-matching, rectified-flow, improved-mean-flows-on-the-challenges-of-fastfor, dreamfusion-text-to-3d-using-2d-diffusion]
 paper:
   authors: "An Zhao, Shengyuan Zhang, Zhongjian Sun, Yixiang Zhou, Zejian Li, Ling Yang, Tianrun Chen, Lingyun Sun"
-  venue: "ICML, 2026"
+  venue: "ICML 2026"
+  presentation: "Poster"
+  institutions: ["Zhejiang University", "Princeton University"]
   code: "https://github.com/happyw1nd/MFD"
 ---
 

@@ -11,7 +11,10 @@ description: "관측을 복원하지 않는 월드 모델과 잠재 공간 플�
 related: [mastering-diverse-control-tasks-through-world-mo, training-agents-inside-of-scalable-world-models, planning-limits-of-latent-world-models]
 paper:
   authors: "Nicklas Hansen, Hao Su, Xiaolong Wang"
-  venue: "ICLR, 2024"
+  venue: "ICLR 2024"
+  presentation: "Spotlight"
+  institutions: ["UC San Diego"]
+  notable_authors: ["Hao Su"]
   url: "https://tdmpc2.com"
 ---
 

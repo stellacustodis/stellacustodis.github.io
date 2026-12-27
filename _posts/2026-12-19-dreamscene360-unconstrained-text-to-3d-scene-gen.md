@@ -11,6 +11,9 @@ description: "텍스트로 360° 파노라마를 생성해 GPT-4V 자기 개선�
 related: [3d-gaussian-splatting-for-real-time-radiance-fie, dreamfusion-text-to-3d-using-2d-diffusion, multidiffusion]
 paper:
   authors: "Shijie Zhou, Zhiwen Fan, Dejia Xu, Haoran Chang, Pradyumna Chari, Tejas Bharadwaj, Suya You, Zhangyang Wang, Achuta Kadambi"
+  venue: "ECCV 2024"
+  presentation: "Poster"
+  institutions: ["UCLA", "UT Austin", "DEVCOM Army Research Laboratory"]
   url: "http://dreamscene360.github.io/"
 ---
 

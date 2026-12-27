@@ -11,7 +11,9 @@ description: "DEADiff는 참조 이미지의 스타일과 의미를 두 Q-Former
 related: [ldm, dreambooth, ddim]
 paper:
   authors: "Tianhao Qi, Shancheng Fang, Yanze Wu, Hongtao Xie, Jiawei Liu, Lang Chen, Qian He, Yongdong Zhang"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Highlight"
+  institutions: ["University of Science and Technology of China", "ByteDance"]
 ---
 
 ## 참조 이미지의 피사체와 프롬프트가 충돌하는 이유

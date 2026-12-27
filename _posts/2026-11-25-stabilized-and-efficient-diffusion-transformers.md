@@ -11,7 +11,9 @@ description: "Skip-DiT는 긴 스킵 연결로 현재 스텝의 얕은 특징과
 related: [dit, deepcache]
 paper:
   authors: "Guanjie Chen, Xinyu Zhao, Yucheng Zhou, Xiaoye Qu, Tianlong Chen, Yu Cheng"
-  venue: "ICCV"
+  venue: "ICCV 2025"
+  presentation: "Poster"
+  institutions: ["Shanghai Jiao Tong University", "Shanghai AI Laboratory", "The University of North Carolina at Chapel Hill", "University of Macau", "Huazhong University of Science and Technology", "The Chinese University of Hong Kong"]
   code: "https://github.com/OpenSparseLLMs/Skip-DiT"
 ---
 

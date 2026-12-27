@@ -11,7 +11,10 @@ description: "사진, 영상 프레임과 시각 주석을 하나의 시퀀스�
 related: [vqgan, visual-autoregressive-modeling]
 paper:
   authors: "Yutong Bai, Xinyang Geng, Karttikeya Mangalam, Amir Bar, Alan L. Yuille, Trevor Darrell, Jitendra Malik, Alexei A. Efros"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["UC Berkeley", "Johns Hopkins University"]
+  notable_authors: ["Trevor Darrell"]
   url: "https://yutongbai.com/lvm.html"
 ---
 

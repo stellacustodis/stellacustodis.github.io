@@ -11,7 +11,9 @@ description: "가중치를 공유하는 조명 추정 단계들에 학습 전용
 related: [retinexformer-one-stage-retinex-based-transforme, global-structure-aware-diffusion-process-for-low]
 paper:
   authors: "Long Ma, Tengyu Ma, Risheng Liu, Xin Fan, Zhongxuan Luo"
-  venue: "CVPR"
+  venue: "CVPR 2022"
+  presentation: "Oral"
+  institutions: ["Dalian University of Technology", "Peng Cheng Laboratory"]
   code: "https://github.com/vis-opt-group/SCI"
 ---
 

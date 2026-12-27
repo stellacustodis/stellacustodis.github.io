@@ -11,6 +11,8 @@ description: "PointARU는 점군을 여러 해상도의 이산 토큰으로 표�
 related: [pointgrow-autoregressively-learned-point-cloud-g, visual-autoregressive-modeling, pointflow-3d-point-cloud-generation-with-continu, neural-discrete-representation-learning, lion-latent-point-diffusion-models-for-3d-shape]
 paper:
   authors: "Ziqiao Meng, Qichao Wang, Zhipeng Zhou, Irwin King, Peilin Zhao"
+  venue: "CVPR 2026"
+  institutions: ["Tencent AI Lab", "The Chinese University of Hong Kong", "Nanyang Technological University"]
   arxiv: "https://arxiv.org/abs/2503.08594v1"
 ---
 

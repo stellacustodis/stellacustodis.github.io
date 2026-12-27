@@ -11,7 +11,9 @@ description: "De-Diffusion은 고정된 확산 디코더의 재구성 목표를 
 related: [ldm, ddim]
 paper:
   authors: "Chen Wei, Chenxi Liu, Siyuan Qiao, Zhishuai Zhang, Alan Yuille, Jiahui Yu"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["Google DeepMind", "Johns Hopkins University"]
   url: "https://dediffusion.github.io/"
 ---
 

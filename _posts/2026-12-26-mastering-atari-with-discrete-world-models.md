@@ -11,7 +11,10 @@ description: "DreamerV2는 범주형 잠재 변수와 KL balancing으로 세계 
 related: [mastering-diverse-control-tasks-through-world-mo, training-agents-inside-of-scalable-world-models, td-mpc2-scalable-robust-world-models-for-continu, diffusion-for-world-modeling-visual-details-matt, neural-discrete-representation-learning]
 paper:
   authors: "Danijar Hafner, Timothy Lillicrap, Mohammad Norouzi, Jimmy Ba"
-  venue: "ICLR, 2021"
+  venue: "ICLR 2021"
+  presentation: "Poster"
+  institutions: ["Google Research", "DeepMind", "University of Toronto"]
+  notable_authors: ["Jimmy Ba", "Timothy Lillicrap", "Mohammad Norouzi"]
   url: "https://danijar.com/dreamerv2"
   arxiv: "https://arxiv.org/abs/2010.02193"
 ---

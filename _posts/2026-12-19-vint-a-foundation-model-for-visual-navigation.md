@@ -11,7 +11,10 @@ description: "여러 로봇의 기존 주행 데이터로 이미지 목표 도�
 related: [nomad-goal-masked-diffusion-policies-for-navigat, ddim, ddpm, cfg, variational-diffusion-models]
 paper:
   authors: "Dhruv Shah, Ajay Sridhar, Nitish Dashora, Kyle Stachowicz, Kevin Black, Noriaki Hirose, Sergey Levine"
-  venue: "CoRL, 2023"
+  venue: "CoRL 2023"
+  presentation: "Oral"
+  institutions: ["UC Berkeley"]
+  notable_authors: ["Sergey Levine"]
   url: "https://general-navigation-models.github.io"
 ---
 

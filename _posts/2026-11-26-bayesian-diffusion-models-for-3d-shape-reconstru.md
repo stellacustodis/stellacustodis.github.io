@@ -11,7 +11,9 @@ description: "단일 이미지의 3D 점군 복원에 별도로 학습한 형상
 related: [ddpm, rgb2point-3d-point-cloud-generation-from-single]
 paper:
   authors: "Haiyang Xu, Yu Lei, Zeyuan Chen, Xiang Zhang, Yue Zhao, Yilin Wang, Zhuowen Tu"
-  venue: "CVPR"
+  venue: "CVPR 2024"
+  presentation: "Poster"
+  institutions: ["University of Science and Technology of China", "Shanghai Jiao Tong University", "UC San Diego", "Tsinghua University"]
   url: "https://mlpc-ucsd.github.io/BDM"
 ---
 

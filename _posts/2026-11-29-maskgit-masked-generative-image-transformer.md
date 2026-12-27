@@ -11,7 +11,10 @@ description: "MaskGIT는 가려진 이미지 토큰을 병렬로 예측하고, �
 related: [vqgan, hmar, magvit-masked-generative-video-transformer, denoising-token-prediction-in-masked-autoregress, image-is-worth-32-tokens-for-reconstruction-and]
 paper:
   authors: "Huiwen Chang, Han Zhang, Lu Jiang, Ce Liu, William T. Freeman"
-  venue: "CVPR"
+  venue: "CVPR 2022"
+  presentation: "Poster"
+  institutions: ["Google Research"]
+  notable_authors: ["William T. Freeman"]
 ---
 
 ## VQ 토크나이저와 양방향 마스크 학습

@@ -11,7 +11,8 @@ description: "산업 현장의 딥러닝 사례 여섯 건에서 확인한 데�
 related: [data-collection-and-quality-challenges-for-deep, effect-of-label-noise-in-the-complexity-of-class, extracting-clean-and-balanced-subset-for-noisy-l]
 paper:
   authors: "Aiswarya Raj Munappy, Jan Bosch, Helena Holmström Olsson, Anders Arpteg, Björn Brinne"
-  venue: "The Journal of Systems & Software 191 (2022) 111359"
+  venue: "Journal of Systems and Software 2022"
+  institutions: ["Chalmers University of Technology", "Malmö University", "Peltarion"]
   url: "https://doi.org/10.1016/j.jss.2022.111359"
 ---
 

@@ -11,7 +11,10 @@ description: "판별기 최적화를 K스텝 펼친 결과로 생성기 손실�
 related: [nips-2016-tutorial-generative-adversarial-networ, large-scale-gan-training-for-high-fidelity-natur, assessing-generative-models-via-precision-and-re]
 paper:
   authors: "Luke Metz, Ben Poole, David Pfau, Jascha Sohl-Dickstein"
-  venue: "ICLR, 2017"
+  venue: "ICLR 2017"
+  presentation: "Poster"
+  institutions: ["Google Brain", "Stanford University", "Google DeepMind"]
+  notable_authors: ["Jascha Sohl-Dickstein"]
   code: "https://github.com/poolio/unrolled_gan"
 ---
 

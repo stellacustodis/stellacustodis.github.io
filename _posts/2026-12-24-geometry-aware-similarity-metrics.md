@@ -11,7 +11,9 @@ description: "CKA와 Procrustes가 놓치는 표현의 내재 기하를 풀백 �
 related: [riemannian-metric-learning-closer-to-you-than-yo, understanding-the-latent-space-of-diffusion-mode, categorical-flow-matching-on-statistical-manifol, sdxl-improving-latent-diffusion-models-for-high]
 paper:
   authors: "N Alex Cayco-Gajic, Arthur Pellegrino"
-  venue: "40th Conference on Neural Information Processing Systems (NeurIPS 2026)"
+  venue: "NeurIPS 2026"
+  presentation: "Oral"
+  institutions: ["École Normale Supérieure"]
   url: "https://openreview.net/forum?id=evbVz4WWXN"
   arxiv: "https://arxiv.org/abs/2603.28764"
 ---

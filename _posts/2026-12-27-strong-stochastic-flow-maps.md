@@ -12,6 +12,8 @@ related: [mean-flows-for-one-step-generative-modeling, one-step-diffusion-via-sh
 paper:
   authors: "Sam McCallum, Zander W. Blasingame, Timothy Herschell, Niklas Rindtorff, Alexander Tong, James Foster"
   venue: "NeurIPS 2026"
+  presentation: "Oral"
+  institutions: ["University of Bath", "AITHYRA"]
   arxiv: "https://arxiv.org/abs/2606.01086"
   code: "https://github.com/sammccallum/ssfm"
 ---
