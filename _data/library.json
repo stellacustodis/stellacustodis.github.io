@@ -1533,7 +1533,7 @@
    ],
    "kind": "method",
    "url": "https://www.jmlr.org/papers/v23/21-0998.html",
-   "post": ""
+   "post": "/posts/switch-transformers-scaling-to-trillion-paramete/"
   },
   {
    "id": "FNFXIYE9",
@@ -1546,7 +1546,7 @@
    ],
    "kind": "method",
    "url": "https://iclr.cc/virtual/2022/poster/6319",
-   "post": ""
+   "post": "/posts/lora-low-rank-adaptation-of-large-language-model/"
   },
   {
    "id": "HIG3RB36",
@@ -1585,7 +1585,7 @@
    ],
    "kind": "method",
    "url": "https://doi.org/10.1109/SC41405.2020.00024",
-   "post": ""
+   "post": "/posts/zero-memory-optimizations-toward-training-trilli/"
   },
   {
    "id": "VWQ3I3AT",
@@ -1598,7 +1598,7 @@
    ],
    "kind": "theory",
    "url": "https://openreview.net/forum?id=BJgnXpVYwS",
-   "post": ""
+   "post": "/posts/why-gradient-clipping-accelerates-training-a-the/"
   },
   {
    "id": "8IVH9EED",
@@ -1611,7 +1611,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=Bkg6RiCqY7",
-   "post": ""
+   "post": "/posts/decoupled-weight-decay-regularization/"
   },
   {
    "id": "XH8KEWXM",
@@ -1663,7 +1663,7 @@
    ],
    "kind": "method",
    "url": "https://arxiv.org/abs/1412.6980",
-   "post": ""
+   "post": "/posts/adam-a-method-for-stochastic-optimization/"
   },
   {
    "id": "AUQG48SG",
@@ -1676,7 +1676,7 @@
    ],
    "kind": "method",
    "url": "https://jmlr.org/papers/v12/duchi11a.html",
-   "post": ""
+   "post": "/posts/adaptive-subgradient-methods-for-online-learning/"
   },
   {
    "id": "RVC6Q4VV",
@@ -1689,7 +1689,7 @@
    ],
    "kind": "theory",
    "url": "https://doi.org/10.1214/aoms/1177729586",
-   "post": ""
+   "post": "/posts/stochastic-approximation-method/"
   },
   {
    "id": "EYMU67D5",
@@ -1703,7 +1703,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper/2013/hash/af21d0c97db2e27e13572cbf59eb343d-Abstract.html",
-   "post": ""
+   "post": "/posts/sinkhorn-distances-lightspeed-computation-of-opt/"
   },
   {
    "id": "IC3VTJJ6",
@@ -2119,7 +2119,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/swe-agent-agent-computer-interfaces-enable-autom/"
   },
   {
    "id": "DZ4VKCEM",
@@ -2223,7 +2223,7 @@
    ],
    "kind": "method",
    "url": "https://aclanthology.org/2023.acl-long.754/",
-   "post": ""
+   "post": "/posts/self-instruct-aligning-language-models-with-self/"
   },
   {
    "id": "63VK56VY",
@@ -2340,7 +2340,7 @@
    ],
    "kind": "method",
    "url": "https://arxiv.org/abs/2205.00445",
-   "post": ""
+   "post": "/posts/mrkl-systems-a-modular-neuro-symbolic-architectu/"
   },
   {
    "id": "25EYB5TG",
@@ -2379,7 +2379,7 @@
    ],
    "kind": "method",
    "url": "https://aclanthology.org/D18-2012/",
-   "post": ""
+   "post": "/posts/sentencepiece-a-simple-and-language-independent/"
   },
   {
    "id": "DUD6SCUL",
@@ -2392,7 +2392,7 @@
    ],
    "kind": "method",
    "url": "https://aclanthology.org/P16-1162/",
-   "post": ""
+   "post": "/posts/neural-machine-translation-of-rare-words-with-su/"
   },
   {
    "id": "QZ3MPE6T",
@@ -3468,7 +3468,7 @@
    ],
    "kind": "method",
    "url": "https://www.nature.com/articles/s41586-020-03051-4",
-   "post": ""
+   "post": "/posts/mastering-atari-go-chess-and-shogi-by-planning-w/"
   },
   {
    "id": "blog:autoencoders",
@@ -3559,7 +3559,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2017/hash/d5e2c0adad503c91f91df240d0cd4e49-Abstract.html",
-   "post": ""
+   "post": "/posts/reinforcement-learning-from-human-preferences/"
   },
   {
    "id": "IPIL3SWW",
@@ -4005,7 +4005,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html",
-   "post": ""
+   "post": "/posts/retrieval-augmented-generation-for-knowledge-int/"
   },
   {
    "id": "G55FEIGR",
@@ -4033,7 +4033,7 @@
    ],
    "kind": "method",
    "url": "https://aclanthology.org/2020.emnlp-main.550/",
-   "post": ""
+   "post": "/posts/dense-passage-retrieval-for-open-domain-question/"
   },
   {
    "id": "blog:gaussiangpt-towards-autoregressive-3d-gaussian-s",
@@ -4276,7 +4276,7 @@
    ],
    "kind": "method",
    "url": "https://arxiv.org/abs/1909.08053",
-   "post": ""
+   "post": "/posts/megatron-lm-training-multi-billion-parameter-lan/"
   },
   {
    "id": "5E5GU6LF",
@@ -4411,7 +4411,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=i1uGbfHHpH",
-   "post": ""
+   "post": "/posts/tulu-3-pushing-frontiers-in-open-language-model/"
   },
   {
    "id": "HKS36GKV",
@@ -4861,7 +4861,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/b1efde53be364a73914f58805a001731-Abstract-Conference.html",
-   "post": ""
+   "post": "/posts/training-language-models-to-follow-instructions/"
   },
   {
    "id": "FJGLPPQN",
@@ -5346,7 +5346,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=vhFu1Acb0xb",
-   "post": ""
+   "post": "/posts/transformers-are-sample-efficient-world-models/"
   },
   {
    "id": "U2YYLVJW",
@@ -5486,7 +5486,7 @@
    ],
    "kind": "method",
    "url": "https://openai.com/index/language-unsupervised/",
-   "post": "/posts/paper-review-transformer/"
+   "post": "/posts/improving-language-understanding-by-generative-p/"
   },
   {
    "id": "RASQWKWV",
@@ -7245,7 +7245,7 @@
    ],
    "kind": "method",
    "url": "https://research.nvidia.com/labs/cosmos-lab/cosmos-simulation/",
-   "post": ""
+   "post": "/posts/interactive-world-simulation-with-cosmos-for-phy/"
   },
   {
    "id": "W4BCSG6P",
@@ -9702,7 +9702,7 @@
    ],
    "kind": "method",
    "url": "https://research.nvidia.com/publication/2025-01_cosmos-world-foundation-model-platform-physical-ai",
-   "post": ""
+   "post": "/posts/cosmos-world-foundation-model-platform-for-physi/"
   },
   {
    "id": "WK3GGB7H",
@@ -11054,7 +11054,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.mlr.press/v97/hafner19a.html",
-   "post": ""
+   "post": "/posts/latent-dynamics-for-planning-from-pixels/"
   },
   {
    "id": "SFRJM6KZ",
@@ -11084,7 +11084,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=0oabwyZbOu",
-   "post": ""
+   "post": "/posts/mastering-atari-with-discrete-world-models/"
   },
   {
    "id": "7EKRFDUK",
@@ -11099,7 +11099,7 @@
    ],
    "kind": "method",
    "url": "https://openreview.net/forum?id=S1lOTC4tDS",
-   "post": ""
+   "post": "/posts/dream-to-control-learning-behaviors-by-latent-im/"
   },
   {
    "id": "G286YVH2",
@@ -11145,7 +11145,7 @@
    ],
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/2de5d16682c3c35007e4e92982f1a2ba-Abstract.html",
-   "post": ""
+   "post": "/posts/recurrent-world-models-facilitate-policy-evoluti/"
   },
   {
    "id": "43KIZU8N",
