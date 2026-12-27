@@ -588,7 +588,7 @@ DPO 손실의 최소점: [0.179  0.2919 0.5291]
 
 ## 참고문헌
 
-- Richard S. Sutton, Andrew G. Barto, *Reinforcement Learning: An Introduction, 2nd ed.*, MIT Press 2018. <http://incompleteideas.net/book/the-book-2nd.html>
+- Richard S. Sutton, Andrew G. Barto, *Reinforcement Learning: An Introduction, 2nd ed.*, MIT Press 2018. <https://openlibrary.org/books/OL27372328M>
 - John Schulman, Philipp Moritz, Sergey Levine 외, *High-Dimensional Continuous Control Using Generalized Advantage Estimation*, arXiv 2015. <https://arxiv.org/abs/1506.02438>
 - John Schulman, Filip Wolski, Prafulla Dhariwal 외, *Proximal Policy Optimization Algorithms*, arXiv 2017. <https://arxiv.org/abs/1707.06347>
 - Rafael Rafailov, Archit Sharma, Eric Mitchell 외, *Direct Preference Optimization: Your Language Model is Secretly a Reward Model*, arXiv 2023. <https://arxiv.org/abs/2305.18290>
