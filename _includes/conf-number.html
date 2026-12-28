@@ -1,0 +1,5 @@
+{%- comment -%} 천 단위 쉼표를 넣는다. {%- endcomment -%}
+{%- assign n = include.value -%}
+{%- if n == nil -%}–{%- elsif n >= 1000 -%}
+{%- assign head = n | divided_by: 1000 -%}{%- assign tail = n | modulo: 1000 | prepend: "000" | slice: -3, 3 -%}{{ head }},{{ tail }}
+{%- else -%}{{ n }}{%- endif -%}

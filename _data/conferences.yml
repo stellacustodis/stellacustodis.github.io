@@ -1,0 +1,2654 @@
+# /conferences/ 페이지의 자료. 채택률은 적지 않는다(빌드할 때 계산한다).
+# 새 해를 더할 때는 years에 year, location, submitted, accepted, source를 적는다.
+checked: '2026-12-28'
+h5_basis: Google Scholar Metrics 2025년판(2020~2024년 논문)
+fields:
+  - id: ml
+    label: 머신러닝·AI
+  - id: nlp
+    label: 자연어·언어 모델
+  - id: vision
+    label: 비전·3D
+  - id: robotics
+    label: 로봇
+  - id: systems
+    label: 그래픽스·데이터·시스템
+sources:
+  openaccept:
+    label: OpenAccept
+    url: https://openaccept.org/
+    note: 연도별 제출·채택 수의 기본 자료. CC BY-SA 4.0에 따라 쓰며, 채택률 계산과 일부 해의 값, 주석은 이 블로그에서 고치거나 더했다.
+  license:
+    label: CC BY-SA 4.0
+    url: https://creativecommons.org/licenses/by-sa/4.0/deed.ko
+    note: OpenAccept 자료의 라이선스. 이 페이지의 연도별 통계표도 같은 조건으로 쓸 수 있다.
+  csconfstats:
+    label: CS Conf Stats
+    url: https://csconfstats.xoveexu.com/
+    note: 수치를 견주어 보는 데 썼다.
+  icore:
+    label: ICORE Conference Portal
+    url: https://portal.core.edu.au/conf-ranks/
+    note: 호주와 이탈리아 등의 연구자가 함께 매기는 학회 등급(2026년판). A*, A, B, C 순이다.
+  ccf:
+    label: 중국컴퓨터학회(CCF) 추천 목록
+    url: https://www.ccf.org.cn/Academic_Evaluation/By_category/
+    note: 중국컴퓨터학회가 정한 학회 등급(2026년 3월 발표한 제7판). A, B, C 순이다.
+  scholar:
+    label: Google Scholar Metrics
+    url: https://scholar.google.com/citations?view_op=top_venues&hl=ko
+    note: h5-index의 출처. 2020~2024년 논문을 기준으로 한 2025년판이다.
+notes:
+  - 채택률은 채택 수를 제출 수로 나눈 값입니다. 학회마다 심사 전에 떨어진 논문이나 철회한 논문을 제출에 넣기도 하고 빼기도 해서, 서로 다른 학회의 채택률을 소수점까지 견주는 것은 큰 의미가 없습니다. 한 학회의 흐름을 보는 데 쓰는 편이 낫습니다.
+  - 채택률이 낮다고 꼭 더 좋은 학회인 것도 아닙니다. 투고가 몰리는 분야인지, 어떤 연구자들이 모이는지에 따라 크게 달라집니다.
+  - h5-index는 최근 5년 동안 나온 논문 가운데 h번 넘게 인용된 논문이 h편 이상인 가장 큰 h입니다. 논문을 많이 싣는 학회일수록 커지기 쉬워, 규모가 다른 학회나 다른 분야끼리는 바로 견줄 수 없습니다. 순위표에 없는 학회는 '확인 못 함'으로 두었습니다.
+  - ICORE와 CCF 등급은 매기는 기관의 관점이 담긴 참고 자료입니다. 새로 생긴 학회는 이름이 높아도 목록에 없을 수 있습니다.
+  - 표에는 본 학회의 논문만 담았고 워크숍과 Findings는 뺐습니다. 근거를 찾지 못한 해는 짐작해서 채우지 않고 비워 두었습니다. 블로그 리뷰 수도 본 학회에 실린 논문만 셉니다.
+items:
+  - id: neurips
+    name: NeurIPS
+    full_name: Conference on Neural Information Processing Systems
+    field: ml
+    since: 1987
+    since_note: 첫 회는 1987년 미국 덴버에서 열렸다
+    cycle: 매년, 12월
+    topics: 딥러닝, 생성형 AI, 기계학습, 신경과학, 통계, 최적화, 컴퓨터 비전, 자연어 처리와 과학 분야 응용을 다룬다.
+    formats: 포스터(Poster)가 기본이다. 일부를 스포트라이트(Spotlight, 주목할 논문)와 구두 발표(Oral)로 뽑는다. 2026년에는 포스터 7,495편, 스포트라이트 292편, 구두 발표 112편이었다.
+    about: 기계학습 전반을 다루는 대형 학회다. 이름에 신경 정보 처리가 들어 있듯 신경과학과 공학이 만나는 자리로 출발했다. 지금은 딥러닝과 생성형 AI부터 사회과학까지 폭넓게 받는다.
+    reputation: ICML, ICLR과 함께 기계학습의 3대 학회로 꼽힌다. 2026년 12월에 확인한 Google Scholar 인공지능 분야 목록에서 h5 지수(최근 5년 논문의 인용 지표)가 가장 높다.
+    homepage: https://neurips.cc/
+    ccf: A
+    icore: A*
+    h5: 371
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/neurips/
+    stats_note: 2022년은 제출을 9,634편으로 세는 집계도 있다. 채택 수는 같다. 2026년은 학회 공식 발표 값이다. 시드니가 본 개최지이고 애틀랜타와 파리에서도 함께 열렸다.
+    about_sources:
+      - label: NeurIPS 2026 논문 모집
+        url: https://neurips.cc/Conferences/2026/CallForPapers
+      - label: NeurIPS 블로그, 2026 본 트랙 심사 회고
+        url: https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/
+      - label: 칼텍 Abu-Mostafa 교수(첫 회 프로그램 위원장) 회고
+        url: https://work.caltech.edu/neurips.html
+      - label: Google Scholar 인공지능 분야 h5 순위
+        url: https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_artificialintelligence
+      - label: ICORE2026
+        url: https://portal.core.edu.au/conf-ranks/?search=NeurIPS&by=all&source=ICORE2026
+      - label: OpenAccept 등급 표시
+        url: https://openaccept.org/c/ai/neurips/
+      - label: 위키백과
+        url: https://en.wikipedia.org/wiki/Conference_on_Neural_Information_Processing_Systems
+    tmi:
+      - text: 약칭은 원래 NIPS였다. 2018년 10월 이사회는 설문에서 뜻이 모이지 않았다며 이름을 그대로 두기로 했다가, 한 달 뒤 NeurIPS로 바꿨다. 새 약칭은 공동체에서 먼저 쓰이던 것이었다.
+        sources:
+          - label: Synced 보도
+            url: https://syncedreview.com/2018/11/19/name-flip-flop-nips-is-now-neurips/
+          - label: 칼텍 Abu-Mostafa 교수(첫 회 프로그램 위원장) 회고
+            url: https://work.caltech.edu/neurips.html
+      - text: 2018년 몬트리올 대회의 일반 입장권은 약 12분 만에 매진됐다. The Register는 11분 38초로 전했다.
+        sources:
+          - label: The Register
+            url: https://www.theregister.com/2018/10/29/nips_ai_conference
+          - label: Amazon
+            url: https://www.aboutamazon.com/news/amazon-ai/neurips-2018-the-state-of-ai
+      - text: 2021년에 일부 논문을 서로 다른 두 심사위원단에 맡기는 실험을 했다. 한쪽이 채택한 논문의 약 절반(50.6%)을 다른 쪽은 떨어뜨렸다. 2014년 같은 실험의 값도 49.5%였다.
+        sources:
+          - label: NeurIPS 블로그, 2021 일관성 실험
+            url: https://blog.neurips.cc/2021/12/08/the-neurips-2021-consistency-experiment/
+      - text: 첫 회는 콜로라도 볼더에서 열려다 막판에 덴버로 옮겼다. 이름에 '계산' 대신 '정보 처리'가 들어간 것은 후원을 맡은 IEEE 정보이론 그룹 때문이었다.
+        sources:
+          - label: 칼텍 Abu-Mostafa 교수(첫 회 프로그램 위원장) 회고
+            url: https://work.caltech.edu/neurips.html
+    years:
+      - year: 2026
+        location: 시드니, 호주
+        accepted: 7899
+        source:
+          label: NeurIPS 블로그, 2026 본 트랙 심사 회고
+          url: https://blog.neurips.cc/2026/12/04/reflections-on-the-neurips-2026-main-track-review-process/
+        submitted: 30709
+      - year: 2025
+        location: 샌디에이고, 미국 / 멕시코시티, 멕시코
+        accepted: 5290
+        source: openaccept
+        submitted: 21575
+      - year: 2024
+        location: 밴쿠버, 캐나다
+        accepted: 4043
+        source: openaccept
+        submitted: 15671
+      - year: 2023
+        location: 뉴올리언스, 미국
+        accepted: 3218
+        source: openaccept
+        submitted: 12343
+      - year: 2022
+        location: 뉴올리언스, 미국
+        accepted: 2672
+        source: openaccept
+        submitted: 10411
+      - year: 2021
+        location: 온라인
+        accepted: 2334
+        source: openaccept
+        submitted: 9122
+      - year: 2020
+        location: 온라인
+        accepted: 1898
+        source: openaccept
+        submitted: 9467
+      - year: 2019
+        location: 밴쿠버, 캐나다
+        accepted: 1428
+        source: openaccept
+        submitted: 6743
+      - year: 2018
+        location: 몬트리올, 캐나다
+        accepted: 1011
+        source: openaccept
+        submitted: 4856
+      - year: 2017
+        location: 롱비치, 미국
+        accepted: 678
+        source: openaccept
+        submitted: 3240
+      - year: 2016
+        location: 바르셀로나, 스페인
+        accepted: 568
+        source: openaccept
+        submitted: 2406
+      - year: 2015
+        location: 몬트리올, 캐나다
+        accepted: 403
+        source: openaccept
+        submitted: 1838
+      - year: 2014
+        location: 몬트리올, 캐나다
+        accepted: 414
+        source: openaccept
+        submitted: 1678
+      - year: 2013
+        location: 레이크 타호, 미국
+        accepted: 360
+        source: openaccept
+        submitted: 1420
+  - id: icml
+    name: ICML
+    full_name: International Conference on Machine Learning
+    field: ml
+    since: 1980
+    since_note: 1980년 7월 카네기멜런대에서 열린 첫 기계학습 워크숍이 시작이다
+    cycle: 매년, 7월
+    topics: 기계학습의 이론과 방법, 그리고 비전, 계산생물학, 음성 인식, 로봇 등 응용을 다룬다.
+    formats: 포스터(Poster)가 기본이고 일부를 스포트라이트(Spotlight, 주목할 논문)와 구두 발표(Oral)로 뽑는다. 2026년 구두 발표는 질의응답을 포함해 15분이었다. 2026년부터 저자는 현장 발표 없이 논문집에만 실을 수도 있다.
+    about: 기계학습만을 주제로 내건 국제 학회다. 1980년 작은 워크숍으로 시작했다. 2026년 서울 대회에는 개막일 기준 현장 등록자만 20,456명이었다.
+    reputation: NeurIPS, ICLR과 함께 기계학습의 3대 학회로 꼽히며 셋 가운데 가장 오래됐다. 2026년 12월에 확인한 Google Scholar 인공지능 분야 h5 지수는 3위다.
+    homepage: https://icml.cc/
+    ccf: A
+    icore: A*
+    h5: 272
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/icml/
+    stats_note: 2026년은 공식 자료끼리도 다르다. 학회 요약 자료는 제출 24,661편과 채택 6,552편으로, 학회 블로그는 제출 23,918편으로 적었다. 표는 블로그와 맞는 값을 썼다.
+    about_sources:
+      - label: ICML 2026 Fact Sheet
+        url: https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf
+      - label: 미할스키 연구실 사진 기록
+        url: https://www.mli.gmu.edu/michalski/confphotos.html
+      - label: ICML 2026 발표자 안내
+        url: https://icml.cc/Conferences/2026/PresenterInstructions
+      - label: ICML 2026 논문 모집
+        url: https://icml.cc/Conferences/2026/CallForPapers
+      - label: Google Scholar 인공지능 분야 h5 순위
+        url: https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_artificialintelligence
+      - label: ICORE2026
+        url: https://portal.core.edu.au/conf-ranks/?search=ICML&by=all&source=ICORE2026
+      - label: OpenAccept 등급 표시
+        url: https://openaccept.org/c/ai/icml/
+      - label: 위키백과
+        url: https://en.wikipedia.org/wiki/International_Conference_on_Machine_Learning
+    tmi:
+      - text: 2026년 서울 대회는 현장 등록이 개막 전에 마감됐다. ICML 일반 등록이 매진된 것은 처음이다.
+        sources:
+          - label: ICML 2026 Fact Sheet
+            url: https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf
+      - text: 2026년 심사에서 논문 PDF에 AI만 읽을 수 있는 지시문을 숨겼다. AI를 쓰지 않기로 하고도 쓴 심사자 398명이 걸렸고, 이들과 관련된 논문 497편이 심사 없이 반려됐다.
+        sources:
+          - label: ICML 블로그, 심사 LLM 규정 위반
+            url: https://blog.icml.cc/?p=1167
+      - text: 2027년부터 논문 한 편에 20달러의 제출료를 받는다. 걷은 돈은 모두 논문 심사 플랫폼 OpenReview에 간다.
+        sources:
+          - label: ICML 블로그, 제출료 도입
+            url: https://blog.icml.cc/2026/12/15/introducing-icml-submission-fees/
+    years:
+      - year: 2027
+        location: 리우데자네이루, 브라질
+        upcoming: true
+      - year: 2026
+        location: 서울, 대한민국
+        accepted: 6352
+        source: openaccept
+        submitted: 23918
+      - year: 2025
+        location: 밴쿠버, 캐나다
+        accepted: 3260
+        source: openaccept
+        submitted: 12107
+      - year: 2024
+        location: 빈, 오스트리아
+        accepted: 2609
+        source: openaccept
+        submitted: 9473
+      - year: 2023
+        location: 호놀룰루, 미국
+        accepted: 1827
+        source: openaccept
+        submitted: 6538
+      - year: 2022
+        location: 볼티모어, 미국
+        accepted: 1235
+        source: openaccept
+        submitted: 5630
+      - year: 2021
+        location: 온라인
+        accepted: 1184
+        source: openaccept
+        submitted: 5513
+      - year: 2020
+        location: 온라인
+        accepted: 1088
+        source: openaccept
+        submitted: 4990
+        note: 원래 빈에서 열 예정이었다.
+      - year: 2019
+        location: 롱비치, 미국
+        accepted: 774
+        source: openaccept
+        submitted: 3424
+      - year: 2018
+        location: 스톡홀름, 스웨덴
+        accepted: 621
+        source: openaccept
+        submitted: 2473
+      - year: 2017
+        location: 시드니, 호주
+        accepted: 434
+        source: openaccept
+        submitted: 1676
+      - year: 2016
+        location: 뉴욕, 미국
+        accepted: 322
+        source: openaccept
+        submitted: 1320
+      - year: 2015
+        location: 릴, 프랑스
+        accepted: 270
+        source: openaccept
+        submitted: 1037
+      - year: 2014
+        location: 베이징, 중국
+        accepted: 310
+        source: openaccept
+        submitted: 1238
+      - year: 2013
+        location: 애틀랜타, 미국
+  - id: iclr
+    name: ICLR
+    full_name: International Conference on Learning Representations
+    field: ml
+    since: 2013
+    since_note: 첫 회는 2013년 5월 미국 스코츠데일에서 AISTATS와 함께 열렸다
+    cycle: 매년, 4~5월
+    topics: 데이터에서 쓸모 있는 특징을 스스로 배우는 표현 학습을 중심으로 기계학습 전 분야를 다룬다.
+    formats: 포스터(Poster)가 기본이다. 구두 발표(Oral)로 뽑힌 논문은 무대에서 발표하고, 스포트라이트(Spotlight) 논문은 2026년 기준 포스터 판에 표시를 달아 준다.
+    about: 딥러닝의 바탕인 표현 학습을 내걸고 2013년에 시작한 학회다. 얀 르쿤과 요슈아 벤지오가 첫 회 의장을 맡았다. 처음부터 심사 과정을 공개하는 방식을 썼다.
+    reputation: NeurIPS, ICML과 함께 기계학습의 3대 학회로 꼽힌다. 셋 가운데 가장 늦게 생겼지만 2026년 12월에 확인한 Google Scholar 인공지능 분야 h5 지수는 2위다.
+    homepage: https://iclr.cc/
+    ccf: A
+    icore: A*
+    h5: 362
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/iclr/
+    stats_note: 무엇을 제출로 세느냐에 따라 채택률이 달라진다. 2027년은 심사를 한 번이라도 받은 논문만 세는 다른 집계에서 제출 40,205편, 채택률 27.1%다. 2018년과 2026년도 집계에 따라 채택률이 조금 다르다.
+    about_sources:
+      - label: ICLR 2013 공식 기록
+        url: https://iclr.cc/archive/2013/
+      - label: ICLR 2027 논문 모집
+        url: https://iclr.cc/Conferences/2027/CallForPapers
+      - label: ICLR 2026 저자 안내
+        url: https://iclr.cc/Conferences/2026/AuthorGuide
+      - label: ICLR 블로그, 2027 제출 정책
+        url: https://blog.iclr.cc/2026/09/02/submission-policies-for-iclr-2027/
+      - label: Google Scholar 인공지능 분야 h5 순위
+        url: https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_artificialintelligence
+      - label: ICORE2026
+        url: https://portal.core.edu.au/conf-ranks/?search=ICLR&by=all&source=ICORE2026
+      - label: OpenAccept 등급 표시
+        url: https://openaccept.org/c/ai/iclr/
+    tmi:
+      - text: 2023년 르완다 키갈리 대회는 아프리카에서 열린 첫 주요 AI 학회다. 2020년에 에티오피아 아디스아바바에서 먼저 열 계획이었지만 코로나19로 온라인으로 바꿨다.
+        sources:
+          - label: ICLR 2023 보도자료
+            url: https://ICLR.cc/media/Press/ICLR_2023_Press_Release.pdf
+          - label: ICLR 2020 온라인 전환 공지
+            url: https://iclr.cc/Conferences/2020/virtual
+      - text: 2025년 11월 심사 플랫폼의 결함으로 2026년 대회 논문 1만여 편의 저자와 심사자 이름이 새어 나갔다. 주최 측은 심사 내용을 사고 이전으로 되돌리고 논문마다 담당 의장을 새로 배정했다.
+        sources:
+          - label: ICLR 블로그, 보안 사고 대응
+            url: https://blog.iclr.cc/2025/12/03/iclr-2026-response-to-security-incident/
+      - text: 2027년 대회부터 한 사람이 이름을 올릴 수 있는 논문을 20편으로 묶었다. 주요 AI 학회에 논문을 낸 적이 없는 새 저자의 논문은 1편으로 제한했다.
+        sources:
+          - label: ICLR 블로그, 2027 제출 정책
+            url: https://blog.iclr.cc/2026/09/02/submission-policies-for-iclr-2027/
+    years:
+      - year: 2027
+        location: 샌프란시스코, 미국
+        accepted: 10876
+        source: openaccept
+        submitted: 42762
+        upcoming: true
+      - year: 2026
+        location: 리우데자네이루, 브라질
+        accepted: 5339
+        source: openaccept
+        submitted: 18949
+      - year: 2025
+        location: 싱가포르
+        accepted: 3710
+        source: openaccept
+        submitted: 11565
+      - year: 2024
+        location: 빈, 오스트리아
+        accepted: 2250
+        source: openaccept
+        submitted: 7304
+      - year: 2023
+        location: 키갈리, 르완다
+        accepted: 1574
+        source: openaccept
+        submitted: 4938
+      - year: 2022
+        location: 온라인
+        accepted: 1095
+        source: openaccept
+        submitted: 3391
+      - year: 2021
+        location: 온라인
+        accepted: 860
+        source: openaccept
+        submitted: 2997
+      - year: 2020
+        location: 온라인
+        accepted: 687
+        source: openaccept
+        submitted: 2594
+        note: 원래 아디스아바바에서 열 예정이었다.
+      - year: 2019
+        location: 뉴올리언스, 미국
+        accepted: 500
+        source: openaccept
+        submitted: 1591
+      - year: 2018
+        location: 밴쿠버, 캐나다
+        accepted: 314
+        source: openaccept
+        submitted: 981
+      - year: 2017
+        location: 툴롱, 프랑스
+        accepted: 198
+        source: openaccept
+        submitted: 507
+      - year: 2016
+        location: 산후안, 푸에르토리코(미국)
+        accepted: 80
+        source: openaccept
+        submitted: 265
+      - year: 2015
+        location: 샌디에이고, 미국
+        accepted: 31
+        source: openaccept
+        submitted: 143
+      - year: 2014
+        location: 밴프, 캐나다
+        accepted: 35
+        source: openaccept
+        submitted: 87
+      - year: 2013
+        location: 스코츠데일, 미국
+        accepted: 23
+        source: openaccept
+        submitted: 67
+  - id: aaai
+    name: AAAI
+    full_name: AAAI Conference on Artificial Intelligence
+    field: ml
+    since: 1980
+    since_note: 첫 회는 1980년 8월 미국 스탠퍼드에서 열렸다
+    cycle: 매년, 1~2월
+    topics: 기계학습, 자연어 처리, 비전, 추론, 계획, 로봇 등 인공지능 전 분야를 다룬다.
+    formats: 구두 발표(Oral)와 포스터(Poster)가 있다. 구두 발표는 무대에서, 포스터는 게시판 앞에서 설명하는 방식이다.
+    about: 국제 인공지능 학술 단체 AAAI가 여는 종합 학회다. 특정 기술이 아니라 인공지능 전체를 다룬다. 본 학회와 함께 응용 학회와 교육 학회도 같은 기간에 연다.
+    reputation: 인공지능 전반을 다루는 대표 학회다. 2026년 12월에 확인한 Google Scholar 인공지능 분야 h5 지수는 NeurIPS, ICLR, ICML 다음인 4위다.
+    homepage: https://aaai.org/conference/aaai/
+    ccf: A
+    icore: A*
+    h5: 232
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/aaai/
+    stats_note: 2027년 제출 수는 이 집계에서 42,024편이지만, 학회는 공개 서한에서 5만 편이 넘는다고 밝혔다. 세는 기준이 다른 것으로 보이나 설명은 찾지 못했다. 2015~2018년도 다른 집계와 몇 편씩 다르다.
+    about_sources:
+      - label: 위키백과 AAAI 개최지 목록
+        url: https://en.wikipedia.org/wiki/AAAI_Conference_on_Artificial_Intelligence
+      - label: 스탠퍼드 도서관, 1980년 첫 회 프로그램
+        url: https://purl.stanford.edu/pc756qc9834
+      - label: 임피리얼 칼리지의 AAAI 2026 소개
+        url: https://www.imperial.ac.uk/news/articles/engineering/computing/2026/papers-from-the-department-of-computing-accepted-at-aaai-2026/
+      - label: Google Scholar 인공지능 분야 h5 순위
+        url: https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_artificialintelligence
+      - label: ICORE2026
+        url: https://portal.core.edu.au/conf-ranks/?search=AAAI&by=all&source=ICORE2026
+      - label: OpenAccept 등급 표시
+        url: https://openaccept.org/c/ai/aaai/
+    tmi:
+      - text: AAAI의 첫 A는 원래 '미국(American)'이었다. 2007년 3월 1일 회원 투표를 거쳐 '인공지능 진흥 협회'라는 뜻으로 바꾸면서 약칭은 그대로 살렸다.
+        sources:
+          - label: AI Magazine 28권 1호, AAAI 회장 사설
+            url: https://www.cs.ubc.ca/~mack/Publications/AIM07.pdf
+      - text: 2026년 싱가포르 대회는 북미 밖에서 열린 첫 AAAI다. 40번째 대회 만의 일이다.
+        sources:
+          - label: AIhub
+            url: https://aihub.org/?p=19232
+          - label: 위키백과 AAAI 개최지 목록
+            url: https://en.wikipedia.org/wiki/AAAI_Conference_on_Artificial_Intelligence
+      - text: 2026년 대회는 본심사에 오른 논문 22,977편 모두에 AI가 쓴 심사평을 한 편씩 붙였다. AI 심사평임을 밝혔고, 전부 만드는 데 하루가 걸리지 않았다.
+        sources:
+          - label: AAAI-26 AI 심사 시범 운영 논문
+            url: https://arxiv.org/abs/2604.13940
+    years:
+      - year: 2027
+        location: 몬트리올, 캐나다
+        accepted: 5545
+        source: openaccept
+        submitted: 42024
+        upcoming: true
+      - year: 2026
+        location: 싱가포르
+        accepted: 4167
+        source: openaccept
+        submitted: 23680
+      - year: 2025
+        location: 필라델피아, 미국
+        accepted: 3032
+        source: openaccept
+        submitted: 12957
+      - year: 2024
+        location: 밴쿠버, 캐나다
+        accepted: 2342
+        source: openaccept
+        submitted: 9862
+      - year: 2023
+        location: 워싱턴 D.C., 미국
+        accepted: 1721
+        source: openaccept
+        submitted: 8777
+      - year: 2022
+        location: 온라인
+        accepted: 1349
+        source: openaccept
+        submitted: 9020
+      - year: 2021
+        location: 온라인
+        accepted: 1692
+        source: openaccept
+        submitted: 7911
+      - year: 2020
+        location: 뉴욕, 미국
+        accepted: 1591
+        source: openaccept
+        submitted: 7737
+      - year: 2019
+        location: 호놀룰루, 미국
+        accepted: 1150
+        source: openaccept
+        submitted: 7095
+      - year: 2018
+        location: 뉴올리언스, 미국
+        accepted: 933
+        source: openaccept
+        submitted: 3800
+      - year: 2017
+        location: 샌프란시스코, 미국
+        accepted: 638
+        source: openaccept
+        submitted: 2590
+      - year: 2016
+        location: 피닉스, 미국
+        accepted: 549
+        source: openaccept
+        submitted: 2132
+      - year: 2015
+        location: 오스틴, 미국
+        accepted: 531
+        source: openaccept
+        submitted: 1991
+      - year: 2014
+        location: 퀘벡시티, 캐나다
+        accepted: 398
+        source: openaccept
+        submitted: 1406
+      - year: 2013
+        location: 벨뷰, 미국
+  - id: ijcai
+    name: IJCAI
+    full_name: International Joint Conference on Artificial Intelligence
+    field: ml
+    since: 1969
+    since_note: 첫 회는 1969년 미국 워싱턴 D.C.에서 열렸다
+    cycle: 매년, 주로 7~8월
+    topics: 기계학습, 추론, 계획, 다중 에이전트, 자연어 처리, 비전 등 인공지능 전 분야를 다룬다.
+    formats: 채택 논문은 모두 구두 발표(Oral)와 포스터(Poster)를 함께 한다. 2025년 몬트리올의 일반 발표는 최대 12분이었다.
+    about: 1969년에 시작한 인공지능 종합 학회다. 개최국의 인공지능 학회와 함께 여는 것이 특징이라 이름에 '합동(Joint)'이 들어간다. 2026년에는 유럽 인공지능 학회 ECAI와 함께 독일 브레멘에서 열렸다.
+    reputation: 이 글에서 다루는 기계학습·AI 종합 학회 가운데 가장 오래됐고 ICORE 최고 등급이다. 중국컴퓨터학회(CCF) 등급은 2022년판 A에서 2026년판 B로 내려갔다.
+    homepage: https://www.ijcai.org/
+    ccf: B
+    icore: A*
+    h5: 136
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/ijcai/
+    stats_note: 본 트랙 기준이다. 2025년은 제출 5,348편, 채택 1,015편으로 세는 집계도 있다. 2015년까지는 홀수 해에만 열렸다.
+    about_sources:
+      - label: IJCAI 소개
+        url: https://www.ijcai.org/about
+      - label: IJCAI 역대 대회 목록
+        url: https://www.ijcai.org/past_conferences
+      - label: IJCAI 2025 발표 안내
+        url: https://2025.ijcai.org/?p=1701
+      - label: IJCAI 발표 의무 규정
+        url: https://ijcai.org/?p=382
+      - label: CCF 추천 목록(이전 판)
+        url: https://www.ccf.org.cn/Academic_Evaluation/AI/
+      - label: ICORE2026
+        url: https://portal.core.edu.au/conf-ranks/?search=IJCAI&by=all&source=ICORE2026
+      - label: OpenAccept 등급 표시
+        url: https://openaccept.org/c/ai/ijcai/
+    tmi:
+      - text: 오랫동안 홀수 해에만 열렸다. 2015년 부에노스아이레스 다음 해인 2016년에도 뉴욕에서 열리면서 해마다 여는 학회가 됐다.
+        sources:
+          - label: IJCAI 소개
+            url: https://www.ijcai.org/about
+          - label: IJCAI 역대 대회 목록
+            url: https://www.ijcai.org/past_conferences
+      - text: 젊은 연구자에게 주는 '컴퓨터와 사고 상'은 책 인세로 만들어졌다. 에드워드 파이겐바움과 줄리언 펠드먼이 엮은 같은 제목의 책 'Computers and Thought'다.
+        sources:
+          - label: IJCAI 수상 안내
+            url: https://www.ijcai.org/awards
+      - text: 2025년에는 한 대회를 두 나라에서 열었다. 캐나다 비자를 받기 어려운 저자를 위해 몬트리올 대회 일주일 뒤 중국 광저우에서 위성 행사를 이어 갔다.
+        sources:
+          - label: IJCAI 2025 공식 사이트
+            url: https://2025.ijcai.org/
+          - label: IJCAI 역대 대회 목록
+            url: https://www.ijcai.org/past_conferences
+    years:
+      - year: 2026
+        location: 브레멘, 독일
+        accepted: 713
+        source: openaccept
+        submitted: 5233
+        note: ECAI와 공동 개최
+      - year: 2025
+        location: 몬트리올, 캐나다 / 광저우, 중국
+        accepted: 1042
+        source: openaccept
+        submitted: 5404
+        note: 광저우는 위성 행사다.
+      - year: 2024
+        location: 제주, 대한민국
+        accepted: 791
+        source: openaccept
+        submitted: 5651
+      - year: 2023
+        location: 마카오, 중국
+        accepted: 643
+        source: openaccept
+        submitted: 4566
+      - year: 2022
+        location: 빈, 오스트리아
+        accepted: 679
+        source: openaccept
+        submitted: 4537
+        note: ECAI와 공동 개최
+      - year: 2021
+        location: 온라인
+        accepted: 587
+        source: openaccept
+        submitted: 4204
+        note: 원래 개최지는 몬트리올이다.
+      - year: 2020
+        location: 온라인
+        accepted: 592
+        source: openaccept
+        submitted: 4717
+        note: PRICAI와 공동 개최. 원래 개최지는 요코하마다. 공식 목록의 연도를 따랐다.
+      - year: 2019
+        location: 마카오, 중국
+        accepted: 850
+        source: openaccept
+        submitted: 4752
+      - year: 2018
+        location: 스톡홀름, 스웨덴
+        accepted: 710
+        source: openaccept
+        submitted: 3470
+        note: ECAI와 공동 개최
+      - year: 2017
+        location: 멜버른, 호주
+        accepted: 660
+        source: openaccept
+        submitted: 2540
+      - year: 2016
+        location: 뉴욕, 미국
+        accepted: 551
+        source: openaccept
+        submitted: 2294
+      - year: 2015
+        location: 부에노스아이레스, 아르헨티나
+        accepted: 572
+        source: openaccept
+        submitted: 1996
+      - year: 2013
+        location: 베이징, 중국
+        accepted: 413
+        source: openaccept
+        submitted: 1473
+  - id: aistats
+    name: AISTATS
+    full_name: International Conference on Artificial Intelligence and Statistics
+    field: ml
+    since: 1985
+    since_note: 1985년 4월 미국 프린스턴에서 워크숍으로 시작했다
+    cycle: 매년, 주로 4~5월
+    topics: 기계학습 방법과 이론, 베이즈 추론 같은 확률 방법, 딥러닝, 강화학습, 신뢰할 수 있는 AI를 통계학과 함께 다룬다.
+    formats: 채택 논문은 모두 포스터(Poster)로 발표하고, 일부는 구두 발표(Oral)도 한다.
+    about: 인공지능과 통계학이 만나는 자리로 출발한 학회다. 지금은 기계학습 이론과 확률·통계 방법을 다루는 논문이 모인다. 비영리 단체인 인공지능·통계 학회가 연다.
+    reputation: 통계와 이론 쪽 기계학습에서 자리를 잡은 학회다. ICORE 등급은 A이고, 2026년 12월에 확인한 Google Scholar 인공지능 분야 h5 지수는 20위다.
+    homepage: https://aistats.org/
+    ccf: C
+    icore: A
+    h5: 101
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/aistats/
+    stats_note: 2013년과 2020년 제출·채택 수는 확인하지 못했다.
+    about_sources:
+      - label: AISTATS 1985 기록
+        url: https://aistats.org/aistats1985/
+      - label: AISTATS 2027
+        url: https://aistats.org/aistats2027/
+      - label: AISTATS 2026 논문 모집
+        url: https://virtual.aistats.org/Conferences/2026/CallForPapers
+      - label: AISTATS 역대 대회 목록
+        url: https://aistats.org/other.html
+      - label: Google Scholar 인공지능 분야 h5 순위
+        url: https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_artificialintelligence
+      - label: ICORE2026
+        url: https://portal.core.edu.au/conf-ranks/?search=AISTATS&by=all&source=ICORE2026
+      - label: OpenAccept 등급 표시
+        url: https://openaccept.org/c/ai/aistats/
+    tmi:
+      - text: 1985년 첫 워크숍에서 발표된 논문은 15편뿐이었다. 두 번째 모임은 4년 뒤인 1989년에야 열렸다.
+        sources:
+          - label: AISTATS 1995 서문
+            url: https://aistats.org/aistats1995/preface.html
+          - label: AISTATS 역대 대회 목록
+            url: https://aistats.org/other.html
+      - text: 한동안 새해 벽두에 따뜻한 곳에서 모였다. 2003년 대회는 1월 1일에 플로리다 키웨스트에서 시작했고, 2005년에는 1월 6일부터 바베이도스에서 열렸다.
+        sources:
+          - label: AISTATS 역대 대회 목록
+            url: https://aistats.org/other.html
+      - text: 플로리다 포트로더데일은 단골 개최지다. 1989년부터 1999년까지 여섯 번을 내리 이곳에서 열었고 2011년과 2017년에도 돌아왔다.
+        sources:
+          - label: AISTATS 역대 대회 목록
+            url: https://aistats.org/other.html
+    years:
+      - year: 2027
+        location: 몬트리올, 캐나다
+        upcoming: true
+      - year: 2026
+        location: 탕헤르, 모로코
+        accepted: 590
+        source: openaccept
+        submitted: 2102
+      - year: 2025
+        location: 마이카오(푸껫), 태국
+        accepted: 583
+        source: openaccept
+        submitted: 1861
+      - year: 2024
+        location: 발렌시아, 스페인
+        accepted: 546
+        source: openaccept
+        submitted: 1980
+      - year: 2023
+        location: 발렌시아, 스페인
+        accepted: 496
+        source: openaccept
+        submitted: 1689
+      - year: 2022
+        location: 온라인
+        accepted: 493
+        source: openaccept
+        submitted: 1685
+      - year: 2021
+        location: 온라인
+        accepted: 455
+        source: openaccept
+        submitted: 1527
+      - year: 2020
+        location: 온라인
+      - year: 2019
+        location: 나하(오키나와), 일본
+        accepted: 360
+        source: openaccept
+        submitted: 1111
+      - year: 2018
+        location: 란사로테, 스페인
+        accepted: 214
+        source: openaccept
+        submitted: 645
+      - year: 2017
+        location: 포트로더데일, 미국
+        accepted: 168
+        source: openaccept
+        submitted: 530
+      - year: 2016
+        location: 카디스, 스페인
+        accepted: 165
+        source: openaccept
+        submitted: 537
+      - year: 2015
+        location: 샌디에이고, 미국
+        accepted: 127
+        source: openaccept
+        submitted: 442
+      - year: 2014
+        location: 레이캬비크, 아이슬란드
+        accepted: 120
+        source: openaccept
+        submitted: 335
+      - year: 2013
+        location: 스코츠데일, 미국
+  - id: uai
+    name: UAI
+    full_name: Conference on Uncertainty in Artificial Intelligence
+    field: ml
+    since: 1985
+    since_note: 첫 회는 1985년 미국 로스앤젤레스에서 열렸고 그 뒤로 해마다 열렸다
+    cycle: 매년, 주로 7~8월
+    topics: 불확실한 상황에서 지식을 표현하고 학습하고 추론하는 방법을 다룬다.
+    formats: 채택 논문은 모두 포스터(Poster)와 짧은 소개 발표인 스포트라이트(Spotlight)를 하고, 뽑힌 일부는 더 긴 발표를 한다(2026년 기준).
+    about: 확률로 불확실성을 다루는 연구가 모이는 학회다. 변수들의 확률 관계를 그래프로 나타내는 그래프 모형의 발전을 이끌었다. 비영리 단체 AUAI가 연다.
+    reputation: 규모는 대형 학회보다 작지만 확률 추론과 그래프 모형 분야를 대표한다. ICORE 등급은 A, CCF 등급은 B다.
+    homepage: https://www.auai.org/
+    ccf: B
+    icore: A
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/uai/
+    about_sources:
+      - label: AUAI 공식 사이트(역대 개최지 포함)
+        url: https://www.auai.org/
+      - label: UAI 2026 논문 모집
+        url: https://www.auai.org/uai2026/call_for_papers
+      - label: ICORE2026
+        url: https://portal.core.edu.au/conf-ranks/?search=UAI&by=all&source=ICORE2026
+      - label: OpenAccept 등급 표시
+        url: https://openaccept.org/c/ai/uai/
+    tmi:
+      - text: 인공지능 학회 IJCAI와 같은 해, 같은 도시에서 자주 열렸다. 1985년 로스앤젤레스, 1995년 몬트리올, 1999년 스톡홀름, 2001년 시애틀, 2003년 아카풀코, 2005년 에든버러, 2011년 바르셀로나까지 일곱 번이다.
+        sources:
+          - label: AUAI 공식 사이트(역대 개최지 포함)
+            url: https://www.auai.org/
+          - label: IJCAI 역대 대회 목록
+            url: https://www.ijcai.org/past_conferences
+      - text: 2010년과 2012년에는 캘리포니아 앞바다의 섬 카탈리나에서 열렸다.
+        sources:
+          - label: AUAI 공식 사이트(역대 개최지 포함)
+            url: https://www.auai.org/
+      - text: 논문집을 내는 곳이 여러 번 바뀌었다. 상업 출판사를 거쳐 2004년부터는 학회가 직접 세운 AUAI Press에서 냈고, 2020년부터는 온라인 논문집 PMLR에 싣는다.
+        sources:
+          - label: AUAI 공식 사이트(역대 개최지 포함)
+            url: https://www.auai.org/
+    years:
+      - year: 2027
+        location: 토론토, 캐나다
+        upcoming: true
+      - year: 2026
+        location: 암스테르담, 네덜란드
+        accepted: 332
+        source: openaccept
+        submitted: 1087
+      - year: 2025
+        location: 리우데자네이루, 브라질
+        accepted: 230
+        source: openaccept
+        submitted: 750
+      - year: 2024
+        location: 바르셀로나, 스페인
+        accepted: 200
+        source: openaccept
+        submitted: 715
+      - year: 2023
+        location: 피츠버그, 미국
+        accepted: 243
+        source: openaccept
+        submitted: 778
+      - year: 2022
+        location: 에인트호번, 네덜란드
+        accepted: 230
+        source: openaccept
+        submitted: 712
+      - year: 2021
+        location: 온라인
+        accepted: 205
+        source: openaccept
+        submitted: 694
+      - year: 2020
+        location: 온라인
+        accepted: 142
+        source: openaccept
+        submitted: 515
+      - year: 2019
+        location: 텔아비브, 이스라엘
+        accepted: 118
+        source: openaccept
+        submitted: 450
+      - year: 2018
+        location: 몬터레이, 미국
+        accepted: 104
+        source: openaccept
+        submitted: 337
+      - year: 2017
+        location: 시드니, 호주
+        accepted: 87
+        source: openaccept
+        submitted: 282
+      - year: 2016
+        location: 뉴욕, 미국
+        accepted: 85
+        source: openaccept
+        submitted: 275
+      - year: 2015
+        location: 암스테르담, 네덜란드
+        accepted: 99
+        source: openaccept
+        submitted: 291
+      - year: 2014
+        location: 퀘벡시티, 캐나다
+        accepted: 94
+        source: openaccept
+        submitted: 292
+      - year: 2013
+        location: 벨뷰, 미국
+        accepted: 73
+        source: openaccept
+        submitted: 233
+  - id: acl
+    name: ACL
+    full_name: Annual Meeting of the Association for Computational Linguistics
+    field: nlp
+    since: 1963
+    since_note: 1962년에 생긴 기계번역·전산언어학회(AMTCL)가 1963년 8월 미국 덴버에서 첫 연례 회의를 열었다
+    cycle: 매년, 주로 여름
+    topics: 기계번역, 질의응답, 대규모 언어 모델 등 사람의 언어를 컴퓨터로 다루는 자연어 처리와 전산언어학 전반을 다룬다.
+    formats: 본 학회(main) 논문은 구두 발표(Oral)나 포스터(Poster)로 발표한다. 본 학회에 들지 못했지만 출판할 만하다고 본 논문은 Findings라는 별도 논문집에 실리며, 최근에는 Findings 논문도 포스터로 발표한다.
+    about: 전산언어학회(ACL)가 여는 자연어 처리 분야의 대표 학회다. 논문은 먼저 공용 심사 창구인 ARR(ACL Rolling Review)에서 심사를 받고, 저자가 그 심사 결과를 들고 원하는 학회에 제출하면 학회가 채택을 정한다. ARR에서 받은 심사는 논문을 고쳐 다음 회차에 다시 낼 때도 이어진다.
+    reputation: 학회 쪽은 이 연례 회의와 학술지 Computational Linguistics를 분야의 대표 발표 무대로 소개한다. CCF A, ICORE A* 등급으로 두 목록 모두에서 가장 높은 등급이다.
+    homepage: https://www.aclweb.org/
+    ccf: A
+    icore: A*
+    h5: 236
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/acl/
+    stats_note: 본 학회(main) 논문만 세고 Findings는 뺐다. 최근의 제출 수는 공용 심사 창구 ARR에 낸 논문 수라 이전 해와 기준이 다르다.
+    about_sources:
+      - label: ACL 소개
+        url: https://www.aclweb.org/portal/what-is-cl
+      - label: ACL Rolling Review
+        url: https://aclrollingreview.org/
+      - label: ACL 2026 논문집 서문
+        url: https://aclanthology.org/2026.acl-long.0.pdf
+      - label: ACL 2025 프로그램 의장 보고
+        url: https://www.aclweb.org/adminwiki/index.php/2025Q3_Reports:_Program_Chairs
+      - label: OpenAccept ACL (등급)
+        url: https://openaccept.org/c/ai/acl/
+    tmi:
+      - text: 처음 이름은 ACL이 아니었다. 1962년에 기계번역·전산언어학회(AMTCL)로 출발했고, 1968년에 기계번역을 떼어 내고 지금의 이름이 됐다.
+        sources:
+          - label: ACL 소개
+            url: https://www.aclweb.org/portal/what-is-cl
+          - label: Nerbonne, Forty Years of ACL Meetings
+            url: https://aclanthology.org/www.mt-archive.info/Nerbonne-2002.pdf
+      - text: 2026년에는 채택이 끝난 논문의 최종본을 점검하다가 존재하지 않는 문헌을 인용한 논문을 100편 넘게 찾아냈다. 의장단은 이 논문들의 채택을 취소했다.
+        sources:
+          - label: ACL 2026 의장단 성명
+            url: https://2026.aclweb.org/acl_statement/
+      - text: 2026년에는 구두 발표를 504편으로 늘리려고 발표 시간을 8분, 질문 시간을 2분으로 줄였다.
+        sources:
+          - label: ACL 2026 논문집 서문
+            url: https://aclanthology.org/2026.acl-long.0.pdf
+      - text: 2025년 학회는 심사자만 1만 1천 명이 넘었다. 논문이 가장 많이 몰린 ARR 2025년 2월 회차의 심사자가 11,720명이었다.
+        sources:
+          - label: ACL 2025 프로그램 의장 보고
+            url: https://www.aclweb.org/adminwiki/index.php/2025Q3_Reports:_Program_Chairs
+    years:
+      - year: 2026
+        location: 샌디에이고, 미국
+        accepted: 2297
+        source: openaccept
+        submitted: 12148
+      - year: 2025
+        location: 빈, 오스트리아
+        accepted: 1699
+        source: openaccept
+        submitted: 8360
+      - year: 2024
+        location: 방콕, 태국
+        accepted: 943
+        source: openaccept
+        submitted: 4407
+      - year: 2023
+        location: 토론토, 캐나다
+        accepted: 1074
+        source: openaccept
+        submitted: 4864
+      - year: 2022
+        location: 더블린, 아일랜드
+        accepted: 701
+        source: openaccept
+        submitted: 3378
+      - year: 2021
+        location: 온라인
+        accepted: 710
+        source: openaccept
+        submitted: 3350
+      - year: 2020
+        location: 온라인
+        accepted: 571
+        source: openaccept
+        submitted: 2248
+      - year: 2019
+        location: 피렌체, 이탈리아
+        accepted: 447
+        source: openaccept
+        submitted: 1740
+      - year: 2018
+        location: 멜버른, 호주
+        accepted: 256
+        source: openaccept
+        submitted: 1045
+      - year: 2017
+        location: 밴쿠버, 캐나다
+        accepted: 195
+        source: openaccept
+        submitted: 751
+      - year: 2016
+        location: 베를린, 독일
+        accepted: 231
+        source: openaccept
+        submitted: 825
+      - year: 2015
+        location: 베이징, 중국
+        accepted: 173
+        source: openaccept
+        submitted: 692
+      - year: 2014
+        location: 볼티모어, 미국
+        accepted: 146
+        source: openaccept
+        submitted: 572
+      - year: 2013
+        location: 소피아, 불가리아
+        accepted: 174
+        source: openaccept
+        submitted: 664
+  - id: emnlp
+    name: EMNLP
+    full_name: Conference on Empirical Methods in Natural Language Processing
+    field: nlp
+    since: 1996
+    since_note: 1993년에 시작한 대규모 말뭉치 워크숍(WVLC)이 1996년에 EMNLP로 이어졌다
+    cycle: 매년, 주로 10~12월
+    topics: 데이터와 실험에 바탕을 둔 자연어 처리 연구를 폭넓게 다룬다.
+    formats: 본 학회(main) 논문은 구두 발표(Oral)나 포스터(Poster)로 발표하며, 논문집에서는 둘을 구분하지 않는다. 본 학회에 들지 못했지만 출판할 만한 논문은 Findings라는 별도 논문집에 싣는다.
+    about: ACL 안의 언어 데이터 연구 모임인 SIGDAT이 여는 자연어 처리 학회다. 이름의 Empirical Methods는 데이터와 실험으로 확인하는 방법을 뜻한다. ACL과 마찬가지로 논문은 공용 심사 창구인 ARR(ACL Rolling Review)에서 먼저 심사를 받고, 저자가 그 결과를 들고 EMNLP에 제출하면 학회가 채택을 정한다.
+    reputation: ICORE에서는 ACL과 같은 A* 등급이고, CCF에서는 B 등급이다.
+    homepage: https://2026.emnlp.org/
+    ccf: B
+    icore: A*
+    h5: 218
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/emnlp/
+    stats_note: 본 학회(main) 논문만 세고 Findings는 뺐다. 최근의 제출 수는 공용 심사 창구 ARR에 낸 논문 수라 이전 해와 기준이 다르다.
+    about_sources:
+      - label: EMNLP 2026
+        url: https://2026.emnlp.org/
+      - label: EMNLP 2015의 역대 학회 소개
+        url: https://www.cs.cmu.edu/~ark/EMNLP-2015/past-emnlp.html
+      - label: EMNLP 2025 논문 모집
+        url: https://2025.emnlp.org/calls/main_conference_papers/
+      - label: ACL Rolling Review
+        url: https://aclrollingreview.org/
+      - label: 'Findings of ACL: EMNLP 2020 서문'
+        url: https://aclanthology.org/2020.findings-emnlp.0.pdf
+      - label: OpenAccept EMNLP (등급)
+        url: https://openaccept.org/c/ai/emnlp/
+    tmi:
+      - text: Findings는 EMNLP 2020에서 처음 나왔다. 첫해에 520편이 Findings로 뽑혔고, 저자가 거둬들인 것을 빼고 447편이 실렸다.
+        sources:
+          - label: 'Findings of ACL: EMNLP 2020 서문'
+            url: https://aclanthology.org/2020.findings-emnlp.0.pdf
+      - text: EMNLP의 뿌리는 1993년에 시작한 '아주 큰 말뭉치 워크숍(Workshop on Very Large Corpora)'이다. 1996년에 EMNLP로 바뀐 뒤 해마다 열렸다.
+        sources:
+          - label: EMNLP 2015의 역대 학회 소개
+            url: https://www.cs.cmu.edu/~ark/EMNLP-2015/past-emnlp.html
+      - text: 2026년에는 AI가 쓴 심사평을 저자에게 보여 주고 의견을 받는 실험을 했다. 7,921편이 참여를 신청했고, 이 심사평은 채택을 정하는 사람들에게 보이지 않게 했다.
+        sources:
+          - label: EMNLP 2026 AI 심사 실험
+            url: https://2026.emnlp.org/ai-reviewing-experiment/
+          - label: EMNLP 2026 AI 심사 실험 후속 공지
+            url: https://2026.emnlp.org/ai-reviewing-experiment-update/
+      - text: 2020년 학회는 도미니카공화국의 휴양지 푼타카나에서 열겠다고 알렸지만 결국 온라인으로 열렸다. 이듬해에는 같은 회의장과 온라인에서 함께 열렸다.
+        sources:
+          - label: EMNLP 2020 논문 모집
+            url: https://www.aclweb.org/portal/node/4357
+          - label: EMNLP 2020 논문집
+            url: https://aclanthology.org/volumes/2020.emnlp-main/
+          - label: EMNLP 2021
+            url: https://2021.emnlp.org/
+    years:
+      - year: 2026
+        location: 부다페스트, 헝가리
+        accepted: 2705
+        source: openaccept
+        submitted: 17661
+      - year: 2025
+        location: 쑤저우, 중국
+        accepted: 1811
+        source: openaccept
+        submitted: 8174
+      - year: 2024
+        location: 마이애미, 미국
+        accepted: 1271
+        source: openaccept
+        submitted: 6105
+      - year: 2023
+        location: 싱가포르
+        accepted: 1047
+        source: openaccept
+        submitted: 4909
+      - year: 2022
+        location: 아부다비, 아랍에미리트
+        accepted: 829
+        source: openaccept
+        submitted: 4190
+      - year: 2021
+        location: 푼타카나, 도미니카공화국
+        accepted: 840
+        source: openaccept
+        submitted: 3600
+        note: 온라인과 함께 열렸다.
+      - year: 2020
+        location: 온라인
+        accepted: 752
+        source: openaccept
+        submitted: 3359
+      - year: 2019
+        location: 홍콩, 중국
+        accepted: 683
+        source: openaccept
+        submitted: 2876
+      - year: 2018
+        location: 브뤼셀, 벨기에
+        accepted: 549
+        source: openaccept
+        submitted: 2231
+      - year: 2017
+        location: 코펜하겐, 덴마크
+        accepted: 323
+        source: openaccept
+        submitted: 1418
+      - year: 2016
+        location: 오스틴, 미국
+        accepted: 264
+        source: openaccept
+        submitted: 1087
+      - year: 2015
+        location: 리스본, 포르투갈
+        accepted: 312
+        source: openaccept
+        submitted: 1300
+      - year: 2014
+        location: 도하, 카타르
+        accepted: 225
+        source: openaccept
+        submitted: 790
+      - year: 2013
+        location: 시애틀, 미국
+        accepted: 205
+        source: openaccept
+        submitted: 772
+  - id: naacl
+    name: NAACL
+    full_name: Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics
+    field: nlp
+    since: 2000
+    since_note: ACL Anthology에 실린 첫 NAACL 논문집이 2000년 것이다
+    cycle: 매년 열리지는 않음, 주로 4~7월
+    topics: ACL과 마찬가지로 자연어 처리와 전산언어학 전반을 다룬다.
+    formats: 본 학회(main) 논문은 구두 발표(Oral)나 포스터(Poster)로 발표하며, 논문집에서는 둘을 구분하지 않는다. 본 학회에 들지 못했지만 출판할 만한 논문은 Findings라는 별도 논문집에 싣는다.
+    about: ACL의 아메리카 지부가 여는 자연어 처리 학회다. 북미뿐 아니라 중미와 남미 회원까지 아우른다. 최근 학회의 논문은 공용 심사 창구인 ARR(ACL Rolling Review)에서 먼저 심사를 받고, 저자가 그 결과를 들고 NAACL에 제출하면 학회가 채택을 정한다.
+    reputation: ICORE A, CCF B 등급이다. ELMo와 BERT처럼 널리 알려진 언어 모델 논문이 이 학회에서 최우수 논문으로 뽑혔다.
+    homepage: https://naacl.org/
+    ccf: B
+    icore: A
+    h5: 126
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/naacl/
+    stats_note: 본 학회(main) 논문만 세고 Findings는 뺐다. 열리지 않은 해는 표에 없다. 2025년 제출 수는 3,099편으로 세는 집계도 있다.
+    about_sources:
+      - label: NAACL
+        url: https://naacl.org/
+      - label: 역대 NAACL 목록
+        url: https://naacl.org/conferences/index.html
+      - label: NAACL 2025 논문 모집
+        url: https://2025.naacl.org/calls/papers/
+      - label: ACL Rolling Review
+        url: https://aclrollingreview.org/
+      - label: 첫 NAACL 논문집
+        url: https://aclanthology.org/volumes/A00-2/
+      - label: OpenAccept NAACL (등급)
+        url: https://openaccept.org/c/ai/naacl/
+    tmi:
+      - text: 약자는 그대로인데 뜻이 바뀌었다. 2024년 회원 투표에서 77%가 찬성해 '북미(North American)' 지부가 '아메리카 여러 나라(Nations of the Americas)' 지부가 됐다.
+        sources:
+          - label: NAACL 이름 변경 공지
+            url: https://naacl.org/posts/2024-10-24-Name-Change-Announcement
+          - label: NAACL 2025 공지
+            url: https://2025.naacl.org/blog/name-change/
+      - text: BERT는 2019년 이 학회의 최우수 장문 논문이다. 한 해 전인 2018년의 최우수 논문은 ELMo를 소개한 논문이었다.
+        sources:
+          - label: NAACL 2019 최우수 논문
+            url: https://naacl.org/naacl-hlt-2019/blog/best-papers/
+          - label: ACL 위키 최우수 논문 목록
+            url: https://www.aclweb.org/aclwiki/Best_paper_awards
+      - text: 해마다 열리는 학회가 아니다. 볼티모어와 밴쿠버처럼 ACL이 북미에서 열린 2014년과 2017년에는 NAACL의 역대 학회 목록에 ACL이 대신 올라 있다.
+        sources:
+          - label: 역대 NAACL 목록
+            url: https://naacl.org/conferences/index.html
+          - label: OpenAccept NAACL
+            url: https://openaccept.org/c/ai/naacl/
+    years:
+      - year: 2025
+        location: 앨버커키, 미국
+        accepted: 719
+        source: openaccept
+        submitted: 3185
+      - year: 2024
+        location: 멕시코시티, 멕시코
+        accepted: 565
+        source: openaccept
+        submitted: 2434
+      - year: 2022
+        location: 시애틀, 미국
+        accepted: 442
+        source: openaccept
+        submitted: 2103
+      - year: 2021
+        location: 온라인
+        accepted: 477
+        source: openaccept
+        submitted: 1797
+      - year: 2019
+        location: 미니애폴리스, 미국
+        accepted: 423
+        source: openaccept
+        submitted: 1733
+      - year: 2018
+        location: 뉴올리언스, 미국
+        accepted: 331
+        source: openaccept
+        submitted: 1089
+      - year: 2016
+        location: 샌디에이고, 미국
+        accepted: 182
+        source: openaccept
+        submitted: 680
+      - year: 2015
+        location: 덴버, 미국
+        accepted: 186
+        source: openaccept
+        submitted: 714
+      - year: 2013
+        location: 애틀랜타, 미국
+        accepted: 146
+        source: openaccept
+        submitted: 460
+  - id: colm
+    name: COLM
+    full_name: Conference on Language Modeling
+    field: nlp
+    since: 2024
+    since_note: 2024년 10월 미국 필라델피아에서 첫 학회가 열렸다
+    cycle: 매년, 10월
+    topics: 언어 모델의 학습과 평가, 활용, 안전성, 사회적 영향까지 언어 모델 연구를 넓게 다룬다.
+    formats: 채택 논문은 모두 포스터(Poster)로 발표하고, 그중 일부를 구두 발표(Oral)로 뽑는다. 발표장은 한 곳이라 모두 같은 발표를 듣는다.
+    about: 언어 모델만 집중해서 다루는 젊은 학회다. 언어 모델이 던지는 연구 질문이 기존 학회의 관심사와 다르다는 생각에서 출발했다. 사흘은 본 학회, 하루는 워크숍으로 꾸린다.
+    reputation: 역사가 짧아 CCF와 ICORE 목록에는 아직 없다. 의장단은 채택 논문의 질이 다른 학회 못지않다고 말하며, 2026년 채택률은 약 29%였다.
+    homepage: https://colm.cc/
+    stats_note: 제출 수는 본문 PDF까지 낸 논문 수이며 철회한 논문과 심사 전에 탈락한 논문을 포함한다. 학회가 직접 발표한 수치는 아니다.
+    about_sources:
+      - label: COLM 2026
+        url: https://colm.cc/
+      - label: COLM 자주 묻는 질문
+        url: https://colm.cc/FAQ
+      - label: COLM 2024
+        url: https://colmweb.org/2024/
+      - label: 'COLM 블로그: AI 논문 조사'
+        url: https://colmweb.org/colm-blog/2026/07/31/ai-papers/
+      - label: ICORE2026 검색
+        url: https://portal.core.edu.au/conf-ranks/?search=COLM&by=all&source=ICORE2026
+      - label: CCF 인공지능 목록
+        url: https://www.ccf.org.cn/Academic_Evaluation/AI/
+    tmi:
+      - text: COLM은 '콜럼'처럼 읽는다. 아일랜드 이름 Colm에서 따온 발음이고, 뜻은 비둘기다.
+        sources:
+          - label: COLM 자주 묻는 질문
+            url: https://colm.cc/FAQ
+      - text: 2027년부터는 심사할 논문을 3,000편 안팎으로 묶는다. 최근 두 해의 채택 논문 저자와 운영진에게 심사권을 주고, 나머지는 추첨으로 뽑는다.
+        sources:
+          - label: COLM 2027 심사 정원 정책
+            url: https://colmweb.org/colm-blog/2026/12/16/reviewing-admission-policy-2027/
+      - text: 2026년 의장단은 AI가 쓴 논문에 '이론슬롭(theoryslop)' 같은 별명을 붙여 유형을 정리했다. AI 사용 점수가 가장 높은 50편 가운데 채택 추천을 받은 논문은 한 편도 없었다.
+        sources:
+          - label: 'COLM 블로그: AI 논문 조사'
+            url: https://colmweb.org/colm-blog/2026/07/31/ai-papers/
+      - text: 2026년 샌프란시스코 학회는 일반 등록이 매진돼 대기 명단을 받았다.
+        sources:
+          - label: COLM 2026
+            url: https://colm.cc/
+    years:
+      - year: 2026
+        location: 샌프란시스코, 미국
+        accepted: 856
+        source:
+          label: COLM 심사 정원 시뮬레이션 공개 데이터 (COLM 블로그가 연결)
+          url: https://colm-quota-sim.vercel.app/
+        submitted: 2940
+      - year: 2025
+        location: 몬트리올, 캐나다
+        accepted: 418
+        source:
+          label: COLM 심사 정원 시뮬레이션 공개 데이터 (COLM 블로그가 연결)
+          url: https://colm-quota-sim.vercel.app/
+        submitted: 1305
+      - year: 2024
+        location: 필라델피아, 미국
+        accepted: 299
+        source:
+          label: COLM 심사 정원 시뮬레이션 공개 데이터 (COLM 블로그가 연결)
+          url: https://colm-quota-sim.vercel.app/
+        submitted: 1044
+        note: 제출을 1,036편으로 세는 집계도 있다.
+  - id: cvpr
+    name: CVPR
+    full_name: IEEE/CVF Conference on Computer Vision and Pattern Recognition
+    field: vision
+    since: 1983
+    since_note: 1983년 미국 알링턴에서 처음 열렸다. 그 전에는 PRIP라는 이름의 전신 학회가 있었다
+    cycle: 매년, 6월
+    topics: 이미지와 영상 인식, 3차원 복원, 이미지 생성, 멀티모달 AI, 로봇 비전 등 컴퓨터 비전 전반을 다룬다.
+    formats: Oral은 무대에서 하는 구두 발표, Poster는 포스터 앞에서 하는 발표다. Highlight는 채택 논문 가운데 따로 골라 표시한 논문으로, 2023년에는 235편(제출의 2.6%)이었다.
+    about: 컴퓨터가 이미지와 영상을 이해하고 만들어 내는 기술을 다루는 학회다. IEEE 컴퓨터 소사이어티와 컴퓨터 비전 재단(CVF)이 함께 후원한다. 본 학회와 함께 워크숍, 튜토리얼, 기업 전시가 열린다.
+    reputation: ICCV, ECCV와 함께 컴퓨터 비전 분야의 3대 학회로 꼽힌다. 구글 스칼라 2025년 인용 지표에서는 전체 학술지와 학회를 통틀어 2위였다고 학회가 밝혔다.
+    homepage: https://cvpr.thecvf.com/
+    ccf: A
+    icore: A*
+    h5: 450
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/cvpr/
+    stats_note: 2026년 채택 수는 학회 보도자료에 4,089편으로 나와 표의 4,071편과 조금 다르다.
+    about_sources:
+      - label: CVPR 2026 폐막 보도자료
+        url: https://cvpr.thecvf.com/Conferences/2026/News/Closing
+      - label: IEEE PAMI-TC 학회 역사 (ICCV 2003 사이트)
+        url: https://lear.inrialpes.fr/people/triggs/events/iccv03/conf-stats.html
+      - label: CVPR 2023 채택 통계
+        url: https://cvpr.thecvf.com/Conferences/2023/AcceptedPapers
+      - label: 'KTH: ECCV 2026 기사 (3대 학회 언급)'
+        url: https://www.kth.se/en/eecs/nyheter/kth-played-a-key-role-in-bringing-eccv-back-to-sweden-after-32-years-1.1496376
+      - label: OpenAccept CVPR (CCF 2026, ICORE2026)
+        url: https://openaccept.org/c/ai/cvpr/
+    tmi:
+      - text: 2016년 최우수 논문은 ResNet이다. 네이처는 2025년에 이 논문을 21세기에 가장 많이 인용된 논문으로 꼽았다.
+        sources:
+          - label: TCPAMI CVPR 논문상 목록
+            url: https://tc.computer.org/tcpami/cvpr-paper-awards/
+          - label: 'Slashdot: 네이처 분석 소개'
+            url: https://tech.slashdot.org/story/25/04/18/1056230
+      - text: 2026년 학회는 GPU 보유량과 채택의 관계를 조사한 보고서를 냈다. 저자들이 스스로 답한 GPU 수의 중앙값은 채택 논문이 4장, 탈락 논문이 2장이었다.
+        sources:
+          - label: CVPR 2026 Compute Report 보도자료
+            url: https://cvpr.thecvf.com/Conferences/2026/News/ComputeReport
+      - text: 2026년 덴버 대회에는 84개 국가와 지역에서 12,200명이 등록했다. 참가자와 제출 논문 모두 역대 최다였다.
+        sources:
+          - label: CVPR 2026 폐막 보도자료
+            url: https://cvpr.thecvf.com/Conferences/2026/News/Closing
+    years:
+      - year: 2026
+        location: 덴버, 미국
+        accepted: 4071
+        source: openaccept
+        submitted: 16092
+      - year: 2025
+        location: 내슈빌, 미국
+        accepted: 2878
+        source: openaccept
+        submitted: 13008
+      - year: 2024
+        location: 시애틀, 미국
+        accepted: 2719
+        source: openaccept
+        submitted: 11532
+      - year: 2023
+        location: 밴쿠버, 캐나다
+        accepted: 2359
+        source: openaccept
+        submitted: 9155
+      - year: 2022
+        location: 뉴올리언스, 미국
+        accepted: 2064
+        source: openaccept
+        submitted: 8161
+      - year: 2021
+        location: 온라인
+        accepted: 1663
+        source: openaccept
+        submitted: 7015
+      - year: 2020
+        location: 온라인
+        accepted: 1470
+        source: openaccept
+        submitted: 6656
+      - year: 2019
+        location: 롱비치, 미국
+        accepted: 1300
+        source: openaccept
+        submitted: 5165
+      - year: 2018
+        location: 솔트레이크시티, 미국
+        accepted: 979
+        source: openaccept
+        submitted: 3303
+      - year: 2017
+        location: 호놀룰루, 미국
+        accepted: 783
+        source: openaccept
+        submitted: 2620
+      - year: 2016
+        location: 라스베이거스, 미국
+        accepted: 643
+        source: openaccept
+        submitted: 1865
+      - year: 2015
+        location: 보스턴, 미국
+        accepted: 602
+        source: openaccept
+        submitted: 1815
+      - year: 2014
+        location: 콜럼버스, 미국
+        accepted: 540
+        source: openaccept
+        submitted: 1778
+      - year: 2013
+        location: 포틀랜드, 미국
+        accepted: 472
+        source: openaccept
+        submitted: 1798
+  - id: iccv
+    name: ICCV
+    full_name: IEEE/CVF International Conference on Computer Vision
+    field: vision
+    since: 1987
+    since_note: 1987년 영국 런던에서 처음 열렸다
+    cycle: 2년마다 홀수 해, 10월 전후
+    topics: 물체 인식, 3차원 복원, 영상 이해, 이미지 생성, 시각과 언어의 결합 등 컴퓨터 비전 전반을 다룬다.
+    formats: Oral은 무대에서 하는 구두 발표, Poster는 포스터 앞에서 하는 발표다. 2025년 일정표는 이 두 가지로 짜였다.
+    about: 세계 여러 도시를 돌며 2년에 한 번 열리는 컴퓨터 비전 학회다. IEEE 컴퓨터 소사이어티와 컴퓨터 비전 재단(CVF)이 함께 후원한다. 짝수 해에 열리는 ECCV와 번갈아 열린다.
+    reputation: CVPR, ECCV와 함께 컴퓨터 비전 분야의 3대 학회로 꼽힌다. 최우수 논문상인 마 상(Marr Prize)이 유명하다.
+    homepage: https://iccv.thecvf.com/
+    ccf: A
+    icore: A*
+    h5: 256
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/iccv/
+    stats_note: 2년마다 열려 홀수 해만 있다.
+    about_sources:
+      - label: ICCV 2025 공식 사이트
+        url: https://iccv.thecvf.com/Conferences/2025
+      - label: ICCV 2025 일정표
+        url: https://iccv.thecvf.com/virtual/2025/calendar
+      - label: TCPAMI 후원 학회
+        url: https://tc.computer.org/tcpami/conferences/
+      - label: IEEE PAMI-TC 학회 역사 (ICCV 2003 사이트)
+        url: https://lear.inrialpes.fr/people/triggs/events/iccv03/conf-stats.html
+      - label: OpenAccept ICCV (CCF 2026, ICORE2026)
+        url: https://openaccept.org/c/ai/iccv/
+    tmi:
+      - text: 최우수 논문상은 마 상(Marr Prize)이라고 부른다. 인간과 기계의 시각을 함께 연구하고 1980년에 세상을 떠난 신경과학자 데이비드 마를 기리는 이름이다.
+        sources:
+          - label: ICCV 2003 Marr Prize 소개
+            url: https://lear.inrialpes.fr/people/triggs/events/iccv03/marr.php.html
+      - text: 2003년 대회는 원래 베이징, 2005년 대회는 칸에서 열 계획이었다. 2003년 초 베이징에 사스가 퍼지면서 순서를 바꿔 2003년은 니스, 2005년은 베이징에서 열었다.
+        sources:
+          - label: IEEE PAMI-TC 학회 역사 (ICCV 2003 사이트)
+            url: https://lear.inrialpes.fr/people/triggs/events/iccv03/conf-stats.html
+      - text: 2025년 마 상은 글로 설명하면 실제로 쌓을 수 있는 브릭 조립 구조를 만들어 주는 연구가 받았다. 결과물은 사람이 손으로도, 로봇 팔로도 조립할 수 있다.
+        sources:
+          - label: TCPAMI ICCV 논문상 목록
+            url: https://tc.computer.org/tcpami/iccv-paper-awards/
+          - label: CMU 연구실 소식
+            url: https://icontrol.ri.cmu.edu/news/iccv25.html
+          - label: 논문 (CVF)
+            url: https://openaccess.thecvf.com/content/ICCV2025/html/Pun_Generating_Physically_Stable_and_Buildable_Brick_Structures_from_Text_ICCV_2025_paper.html
+    years:
+      - year: 2027
+        location: 홍콩, 중국
+        upcoming: true
+      - year: 2025
+        location: 호놀룰루, 미국
+        accepted: 2698
+        source: openaccept
+        submitted: 11239
+      - year: 2023
+        location: 파리, 프랑스
+        accepted: 2160
+        source: openaccept
+        submitted: 8088
+      - year: 2021
+        location: 온라인
+        accepted: 1617
+        source: openaccept
+        submitted: 6236
+      - year: 2019
+        location: 서울, 대한민국
+        accepted: 1075
+        source: openaccept
+        submitted: 4303
+      - year: 2017
+        location: 베네치아, 이탈리아
+        accepted: 621
+        source: openaccept
+        submitted: 2143
+      - year: 2015
+        location: 산티아고, 칠레
+        accepted: 525
+        source: openaccept
+        submitted: 1698
+      - year: 2013
+        location: 시드니, 호주
+        accepted: 454
+        source: openaccept
+        submitted: 1629
+  - id: eccv
+    name: ECCV
+    full_name: European Conference on Computer Vision
+    field: vision
+    since: 1990
+    since_note: 1990년 4월 프랑스 앙티브에서 처음 열렸다
+    cycle: 2년마다 짝수 해, 9월 전후
+    topics: 인식, 3차원 복원, 이미지와 영상 생성, 시각과 언어의 결합 등 컴퓨터 비전 전반과 기계학습을 다룬다.
+    formats: Oral은 무대에서 하는 긴 구두 발표, Spotlight는 짧은 구두 발표, Poster는 포스터 앞에서 하는 발표다. 2026년 일정표에서는 Oral이 약 15분, Spotlight가 약 5분 간격이었다.
+    about: 유럽 컴퓨터 비전 협회(ECVA)가 관리하는 컴퓨터 비전 학회다. 짝수 해마다 열려 홀수 해의 ICCV와 번갈아 열린다. 논문집은 슈프링거에서 나온다.
+    reputation: CVPR, ICCV와 함께 컴퓨터 비전 분야의 3대 학회로 꼽힌다. ICORE 등급은 두 학회와 같은 A*지만 CCF 등급은 B로 한 단계 낮다.
+    homepage: https://eccv.ecva.net/
+    ccf: B
+    icore: A*
+    h5: 262
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/eccv/
+    stats_note: 2년마다 열려 짝수 해만 있다.
+    about_sources:
+      - label: ECCV 2026 공식 사이트
+        url: https://eccv.ecva.net/
+      - label: ECCV 2026 일정표
+        url: https://eccv.ecva.net/virtual/2026/calendar
+      - label: ECVA 소개
+        url: https://www.ecva.net/index.php
+      - label: ECCV 1990 논문집
+        url: https://link.springer.com/book/10.1007/BFb0014843
+      - label: KTH 기사
+        url: https://www.kth.se/en/eecs/nyheter/kth-played-a-key-role-in-bringing-eccv-back-to-sweden-after-32-years-1.1496376
+      - label: CCF 추천 목록 (인공지능)
+        url: https://www.ccf.org.cn/Academic_Evaluation/AI/
+      - label: ICORE2026 포털
+        url: https://portal.core.edu.au/conf-ranks/?search=European+Conference+on+Computer+Vision&by=all&source=ICORE2026
+    tmi:
+      - text: 2026년 말뫼 대회는 1994년 스톡홀름 이후 32년 만에 스웨덴에서 열린 ECCV다. 등록 참가자는 6,700명을 넘었다.
+        sources:
+          - label: KTH 기사
+            url: https://www.kth.se/en/eecs/nyheter/kth-played-a-key-role-in-bringing-eccv-back-to-sweden-after-32-years-1.1496376
+      - text: 지난 대회의 논문 가운데 시간이 지나도 가치를 인정받은 연구에 쾬데링크 상(Koenderink Prize)을 준다. 2024년에는 10년 전 발표된 이미지 데이터셋 COCO 논문이 공동 수상했다.
+        sources:
+          - label: ECVA 수상 목록
+            url: https://www.ecva.net/index.php
+          - label: '막스플랑크 연구소: 쾬데링크 상 소개'
+            url: https://ps.is.mpg.de/news/the-koenderink-prize-at-eccv-2022
+      - text: 공식 사이트에는 이 이름을 쓰는 다른 행사는 공인된 행사가 아니라는 경고문이 있다.
+        sources:
+          - label: ECCV 2026 공식 사이트
+            url: https://eccv.ecva.net/
+    years:
+      - year: 2026
+        location: 말뫼, 스웨덴
+        accepted: 2883
+        source: openaccept
+        submitted: 10473
+      - year: 2024
+        location: 밀라노, 이탈리아
+        accepted: 2387
+        source: openaccept
+        submitted: 8585
+      - year: 2022
+        location: 텔아비브, 이스라엘
+        accepted: 1645
+        source: openaccept
+        submitted: 5804
+      - year: 2020
+        location: 온라인
+        accepted: 1360
+        source: openaccept
+        submitted: 5150
+        note: 원래 개최지는 영국 글래스고였다.
+      - year: 2018
+        location: 뮌헨, 독일
+        accepted: 776
+        source: openaccept
+        submitted: 2439
+      - year: 2016
+        location: 암스테르담, 네덜란드
+        accepted: 415
+        source: openaccept
+        submitted: 1561
+      - year: 2014
+        location: 취리히, 스위스
+        accepted: 363
+        source: openaccept
+        submitted: 1444
+  - id: wacv
+    name: WACV
+    full_name: IEEE/CVF Winter Conference on Applications of Computer Vision
+    field: vision
+    since: 1992
+    since_note: 1992년 미국 팜스프링스에서 워크숍으로 시작했다
+    cycle: 매년, 1~3월
+    topics: 컴퓨터 비전의 실제 응용과 새 알고리즘, 평가 방법과 데이터셋을 다룬다.
+    formats: Oral은 무대에서 하는 구두 발표, Poster는 포스터 앞에서 하는 발표다.
+    about: 컴퓨터 비전 기술을 실제 문제에 쓰는 연구에 무게를 두는 겨울 학회다. 응용 논문과 알고리즘 논문을 다른 기준으로 심사한다. IEEE 컴퓨터 소사이어티와 컴퓨터 비전 재단(CVF)이 함께 후원한다.
+    reputation: ICORE 등급은 3대 학회(CVPR, ICCV, ECCV)의 A*보다 한 단계 낮은 A다. 응용 연구를 별도 트랙으로 평가하는 점이 특징이다.
+    homepage: https://wacv.thecvf.com/
+    icore: A
+    h5: 131
+    stats_note: 2022년부터의 값은 두 차례 심사를 합친 것이다. 2017~2020년은 비공식 집계다.
+    about_sources:
+      - label: WACV 2027 저자 안내
+        url: https://wacv.thecvf.com/Conferences/2027/AuthorGuides
+      - label: WACV 2026 일정표
+        url: https://wacv.thecvf.com/virtual/2026/calendar
+      - label: TCPAMI 후원 학회
+        url: https://tc.computer.org/tcpami/conferences/
+      - label: VisionBib 학회 목록
+        url: https://visionbib.com/bibliography/journal-list23.html
+      - label: ICORE2026 포털
+        url: https://portal.core.edu.au/conf-ranks/?search=WACV&by=all&source=ICORE2026
+      - label: CCF 추천 목록 (인공지능)
+        url: https://www.ccf.org.cn/Academic_Evaluation/AI/
+    tmi:
+      - text: 학회지만 심사는 학술지처럼 두 라운드로 한다. 1라운드에서 수정 요청을 받으면 고친 논문과 답변서를 2라운드에 다시 낼 수 있다.
+        sources:
+          - label: WACV 2027 저자 안내
+            url: https://wacv.thecvf.com/Conferences/2027/AuthorGuides
+      - text: 이름의 W는 원래 워크숍(Workshop)이었다. 규모가 커지면서 지금은 겨울(Winter)을 뜻한다.
+        sources:
+          - label: VisionBib 학회 목록
+            url: https://visionbib.com/bibliography/journal-list23.html
+          - label: 1992년 논문집 도서관 기록
+            url: https://katalog.ulb.hhu.de/Record/9947595291706443
+      - text: 2026년에는 제출 2,550편으로 기록을 새로 썼다. 1라운드에서 바로 채택된 논문은 84편뿐이었고, 736편은 고쳐서 다시 내라는 요청을 받았다.
+        sources:
+          - label: WACV 2026 프로그램 책자
+            url: https://media.eventhosts.cc/Conferences/WACV2026/wacv_2026_program_v18_Digital.pdf
+          - label: ccf-deadlines (공식 자료 인용)
+            url: https://github.com/ccfddl/ccf-deadlines/pull/2594
+    years:
+      - year: 2027
+        location: 뷰나비스타(플로리다), 미국
+        upcoming: true
+      - year: 2026
+        location: 투손, 미국
+        accepted: 832
+        source:
+          label: 학회 마감 정보 모음(ccf-deadlines)
+          url: https://github.com/ccfddl/ccf-deadlines/pull/2594
+        submitted: 2550
+        note: 1라운드 직접 채택 84편, 수정 후 채택 439편, 2라운드 신규 채택 309편
+      - year: 2025
+        location: 투손, 미국
+        accepted: 930
+        source:
+          label: ccf-deadlines (공식 자료 인용)
+          url: https://github.com/ccfddl/ccf-deadlines/pull/2594
+        submitted: 2458
+        note: 논문집 서문을 인용한 집계
+      - year: 2024
+        location: 와이콜로아, 미국
+        accepted: 846
+        source:
+          label: Paper Copilot WACV Statistics
+          url: https://papercopilot.com/statistics/wacv-statistics/
+        submitted: 2043
+        note: 공식 자료에서도 제출 수가 2,042편과 2,043편으로 엇갈린다.
+      - year: 2023
+        location: 와이콜로아, 미국
+        accepted: 641
+        source:
+          label: ccf-deadlines (공식 자료 인용)
+          url: https://github.com/ccfddl/ccf-deadlines/pull/2594
+        submitted: 1577
+        note: 공식 프로그램 책자를 인용한 집계
+      - year: 2022
+        location: 와이콜로아, 미국
+        accepted: 406
+        source:
+          label: ccf-deadlines (공식 자료 인용)
+          url: https://github.com/ccfddl/ccf-deadlines/pull/2594
+        submitted: 1172
+        note: 공식 프로그램 책자를 인용한 집계
+      - year: 2021
+        location: 온라인
+      - year: 2020
+        location: 스노매스빌리지, 미국
+        accepted: 378
+        source:
+          label: Paper Copilot WACV Statistics
+          url: https://papercopilot.com/statistics/wacv-statistics/
+        submitted: 1096
+        note: 비공식 집계
+      - year: 2019
+        location: 와이콜로아, 미국
+        accepted: 230
+        source:
+          label: OpenResearch WACV (위키)
+          url: https://www.openresearch.org/wiki/WACV
+        submitted: 589
+        note: 위키 집계
+      - year: 2018
+        location: 레이크타호, 미국
+        accepted: 222
+        source:
+          label: OpenResearch WACV (위키)
+          url: https://www.openresearch.org/wiki/WACV
+        submitted: 484
+        note: 위키 집계
+      - year: 2017
+        location: 샌타로자, 미국
+        accepted: 144
+        source:
+          label: OpenResearch WACV (위키)
+          url: https://www.openresearch.org/wiki/WACV
+        submitted: 320
+        note: 위키 집계
+      - year: 2016
+        location: 레이크플래시드, 미국
+      - year: 2015
+        location: 와이콜로아, 미국
+      - year: 2014
+        location: 스팀보트스프링스, 미국
+      - year: 2013
+        location: 탬파, 미국
+  - id: 3dv
+    name: 3DV
+    full_name: International Conference on 3D Vision
+    field: vision
+    since: 2013
+    since_note: 3DIM과 3DPVT가 2011년에 합쳐 3DIMPVT가 됐고, 2013년부터 3DV라는 이름을 쓴다
+    cycle: 매년, 3~4월 (2022년까지는 주로 가을)
+    topics: 3차원 센서, 형상 모델링과 복원, 렌더링, 시각화 등 3차원 컴퓨터 비전과 그래픽스를 다룬다.
+    formats: Oral은 무대에서 하는 구두 발표로 2026년에는 발표 12분, 질의응답 3분이었다. Oral을 포함한 모든 채택 논문이 Poster 발표도 한다.
+    about: 사진이나 센서로 3차원 세계를 재구성하고 표현하는 기술에 집중하는 학회다. 컴퓨터 비전과 컴퓨터 그래픽스 연구자가 함께 모인다. 한 해 채택 논문이 100편대인 작은 규모다.
+    reputation: 3차원 비전만 다루는 전문 학회로, CCF 등급은 C다. ICORE2026 목록에는 없다.
+    homepage: https://3dvconf.github.io/
+    ccf: C
+    h5: 56
+    stats_note: 규모가 작아 공개된 통계가 적다. 확인하지 못한 해는 비워 두었다.
+    about_sources:
+      - label: 3DV 2026 공식 사이트
+        url: https://3dvconf.github.io/2026/
+      - label: 3DV 2026 발표 안내
+        url: https://3dvconf.github.io/2026/poster-instructions
+      - label: 3DV 2022 공식 사이트
+        url: https://3dvconf.github.io/2022/
+      - label: CCF 추천 목록 (그래픽스·멀티미디어)
+        url: https://www.ccf.org.cn/Academic_Evaluation/CGAndMT/
+      - label: ICORE2026 포털
+        url: https://portal.core.edu.au/conf-ranks/?search=3DV&by=all&source=ICORE2026
+    tmi:
+      - text: 2023년 대회는 없다. 가을에 열던 학회를 봄으로 옮기면서 2023년 대회가 2024년 3월 다보스 대회가 됐다.
+        sources:
+          - label: 3DV 2024 공식 사이트
+            url: https://3dvconf.github.io/2024/
+      - text: 3DV라는 짧은 이름은 2013년에 생겼다. 두 학회가 합친 직후인 2011년과 2012년에는 이름도 이어 붙여 3DIMPVT라고 불렀다.
+        sources:
+          - label: 3DV 2022 공식 사이트
+            url: https://3dvconf.github.io/2022/
+      - text: 다른 학회에 이미 실린 3차원 비전 논문을 다시 소개하는 넥타 트랙(Nectar Track)이 있다. 2025년에 처음 선보였다.
+        sources:
+          - label: 3DV 2026 넥타 트랙 모집
+            url: https://3dvconf.github.io/2026/call-for-nectar-track
+    years:
+      - year: 2027
+        location: 테살로니키, 그리스
+        upcoming: true
+      - year: 2026
+        location: 밴쿠버, 캐나다
+        accepted: 177
+        source: &id001
+          label: 학회 마감 정보 모음(ccf-deadlines)
+          url: https://github.com/ccfddl/ccf-deadlines/pull/2490
+        submitted: 404
+      - year: 2025
+        location: 싱가포르
+        accepted: 142
+        source: *id001
+        submitted: 353
+      - year: 2024
+        location: 다보스, 스위스
+        note: 2023년 대회를 2024년 봄으로 옮겼다.
+      - year: 2022
+        location: 프라하, 체코
+        accepted: 71
+        source:
+          label: ccf-deadlines (2022년 논문집 서문 인용)
+          url: https://github.com/ccfddl/ccf-deadlines/pull/2490
+        submitted: 194
+        note: 온라인으로도 함께 열렸다.
+      - year: 2021
+        location: 온라인
+      - year: 2020
+        location: 온라인
+        accepted: 123
+        source:
+          label: 3DV 2020 프로그램 위원장 서문 요약 (Lacuna)
+          url: https://lacuna.tiptreesystems.com/work/message-from-the-3dv-2020-program-chairs/wrk_396f36ed7870b15649e0e22e73d1908a
+        submitted: 272
+        note: 원래 개최지는 일본 후쿠오카였다.
+      - year: 2019
+        location: 퀘벡시티, 캐나다
+      - year: 2018
+        location: 베로나, 이탈리아
+      - year: 2017
+        location: 칭다오, 중국
+      - year: 2016
+        location: 스탠퍼드, 미국
+      - year: 2015
+        location: 리옹, 프랑스
+      - year: 2014
+        location: 도쿄, 일본
+      - year: 2013
+        location: 시애틀, 미국
+  - id: corl
+    name: CoRL
+    full_name: Conference on Robot Learning
+    field: robotics
+    since: 2017
+    since_note: 2017년 11월 미국 마운틴뷰의 구글 캠퍼스에서 처음 열렸다
+    cycle: 매년, 주로 가을(9~12월)
+    topics: 모방 학습, 강화 학습, 로봇 파운데이션 모델, 조작, 이동처럼 로봇에 기계학습을 쓰는 연구를 다룬다.
+    formats: 채택 논문은 모두 포스터(Poster)로 발표하고, 일부는 구두 발표(Oral)에도 초청된다.
+    about: 로봇공학과 기계학습이 만나는 지점을 다루는 국제 학회다. 두 분야 연구자를 한자리에 모으려고 만들었으며, 발표장을 하나만 두는 단일 트랙을 내세운다. 논문집은 기계학습 논문집 시리즈인 PMLR로 나온다.
+    reputation: 로봇 학습 분야의 대표 학회로 꼽힌다. 2020~2024년 논문 기준 Google Scholar 로봇공학 분야 h5 지수(최근 5년 논문의 인용 지표)는 107로, 학술지 RA-L과 ICRA 다음이다.
+    homepage: https://www.corl.org/
+    h5: 107
+    stats_note: 2017~2019년과 2025년은 제출 수를 확인하지 못해 채택률을 비웠다.
+    about_sources:
+      - label: CoRL 2025 논문 모집
+        url: https://2025.corl.org/contributions/call-for-papers
+      - label: CoRL 2025 저자 안내
+        url: https://2025.corl.org/contributions/instruction-for-authors
+      - label: Google Research 블로그
+        url: https://research.google/blog/a-summary-of-the-first-conference-on-robot-learning/
+      - label: 'Google Scholar Metrics: Robotics'
+        url: https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_robotics
+    tmi:
+      - text: 첫 회는 구글이 개최를 거들고 마운틴뷰 캠퍼스를 내줬다. 표는 매진됐고, 연구자 350명이 모여 논문 74편을 발표했다.
+        sources:
+          - label: Google Research 블로그
+            url: https://research.google/blog/a-summary-of-the-first-conference-on-robot-learning/
+      - text: 2024년 뮌헨 대회는 일반 표가 매진돼 워크숍 표와 온라인 참가권만 남았다. 2025년 서울 대회도 장소가 모자라 등록을 멈추고 대기자 명단을 만들었다.
+        sources:
+          - label: CoRL 2024 홈페이지
+            url: https://2024.corl.org/
+          - label: CoRL 2025 지난 공지
+            url: https://2025.corl.org/program/past-annoucements
+      - text: 논문에 한계(Limitations) 절을 꼭 넣으라고 안내한다. 대신 이 절은 본문 8쪽 제한에 들어가지 않는다.
+        sources:
+          - label: CoRL 2025 저자 안내
+            url: https://2025.corl.org/contributions/instruction-for-authors
+    years:
+      - year: 2026
+        location: 오스틴, 미국
+        accepted: 687
+        source:
+          label: Digg (CoRL 공식 X 게시물 인용)
+          url: https://digg.com/ai/ozl3pl3c
+        submitted: 2094
+        note: 학회 공식 X 글을 옮긴 페이지의 수치
+      - year: 2025
+        location: 서울, 대한민국
+        accepted: 263
+        source:
+          label: PMLR 305권 (CoRL 논문집)
+          url: https://proceedings.mlr.press/v305/
+        note: 논문집에 실린 편수
+      - year: 2024
+        location: 뮌헨, 독일
+        accepted: 264
+        source:
+          label: CoRL 2024 홈페이지
+          url: https://2024.corl.org/
+        submitted: 671
+        note: 채택은 논문집에 실린 편수
+      - year: 2023
+        location: 애틀랜타, 미국
+        accepted: 199
+        source:
+          label: Paper Copilot CORL 통계
+          url: https://papercopilot.com/statistics/corl-statistics/
+        submitted: 498
+        note: 비공식 집계
+      - year: 2022
+        location: 오클랜드, 뉴질랜드
+        accepted: 197
+        source:
+          label: CORE 2023 심사 자료
+          url: https://portal.core.edu.au/core/media/2023/conference_submission/Data_Add_2292.pdf
+        submitted: 505
+        note: 제출을 504편으로 세는 집계도 있다.
+      - year: 2021
+        location: 런던, 영국
+        accepted: 153
+        source:
+          label: Paper Copilot CORL 통계
+          url: https://papercopilot.com/statistics/corl-statistics/
+        submitted: 408
+        note: 비공식 집계
+      - year: 2020
+        location: 온라인
+        accepted: 165
+        source:
+          label: CORE 2023 심사 자료
+          url: https://portal.core.edu.au/core/media/2023/conference_submission/Data_Add_2292.pdf
+        submitted: 486
+      - year: 2019
+        location: 오사카, 일본
+        accepted: 110
+        source:
+          label: PMLR 100권 (CoRL 논문집)
+          url: https://proceedings.mlr.press/v100/
+        note: 논문집에 실린 편수
+      - year: 2018
+        location: 취리히, 스위스
+        accepted: 75
+        source:
+          label: PMLR 87권 (CoRL 논문집)
+          url: https://proceedings.mlr.press/v87/
+        note: 논문집에 실린 편수
+      - year: 2017
+        location: 마운틴뷰, 미국
+        accepted: 74
+        source:
+          label: Google Research 블로그
+          url: https://research.google/blog/a-summary-of-the-first-conference-on-robot-learning/
+        note: 발표 논문 수다. 논문집에는 49편이 실렸다.
+  - id: rss
+    name: RSS
+    full_name: 'Robotics: Science and Systems'
+    field: robotics
+    since: 2005
+    since_note: 2005년 6월 미국 MIT에서 처음 열렸다
+    cycle: 매년, 6~7월
+    topics: 로봇공학의 기초 이론과 응용, 로봇 시스템 분석을 폭넓게 다룬다.
+    formats: 채택 논문은 단일 트랙 구두 발표와 포스터(Poster)를 함께 한다(2025년 안내 기준).
+    about: 로봇공학 전 분야를 다루는 국제 학회다. 로봇 연구자들이 자원해 꾸리는 비영리 재단이 운영한다. 발표장을 하나만 두는 단일 트랙을 지켜 왔고, 논문은 누구나 무료로 볼 수 있다.
+    reputation: 적은 수의 논문을 골라 싣는 학회로 알려져 있다. 재단이 공개한 제출·채택 수로 계산하면 2018~2025년 채택률은 27~34%다.
+    homepage: https://roboticsconference.org/
+    h5: 83
+    stats_note: 2024년과 2025년은 재단 페이지에 적힌 채택률이 같은 페이지의 편수로 계산한 값과 달라, 편수로 계산했다.
+    about_sources:
+      - label: RSS 재단
+        url: https://roboticsfoundation.org/
+      - label: RSS 재단 역대 대회
+        url: https://roboticsfoundation.org/conferences/
+      - label: RSS 2005 안내
+        url: https://roboticsproceedings.org/rss2005
+      - label: RSS 2025 발표 안내
+        url: https://roboticsconference.org/2025/information/presentationInstructions/
+    tmi:
+      - text: 2027년 대회부터 심사를 두 단계로 바꾼다. 6쪽짜리 확장 초록을 먼저 심사하는데, 거대 언어 모델(LLM) 사용이 예상되는 상황에서도 사람의 참여와 감독을 지키려는 취지라고 설명한다.
+        sources:
+          - label: RSS 2027 논문 모집
+            url: https://roboticsconference.org/information/cfp/
+      - text: 2025년 로스앤젤레스 대회는 제출 594편으로 당시 21년 역사상 가장 컸다. 재단이 공개한 수로 계산한 채택률은 약 27%로 2016년 이후 가장 낮다.
+        sources:
+          - label: USC 비터비 공대
+            url: https://viterbischool.usc.edu/news/2025/07/rss-2025-marks-largest-in-history-as-conference-returns-to-usc
+          - label: RSS 재단 역대 대회
+            url: https://roboticsfoundation.org/conferences/
+      - text: 오래 영향을 남긴 논문에 주는 Test of Time 상이 있다. 2020년 첫 수상작으로 올라 있는 것은 로봇의 위치 추정과 지도 작성에 쓰는 Square Root SAM이고, 2023년에는 딥러닝으로 물체 잡는 위치를 찾은 논문이 받았다.
+        sources:
+          - label: RSS Test of Time 상
+            url: https://roboticsfoundation.org/awards/test-of-time/
+    years:
+      - year: 2026
+        location: 시드니, 호주
+        accepted: 210
+        source:
+          label: RSS XXII 온라인 논문집
+          url: https://www.roboticsproceedings.org/rss22/index.html
+        note: 논문집에 실린 편수
+      - year: 2025
+        location: 로스앤젤레스, 미국
+        accepted: 163
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 594
+      - year: 2024
+        location: 델프트, 네덜란드
+        accepted: 135
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 423
+      - year: 2023
+        location: 대구, 대한민국
+        accepted: 112
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 333
+      - year: 2022
+        location: 뉴욕, 미국
+        accepted: 74
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 232
+      - year: 2021
+        location: 온라인
+        accepted: 92
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 282
+      - year: 2020
+        location: 온라인
+        accepted: 103
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 321
+      - year: 2019
+        location: 프라이부르크, 독일
+        accepted: 85
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 272
+      - year: 2018
+        location: 피츠버그, 미국
+        accepted: 71
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 223
+      - year: 2017
+        location: 케임브리지, 미국
+        accepted: 75
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 189
+      - year: 2016
+        location: 앤아버, 미국
+        accepted: 47
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 228
+      - year: 2015
+        location: 로마, 이탈리아
+        accepted: 49
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 188
+      - year: 2014
+        location: 버클리, 미국
+        accepted: 57
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 178
+      - year: 2013
+        location: 베를린, 독일
+        accepted: 55
+        source:
+          label: RSS 재단 역대 대회
+          url: https://roboticsfoundation.org/conferences/
+        submitted: 193
+  - id: icra
+    name: ICRA
+    full_name: IEEE International Conference on Robotics and Automation
+    field: robotics
+    since: 1984
+    since_note: 1984년 3월 미국 애틀랜타에서 처음 열렸다
+    cycle: 매년, 주로 5~6월
+    topics: 로봇의 설계, 제어, 인식, 조작, 이동과 자동화 전반을 다룬다.
+    formats: 2026년에는 논문마다 구두 발표(Oral)나 대화형 포스터(Poster) 중 하나로 발표했다. 2025년에는 모든 논문이 둘 다 했다.
+    about: IEEE 로봇자동화학회(RAS)가 여는 대표 국제 학회다. 로봇공학 전 분야를 다루며, 여러 발표가 동시에 열리는 대형 행사다. 전시와 로봇 대회도 함께 연다.
+    reputation: IROS와 함께 로봇공학의 양대 대형 학회로 꼽힌다. 2020~2024년 논문 기준 Google Scholar h5 지수(최근 5년 논문의 인용 지표)는 129로, 로봇공학 분야 학회 가운데 가장 높다.
+    homepage: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra
+    ccf: B
+    icore: A*
+    h5: 129
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/ai/icra/
+    stats_note: 2013~2015년은 학회 보고서의 어림값이다. 2026년 채택 수에는 학술지에 먼저 실린 뒤 학회에서 발표만 한 논문이 들어 있지 않다.
+    about_sources:
+      - label: ICRA 2026 언론 안내
+        url: https://2026.ieee-icra.org/media/press/
+      - label: ICRA 2026 발표 안내
+        url: https://2026.ieee-icra.org/contribute/paper-presentation-instructions/
+      - label: ICRA 2025 발표 안내
+        url: https://2025.ieee-icra.org/contribute/paper-presentation-instructions/
+      - label: IEEE RAS ICRA 역대 개최지
+        url: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/icra-venues-and-archive/
+      - label: 'Google Scholar Metrics: Robotics'
+        url: https://scholar.google.com/citations?view_op=top_venues&hl=en&vq=eng_robotics
+      - label: OpenAccept ICRA (CCF, ICORE 등급)
+        url: https://openaccept.org/c/ai/icra/
+    tmi:
+      - text: 첫 회의 이름은 ICRA가 아니라 ICR이었다. 지금 학회를 여는 IEEE 로봇자동화학회가 아직 없던 때라 IEEE 컴퓨터학회의 로봇 기술위원회가 열었고, 사흘 동안 논문 약 75편을 발표했다.
+        sources:
+          - label: IEEE Spectrum
+            url: https://spectrum.ieee.org/amp/icra40-conference-2669217747
+          - label: IEEE RAS ICRA 역대 개최지
+            url: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/icra-venues-and-archive/
+      - text: 2003년 대회는 사스(SARS) 유행을 걱정해 5월에서 9월로 미뤄졌다. 2020년 파리 대회는 온라인으로 열렸다.
+        sources:
+          - label: IEEE RAS ICRA 역대 개최지
+            url: https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra/icra-venues-and-archive/
+      - text: 2025년 애틀랜타 대회에는 7,006명이 등록해 당시 최다 기록을 세웠다. 이듬해 빈 대회에는 9,000명 가까이 참가했다고 행사 운영사가 밝혔다.
+        sources:
+          - label: ICRA 2025 폐막 공지
+            url: https://2025.ieee-icra.org/announcements/icra-2025-concludes-with-record-breaking-success/
+          - label: AIM Group
+            url: https://www.aimgroupinternational.com/?p=107671
+    years:
+      - year: 2026
+        location: 빈, 오스트리아
+        accepted: 1882
+        source: openaccept
+        submitted: 4947
+      - year: 2025
+        location: 애틀랜타, 미국
+        accepted: 1606
+        source: openaccept
+        submitted: 4153
+      - year: 2024
+        location: 요코하마, 일본
+        accepted: 1760
+        source: openaccept
+        submitted: 3937
+      - year: 2023
+        location: 런던, 영국
+        accepted: 1345
+        source: openaccept
+        submitted: 3125
+      - year: 2022
+        location: 필라델피아, 미국
+        accepted: 1428
+        source: openaccept
+        submitted: 3263
+      - year: 2021
+        location: 시안, 중국
+        accepted: 1690
+        source: openaccept
+        submitted: 3877
+      - year: 2020
+        location: 온라인
+        accepted: 1277
+        source: openaccept
+        submitted: 2902
+        note: 원래 파리에서 열 예정이었다.
+      - year: 2019
+        location: 몬트리올, 캐나다
+        accepted: 1317
+        source: openaccept
+        submitted: 2916
+      - year: 2018
+        location: 브리즈번, 호주
+        accepted: 1056
+        source: openaccept
+        submitted: 2586
+      - year: 2017
+        location: 싱가포르
+        accepted: 939
+        source: openaccept
+        submitted: 2289
+      - year: 2016
+        location: 스톡홀름, 스웨덴
+        accepted: 816
+        source: openaccept
+        submitted: 2358
+      - year: 2015
+        location: 시애틀, 미국
+        accepted: 940
+        source: openaccept
+        submitted: 2280
+      - year: 2014
+        location: 홍콩, 중국
+        accepted: 1015
+        source: openaccept
+        submitted: 2090
+      - year: 2013
+        location: 카를스루에, 독일
+        accepted: 870
+        source: openaccept
+        submitted: 2270
+  - id: iros
+    name: IROS
+    full_name: IEEE/RSJ International Conference on Intelligent Robots and Systems
+    field: robotics
+    since: 1988
+    since_note: 1988년 일본 도쿄에서 워크숍으로 시작했다
+    cycle: 매년, 주로 9~11월
+    topics: 지능형 로봇과 스마트 기계를 중심으로 로봇공학 전반을 다룬다.
+    formats: 구두 발표(Oral)와 포스터(Poster)를 쓰며 구성은 해마다 다르다. 최신 결과만 따로 받는 Late-Breaking Results 포스터도 있다.
+    about: IEEE 로봇자동화학회와 일본로봇학회(RSJ) 등이 함께 여는 국제 학회다. 논문 발표와 함께 워크숍, 전시, 포럼을 연다.
+    reputation: ICRA와 함께 로봇공학의 양대 대형 학회로 꼽힌다. IEEE 로봇자동화학회는 세계에서 규모와 영향력이 가장 큰 로봇 연구 학회 가운데 하나로 소개한다.
+    homepage: https://ieee-iros.org/
+    ccf: C
+    icore: A
+    h5: 92
+    stats_note: 해마다 세는 방식이 다르다. 2018, 2019, 2023년 채택 수는 논문 데이터베이스에 실린 편수라 다른 해와 바로 견주기 어렵다.
+    about_sources:
+      - label: IEEE RAS IROS 소개
+        url: https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros
+      - label: IROS 2022 발표 안내
+        url: https://iros2022.org/?p=6485
+      - label: IROS 2017 Conference Digest
+        url: https://ewh.ieee.org/conf/iros/2017/iros2017.org/images/IROS_2017_Digest_LowRes.pdf
+      - label: Conference Partner IROS (CCF 등급)
+        url: https://www.myhuiban.com/conference/468
+      - label: ICORE2026 포털
+        url: https://portal.core.edu.au/conf-ranks/?search=IROS&by=all&source=ICORE2026
+    tmi:
+      - text: 1988년 첫 모임은 논문 100편을 조금 넘긴 워크숍이었다. 2025년 항저우 대회에는 62개 국가와 지역에서 8,004명이 등록했다.
+        sources:
+          - label: IROS 2017 Conference Digest
+            url: https://ewh.ieee.org/conf/iros/2017/iros2017.org/images/IROS_2017_Digest_LowRes.pdf
+          - label: 'IEEE RAM: IROS 2025 결산'
+            url: https://ramagazine.ieee.org/2026/06/29/advancing-the-human-robot-frontiers-through-global-collaboration-a-recap-of-iros-2025-in-hangzhou-china-conference-highlights/
+      - text: 라스베이거스에서 열려던 2020년 대회는 코로나19로 온라인으로 바뀌었고 등록비도 받지 않았다. 대회 홈페이지는 등록자가 15,000명을 넘었다고 알렸다.
+        sources:
+          - label: IROS 2020 홈페이지
+            url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/IROS2020/www.iros2020.org/index-2.html
+          - label: IEEE Spectrum
+            url: https://spectrum.ieee.org/amp/iros-2020-online-2650233005
+      - text: 2021년 대회를 맡은 프라하 조직위는 환영사에서 체코를 '로봇'이라는 단어를 세상에 내놓은 나라로 소개하고 "집에 돌아온 것을 환영한다"고 인사했다. 다만 이 대회는 온라인으로 열렸다.
+        sources:
+          - label: IROS 2021 홈페이지
+            url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2021/
+    years:
+      - year: 2026
+        location: 피츠버그, 미국
+      - year: 2025
+        location: 항저우, 중국
+        note: 비공식 집계(제출 4,306편, 채택 1,991편)가 있으나 근거를 확인하지 못했다.
+      - year: 2024
+        location: 아부다비, 아랍에미리트
+        note: 제출은 3,753편으로 알려졌다. 채택 수는 공식 발표를 찾지 못했다.
+      - year: 2023
+        location: 디트로이트, 미국
+        accepted: 1195
+        source:
+          label: Paper Copilot IROS 통계
+          url: https://papercopilot.com/statistics/iros-statistics/
+        note: 논문 데이터베이스(IEEE Xplore)에 실린 편수
+      - year: 2022
+        location: 교토, 일본
+        accepted: 1716
+        source:
+          label: IROS 2022 감사 인사
+          url: https://iros2022.org/
+        submitted: 3579
+        note: 학술지에 함께 낸 1,291편을 포함한다.
+      - year: 2021
+        location: 온라인
+        accepted: 1301
+        source:
+          label: CORE 2023 심사 자료
+          url: https://portal.core.edu.au/core/media/2023/conference_submission/Data_Higherrank_2177.pdf
+        submitted: 2786
+        note: 주최 도시는 체코 프라하였다.
+      - year: 2020
+        location: 온라인
+        accepted: 1408
+        source:
+          label: CORE 2023 심사 자료
+          url: https://portal.core.edu.au/core/media/2023/conference_submission/Data_Higherrank_2177.pdf
+        submitted: 2996
+        note: 원래 라스베이거스에서 열 예정이었다.
+      - year: 2019
+        location: 마카오, 중국
+        accepted: 934
+        source:
+          label: Paper Copilot IROS 통계
+          url: https://papercopilot.com/statistics/iros-statistics/
+        note: 논문 데이터베이스(IEEE Xplore)에 실린 편수
+      - year: 2018
+        location: 마드리드, 스페인
+        accepted: 1089
+        source:
+          label: Paper Copilot IROS 통계
+          url: https://papercopilot.com/statistics/iros-statistics/
+        note: 논문 데이터베이스(IEEE Xplore)에 실린 편수
+      - year: 2017
+        location: 밴쿠버, 캐나다
+        accepted: 970
+        source:
+          label: IROS 2017 Conference Digest
+          url: https://ewh.ieee.org/conf/iros/2017/iros2017.org/images/IROS_2017_Digest_LowRes.pdf
+        submitted: 2164
+        note: 학술지에 함께 낸 논문을 포함한다.
+      - year: 2016
+        location: 대전, 대한민국
+        accepted: 832
+        source:
+          label: IROS 2016 환영사
+          url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2016/iros2016.org/welcome.html
+        submitted: 1719
+      - year: 2015
+        location: 함부르크, 독일
+        accepted: 970
+        source:
+          label: IROS 2015 통계 자료
+          url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2015/iros2015.informatik.uni-hamburg.de/images/IROS2015.pdf
+        submitted: 2134
+      - year: 2014
+        location: 시카고, 미국
+        accepted: 750
+        source:
+          label: IROS 2014 환영사
+          url: https://ewh.ieee.org/soc/ras/conf/financiallycosponsored/IROS/2014/www.iros2014.org/general-information/welcome-to-chicago.html
+        note: 제출은 '1,600편 이상'으로만 공개됐다.
+      - year: 2013
+        location: 도쿄, 일본
+        accepted: 904
+        source:
+          label: Robohub
+          url: https://robohub.org/iros2013-is-not-just-funny-videos
+        submitted: 2094
+  - id: siggraph
+    name: SIGGRAPH
+    full_name: ACM SIGGRAPH Annual Conference on Computer Graphics and Interactive Techniques
+    field: systems
+    since: 1974
+    since_note: 1974년 미국 콜로라도주 볼더에서 처음 열렸다
+    cycle: 매년, 7~8월
+    topics: 렌더링, 애니메이션, 시뮬레이션, 형상 모델링, 이미지 생성 등 컴퓨터 그래픽스와 상호작용 기술을 다룬다.
+    formats: 채택 논문은 현장 구두 발표와 대화형 포스터를 함께 한다. 모든 논문을 짧게 훑는 Papers Fast Forward도 있다(2026년 기준).
+    about: 미국컴퓨터학회(ACM)의 그래픽스 분과가 북미에서 여름에 여는 학회다. 겨울에 아시아에서 여는 SIGGRAPH Asia는 별도 행사이며 이 표에 넣지 않았다. 논문은 두 갈래로 받는다. Journal 트랙 논문은 학술지 ACM Transactions on Graphics(TOG)에 실리고, 2022년에 생긴 Conference 트랙의 짧은 논문은 학회 논문집에 실린다.
+    reputation: 컴퓨터 그래픽스 분야의 최고 학회로 꼽힌다. CCF와 ICORE에서 모두 최상위 등급을 받았다.
+    homepage: https://www.siggraph.org/
+    ccf: A
+    icore: A*
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/gm/siggraph/
+    stats_note: 2022년부터 Journal 트랙과 Conference 트랙으로 나뉘었다. 표의 채택 수는 두 트랙을 합친 값이다. 2021년까지는 Journal 트랙만 있었다.
+    about_sources:
+      - label: SIGGRAPH 2026 Technical Papers
+        url: https://s2026.siggraph.org/program/technical-papers/
+      - label: SIGGRAPH 2022 Technical Papers
+        url: https://s2022.siggraph.org/program/technical-papers/
+      - label: ACM SIGGRAPH 블로그
+        url: https://blog.siggraph.org/?p=17894
+      - label: SIGGRAPH Asia 2026
+        url: https://asia.siggraph.org/2026/
+      - label: Conference Partner CCF 목록
+        url: https://www.myhuiban.com/conferences/ccf?page=2
+      - label: ICORE2026 포털
+        url: https://portal.core.edu.au/conf-ranks/?search=SIGGRAPH&by=all&source=ICORE2026
+    tmi:
+      - text: 픽사의 단편 〈룩소 주니어〉는 1986년 댈러스 대회에서 상영됐고, 영상이 끝나기도 전에 기립 박수가 나왔다. 상영 뒤 그래픽스 연구자 짐 블린은 감독 존 래시터에게 기술 이야기 대신 부모 램프가 엄마인지 아빠인지 물었다.
+        sources:
+          - label: 컴퓨터 역사 박물관
+            url: https://computerhistory.org/blog/pixars-luxo-jr/
+      - text: 첫 회 참가자는 600명쯤이었고 정식 논문집도 없었다. 1997년 로스앤젤레스 대회에는 48,700명이 모였다.
+        sources:
+          - label: ACM SIGGRAPH 블로그
+            url: https://blog.siggraph.org/?p=17894
+          - label: ACM SIGGRAPH 역사 아카이브 1997
+            url: https://history.siggraph.org/conference/siggraph-1997-24th-annual-conference-on-computer-graphics-and-interactive-techniques/
+      - text: Conference 트랙이 생긴 2022년에 최우수 논문상도 처음 만들었다. 첫 수상작에는 흔히 Instant NGP로 불리는 논문이 들어 있다.
+        sources:
+          - label: SIGGRAPH 2022 Technical Papers
+            url: https://s2022.siggraph.org/program/technical-papers/
+      - text: 2020년 대회는 워싱턴 D.C.에서 열릴 예정이었지만 코로나19로 처음 전면 온라인으로 열렸다.
+        sources:
+          - label: ACM SIGGRAPH 역사 아카이브 2020
+            url: https://history.siggraph.org/conference/siggraph-2020-47th-annual-conference-on-computer-graphics-and-interactive-techniques/
+    years:
+      - year: 2026
+        location: 로스앤젤레스, 미국
+        accepted: 327
+        source: openaccept
+        submitted: 1177
+      - year: 2025
+        location: 밴쿠버, 캐나다
+        accepted: 306
+        source: openaccept
+        submitted: 972
+      - year: 2024
+        location: 덴버, 미국
+        accepted: 252
+        source: openaccept
+        submitted: 846
+      - year: 2023
+        location: 로스앤젤레스, 미국
+        accepted: 212
+        source: openaccept
+        submitted: 611
+      - year: 2022
+        location: 밴쿠버, 캐나다
+        accepted: 194
+        source: openaccept
+        submitted: 610
+      - year: 2021
+        location: 온라인
+        accepted: 149
+        source: openaccept
+        submitted: 449
+      - year: 2020
+        location: 온라인
+        accepted: 124
+        source: openaccept
+        submitted: 443
+        note: 원래 워싱턴 D.C.에서 열 예정이었다.
+      - year: 2019
+        location: 로스앤젤레스, 미국
+        accepted: 111
+        source: openaccept
+        submitted: 385
+      - year: 2018
+        location: 밴쿠버, 캐나다
+        accepted: 128
+        source: openaccept
+        submitted: 464
+      - year: 2017
+        location: 로스앤젤레스, 미국
+        accepted: 126
+        source: openaccept
+        submitted: 439
+      - year: 2016
+        location: 애너하임, 미국
+        accepted: 119
+        source: openaccept
+        submitted: 467
+      - year: 2015
+        location: 로스앤젤레스, 미국
+        accepted: 118
+        source: openaccept
+        submitted: 462
+      - year: 2014
+        location: 밴쿠버, 캐나다
+        accepted: 127
+        source: openaccept
+        submitted: 505
+      - year: 2013
+        location: 애너하임, 미국
+        accepted: 115
+        source: openaccept
+        submitted: 480
+  - id: kdd
+    name: KDD
+    full_name: ACM SIGKDD Conference on Knowledge Discovery and Data Mining
+    field: systems
+    since: 1995
+    since_note: 1989년부터 1994년까지 워크숍으로 네 번 열린 뒤 1995년 캐나다 몬트리올에서 첫 정식 학회가 열렸다
+    cycle: 매년, 8월
+    topics: 데이터 마이닝과 추천 시스템, 그래프 분석, 대규모 데이터 처리, 실제 서비스에 쓰인 데이터 과학을 다룬다.
+    formats: 구두 발표(Oral)와 포스터(Poster)가 있다. 2026년에는 모든 채택 논문에 발표 15분, 질문 5분의 시간을 주고 저녁에 포스터 행사도 열었다.
+    about: 미국 컴퓨터학회(ACM)의 데이터 마이닝 모임인 SIGKDD가 여는 학회다. 데이터에서 쓸모 있는 규칙과 지식을 찾아내는 연구를 다룬다. 2026년에는 연구, 응용 데이터 과학, 데이터셋과 벤치마크, 과학을 위한 AI 등으로 부문을 나눠 논문을 받았다.
+    reputation: 주최 측은 데이터 마이닝 연구자와 실무자가 모이는 최고의 국제 학회로 소개한다. CCF A, ICORE A* 등급이다.
+    homepage: https://kdd.org/
+    ccf: A
+    icore: A*
+    h5: 124
+    stats_source: openaccept
+    stats_url: https://openaccept.org/c/dm/kdd/
+    stats_note: 연구 트랙만 센 값이다. 실제 서비스 사례를 다루는 응용 데이터 과학 트랙은 넣지 않았다.
+    about_sources:
+      - label: SIGKDD 역대 학회
+        url: https://kdd.org/conferences
+      - label: KDD 2026
+        url: https://kdd2026.kdd.org/
+      - label: KDD 2026 발표 안내
+        url: https://kdd2026.kdd.org/author-presentation-instructions/
+      - label: CCF 데이터베이스·데이터 마이닝 목록
+        url: https://www.ccf.org.cn/Academic_Evaluation/DM_CS/
+      - label: ICORE2026 검색
+        url: https://portal.core.edu.au/conf-ranks/?search=KDD&by=all&source=ICORE2026
+    tmi:
+      - text: 2026년 학회는 제주에서 열렸다. 회의장이 꽉 차 등록을 닫고 대기 명단을 받았고, 한국 AI 기업을 소개하는 '코리아 데이'도 열었다.
+        sources:
+          - label: KDD 2026 대기 명단 안내
+            url: https://kdd2026.kdd.org/waitlist-faq/
+          - label: KDD 2026 코리아 데이
+            url: https://kdd2026.kdd.org/korea-day/
+      - text: 1997년부터 데이터 분석 대회 KDD Cup을 함께 연다. 첫 문제는 다이렉트 마케팅의 대상을 고르는 것이었고, 이후 입자물리와 유방암, 음악 평점 예측까지 다뤘다.
+        sources:
+          - label: KDD Cup 기록
+            url: https://kdd.org/kdd-cup
+      - text: 시작은 1989년 8월 디트로이트에서 열린 하루짜리 워크숍이었다. 1991년과 1993년, 1994년에도 워크숍으로 열리다가 1995년에 정식 학회가 됐다.
+        sources:
+          - label: SIGKDD 역대 학회
+            url: https://kdd.org/conferences
+    years:
+      - year: 2026
+        location: 제주, 대한민국
+        accepted: 602
+        source: openaccept
+        submitted: 3252
+      - year: 2025
+        location: 토론토, 캐나다
+        accepted: 552
+        source: openaccept
+        submitted: 2955
+      - year: 2024
+        location: 바르셀로나, 스페인
+        accepted: 411
+        source: openaccept
+        submitted: 2046
+      - year: 2023
+        location: 롱비치, 미국
+        accepted: 313
+        source: openaccept
+        submitted: 1416
+      - year: 2022
+        location: 워싱턴 D.C., 미국
+        accepted: 254
+        source: openaccept
+        submitted: 1659
+      - year: 2021
+        location: 온라인
+        accepted: 239
+        source: openaccept
+        submitted: 1541
+        note: 원래 개최지는 싱가포르였다.
+      - year: 2020
+        location: 온라인
+        accepted: 217
+        source: openaccept
+        submitted: 1279
+        note: 원래 개최지는 미국 샌디에이고였다.
+      - year: 2019
+        location: 앵커리지, 미국
+        accepted: 174
+        source: openaccept
+        submitted: 1179
+      - year: 2018
+        location: 런던, 영국
+        accepted: 181
+        source: openaccept
+        submitted: 983
+      - year: 2017
+        location: 핼리팩스, 캐나다
+        accepted: 130
+        source: openaccept
+        submitted: 748
+      - year: 2016
+        location: 샌프란시스코, 미국
+        accepted: 142
+        source: openaccept
+        submitted: 784
+      - year: 2015
+        location: 시드니, 호주
+        accepted: 160
+        source: openaccept
+        submitted: 819
+      - year: 2014
+        location: 뉴욕, 미국
+        accepted: 151
+        source: openaccept
+        submitted: 1036
+      - year: 2013
+        location: 시카고, 미국
+        accepted: 125
+        source: openaccept
+        submitted: 726
+  - id: mlsys
+    name: MLSys
+    full_name: Conference on Machine Learning and Systems
+    field: systems
+    since: 2018
+    since_note: 2018년 2월 미국 스탠퍼드 대학에서 SysML이라는 이름으로 처음 열렸다
+    cycle: 매년, 최근에는 5~6월
+    topics: 학습과 추론을 빠르게 하는 기술, 컴파일러, 전용 하드웨어, 분산 학습 등 기계 학습과 컴퓨터 시스템이 만나는 연구를 다룬다.
+    formats: 발표 세션과 포스터(Poster) 세션으로 진행한다. 2026년부터는 연구 부문과 별도로 산업 부문 논문도 받는다.
+    about: 기계 학습과 컴퓨터 시스템 연구자가 함께 만든 학회다. 모델을 더 빠르고 싸게 학습하고 돌리는 방법이 주된 관심사다. 산업 부문에서는 새 아이디어가 없어도 실제로 만든 대규모 시스템의 설계와 측정 결과를 받는다.
+    reputation: 규모는 작지만 두 분야의 전문가가 함께 심사하는 학회로 자리 잡았다. 2021년과 2025년 채택률은 23% 안팎, 2026년은 약 27%였다. CCF와 ICORE 목록에는 없다.
+    homepage: https://mlsys.org/
+    h5: 60
+    stats_note: 2019, 2020, 2022, 2024년 채택 수는 논문집에 실린 편수라 채택률은 근사값이다.
+    about_sources:
+      - label: MLSys
+        url: https://mlsys.org/
+      - label: MLSys 2026 논문 모집
+        url: https://mlsys.org/Conferences/2026/CallForPapers
+      - label: MLSys 백서
+        url: https://arxiv.org/abs/1904.03257
+      - label: ICORE2026 검색
+        url: https://portal.core.edu.au/conf-ranks/?search=MLSys&by=all&source=ICORE2026
+      - label: CCF 추천 목록
+        url: https://www.ccf.org.cn/Academic_Evaluation/By_category/
+    tmi:
+      - text: 처음 두 해의 이름은 SysML이었다. 상표 문제가 생길 수 있어 2020년 학회부터 앞뒤를 바꾼 MLSys가 됐다.
+        sources:
+          - label: MLSys 2020 공지
+            url: https://mlsys.org/2020/announcements
+      - text: 2018년 첫 학회는 300명이 모여 매진됐다. 제출은 200편이 넘었는데, 이때는 정식 논문이 아니라 2쪽짜리 초록을 받았다.
+        sources:
+          - label: SysML 2019 논문 모집 (SIGARCH)
+            url: https://www.sigarch.org/call-contributions/sysml-2019/
+          - label: SysML 2018 논문 모집
+            url: https://mlsys.org/2018/calls/papers
+      - text: 2027년에는 한 사람이 낼 수 있는 논문 수를 공저자 수에 따라 제한한다. 모두 혼자 쓴 논문이면 2편, 모두 10명이 함께 쓴 논문이면 20편까지다.
+        sources:
+          - label: MLSys 2027 저자 할당 안내
+            url: https://mlsys.org/2027/authorship-quota
+    years:
+      - year: 2026
+        location: 벨뷰, 미국
+        accepted: 135
+        source:
+          label: MLSys 2026 투고 사이트
+          url: https://mlsys26.hotcrp.com/
+        submitted: 504
+        note: 연구 부문과 산업 부문의 합
+      - year: 2025
+        location: 샌타클래라, 미국
+        accepted: 61
+        source:
+          label: 'ccf-deadlines PR #2183 (의장 개회 슬라이드 정리)'
+          url: https://github.com/ccfddl/ccf-deadlines/pull/2183
+        submitted: 271
+        note: 조건부 채택 13편 포함
+      - year: 2024
+        location: 샌타클래라, 미국
+        accepted: 37
+        source:
+          label: 'ccf-deadlines PR #2183 (의장 개회 슬라이드 정리)'
+          url: https://github.com/ccfddl/ccf-deadlines/pull/2183
+        submitted: 168
+        note: 채택은 논문집에 실린 편수
+      - year: 2023
+        location: 마이애미비치, 미국
+        accepted: 46
+        source:
+          label: 'ccf-deadlines PR #2183 (의장 개회 슬라이드 정리)'
+          url: https://github.com/ccfddl/ccf-deadlines/pull/2183
+        submitted: 207
+        note: 의장 발표 자료에 제출이 204편으로도 나온다.
+      - year: 2022
+        location: 샌타클래라, 미국
+        accepted: 51
+        source:
+          label: 'ccf-deadlines PR #2183 (의장 개회 슬라이드 정리)'
+          url: https://github.com/ccfddl/ccf-deadlines/pull/2183
+        submitted: 247
+        note: 채택은 논문집에 실린 편수
+      - year: 2021
+        location: 온라인
+        accepted: 52
+        source:
+          label: 'ccf-deadlines PR #2183 (의장 개회 슬라이드 정리)'
+          url: https://github.com/ccfddl/ccf-deadlines/pull/2183
+        submitted: 221
+        note: 의장 발표 자료를 정리한 기록
+      - year: 2020
+        location: 오스틴, 미국
+        accepted: 34
+        source:
+          label: MLSys 공식 논문집
+          url: https://proceedings.mlsys.org/
+        note: 논문집에 실린 편수
+      - year: 2019
+        location: 스탠퍼드, 미국
+        accepted: 32
+        source:
+          label: MLSys 공식 논문집
+          url: https://proceedings.mlsys.org/
+        note: 논문집에 실린 편수
+      - year: 2018
+        location: 스탠퍼드, 미국
+        note: 2쪽 초록 200여 편을 받았고 정식 논문집은 없다.

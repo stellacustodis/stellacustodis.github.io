@@ -1,0 +1,515 @@
+/* AI 학회 페이지. 색과 간격은 refine.css 의 --rf-* 변수를 쓴다.
+   그래프 색 6개는 색각 이상에서도 이웃한 색이 구분되는 순서다. */
+.conf {
+  --conf-series-1: #257de0;
+  --conf-series-2: #f47230;
+  --conf-series-3: #00b894;
+  --conf-series-4: #f2a600;
+  --conf-series-5: #ee7fac;
+  --conf-series-6: #008a17;
+}
+
+:root[data-bs-theme="dark"] .conf {
+  --conf-series-1: #338ced;
+  --conf-series-2: #e76624;
+  --conf-series-3: #00a888;
+  --conf-series-4: #d28e05;
+  --conf-series-5: #e24d8b;
+  --conf-series-6: #0aac23;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-bs-theme]) .conf {
+    --conf-series-1: #338ced;
+    --conf-series-2: #e76624;
+    --conf-series-3: #00a888;
+    --conf-series-4: #d28e05;
+    --conf-series-5: #e24d8b;
+    --conf-series-6: #0aac23;
+  }
+}
+
+@media (min-width: 1200px) {
+  .row:has(#conferences) > #panel-wrapper {
+    display: none !important;
+  }
+
+  .row:has(#conferences) > main {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .row:has(#conferences) > main > article {
+    max-width: 64rem;
+  }
+}
+
+.conf [hidden] {
+  display: none !important;
+}
+
+.conf .conf-note {
+  margin: 0.4rem 0;
+  color: var(--text-muted-color);
+  font-size: 0.85rem;
+}
+
+.conf .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 분야 필터와 비교 대상 */
+.conf-chips,
+.conf-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 1rem 0;
+}
+
+.conf-chips button,
+.conf-picker button {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--rf-chip-bg);
+  color: var(--rf-chip-text);
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.conf-chips button:hover,
+.conf-picker button:hover {
+  color: var(--heading-color);
+}
+
+.conf-chips button[aria-pressed="true"] {
+  border-color: var(--rf-accent-line);
+  background: var(--rf-accent-soft);
+  color: var(--rf-accent);
+  font-weight: 600;
+}
+
+.conf-picker button::before {
+  content: "";
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.4rem;
+  border: 1px solid var(--rf-chip-text);
+  border-radius: 50%;
+  background: var(--conf-pick, transparent);
+}
+
+.conf-picker button[aria-pressed="true"] {
+  border-color: var(--rf-divider);
+  color: var(--heading-color);
+  font-weight: 600;
+}
+
+.conf-picker button[aria-pressed="true"]::before {
+  border-color: transparent;
+}
+
+.conf button:focus-visible,
+.conf summary:focus-visible,
+.conf-chart svg:focus-visible {
+  outline: 2px solid var(--rf-accent);
+  outline-offset: 2px;
+}
+
+/* 표 */
+.conf .table-wrapper,
+.conf-table-wrap {
+  overflow-x: auto;
+  margin: 0.75rem 0;
+}
+
+.conf .conf-table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.conf .conf-table th,
+.conf .conf-table td {
+  padding: 0.5rem 0.65rem;
+  border: 0;
+  border-bottom: 1px solid var(--rf-divider);
+  background: none;
+  vertical-align: baseline;
+}
+
+.conf .conf-table thead th {
+  color: var(--text-muted-color);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.conf .conf-table small {
+  margin-left: 0.45rem;
+  color: var(--text-muted-color);
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.conf .conf-years td small {
+  display: block;
+  margin-left: 0;
+}
+
+.conf .conf-table thead button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+}
+
+.conf .conf-table thead button::after {
+  content: "↕";
+  margin-left: 0.25rem;
+  opacity: 0.4;
+}
+
+.conf [aria-sort="ascending"] button::after {
+  content: "↑" !important;
+  opacity: 1 !important;
+}
+
+.conf [aria-sort="descending"] button::after {
+  content: "↓" !important;
+  opacity: 1 !important;
+}
+
+.conf .conf-unknown {
+  color: var(--text-muted-color);
+}
+
+/* 비교 그래프 */
+.conf-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  font-size: 0.82rem;
+}
+
+.conf-legend i,
+.conf-tip i {
+  display: inline-block;
+  width: 0.9rem;
+  height: 0.15rem;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+}
+
+.conf-charts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 0.75rem;
+}
+
+.conf-charts figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.conf-charts figcaption {
+  color: var(--heading-color);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+.conf-chart {
+  position: relative;
+  min-height: 280px;
+}
+
+.conf-chart svg {
+  display: block;
+  max-width: 100%;
+  touch-action: pan-y;
+}
+
+.conf-grid {
+  stroke: var(--rf-divider);
+}
+
+.conf-cross {
+  stroke: var(--text-muted-color);
+}
+
+.conf-axis {
+  fill: var(--text-muted-color);
+  font-size: 11px;
+}
+
+.conf-end {
+  fill: var(--text-color);
+  font-size: 11px;
+}
+
+.conf-line {
+  fill: none;
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+
+.conf-dot {
+  stroke: var(--main-bg);
+  stroke-width: 2;
+}
+
+.conf-dot.is-on {
+  r: 6px;
+}
+
+.conf-tip {
+  position: absolute;
+  top: 0;
+  z-index: 2;
+  padding: 0.45rem 0.65rem;
+  border: 1px solid var(--rf-divider);
+  border-radius: 0.5rem;
+  background: var(--card-bg, var(--main-bg));
+  box-shadow: 0 4px 14px rgb(0 0 0 / 14%);
+  font-size: 0.78rem;
+  line-height: 1.55;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.conf-tip strong {
+  margin-right: 0.4rem;
+  color: var(--heading-color);
+  font-variant-numeric: tabular-nums;
+}
+
+.conf-tip span {
+  color: var(--text-muted-color);
+}
+
+/* 학회 카드 */
+.conf-card {
+  border-bottom: 1px solid var(--rf-divider);
+  scroll-margin-top: 4rem;
+}
+
+.conf-card > summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.1rem 0.8rem;
+  padding: 0.75rem 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.conf-card > summary::-webkit-details-marker {
+  display: none;
+}
+
+.conf-card > summary::before {
+  content: "+";
+  width: 0.8rem;
+  color: var(--rf-accent);
+  font-weight: 700;
+}
+
+.conf-card[open] > summary::before {
+  content: "−";
+}
+
+.conf-card__name {
+  color: var(--heading-color);
+  font-weight: 700;
+}
+
+.conf-card__full {
+  color: var(--text-muted-color);
+  font-size: 0.85rem;
+}
+
+.conf-card__body {
+  padding: 0 0 1.5rem 1.6rem;
+}
+
+.conf .conf-card h4 {
+  margin: 1.4rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+.conf .conf-card h5 {
+  margin: 0.9rem 0 0.3rem;
+  font-size: 0.88rem;
+}
+
+.conf-facts > div {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+}
+
+.conf-facts dt {
+  flex: 0 0 5.2rem;
+  font-weight: 600;
+}
+
+.conf-facts dd {
+  min-width: 0;
+  margin: 0 0 0.3rem;
+}
+
+.conf ul.conf-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.conf-badges li {
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--rf-radius);
+  background: var(--rf-chip-bg);
+}
+
+.conf-badges span {
+  margin-right: 0.45rem;
+  color: var(--text-muted-color);
+  font-size: 0.78rem;
+}
+
+.conf-badges strong {
+  color: var(--heading-color);
+  font-size: 0.92rem;
+}
+
+/* 카드 안의 막대: 옅은 막대가 제출, 진한 막대가 채택 */
+.conf-bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+  max-width: 30rem;
+}
+
+.conf-bar {
+  flex: 1 1 0;
+  max-width: 2.2rem;
+  text-align: center;
+}
+
+.conf-bar__plot {
+  position: relative;
+  display: block;
+  height: 6rem;
+  border-bottom: 1px solid var(--rf-divider);
+}
+
+.conf-bar__plot i {
+  position: absolute;
+  inset: auto 1px 0;
+  min-height: 1px;
+  border-radius: 4px 4px 0 0;
+}
+
+.conf-bar__sub,
+.conf-bars-key .is-sub::before {
+  background: var(--rf-accent-line);
+}
+
+.conf-bar__acc,
+.conf-bars-key .is-acc::before {
+  background: var(--rf-accent);
+}
+
+.conf-bar:hover .conf-bar__sub {
+  outline: 1px solid var(--rf-accent);
+}
+
+.conf-bar small {
+  color: var(--text-muted-color);
+  font-size: 0.68rem;
+}
+
+.conf .conf-bars-key {
+  display: flex;
+  gap: 1rem;
+  margin: 0.3rem 0 0;
+  color: var(--text-muted-color);
+  font-size: 0.78rem;
+}
+
+.conf-bars-key span::before {
+  content: "";
+  display: inline-block;
+  width: 0.65rem;
+  height: 0.65rem;
+  margin-right: 0.35rem;
+  border-radius: 2px;
+}
+
+.conf-tmi li {
+  margin-bottom: 0.45rem;
+}
+
+.conf-cite a {
+  margin-right: 0.5rem;
+  font-size: 0.78rem;
+}
+
+.conf-reviews {
+  margin-top: 1.4rem;
+}
+
+.conf-reviews > summary {
+  color: var(--rf-accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.conf-reviews ul {
+  font-size: 0.88rem;
+}
+
+@media (max-width: 575px) {
+  .conf-card__body {
+    padding-left: 0;
+  }
+
+  .conf-facts dt {
+    flex-basis: 4.2rem;
+  }
+
+  .conf .conf-table th,
+  .conf .conf-table td {
+    padding: 0.5rem 0.4rem;
+  }
+
+  #conf-overview tbody th,
+  .conf .conf-years tbody th {
+    white-space: nowrap;
+  }
+
+  .conf .conf-years td:nth-child(2),
+  .conf .conf-years td:nth-child(2) small {
+    white-space: normal;
+    word-break: keep-all;
+  }
+
+  .conf .conf-years {
+    min-width: 0;
+  }
+
+  #conf-overview th small {
+    display: block;
+    margin-left: 0;
+  }
+}

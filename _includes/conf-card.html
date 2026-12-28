@@ -1,0 +1,58 @@
+{%- comment -%} 학회 카드 하나. item 은 _plugins/conference-stats.rb 가 계산한 값이다. {%- endcomment -%}
+{%- assign item = include.item -%}
+<details class="conf-card" id="{{ item.id }}">
+<summary><span class="conf-card__name">{{ item.name }}</span><span class="conf-card__full">{{ item.full_name }}</span></summary>
+<div class="conf-card__body">
+<p>{{ item.about }}</p>
+<dl class="conf-facts">
+<div><dt>시작</dt>{% capture since %}{{ item.since }}년{% endcapture %}<dd>{% if item.since_note contains since %}{{ item.since_note }}{% else %}{{ since }}{% if item.since_note %} ({{ item.since_note }}){% endif %}{% endif %}</dd></div>
+<div><dt>개최</dt><dd>{{ item.cycle }}</dd></div>
+<div><dt>주제</dt><dd>{{ item.topics }}</dd></div>
+<div><dt>발표</dt><dd>{{ item.formats }}</dd></div>
+<div><dt>공식 사이트</dt><dd><a href="{{ item.homepage }}" target="_blank" rel="noopener">{{ item.homepage | remove: "https://" | remove: "http://" | remove: "www." }}</a></dd></div>
+</dl>
+
+<h4>얼마나 저명한가</h4>
+<ul class="conf-badges">
+<li><span>ICORE 2026</span><strong>{{ item.icore | default: "없음" }}</strong></li>
+<li><span>CCF 2026</span><strong>{{ item.ccf | default: "없음" }}</strong></li>
+<li><span>h5-index 2025</span><strong>{{ item.h5 | default: "확인 못 함" }}</strong></li>
+<li><span>블로그 리뷰</span><strong>{{ item.review_count }}편</strong></li>
+</ul>
+<p>{{ item.reputation }}</p>
+
+<h4>연도별 통계</h4>
+{% if item.chart.size > 1 %}<div class="conf-bars" role="img" aria-label="{{ item.name }} 연도별 제출 수와 채택 수. 값은 아래 표와 같다.">
+{% for row in item.chart %}<span class="conf-bar" title="{{ row.year }}년: 제출 {{ row.submitted }}, 채택 {{ row.accepted }}, 채택률 {{ row.rate }}%"><span class="conf-bar__plot"><i class="conf-bar__sub" style="height:{{ row.submitted_height }}%"></i><i class="conf-bar__acc" style="height:{{ row.accepted_height }}%"></i></span><small>{{ row.year | modulo: 100 }}</small></span>
+{% endfor %}</div>
+<p class="conf-bars-key"><span class="is-sub">제출</span><span class="is-acc">채택</span></p>
+{% endif %}<div class="conf-table-wrap">
+<table class="conf-table conf-years">
+<thead><tr><th scope="col">연도</th><th scope="col">개최지</th><th scope="col" class="num">제출</th><th scope="col" class="num">채택</th><th scope="col" class="num">채택률</th></tr></thead>
+<tbody>
+{% for row in item.years %}<tr>
+<th scope="row">{{ row.year }}</th>
+<td>{{ row.location | default: "–" }}{% if row.note %}<small>{{ row.note }}</small>{% endif %}</td>
+{% if row.accepted %}<td class="num">{% include conf-number.html value=row.submitted %}</td><td class="num">{% if row.source.url %}<a href="{{ row.source.url }}" target="_blank" rel="noopener" title="출처: {{ row.source.label }}">{% include conf-number.html value=row.accepted %}</a>{% else %}{% include conf-number.html value=row.accepted %}{% endif %}</td><td class="num">{% if row.rate %}{{ row.rate }}%{% else %}–{% endif %}</td>{% else %}<td class="num conf-unknown" colspan="3">{% if row.upcoming %}개최 예정{% else %}확인 못 함{% endif %}</td>{% endif %}
+</tr>
+{% endfor %}</tbody>
+</table>
+</div>
+{% if item.stats_note %}<p class="conf-note">{{ item.stats_note }}</p>{% endif %}
+{% if item.stats_source %}{% assign base = include.sources[item.stats_source] %}<p class="conf-note">통계 출처: <a href="{{ item.stats_url | default: base.url }}" target="_blank" rel="noopener">{{ base.label }}</a>. 채택 수에 링크가 있는 해는 그 링크가 출처다.</p>{% else %}<p class="conf-note">통계 출처: 채택 수를 누르면 해마다 출처가 열린다.</p>{% endif %}
+
+<h4>TMI</h4>
+<ul class="conf-tmi">
+{% for tmi in item.tmi %}<li>{{ tmi.text }} <span class="conf-cite">{% for source in tmi.sources %}<a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.label }}</a>{% endfor %}</span></li>
+{% endfor %}</ul>
+
+{% if item.review_count > 0 %}<details class="conf-reviews">
+<summary>이 블로그의 {{ item.name }} 리뷰 {{ item.review_count }}편</summary>
+{% for group in item.reviews %}<h5>{{ group.year }} <small>{{ group.posts | size }}편</small></h5>
+<ul>
+{% for post in group.posts %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+{% endfor %}</ul>
+{% endfor %}</details>{% endif %}
+{% if item.about_sources.size > 0 %}<p class="conf-note">소개 출처: <span class="conf-cite">{% for source in item.about_sources %}<a href="{{ source.url }}" target="_blank" rel="noopener">{{ source.label }}</a>{% endfor %}</span></p>{% endif %}
+</div>
+</details>
