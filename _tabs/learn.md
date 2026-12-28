@@ -472,7 +472,19 @@ permalink: /learn/
 
 ### 강화학습
 
+- [강화학습의 문제 설정: 에이전트와 보상, MDP]({{ '/posts/math-rl-mdp/' | relative_url }})
+- [가치함수와 벨만 방정식, 정책 반복과 가치 반복]({{ '/posts/math-rl-dynamic-programming/' | relative_url }})
+- [몬테카를로와 TD: 표본으로 가치 추정하기]({{ '/posts/math-rl-monte-carlo-td/' | relative_url }})
+- [탐험과 이용, SARSA와 Q-learning]({{ '/posts/math-rl-q-learning/' | relative_url }})
+- [함수 근사와 DQN: 부트스트랩이 발산하는 조건]({{ '/posts/math-rl-dqn/' | relative_url }})
 - [벨만 방정식에서 정책 경사, PPO, DPO까지]({{ '/posts/math-policy-gradient/' | relative_url }})
+- [성능 차이 보조정리에서 TRPO와 PPO까지]({{ '/posts/math-rl-trust-region/' | relative_url }})
+- [보상 모델과 RLHF: 선호에서 보상을 배우기]({{ '/posts/math-rl-reward-model/' | relative_url }})
+- [추론 모델과 확산 모델의 강화학습: GRPO에서 Flow-GRPO까지]({{ '/posts/math-rl-generative/' | relative_url }})
+- [최대 엔트로피 강화학습과 SAC, 결정론적 정책 경사]({{ '/posts/math-rl-max-entropy/' | relative_url }})
+- [오프라인 강화학습과 모방학습: 분포 이동]({{ '/posts/math-rl-offline-imitation/' | relative_url }})
+- [월드 모델과 상상 속 학습: RSSM과 λ-수익]({{ '/posts/math-rl-world-models/' | relative_url }})
+- [밴딧과 UCB, 몬테카를로 트리 탐색]({{ '/posts/math-rl-bandit-mcts/' | relative_url }})
 
 </section>
 

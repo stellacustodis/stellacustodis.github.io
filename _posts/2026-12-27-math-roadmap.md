@@ -5,12 +5,12 @@ categories:
   - AI
   - Math
 tags: [math, learning-roadmap, probability, diffusion, optimization, geometry]
-description: "논문 리뷰에 나오는 확률, 확산 모델, 최적화, 기하, 강화학습 수학을 25편으로 나누고 선행 관계와 논문별 읽는 순서를 정리한다."
+description: "논문 리뷰에 나오는 확률, 확산 모델, 최적화, 기하, 강화학습 수학을 37편으로 나누고 선행 관계와 논문별 읽는 순서를 정리한다."
 permalink: /posts/math-roadmap/
 math: true
 ---
 
-논문을 읽다가 식 한 줄에서 막히는 이유는 대개 그 줄 하나가 아니다. DDPM의 손실은 가우시안의 조건부 분포와 KL 발산을 알아야 풀리고, Score SDE의 역방향 식은 Fokker-Planck 방정식을 거쳐야 나온다. 이 로드맵은 이곳의 논문 리뷰에 자주 나오는 수학을 25편으로 나누고, 무엇을 먼저 읽어야 하는지 정리한다.
+논문을 읽다가 식 한 줄에서 막히는 이유는 대개 그 줄 하나가 아니다. DDPM의 손실은 가우시안의 조건부 분포와 KL 발산을 알아야 풀리고, Score SDE의 역방향 식은 Fokker-Planck 방정식을 거쳐야 나온다. 이 로드맵은 이곳의 논문 리뷰에 자주 나오는 수학을 37편으로 나누고, 무엇을 먼저 읽어야 하는지 정리한다.
 
 미분, 행렬곱, 기초 확률은 안다고 가정한다. 그 위의 정리는 각 글에서 유도한다. 글마다 성립 조건, 손으로 따라갈 수 있는 작은 예, 파이썬 확인 코드가 있다.
 
@@ -94,11 +94,39 @@ Fokker-Planck + 스코어 매칭 → 역시간 SDE → ODE 해법
 
 ## 강화학습
 
-언어 모델의 사후학습 논문에 나오는 목적함수를 한 글에서 이어 유도한다.
+강화학습을 처음 배운다면 기초 다섯 편을 위에서부터 읽는다. 앞의 네 편은 작은 게임을 손으로 계산하며 따라갈 수 있고, 다섯째 글에서 신경망으로 넘어간다.
+
+### 기초
+
+| 글 | 먼저 읽을 글 | 얻는 것 |
+|---|---|---|
+| [강화학습의 문제 설정: 에이전트와 보상, MDP](/posts/math-rl-mdp/) | [몬테카를로](/posts/math-monte-carlo-gradient/) | 상태, 행동, 보상, 할인율을 정의하고 수익의 뜻을 작은 예로 확인한다 |
+| [가치함수와 벨만 방정식, 정책 반복과 가치 반복](/posts/math-rl-dynamic-programming/) | [MDP](/posts/math-rl-mdp/) | 벨만 방정식을 유도하고 정책 반복과 가치 반복의 수렴을 증명한다 |
+| [몬테카를로와 TD: 표본으로 가치 추정하기](/posts/math-rl-monte-carlo-td/) | [벨만 방정식](/posts/math-rl-dynamic-programming/) | 전이 확률을 모를 때 표본으로 가치를 추정하고 편향과 분산을 비교한다 |
+| [탐험과 이용, SARSA와 Q-learning](/posts/math-rl-q-learning/) | [TD](/posts/math-rl-monte-carlo-td/) | 가치 추정에서 행동 선택으로 넘어가 SARSA와 Q-learning의 차이를 본다 |
+| [함수 근사와 DQN: 부트스트랩이 발산하는 조건](/posts/math-rl-dqn/) | [Q-learning](/posts/math-rl-q-learning/), [Adam](/posts/math-adam-convergence/) | 신경망으로 가치를 근사할 때 발산하는 조건과 타깃 네트워크를 다룬다 |
+
+### 정책 경사와 논문에 쓰이는 방법
+
+정책 경사 글은 벨만 방정식부터 다시 시작하므로 기초를 건너뛰고 읽을 수도 있다. 그 전개가 빠르게 느껴지면 [MDP](/posts/math-rl-mdp/)와 [벨만 방정식](/posts/math-rl-dynamic-programming/)을 먼저 읽는다. 그다음은 관심 분야에 따라 갈라진다.
+
+```text
+언어 모델의 사후학습: 정책 경사 → 보상 모델, TRPO·PPO → 생성 모델의 RL
+연속 제어와 로봇: DQN + 정책 경사 → SAC, 오프라인·모방
+상상 속 학습: TD + 정책 경사 → 월드 모델
+탐색과 계획: Q-learning → 밴딧·MCTS
+```
 
 | 글 | 먼저 읽을 글 | 얻는 것 |
 |---|---|---|
 | [벨만 방정식에서 정책 경사, PPO, DPO까지](/posts/math-policy-gradient/) | [몬테카를로](/posts/math-monte-carlo-gradient/), [KL 발산](/posts/math-kl-divergence/) | 벨만 방정식에서 PPO, GRPO, DPO의 목적함수까지 잇는다 |
+| [성능 차이 보조정리에서 TRPO와 PPO까지](/posts/math-rl-trust-region/) | [정책 경사](/posts/math-policy-gradient/), [자연경사·Muon](/posts/math-second-order/), [쌍대](/posts/math-convex-duality/) | 정책을 조금씩 바꿔야 하는 이유에서 TRPO와 PPO를 얻는다 |
+| [보상 모델과 RLHF: 선호에서 보상을 배우기](/posts/math-rl-reward-model/) | [정책 경사](/posts/math-policy-gradient/), [소프트맥스](/posts/math-softmax-temperature/) | 선호 비교에서 보상을 배우고 과최적화가 생기는 조건을 본다 |
+| [추론 모델과 확산 모델의 강화학습: GRPO에서 Flow-GRPO까지](/posts/math-rl-generative/) | [TRPO·PPO](/posts/math-rl-trust-region/), [보상 모델](/posts/math-rl-reward-model/), [역시간 SDE](/posts/math-reverse-sde/), [플로우 매칭](/posts/math-flow-matching/) | GRPO의 정규화가 남기는 배율과 Flow-GRPO의 SDE를 유도한다 |
+| [최대 엔트로피 강화학습과 SAC, 결정론적 정책 경사](/posts/math-rl-max-entropy/) | [DQN](/posts/math-rl-dqn/), [정책 경사](/posts/math-policy-gradient/), [변수변환](/posts/math-change-of-variables/) | 엔트로피를 더한 목적함수에서 SAC와 TD3의 손실을 얻는다 |
+| [오프라인 강화학습과 모방학습: 분포 이동](/posts/math-rl-offline-imitation/) | [DQN](/posts/math-rl-dqn/), [정책 경사](/posts/math-policy-gradient/) | 행동 복제의 오류 누적과 CQL, IQL의 최적해를 계산한다 |
+| [월드 모델과 상상 속 학습: RSSM과 λ-수익](/posts/math-rl-world-models/) | [TD](/posts/math-rl-monte-carlo-td/), [ELBO](/posts/math-elbo/), [정책 경사](/posts/math-policy-gradient/) | RSSM의 손실과 상상 궤적의 λ-수익, 모델 오차의 상계를 유도한다 |
+| [밴딧과 UCB, 몬테카를로 트리 탐색](/posts/math-rl-bandit-mcts/) | [Q-learning](/posts/math-rl-q-learning/), [KL 발산](/posts/math-kl-divergence/) | UCB1의 후회 상계를 유도하고 MuZero의 탐색식까지 잇는다 |
 
 ## 논문에서 거꾸로 찾기
 
@@ -117,8 +145,11 @@ Fokker-Planck + 스코어 매칭 → 역시간 SDE → ODE 해법
 - [Sinkhorn Distances](/posts/sinkhorn-distances-lightspeed-computation-of-opt/): [가우시안](/posts/math-gaussian/) → [KL 발산](/posts/math-kl-divergence/) → [쌍대](/posts/math-convex-duality/) → [최적수송](/posts/math-optimal-transport/)
 - [DPO](/posts/direct-preference-optimization-your-language-mod/): [가우시안](/posts/math-gaussian/) → [몬테카를로](/posts/math-monte-carlo-gradient/) → [KL 발산](/posts/math-kl-divergence/) → [정책 경사](/posts/math-policy-gradient/)
 - [DeepSeek-R1](/posts/deepseek-r1-incentivizes-reasoning-in-llms-throu/): [가우시안](/posts/math-gaussian/) → [몬테카를로](/posts/math-monte-carlo-gradient/) → [KL 발산](/posts/math-kl-divergence/) → [정책 경사](/posts/math-policy-gradient/)
+- [InstructGPT](/posts/training-language-models-to-follow-instructions/): [가우시안](/posts/math-gaussian/) → [몬테카를로](/posts/math-monte-carlo-gradient/) → [KL 발산](/posts/math-kl-divergence/) → [정책 경사](/posts/math-policy-gradient/) → [소프트맥스](/posts/math-softmax-temperature/) → [보상 모델](/posts/math-rl-reward-model/)
+- [Dreamer](/posts/dream-to-control-learning-behaviors-by-latent-im/): [가우시안](/posts/math-gaussian/) → [몬테카를로](/posts/math-monte-carlo-gradient/) → [MDP](/posts/math-rl-mdp/) → [벨만 방정식](/posts/math-rl-dynamic-programming/) → [TD](/posts/math-rl-monte-carlo-td/) → [KL 발산](/posts/math-kl-divergence/) → [ELBO](/posts/math-elbo/) → [정책 경사](/posts/math-policy-gradient/) → [월드 모델](/posts/math-rl-world-models/)
+- [MuZero](/posts/mastering-atari-go-chess-and-shogi-by-planning-w/): [가우시안](/posts/math-gaussian/) → [몬테카를로](/posts/math-monte-carlo-gradient/) → [MDP](/posts/math-rl-mdp/) → [벨만 방정식](/posts/math-rl-dynamic-programming/) → [TD](/posts/math-rl-monte-carlo-td/) → [Q-learning](/posts/math-rl-q-learning/) → [KL 발산](/posts/math-kl-divergence/) → [밴딧·MCTS](/posts/math-rl-bandit-mcts/)
 - [NeRF](/posts/nerf-representing-scenes-as-neural-radiance-fiel/): [SVD](/posts/math-svd-low-rank/) → [회전](/posts/math-rotations/) → [볼륨 렌더링](/posts/math-volume-rendering/)
 - [3D Gaussian Splatting](/posts/3d-gaussian-splatting-for-real-time-radiance-fie/): [가우시안](/posts/math-gaussian/) → [SVD](/posts/math-svd-low-rank/) → [회전](/posts/math-rotations/) → [등변성](/posts/math-equivariance/) → [볼륨 렌더링](/posts/math-volume-rendering/)
 - [Riemannian Flow Matching](/posts/flow-matching-on-general-geometries/): [가우시안](/posts/math-gaussian/) → [이토 공식](/posts/math-ito-calculus/) → [변수변환](/posts/math-change-of-variables/) → [Fokker-Planck](/posts/math-fokker-planck/) → [플로우 매칭](/posts/math-flow-matching/) → [SVD](/posts/math-svd-low-rank/) → [회전](/posts/math-rotations/) → [립시츠](/posts/math-lipschitz/) → [Adam](/posts/math-adam-convergence/) → [KL 발산](/posts/math-kl-divergence/) → [자연경사·Muon](/posts/math-second-order/) → [측지선](/posts/math-riemannian/)
 
-기호는 25편에서 되도록 똑같이 쓰고, 리뷰의 표기와 다르면 그 글에서 대응 관계를 적었다. 예외는 시간의 방향이다. 확산과 SDE를 다루는 글은 $t=0$을 데이터로, 플로우 매칭 글은 $t=0$을 잡음으로 둔다. 논문들도 방향이 서로 다르므로 식을 옮기기 전에 $t=0$이 어느 쪽인지 먼저 확인해야 한다.
+기호는 37편에서 되도록 똑같이 쓰고, 리뷰의 표기와 다르면 그 글에서 대응 관계를 적었다. 예외는 시간의 방향이다. 확산과 SDE를 다루는 글은 $t=0$을 데이터로, 플로우 매칭 글은 $t=0$을 잡음으로 둔다. 생성 모델의 강화학습 글은 $t=0$이 데이터다. 논문들도 방향이 서로 다르므로 식을 옮기기 전에 $t=0$이 어느 쪽인지 먼저 확인해야 한다.

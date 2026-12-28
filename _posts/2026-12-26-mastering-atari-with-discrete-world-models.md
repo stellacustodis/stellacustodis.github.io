@@ -115,6 +115,8 @@ kl_loss = (
 
 두 항의 순전파 값은 모두 $\mathrm{KL}[q \parallel p]$이고 가중치의 합이 1이므로, 같은 파라미터와 입력에서 손실 값은 원래 KL과 같다. 달라지는 것은 gradient뿐이다. $\alpha = 0.8$이면 prior 쪽 gradient에는 0.8, posterior 쪽에는 $1 - \alpha = 0.2$가 곱해진다. 따라서 손실 값만 봐서는 balancing이 제대로 적용됐는지 알 수 없고, `stop_grad`의 위치를 직접 확인해야 한다. $\beta$는 KL 항 전체의 비중을 바꾸고 $\alpha$는 그 안의 배분을 바꾸므로 두 값은 독립적으로 조정된다. DreamerV1에서 쓰던 free nats는 이 기법으로 대체됐다.
 
+이 절에 쓰인 식의 유도는 [월드 모델과 상상 속 학습: RSSM과 λ-수익](/posts/math-rl-world-models/)에서 다룬다.
+
 ## 15스텝 잠재 상상에서 λ-target으로 학습하는 critic
 
 행동 학습 동안 세계 모델은 고정되며, actor와 critic의 gradient는 표현에 영향을 주지 않는다. 상상의 시작점은 세계 모델 학습 중 계산된 posterior 상태이고, 거기서 전이 예측기와 actor를 번갈아 적용해 $H = 15$ 스텝을 전개한다. 배치 크기 $B = 50$, 시퀀스 길이 $L = 50$의 모든 상태를 시작점으로 삼으면 50 × 50 = 2500개로, 논문이 밝힌 병렬 잠재 궤적 수와 일치한다.
@@ -150,6 +152,8 @@ $$
 $$
 
 $\mathrm{sg}$(stop gradient)가 없으면 critic이 target 쪽을 움직여 오차를 줄일 수 있다. Target은 100 gradient step마다 갱신되는 critic 사본으로 계산해 학습을 안정시킨다.
+
+이 절에 쓰인 식의 유도는 [몬테카를로와 TD: 표본으로 가치 추정하기](/posts/math-rl-monte-carlo-td/)에서 다룬다.
 
 ## Atari에는 Reinforce, 휴머노이드에는 dynamics backpropagation
 

@@ -33,6 +33,8 @@ Transformer는 이산 토큰열을 모델링하는 데 강하지만 이미지에
 ![정책, 이산 오토인코더, Transformer가 시간에 따라 상상을 펼치는 구조](/assets/img/posts/transformers-are-sample-efficient-world-models/figure1.png){: w="700" }
 _그림 1. 상상 궤적의 전개(원문 Figure 1). 초록 화살표가 인코더 $E$와 디코더 $D$, 파란 화살표가 Transformer $G$, 보라 화살표가 정책 $\pi$다. 정책은 디코더가 복원한 프레임을 보고 행동한다._
 
+모델 오차가 상상 길이에 따라 커지는 정도는 [월드 모델과 상상 속 학습: RSSM과 λ-수익](/posts/math-rl-world-models/)에서 상계로 구한다.
+
 ## 64×64 프레임을 16개 토큰으로 바꾸는 이산 오토인코더
 
 인코더 $E$는 이미지를 어휘 크기 $N$의 토큰 $K$개로 바꾼다. 먼저 CNN이 $x_t$를 $y_t \in \mathbb{R}^{K \times d}$로 변환하고, 각 행 $y_t^k$에 대해 임베딩 테이블 $\mathcal{E} = \{e_i\}_{i=1}^{N} \in \mathbb{R}^{N \times d}$에서 가장 가까운 벡터의 인덱스를 골라 토큰 $z_t^k$로 삼는다.
@@ -146,6 +148,8 @@ $$
 - **학습 시작 시점**: 오토인코더는 5, Transformer는 25, actor-critic은 50 에폭 뒤에 학습을 시작한다. Transformer는 오토인코더의 토큰을, 정책은 두 모델의 출력을 입력으로 받으므로 이 순서는 구성 요소의 의존 관계와 일치한다.
 
 전체 학습은 600 에폭이며, 그중 500 에폭에서 200스텝씩 수집해 100k 예산을 채운다. 에폭당 학습 스텝도 200이다.
+
+이 절에 쓰인 식의 유도는 [가치함수와 벨만 방정식, 정책 반복과 가치 반복](/posts/math-rl-dynamic-programming/)에서 다룬다.
 
 ## 평균 1.046과 중앙값 0.289가 함께 나온 Atari 100k
 
