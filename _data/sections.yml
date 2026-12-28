@@ -1,0 +1,25 @@
+# 사이드바 홈 아래의 분야 버튼. _includes/sidebar.html 과 _plugins/section-pages.rb 가 함께 쓴다.
+# category 는 글 머리말의 카테고리 이름과 똑같이 적는다. 맞는 글이 없으면 빌드가 실패한다.
+- title: 논문 리뷰
+  slug: reviews
+  category: Paper Review
+  icon: fas fa-file-lines
+  description: "인공지능 논문을 읽고 핵심 개념과 수식, 실험 결과를 정리한 리뷰 모음."
+
+- title: 수학
+  slug: math
+  category: Math
+  icon: fas fa-square-root-variable
+  description: "논문을 읽는 데 필요한 확률, 선형대수, 최적화, 강화학습 수학 글 모음."
+
+- title: CS
+  slug: cs
+  category: Computer Science
+  icon: fas fa-microchip
+  description: "AI 엔지니어를 위한 컴퓨터구조, 운영체제, 네트워크, 데이터베이스 글 모음."
+
+- title: SKALA
+  slug: skala
+  category: SKALA
+  icon: fas fa-graduation-cap
+  description: "SKALA 과정에서 배운 데이터, 백엔드, 생성형 AI, 클라우드 실습 글 모음."

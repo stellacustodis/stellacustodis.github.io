@@ -25,13 +25,22 @@
           <span>{{ site.data.locales[include.lang].tabs.home | upcase }}</span>
         </a>
       </li>
+      <!-- 분야별 글 목록: _data/sections.yml -->
+      {% for section in site.data.sections %}
+        <li class="nav-item{% if page.section == section.slug %}{{ " active" }}{% endif %}">
+          <a href="{{ section.slug | prepend: '/' | append: '/' | relative_url }}" class="nav-link">
+            <i class="fa-fw {{ section.icon }}"></i>
+            <span>{{ section.title }}</span>
+          </a>
+        </li>
+      {% endfor %}
       <!-- the real tabs -->
       {% for tab in site.tabs %}
         {% assign is_library_tab = false %}
         {% if tab.url == '/library/' %}
           {% assign is_library_tab = true %}
         {% endif %}
-        <li class="nav-item{% if tab.url == page.url %}{{ " active" }}{% endif %}{% if is_library_tab %} library-nav-item{% endif %}{% if tab.order == 4 or tab.order == 7 %} nav-group-start{% endif %}">
+        <li class="nav-item{% if tab.url == page.url %}{{ " active" }}{% endif %}{% if is_library_tab %} library-nav-item{% endif %}{% if forloop.first or tab.order == 4 or tab.order == 7 %} nav-group-start{% endif %}">
           <a href="{{ tab.url | relative_url }}" class="nav-link">
             <i class="fa-fw {{ tab.icon }}"></i>
             {% capture tab_name %}{{ tab.url | split: '/' }}{% endcapture %}

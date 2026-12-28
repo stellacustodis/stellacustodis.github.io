@@ -1,0 +1,25 @@
+---
+layout: default
+---
+
+{% include lang.html %}
+
+{% capture section_base %}/{{ page.section }}/{% endcapture %}
+
+<header class="section-header px-xl-1">
+  <h1>
+    <i class="{{ page.icon }} fa-fw text-muted" aria-hidden="true"></i>
+    {{ page.heading | default: page.title }}
+    <span class="lead text-muted ps-2">{{ paginator.total_posts }}</span>
+  </h1>
+</header>
+
+<div id="post-list" class="flex-grow-1 px-xl-1">
+  {% for post in paginator.posts %}
+    {% include post-card.html post=post lang=lang %}
+  {% endfor %}
+</div>
+
+{% if paginator.total_pages > 1 %}
+  {% include post-paginator.html base=section_base %}
+{% endif %}
