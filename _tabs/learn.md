@@ -768,6 +768,7 @@ permalink: /learn/
 - [블로그를 시작하며]({{ '/posts/start/' | relative_url }})
 - [대학원 이후 취업 준비와 부트캠프에 이르기까지]({{ '/posts/job-hunt-log-1/' | relative_url }})
 - [SKALA 판교캠퍼스 4기 입과 한 달 후기]({{ '/posts/skala-1month-review/' | relative_url }})
+- [SKALA 수료 후기: 계획에 없던 다섯 달]({{ '/posts/skala-graduation-review/' | relative_url }})
 
 </section>
 
