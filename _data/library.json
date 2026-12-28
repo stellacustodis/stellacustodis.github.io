@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "facets": {
   "domain": [
    {
@@ -2113,6 +2113,20 @@
    "post": "/posts/movebench/"
   },
   {
+   "id": "ICSSGGC9",
+   "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
+   "year": "2026",
+   "author": "Zhao",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2601.18734",
+   "post": "/posts/self-distilled-reasoner-on-policy-self-distillat/"
+  },
+  {
    "id": "blog:world-in-world-world-models-in-a-closed-loop-wor",
    "title": "World-in-World: World Models in a Closed-Loop World",
    "year": "2026",
@@ -2167,6 +2181,76 @@
    "kind": "method",
    "url": "https://arxiv.org/abs/2503.20020",
    "post": ""
+  },
+  {
+   "id": "GZFTAZ4J",
+   "title": "Group-in-Group Policy Optimization for LLM Agent Training",
+   "year": "2025",
+   "author": "Feng",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2505.10978",
+   "post": "/posts/group-in-group-policy-optimization-for-llm-agent/"
+  },
+  {
+   "id": "ATMLN2RX",
+   "title": "DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+   "year": "2025",
+   "author": "Yu",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2503.14476",
+   "post": "/posts/dapo-an-open-source-llm-reinforcement-learning-s/"
+  },
+  {
+   "id": "2P7VL4G7",
+   "title": "Understanding R1-Zero-Like Training: A Critical Perspective",
+   "year": "2025",
+   "author": "Liu",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2503.20783",
+   "post": "/posts/understanding-r1-zero-like-training-a-critical-p/"
+  },
+  {
+   "id": "DWXT6N47",
+   "title": "Group Sequence Policy Optimization",
+   "year": "2025",
+   "author": "Zheng",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2507.18071",
+   "post": "/posts/group-sequence-policy-optimization/"
+  },
+  {
+   "id": "YRR8TWYF",
+   "title": "RAGEN: Understanding Self-Evolution in LLM Agents via Multi-Turn Reinforcement Learning",
+   "year": "2025",
+   "author": "Wang",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2504.20073",
+   "post": "/posts/ragen-understanding-self-evolution-in-llm-agents/"
   },
   {
    "id": "BDBH3VBU",
@@ -2325,6 +2409,62 @@
    "kind": "method",
    "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/5a7c947568c1b1328ccc5230172e1e7c-Abstract-Conference.html",
    "post": "/posts/swe-agent-agent-computer-interfaces-enable-autom/"
+  },
+  {
+   "id": "QCZB5JCR",
+   "title": "Back to Basics: Revisiting REINFORCE Style Optimization for Learning from Human Feedback in LLMs",
+   "year": "2024",
+   "author": "Ahmadian",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2402.14740",
+   "post": "/posts/back-to-basics-revisiting-reinforce-style-optimi/"
+  },
+  {
+   "id": "2EJWKPTF",
+   "title": "KTO: Model Alignment as Prospect Theoretic Optimization",
+   "year": "2024",
+   "author": "Ethayarajh",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2402.01306",
+   "post": "/posts/kto-model-alignment-as-prospect-theoretic-optimi/"
+  },
+  {
+   "id": "5M59I3VM",
+   "title": "ORPO: Monolithic Preference Optimization without Reference Model",
+   "year": "2024",
+   "author": "Hong",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2403.07691",
+   "post": "/posts/orpo-monolithic-preference-optimization-without/"
+  },
+  {
+   "id": "NF296ESC",
+   "title": "SimPO: Simple Preference Optimization with a Reference-Free Reward",
+   "year": "2024",
+   "author": "Meng",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2405.14734",
+   "post": "/posts/simpo-simple-preference-optimization-with-a-refe/"
   },
   {
    "id": "DZ4VKCEM",
@@ -2495,6 +2635,34 @@
    "post": ""
   },
   {
+   "id": "WJBGSUNT",
+   "title": "RLAIF vs. RLHF: Scaling Reinforcement Learning from Human Feedback with AI Feedback",
+   "year": "2023",
+   "author": "Lee",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2309.00267",
+   "post": "/posts/rlaif-vs-rlhf-scaling-reinforcement-learning-fro/"
+  },
+  {
+   "id": "98CFYHUH",
+   "title": "A General Theoretical Paradigm to Understand Learning from Human Preferences",
+   "year": "2023",
+   "author": "Azar",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2310.12036",
+   "post": "/posts/general-theoretical-paradigm-to-understand-learn/"
+  },
+  {
    "id": "blog:chain-of-density",
    "title": "From Sparse to Dense: GPT-4 Summarization with Chain of Density Prompting",
    "year": "2023",
@@ -2579,6 +2747,34 @@
    "post": "/posts/constitutional-ai-harmlessness-from-ai-feedback/"
   },
   {
+   "id": "XNMT9TGR",
+   "title": "Learning to summarize from human feedback",
+   "year": "2020",
+   "author": "Stiennon",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2009.01325",
+   "post": "/posts/learning-to-summarize-from-human-feedback/"
+  },
+  {
+   "id": "N3BVERI6",
+   "title": "Fine-Tuning Language Models from Human Preferences",
+   "year": "2019",
+   "author": "Ziegler",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/1909.08593",
+   "post": "/posts/fine-tuning-language-models-from-human-preferenc/"
+  },
+  {
    "id": "YIEKZIJD",
    "title": "Assessing Generative Models via Precision and Recall",
    "year": "2018",
@@ -2605,6 +2801,20 @@
    "kind": "method",
    "url": "https://aclanthology.org/D18-2012/",
    "post": "/posts/sentencepiece-a-simple-and-language-independent/"
+  },
+  {
+   "id": "9JL348YA",
+   "title": "Proximal Policy Optimization Algorithms",
+   "year": "2017",
+   "author": "Schulman",
+   "domain": "robotics",
+   "family": [],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/1707.06347",
+   "post": "/posts/proximal-policy-optimization-algorithms/"
   },
   {
    "id": "DUD6SCUL",
@@ -2676,6 +2886,36 @@
    "kind": "method",
    "url": "https://www.roboticsproceedings.org/rss21/p017.html",
    "post": ""
+  },
+  {
+   "id": "RN37GC36",
+   "title": "On-Policy Distillation of Language Models: Learning from Self-Generated Mistakes",
+   "year": "2023",
+   "author": "Agarwal",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2306.13649",
+   "post": "/posts/on-policy-distillation-of-language-models/"
+  },
+  {
+   "id": "UJUSQDCF",
+   "title": "MiniLLM: On-Policy Distillation of Large Language Models",
+   "year": "2023",
+   "author": "Gu",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2306.08543",
+   "post": "/posts/minillm-on-policy-distillation-of-large-language/"
   },
   {
    "id": "F4XL7MIV",
@@ -3643,6 +3883,20 @@
    "kind": "method",
    "url": "http://arxiv.org/abs/2104.03602",
    "post": "/posts/sit-self-supervised-vision-transformer/"
+  },
+  {
+   "id": "27UPIPWU",
+   "title": "Scaling Laws for Reward Model Overoptimization",
+   "year": "2022",
+   "author": "Gao",
+   "domain": "llm-agent",
+   "family": [],
+   "task": [
+    "representation"
+   ],
+   "kind": "theory",
+   "url": "https://arxiv.org/abs/2210.10760",
+   "post": "/posts/scaling-laws-for-reward-model-overoptimization/"
   },
   {
    "id": "TLFQRBZU",
@@ -8884,6 +9138,22 @@
    "post": "/posts/localizing-object-level-shape-variations-with-te/"
   },
   {
+   "id": "8X957RMN",
+   "title": "Diffusion Model Alignment Using Direct Preference Optimization",
+   "year": "2023",
+   "author": "Wallace",
+   "domain": "generative",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2311.12908",
+   "post": "/posts/diffusion-model-alignment-using-direct-preferenc/"
+  },
+  {
    "id": "4SZ65N3Y",
    "title": "Perception Prioritized Training of Diffusion Models",
    "year": "2022",
@@ -9821,6 +10091,23 @@
    "post": "/posts/snapfusion-text-to-image-diffusion-model-on-mobi/"
   },
   {
+   "id": "H676STFN",
+   "title": "Diff-Instruct: A Universal Approach for Transferring Knowledge From Pre-trained Diffusion Models",
+   "year": "2023",
+   "author": "Luo",
+   "domain": "generative",
+   "family": [
+    "diffusion"
+   ],
+   "task": [
+    "generation",
+    "efficiency"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2305.18455",
+   "post": "/posts/diff-instruct-a-universal-approach-for-transferr/"
+  },
+  {
    "id": "N3E3CX9P",
    "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
    "year": "2022",
@@ -10515,6 +10802,23 @@
    "post": "/posts/introduction-to-flow-matching-and-diffusion-mode/"
   },
   {
+   "id": "CKF63MUI",
+   "title": "DanceGRPO: Unleashing GRPO on Visual Generation",
+   "year": "2025",
+   "author": "Xue",
+   "domain": "generative",
+   "family": [
+    "diffusion",
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2505.07818",
+   "post": "/posts/dancegrpo-unleashing-grpo-on-visual-generation/"
+  },
+  {
    "id": "32EZSGNZ",
    "title": "Diffusion Normalizing Flow",
    "year": "2021",
@@ -11109,6 +11413,22 @@
    "kind": "method",
    "url": "https://arxiv.org/abs/2503.14734",
    "post": ""
+  },
+  {
+   "id": "RMGJ7C2Y",
+   "title": "Flow-GRPO: Training Flow Matching Models via Online RL",
+   "year": "2025",
+   "author": "Liu",
+   "domain": "generative",
+   "family": [
+    "flow"
+   ],
+   "task": [
+    "generation"
+   ],
+   "kind": "method",
+   "url": "https://arxiv.org/abs/2505.05470",
+   "post": "/posts/flow-grpo-training-flow-matching-models-via-onli/"
   },
   {
    "id": "HWRZ642N",
