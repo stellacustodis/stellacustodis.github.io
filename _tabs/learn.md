@@ -581,6 +581,18 @@ permalink: /learn/
 - [Fashion-MNIST CNN 가설 검증]({{ '/posts/skala-ml-dl-day3/' | relative_url }})
 - [Ames Housing으로 살펴보는 Feature Engineering]({{ '/posts/skala-feature-engineering/' | relative_url }})
 
+### 모델 최적화와 AIOps
+
+- [모델 개발 및 최적화 2일 로드맵]({{ '/posts/skala-model-optimization-roadmap/' | relative_url }})
+- [데이터 분할과 평가 기준]({{ '/posts/skala-model-optimization-day1/' | relative_url }})
+- [경량화와 모델 저장]({{ '/posts/skala-model-optimization-day2/' | relative_url }})
+- [모델 서빙 및 AIOps 3일 로드맵]({{ '/posts/skala-model-serving-aiops-roadmap/' | relative_url }})
+- [FastAPI와 예측 입력의 계약]({{ '/posts/skala-model-serving-aiops-day1/' | relative_url }})
+- [MLflow와 배포 단위]({{ '/posts/skala-model-serving-aiops-day2/' | relative_url }})
+- [품질 감시와 재학습 판단]({{ '/posts/skala-model-serving-aiops-day3/' | relative_url }})
+- [재학습 자동화와 지속 학습의 차이]({{ '/posts/skala-model-serving-aiops-review/' | relative_url }})
+- [고객 이탈 예측에서 전력 ESS까지]({{ '/posts/skala-model-optimization-aiops-weekly-practice/' | relative_url }})
+
 </section>
 
 <section class="learn-track" data-group="practice" data-short="프런트엔드·백엔드" markdown="1">
@@ -660,6 +672,17 @@ permalink: /learn/
 - [검색·생성·평가 파이프라인]({{ '/posts/skala-rag-pipeline-day2/' | relative_url }})
 - [Agentic RAG 실습: KV Cache 다중 관점 평가 프로젝트]({{ '/posts/skala-rag-pipeline-day3/' | relative_url }})
 - [명탐정 피카츄: LangChain Agent로 만든 텍스트 추리 게임]({{ '/posts/skala-langchain-day3/' | relative_url }})
+- [Vector DB의 유사도 검색과 조건 필터링]({{ '/posts/skala-vectordb/' | relative_url }})
+
+### AI Agent 설계와 평가
+
+- [AI Agent 설계 및 구축 2일 로드맵]({{ '/posts/skala-ai-agent-roadmap/' | relative_url }})
+- [에이전트·도구·컨텍스트의 실행 구조]({{ '/posts/skala-ai-agent-foundations/' | relative_url }})
+- [MCP와 A2A가 연결하는 경계]({{ '/posts/skala-ai-agent-protocols/' | relative_url }})
+- [목표·상태·협업·종료 조건]({{ '/posts/skala-ai-agent-workflow/' | relative_url }})
+- [미들웨어와 사람의 승인]({{ '/posts/skala-ai-agent-middleware/' | relative_url }})
+- [LangGraph 상태와 병렬 실행]({{ '/posts/skala-ai-agent-state-parallel/' | relative_url }})
+- [평가 결과를 실행 게이트로 연결하기]({{ '/posts/skala-ai-agent-evaluation-harness/' | relative_url }})
 
 </section>
 
@@ -701,6 +724,11 @@ permalink: /learn/
 - [11장 · Ingress와 외부 노출]({{ '/posts/skala-kubernetes-ch11-ingress/' | relative_url }})
 - [12장 · ConfigMap, Secret과 스토리지]({{ '/posts/skala-kubernetes-ch12-config-storage/' | relative_url }})
 - [13장 · 리소스 설계와 운영 배포 점검]({{ '/posts/skala-kubernetes-ch13-resource-deployment/' | relative_url }})
+
+### DevOps: 빌드와 배포 자동화
+
+- [이미지 빌드와 배포 설정 관리]({{ '/posts/skala-devops-day1/' | relative_url }})
+- [Jenkins CI와 Argo CD로 연결하는 배포]({{ '/posts/skala-devops-day2/' | relative_url }})
 
 </section>
 

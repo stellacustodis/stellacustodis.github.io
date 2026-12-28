@@ -38,3 +38,5 @@ RAG의 오류는 한 종류가 아니다. 필요한 문서가 없을 수도 있�
 프로젝트 저장소: [KV-Cache-Multi-Perspective-Evaluator](https://github.com/SKALA-4-7-2-3/KV-Cache-Multi-Perspective-Evaluator)
 
 다음 글: [1일차 — RAG의 구조와 문서 전처리](/posts/skala-rag-pipeline-day1/)
+
+이어지는 과정: 검색 저장소는 [Vector DB 후기](/posts/skala-vectordb/)에서, 에이전트의 상태와 실행 제어는 [AI Agent 설계 및 구축 로드맵](/posts/skala-ai-agent-roadmap/)에서 다룬다.

@@ -65,3 +65,5 @@ Deployment → ReplicaSet → Pod → Container → Process
 ---
 
 다음 글: [1장 — 왜 쿠버네티스인가](/posts/skala-kubernetes-ch01-why-kubernetes/)
+
+이어지는 과정: 배포 설정을 관리하고 자동으로 반영하는 방법은 [DevOps 1일차](/posts/skala-devops-day1/)에서 다룬다.
