@@ -631,6 +631,7 @@ permalink: /learn/
 - [애자일 방법론과 MSA 개발 2일 로드맵]({{ '/posts/skala-agile-msa-roadmap/' | relative_url }})
 - [Scrum과 Sprint Backlog 설계]({{ '/posts/skala-agile-msa-day1/' | relative_url }})
 - [서비스 경계와 통합 흐름]({{ '/posts/skala-agile-msa-day2/' | relative_url }})
+- [AI 프로젝트 방법론]({{ '/posts/skala-ai-project-methodology/' | relative_url }})
 
 </section>
 
@@ -671,6 +672,9 @@ permalink: /learn/
 - [RAG 구조와 문서 전처리]({{ '/posts/skala-rag-pipeline-day1/' | relative_url }})
 - [검색·생성·평가 파이프라인]({{ '/posts/skala-rag-pipeline-day2/' | relative_url }})
 - [Agentic RAG 실습: KV Cache 다중 관점 평가 프로젝트]({{ '/posts/skala-rag-pipeline-day3/' | relative_url }})
+- [LangChain 3일 로드맵]({{ '/posts/skala-langchain-roadmap/' | relative_url }})
+- [체인에서 에이전트로]({{ '/posts/skala-langchain-day1/' | relative_url }})
+- [에이전트에 정책과 기억 더하기]({{ '/posts/skala-langchain-day2/' | relative_url }})
 - [명탐정 피카츄: LangChain Agent로 만든 텍스트 추리 게임]({{ '/posts/skala-langchain-day3/' | relative_url }})
 - [Vector DB의 유사도 검색과 조건 필터링]({{ '/posts/skala-vectordb/' | relative_url }})
 
@@ -683,6 +687,8 @@ permalink: /learn/
 - [미들웨어와 사람의 승인]({{ '/posts/skala-ai-agent-middleware/' | relative_url }})
 - [LangGraph 상태와 병렬 실행]({{ '/posts/skala-ai-agent-state-parallel/' | relative_url }})
 - [평가 결과를 실행 게이트로 연결하기]({{ '/posts/skala-ai-agent-evaluation-harness/' | relative_url }})
+- [MCP 도구를 쓰는 운영 지원 에이전트 Capstone]({{ '/posts/skala-agent-capstone-mcp/' | relative_url }})
+- [비용 상한과 평가를 갖춘 보고서 에이전트]({{ '/posts/skala-ai-service-mini-project/' | relative_url }})
 
 </section>
 
@@ -724,6 +730,10 @@ permalink: /learn/
 - [11장 · Ingress와 외부 노출]({{ '/posts/skala-kubernetes-ch11-ingress/' | relative_url }})
 - [12장 · ConfigMap, Secret과 스토리지]({{ '/posts/skala-kubernetes-ch12-config-storage/' | relative_url }})
 - [13장 · 리소스 설계와 운영 배포 점검]({{ '/posts/skala-kubernetes-ch13-resource-deployment/' | relative_url }})
+- [쿠버네티스 실무 심화 3일 로드맵]({{ '/posts/skala-kubernetes-advanced-roadmap/' | relative_url }})
+- [심화 1편 · 권한과 Pod의 내부 구조]({{ '/posts/skala-kubernetes-advanced-part1/' | relative_url }})
+- [심화 2편 · 상태를 가진 워크로드와 끝이 있는 작업]({{ '/posts/skala-kubernetes-advanced-part2/' | relative_url }})
+- [심화 3편 · 점진 배포, 종료, 격리와 축출]({{ '/posts/skala-kubernetes-advanced-part3/' | relative_url }})
 
 ### DevOps: 빌드와 배포 자동화
 
