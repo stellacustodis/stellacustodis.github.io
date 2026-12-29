@@ -2,7 +2,7 @@
 title: "[SKALA] 입과 한 달 후기 — 판교캠퍼스 4기"
 date: 2026-08-18 01:00:00 +0900
 categories:
-  - Career
+  - SKALA
   - Journal
 tags: [skala, 부트캠프, 회고, 취업준비]
 description: "SKALA 판교캠퍼스 4기로 입과한 뒤 한 달 동안 경험한 커리큘럼과 공부 방식의 변화, 앞으로의 목표를 돌아본다."
