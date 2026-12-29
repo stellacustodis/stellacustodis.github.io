@@ -3,7 +3,7 @@ title: "[SKALA] 수료 후기 — 계획에 없던 다섯 달"
 date: 2026-12-29 01:00:00 +0900
 permalink: /posts/skala-graduation-review/
 categories:
-  - Career
+  - SKALA
   - Journal
 tags: [skala, 부트캠프, 회고, 수료, 취업]
 description: "연구실을 나와 계획에 없던 부트캠프에 들어간 뒤, SKALA 판교캠퍼스 4기에서 공부하고 프로젝트를 만들고 취업하기까지 다섯 달을 돌아본다."
